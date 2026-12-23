@@ -332,7 +332,7 @@ Example inputs: boulders 1 m, grinding 2 percent of mass per km, 600 m of drop u
 | Water supply | The Flood itself (P2) | Not testable here; see 8.6 |
 
 ### 8.6 What still counts against the scenario
-1. **The amount of water.** About 1.8 km deep over the plateau, still draining for years after the Flood year. That is hard to square with a land already dry on Day 371 (Genesis 8:14). See Section 13.
+1. **The amount of water.** About 1.8 km deep over the plateau, still draining for years after the Flood year. The long draining is a premise (Section 13). What held that much water on the plateau, and let it out over years, is not explained.
 2. **Sustained flow.** The peak (3.8 million m3/s) is within reported Ice Age floods, but those lasted days to months, not years. **OUT-OF-RANGE** for duration.
 3. **The face is about 1 km high.** The falls used as checks are 9 to 54 m.
 4. **The Gulf sediment** must also arrive in the short timescale, nearly all of it during the Flood stage.
@@ -396,7 +396,7 @@ Open issues the model will need to resolve or expose:
 
 | Question | Default if unanswered |
 |----------|-----------------------|
-| **New:** when does the clock start? The model needs Flood water draining across the plateau for about 5 years, but Genesis 8:14 has the land dry on Day 371. Should the carving start on Day 151, while the water is falling, or may high inland basins keep draining after the Flood year? | High inland basins keep draining for some years |
+| May Flood water keep draining across the plateau for years after Day 371 (Genesis 8:14)? | **Decided 2026-12-23: yes** `[A]`. Genesis 8:14 is read as describing the land around Ararat, not the whole earth |
 | Lake source: Scenario A (Flood runoff), B (Ice Age meltwater), or both as comparison runs? | Both, run separately |
 | Include Grand Lake as a second, upstream lake? | Yes, optional toggle, off by default |
 | Number of initial 24-hour days modeled hourly (N)? | 7 |
