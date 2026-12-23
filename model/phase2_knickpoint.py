@@ -1,4 +1,6 @@
-"""Phase 2, v2: a retreating knickpoint (headcut/waterfall), not a local-slope diffusion model.
+"""SUPERSEDED by model/phase2_headcut.py (Outline 11T): this one moves the cut downstream; headcuts retreat upstream.
+
+Phase 2, v2: a retreating knickpoint (headcut/waterfall), not a local-slope diffusion model.
 
 Why v1 (model/phase2_incision.py) failed: it computed erosion from the LOCAL bed slope between
 adjacent 0.5-mile grid points. The pre-canyon (closing-reconstructed) profile is nearly flat at that

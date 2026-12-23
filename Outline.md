@@ -1,6 +1,6 @@
 # Hopi Lake Breach Model: Rapid Carving of the Grand Canyon
 
-**Status:** Working model; lab notebook in Sections 11A-11S. **To resume, start at Section 11S (fresh review, 2026-12-23), which corrects several earlier results.**
+**Status:** Working model; lab notebook in Sections 11A-11T. **To resume, start at Section 11T (rebuilt model, 2026-12-23), then 11S (the review behind it).**
 **Working title:** Kaibab Uplift Breach: Hour-by-Hour to Modern Day
 **Project folder:** `Global Flood Models\Grand Canyon`
 
@@ -30,7 +30,7 @@ This is a **data-grounded scenario model**. It takes only the premises in Sectio
 | P4 | Lake source is one of two scenarios. **A:** direct runoff of the Flood. **B:** accumulated glacial meltwater from the post-Flood Ice Age. | Selectable, see Section 6.1. |
 | P5 | A natural dam or barrier at the **Kaibab Uplift** impounded the lake. | Dam geometry is an input. |
 | P6 | The dam was overtopped or failed (overtopping or piping), and the breach set the canyon-carving event in motion. | Defines **T0**. |
-| P7 | The bulk of the canyon was cut in a few intense weeks of continuous high-energy flow. Later stabilization took months to years. | Phase structure in Section 4. |
+| P7 | The bulk of the canyon was cut over **years to decades** of high-energy flow. (Changed 2026-12-23; was "a few intense weeks".) | Phase structure in Section 4. Tested in Section 11T. |
 | P8 | Analog: the 1982 Toutle River canyon at Mount St. Helens, cut in about one day by a mudflow breach. Scaled up conceptually. | Also see other analogs in Section 6.5. |
 | P9 | **Untested assumption (user):** uplift and tilting were faster soon after the Flood and slowed afterward, and the sediment layers were still soft when uplifted. Cited support: bent rock in the Tonto Group (Snelling 2023, 2024: Carbon Canyon, Monument, Whitmore Helipad and Matkatamiba folds). | Tagged `[A]`, untested. Represented as an uplift-history function and a rock-strength-versus-time function, both swept as `[F]` (see Section 14). |
 
@@ -79,10 +79,10 @@ Creation (Biblical chronology)  ->  Flood (~4,600 yr BP)  ->  [lake forms]  ->  
 | Phase | Name | Elapsed time from T0 | Source stage | Time step / output cadence |
 |-------|------|----------------------|--------------|----------------------------|
 | 0 | Pre-breach setup | Before T0 | n/a | Static state |
-| 1 | Initial breach, 24-hour days | Day 1 through Day N (default **N = 7**) | "Initial Breach (Days)" | Day 1: 15-min output. Days 2-N: hourly output. |
-| 2 | Catastrophic drainage and canyon incision | Week 2 through about Week 6-8 (parameter, 3-8) | "Catastrophic Drainage (Weeks)" | Daily output |
-| 3 | Residual sifting | About 2 months through about 5 years | "Residual Sifting (Months to Years)" | Monthly, then yearly |
-| 4 | Post-event to modern day | About 5 years through present | Modern configuration | Century or millennium steps, endpoint at present |
+| 1 | Lake breach, 24-hour days (**now happens when the headcut reaches the lake, inside Phase 2**) | Day 1 through Day N (default **N = 7**) | "Initial Breach (Days)" | Day 1: 15-min output. Days 2-N: hourly output. |
+| 2 | Headcut retreat, lake drainage and canyon incision | **Year 0 through about Year 100** | Rebuilt model (Section 11T) | Adaptive steps, yearly output |
+| 3 | Residual sifting | Decades after Phase 2 | Wall and channel adjustment | Yearly |
+| 4 | Post-event to modern day | End of Phase 3 through present | Modern configuration | Century or millennium steps, endpoint at present |
 
 ### Phase 0: Pre-breach state
 - Lake stage (elevation), extent and volume from the stage-storage curve.
@@ -108,12 +108,12 @@ Storyboard beats to check against simulation output (they are targets to test, n
 - Days 2-3: peak or near-peak flow, dominant erosion phase begins.
 - Days 4-7: sustained high flow, canyon depth increasing.
 
-### Phase 2: Catastrophic drainage (weeks)
+### Phase 2: Headcut retreat and drainage (years to decades)
 - Main-body incision by continuous high-energy flow, as the Toutle-scale analog, scaled up.
-- Headcut migration upstream and downstream, tributary and side-canyon capture and formation.
+- Headcut migration **upstream** from the Grand Wash Cliffs to the lake, tributary and side-canyon capture and formation.
 - Progressive lake draw-down and declining inflow versus outflow.
 - Canyon widening (mass wasting of walls) versus deepening.
-- Illustrated deliverable: weekly keyframes and an evolving long profile.
+- Illustrated deliverable: yearly keyframes and an evolving long profile.
 
 ### Phase 3: Residual sifting (months to years)
 - Wall stabilization and slumping, and clearing of heavy gravels.
@@ -926,7 +926,7 @@ Note: `apply_lakemead_predam` must run after `phase2_profile.py`, because re-tra
 
 ## 11S. Fresh review (2026-12-23): wrong paths corrected, simpler solutions, revised plan
 
-**START HERE. This section supersedes the next steps in 11R and any earlier number it corrects.** New code: `model/fetch_dem_upper_basin.py`, `model/g1_true_outlet.py`, `model/review_physics.py`, `model/review_scenario.py`. Results: `data/dem/g1_true_outlet_*.json`, `review_physics.json`, `review_scenario.json`.
+**The model rebuild and current next steps are in Section 11T.** This section supersedes 11R and any earlier number it corrects. New code: `model/fetch_dem_upper_basin.py`, `model/g1_true_outlet.py`, `model/review_physics.py`, `model/review_scenario.py`. Results: `data/dem/g1_true_outlet_*.json`, `review_physics.json`, `review_scenario.json`.
 
 ### Bottom line
 1. **The lake-level blocker (G1) has a simple way out.** Today's terrain already holds Hopi Lake up to about **1,798 m** (four fill settings: 1,798, 1,798, 1,834, 1,915 m). The measured shoreline terraces at 1,750 m fit under that. Nothing needs to rise 300-583 m. What is needed instead is that the Kaibab crossing was **already a valley with its floor below about 1,798 m** when the lake filled.
@@ -961,7 +961,7 @@ Note: `apply_lakemead_predam` must run after `phase2_profile.py`, because re-tra
 | **C** | **Left-behind lake:** the basin stays full as Flood water drops below its rim | G6 | 4,000 km3 with no rainfall or ice needed | Testable: should have started salty |
 | **D** | **Brim-full overflow:** any inflow to a full lake spills | Trigger (11J #2) | No failure event needed. About 115 m3/s starts cutting typical rock on a steep face | Resolved, given A |
 | **E** | **Upstream headcut** in typical jointed rock | G3 | 360 km takes 1.1 yr at 1 million m3/s, or 13 yr at 5,000 m3/s, **if** Canyon Lake rates apply. At Niagara's rate, about 360,000 yr | **Decisive unknown** |
-| **F** | **Drop "a few weeks" (P7)** for years to decades | G2, G3 | Weeks need about 8.6 km/day of retreat. Slower flow also cuts farther per km3 of water | User decision |
+| **F** | **Drop "a few weeks" (P7)** for years to decades | G2, G3 | Weeks need about 8.6 km/day of retreat. Slower flow also cuts farther per km3 of water | **Adopted** (Section 11T) |
 | G | Coconino col to Havasu route | G1 | If Telegraph Flat is closed above ~1,978 m, water enters the canyon at about mile 98 (one fill setting) | Fallback. Skips the eastern canyon |
 | H | Tilt, cover sheets, giant dams, Canyonlands cascade | G1 | See Section 14 and 11H | **Retire.** Unneeded if A holds |
 
@@ -995,12 +995,78 @@ Taken together, the physics here permits a fast breach only as the last, small p
 2. **Rebuild Phase 2 with an upstream headcut** from the Grand Wash Cliffs, the DEM stage-storage curve, and downstream routing. Swap the wall-to-wall `K` for a swept range from Canyon Lake to Niagara.
 3. **Pin the rate.** Find published rock strength and joint spacing by formation (a Colorado River study measured 84 sites in Glen and Grand canyons), and add more real headcut rates.
 4. **Date-free lava-dam test.** Use remnant elevations to fix how deep the canyon was when the lava came, then ask whether 13 dams fit afterwards.
-5. **Decide P7:** weeks, or years to decades?
+5. ~~Decide P7~~ Decided: years to decades. Steps 2 and 5 are done in Section 11T.
 6. Get Dorsey (2010), the full Austin et al. (2023) and Lamb & Fonstad's flood volume, to replace figures taken from secondary sources.
 
 **Limits of this review.** The outlet test uses a ~740 m grid and closing-filled canyons, and results vary with fill radius (hence four settings). The slope used to calibrate `K` (0.03) is still an assumption. The 0.11 yield, Niagara rate, sink volumes and lava-dam elevations come from search summaries or secondary sources, except where a paper is named as read (Lamb & Fonstad 2010 and O'Connor et al. 2021, read in part).
 
 **Re-run:** `python -m model.g1_true_outlet 3 120 14` (also `5 250`, `10 250`, `10 120`), `python -m model.review_physics`, `python -m model.review_scenario`.
+
+## 11T. Phase 2 rebuilt over years to decades (2026-12-23)
+
+**START HERE.** Decision (user): the "few weeks" limit is dropped and P7 now allows **years to decades**. Code: `model/phase2_headcut.py` (about 5 s), `model/phase2_headcut_figure.py`. Results: `data/dem/phase2_headcut.json`. Figure: `outputs/phase2_years/headcut_rebuild.png`. This replaces `phase2_knickpoint.py`.
+
+### Bottom line
+1. **The lake alone does not carve the canyon.** In 0 of 2,000 runs does the cut reach the lake within 100 years, and in about 4 percent within 4,600 years.
+2. **The reason is order of events.** A headcut starts at the low end and works upstream. Until it arrives, the lake only trickles over its sill, so its water cannot help cut the canyon below it.
+3. **With receding Flood water added, it can work in years**, if rock is cut at close to Canyon Lake Gorge's rate. Example: 40,000 km3 over about 5 years reaches the lake in **4.0 years**.
+4. **Everything now rests on that rate.** No run succeeded below about 1/18 of Canyon Lake's rate. Niagara's is about 1/13,000.
+
+### What the model does
+- Starts from solution A (Section 11S): a valley already crosses the Kaibab, floor at 1,750-1,795 m, sloping 0.3-1 m/km to the Grand Wash Cliffs.
+- The headcut retreats **upstream** for 223.5 miles. Speed is capped both by rock cutting and by how much sediment the water can carry.
+- When it reaches the lake, the sill drops and the lake drains, using storage measured from the DEM (3,963 km3 at 1,795 m).
+- Water follows the falling valley to the cliffs, so the missing routing (11P) is solved for this geometry. The lake's water balance closes to rounding error.
+
+### Checks
+
+| Check | Result |
+|---|---|
+| **Bonneville flood hindcast** (not fitted) | Peak 0.56-1.7 million m3/s for rates of 1/100 and up, against 0.85-1.0 million reported. **Brackets it** |
+| First version of the breach | **Failed**: peak up to about 85 times too high, because the breach widened instantly. Replaced by widening in proportion to depth, using Canyon Lake Gorge's measured 53.5 m : 7.2 m |
+| Step size (1, 1/2, 1/4) | Arrival 4.02, 4.01, 4.02 yr |
+| Four random seeds | Flood-case success 6.6-7.4 percent; lake-only always 0 |
+
+### Named runs
+
+| Run | Cut reaches the lake | Miles cut |
+|---|---|---:|
+| Lake, 7 m3/s inflow | never (too weak to start) | 0 |
+| Lake, 100 m3/s | 1,095 yr | 223.5 |
+| Lake, 500 m3/s | 228 yr | 223.5 |
+| **Flood water, 40,000 km3 over ~5 yr** | **4.0 yr** | 223.5 |
+| Same, rate 1/10 | 662 yr | 223.5 |
+| Same, rate 1/100 | not within 4,600 yr | 220.5 |
+| Same, Niagara's rate | not within 4,600 yr | 1.7 |
+
+The table uses typical jointed rock (22.4 kW/m2), 10 percent sediment, and Canyon Lake's rate unless stated.
+
+### Ensemble (2,000 runs per case; success = cut reaches the lake **and** the water could carry the rock, within 100 years)
+
+| | Lake only | With Flood water (4,000-200,000 km3) |
+|---|---:|---:|
+| Reaches lake in 100 yr | 0% | 9.4% |
+| Enough carrying capacity in 100 yr | 0% | 51.5% |
+| **Success** | **0%** | **7.2%** |
+| Success when the rate is 1/10 to 1/3 of Canyon Lake | 0% | 20% |
+| Success when the rate is 1/3 to 1 of Canyon Lake | 0% | 38% |
+
+These are shares of the swept ranges, **not probabilities**. The inputs that matter most are the cutting rate (rank correlation 0.71), rock threshold (-0.41) and Flood volume (0.25). The smallest successful Flood volume was about 11,000 km3.
+
+### What this does not show
+- **The two key inputs are assumed.** The pre-cut valley and the Flood water have no independent evidence yet. The valley stage must also remove about 1,020 km3 above its floor (more than the 220-435 km3 guessed in 11S); the headcut stage then removes about 2,260 km3.
+- **One rate for all rock.** Canyon Lake Gorge is thin-bedded limestone, 7 m deep. Here the same rate is applied to a face about 1 km high, through Redwall Limestone and hard basement rock. That is a very large extrapolation, and probably too fast for the schist and granite.
+- **Finished form is assumed.** Behind the headcut the bed is set to today's river profile. Wall retreat is counted only as volume to be carried.
+- **OUT-OF-RANGE:** once reached, the lake drains in days at 54-72 million m3/s, more than 50 times Bonneville. The real peak would probably be lower, because backwater is not modeled.
+- **Marble Canyon** and the reach below the Grand Wash Cliffs are not included.
+- The conflicts in 11S still stand, above all the sediment volume in the Gulf and the lava dams.
+
+### Next steps
+1. **Rates by rock type.** Replace the single rate with one per formation, from published strength and joint data. The schist and granite of the inner gorge are the likeliest place for the scenario to fail.
+2. **Look for the pre-cut valley:** old gravels, channels or benches below about 1,800 m across the Kaibab.
+3. **Source of the Flood water:** can 11,000 km3 or more drain through this one valley, given the terrain?
+4. **Lava-dam timing test** (11S, step 4).
+5. Add backwater to the lake drain, then extend to Marble Canyon.
 
 ## 12. Assumptions Register and Open Issues
 
@@ -1026,7 +1092,7 @@ Open issues the model will need to resolve or expose:
 | Lake source: Scenario A (Flood runoff), B (Ice Age meltwater), or both as comparison runs? | Both, run separately |
 | Include Grand Lake as a second, upstream lake? | Yes, optional toggle, off by default |
 | Number of initial 24-hour days modeled hourly (N)? | 7 |
-| Length of the intense-flow phase in weeks? | 6 (range 3-8) |
+| Length of the intense-flow phase? | **Decided 2026-12-23: years to decades** (success measured at 100 years) |
 | Physics fidelity: fast 1D long-profile model, or 2D hydraulics with erosion coupling? | Start 1D, upgrade to 2D for Phase 1 |
 | If a Gate 0 check fails, should the model still run and illustrate the scenario, with the failure shown prominently on every output? | Yes, run it, with the FAIL and OUT-OF-RANGE labels on all outputs |
 | Which sources should count as the "measured data" baseline (USGS, AZGS, NPS, peer-reviewed papers)? | USGS, AZGS, NPS and peer-reviewed literature; other sources are treated as hypotheses |

@@ -1,0 +1,240 @@
+{
+ "K": 2.321181835487505e-08,
+ "f_niagara": 7.636488822215513e-05,
+ "volumes_km3": {
+  "below_valley_floor": 2262,
+  "above_valley_floor": 1022,
+  "lake_at_1795": 3963,
+  "lake_floor_m": 1270.0
+ },
+ "bonneville_hindcast": [
+  {
+   "f": 1.0,
+   "wd": 2.5,
+   "Qpeak": 585000.0,
+   "out": 5160000000000.0,
+   "err": 1.28e-15,
+   "days_half": 57.9,
+   "days_over_half_Sv": 15.8,
+   "drop": 114.0
+  },
+  {
+   "f": 0.1,
+   "wd": 2.5,
+   "Qpeak": 582000.0,
+   "out": 5160000000000.0,
+   "err": 2.14e-16,
+   "days_half": 58.2,
+   "days_over_half_Sv": 10.5,
+   "drop": 114.0
+  },
+  {
+   "f": 0.01,
+   "wd": 2.5,
+   "Qpeak": 558000.0,
+   "out": 5160000000000.0,
+   "err": 6.41e-16,
+   "days_half": 61.2,
+   "days_over_half_Sv": 11.0,
+   "drop": 114.0
+  },
+  {
+   "f": 0.001,
+   "wd": 2.5,
+   "Qpeak": 354000.0,
+   "out": 5160000000000.0,
+   "err": 1.07e-16,
+   "days_half": 106.0,
+   "days_over_half_Sv": 0.0,
+   "drop": 114.0
+  },
+  {
+   "f": 1.0,
+   "wd": 7.4,
+   "Qpeak": 1700000.0,
+   "out": 5160000000000.0,
+   "err": 8.55e-16,
+   "days_half": 20.0,
+   "days_over_half_Sv": 34.6,
+   "drop": 114.0
+  },
+  {
+   "f": 0.1,
+   "wd": 7.4,
+   "Qpeak": 1680000.0,
+   "out": 5160000000000.0,
+   "err": 2.03e-15,
+   "days_half": 20.2,
+   "days_over_half_Sv": 35.1,
+   "drop": 114.0
+  },
+  {
+   "f": 0.01,
+   "wd": 7.4,
+   "Qpeak": 1480000.0,
+   "out": 5160000000000.0,
+   "err": 7.48e-16,
+   "days_half": 23.4,
+   "days_over_half_Sv": 37.4,
+   "drop": 114.0
+  },
+  {
+   "f": 0.001,
+   "wd": 7.4,
+   "Qpeak": 338000.0,
+   "out": 5160000000000.0,
+   "err": 6.41e-16,
+   "days_half": 142.0,
+   "days_over_half_Sv": 0.0,
+   "drop": 114.0
+  }
+ ],
+ "hopi_lake_drain": [
+  {
+   "f": 1.0,
+   "Qpeak": 71900000.0,
+   "out": 3870000000000.0,
+   "err": 2.54e-16,
+   "days_half": 0.619,
+   "days_over_half_Sv": 1.11,
+   "drop": 519.0
+  },
+  {
+   "f": 1.0,
+   "Qpeak": 71900000.0,
+   "out": 3870000000000.0,
+   "err": 2.54e-16,
+   "days_half": 0.626,
+   "days_over_half_Sv": 1.28,
+   "drop": 519.0
+  },
+  {
+   "f": 0.1,
+   "Qpeak": 53800000.0,
+   "out": 3870000000000.0,
+   "err": 3.81e-16,
+   "days_half": 0.734,
+   "days_over_half_Sv": 2.38,
+   "drop": 519.0
+  },
+  {
+   "f": 0.1,
+   "Qpeak": 53800000.0,
+   "out": 3870000000000.0,
+   "err": 8.89e-16,
+   "days_half": 0.737,
+   "days_over_half_Sv": 2.51,
+   "drop": 519.0
+  }
+ ],
+ "convergence_arrival_yr": [
+  4.024,
+  4.014,
+  4.017
+ ],
+ "named_runs": [
+  {
+   "run": "lake, 7 m3/s inflow",
+   "reaches_lake_yr": null,
+   "miles_cut": 0.0,
+   "carrying_capacity_share_100yr": 0.001,
+   "of_which_lake": 0.0,
+   "lake_peak_Q": 0.0
+  },
+  {
+   "run": "lake, 100 m3/s inflow",
+   "reaches_lake_yr": 1095.22,
+   "miles_cut": 223.5,
+   "carrying_capacity_share_100yr": 0.016,
+   "of_which_lake": 0.0,
+   "lake_peak_Q": 0.0
+  },
+  {
+   "run": "lake, 500 m3/s inflow",
+   "reaches_lake_yr": 227.57,
+   "miles_cut": 223.5,
+   "carrying_capacity_share_100yr": 0.078,
+   "of_which_lake": 0.0,
+   "lake_peak_Q": 0.0
+  },
+  {
+   "run": "flood 40,000 km3 over ~5 yr",
+   "reaches_lake_yr": 4.02,
+   "miles_cut": 223.5,
+   "carrying_capacity_share_100yr": 1.0,
+   "of_which_lake": 0.189,
+   "lake_peak_Q": 71900000.0
+  },
+  {
+   "run": "same, f = 0.1",
+   "reaches_lake_yr": 662.13,
+   "miles_cut": 223.5,
+   "carrying_capacity_share_100yr": 1.0,
+   "of_which_lake": 0.0,
+   "lake_peak_Q": 0.0
+  },
+  {
+   "run": "same, f = 0.01",
+   "reaches_lake_yr": null,
+   "miles_cut": 220.5,
+   "carrying_capacity_share_100yr": 1.0,
+   "of_which_lake": 0.0,
+   "lake_peak_Q": 0.0
+  },
+  {
+   "run": "same, Niagara f",
+   "reaches_lake_yr": null,
+   "miles_cut": 1.7,
+   "carrying_capacity_share_100yr": 1.0,
+   "of_which_lake": 0.0,
+   "lake_peak_Q": 0.0
+  }
+ ],
+ "ensemble": {
+  "lake": {
+   "reach_lake_100yr": 0.0,
+   "reach_lake_4600yr": 0.0435,
+   "enough_carrying_capacity_100yr": 0.0,
+   "both_100yr": 0.0,
+   "median_lake_share": null,
+   "max_lake_share": 0.0,
+   "max_water_balance_error": 0.0,
+   "min_f_reach": null,
+   "min_f_success": null,
+   "min_VF_success_km3": null,
+   "rank_correlation": {
+    "f": 0.03,
+    "a": -0.09,
+    "Pc": -0.21,
+    "Cv": -0.01,
+    "Qin": 0.18,
+    "tau": -0.03,
+    "S": 0.02,
+    "sill": -0.03
+   }
+  },
+  "flood": {
+   "reach_lake_100yr": 0.094,
+   "reach_lake_4600yr": 0.125,
+   "enough_carrying_capacity_100yr": 0.515,
+   "both_100yr": 0.072,
+   "median_lake_share": 0.003,
+   "max_lake_share": 0.297,
+   "max_water_balance_error": 2.399392501284252e-15,
+   "min_f_reach": 0.076,
+   "min_f_success": 0.076,
+   "min_VF_success_km3": 11238,
+   "rank_correlation": {
+    "f": 0.71,
+    "a": -0.18,
+    "Pc": -0.41,
+    "Cv": 0.04,
+    "Qin": 0.08,
+    "VF": 0.25,
+    "tau": -0.01,
+    "S": 0.02,
+    "sill": -0.01
+   }
+  }
+ }
+}
