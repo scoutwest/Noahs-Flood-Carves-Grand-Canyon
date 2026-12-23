@@ -1,12 +1,12 @@
 """Aerial map for the plain-language overview: images/overview_3_map.svg. ~10 s: python -m model.overview_map
-Lake outline = the 1,795 m shoreline of the filled terrain used for the lake volume in model/phase2_headcut.py (same fill, same level).
-Canyon = today's river course. Year marks = miles cut in the 4-year example of Section 11T. Hatched so it prints in black and white."""
+Lake outline = the 1,710 m shoreline of the filled terrain used for the lake volume in model/water_ledger.py (same fill, same level).
+Canyon = today's river course. Year marks = miles cut in the 5.4-year example of Section 8. Hatched so it prints in black and white."""
 import numpy as np, rasterio, contourpy
 from scipy import ndimage as ndi
 W0, E0, S0, N0 = -114.95, -108.75, 34.2, 37.45; KX, KY = 111.32*np.cos(np.radians(36.0)), 111.32
 SC = 780/((E0-W0)*KX); X0, Y0 = 10, 34; H = (N0-S0)*KY*SC
 px = lambda lo, la: (X0+(np.asarray(lo)-W0)*KX*SC, Y0+(N0-np.asarray(la))*KY*SC)
-CUT = {1: 61.4, 2: 118.8, 3: 172.6}; LIP = 223.5; LEVEL = 1795.
+CUT = {1: 54.4, 2: 96.8, 3: 141.8, 4: 176.7}; LIP = 223.5; LEVEL = 1710.
 
 def lake():
     r = rasterio.open("data/dem/dem_12as_upper_basin.tif"); Z = r.read(1).astype(float); s = r.res[0]; L, T = r.bounds.left, r.bounds.top
@@ -38,7 +38,7 @@ if __name__ == "__main__":
     o += [f'<path d="{path(low)}" fill="none" stroke="#1f5f8b" stroke-width="3" stroke-linejoin="round" marker-end="url(#blue)"/>', f'<path d="{path(can)}" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/>', f'<path d="{path(can)}" fill="none" stroke="#5a3a1c" stroke-width="7" stroke-linejoin="round"/>']
     cx, cy = at(LIP); o.append(f'<path d="M{cx-2:.0f} {cy-46:.0f} L{cx+3:.0f} {cy+46:.0f}" stroke="#222" stroke-width="4"/>'+"".join(f'<line x1="{cx+k*.054:.1f}" y1="{cy+k:.0f}" x2="{cx+k*.054-9:.1f}" y2="{cy+k:.0f}" stroke="#222" stroke-width="2"/>' for k in range(-42, 47, 12)))
     for y, c in CUT.items():
-        x, yy = at(LIP-c); o.append(f'<circle cx="{x:.0f}" cy="{yy:.0f}" r="5.5" fill="#fff" stroke="#222" stroke-width="2"/>'); dx, dy, a = {1: (11, 6, "start"), 2: (-4, -13, "middle"), 3: (11, -8, "start")}[y]; T(x+dx, yy+dy, f"Year {y}", 13, a, bold=True)
+        x, yy = at(LIP-c); o.append(f'<circle cx="{x:.0f}" cy="{yy:.0f}" r="5.5" fill="#fff" stroke="#222" stroke-width="2"/>'); dx, dy, a = {1: (11, 6, "start"), 2: (-4, -13, "middle"), 3: (11, -8, "start"), 4: (11, 4, "start")}[y]; T(x+dx, yy+dy, f"Year {y}", 13, a, bold=True)
     for n, lon, lat, dx, dy, a in (("Flagstaff", -111.651, 35.198, 8, 5, "start"), ("Winslow", -110.697, 35.024, 0, 18, "middle"), ("Grand Canyon Village", -112.14, 36.054, -4, 20, "middle"), ("Page", -111.456, 36.915, 8, 5, "start")):
         x, y = px(lon, lat); o.append(f'<rect x="{x-3.5:.0f}" y="{y-3.5:.0f}" width="7" height="7" fill="#222"/>'); T(x+dx, y+dy, n, 12, a)
     for n, lon, lat in (("NEVADA", -114.55, 36.75), ("UTAH", -112.6, 37.2), ("ARIZONA", -113.1, 34.75), ("NEW MEXICO", -108.9, 0)):
@@ -51,7 +51,7 @@ if __name__ == "__main__":
     T(cx+4, cy+66, "Cliffs", 13, bold=True); T(X0+762, 300, "N.M.", 13, it=True)
     nx, ny = X0+755, Y0+24; o.append(f'<path d="M{nx} {ny+22:.0f} V{ny} M{nx-6} {ny+9} L{nx} {ny-2} L{nx+6} {ny+9}" fill="none" stroke="#222" stroke-width="2.5"/>'); T(nx, ny+38, "N", 14, bold=True)
     y = Y0+H+24
-    for i, t in enumerate(("Flood water drains west and falls over the cliffs. The waterfall starts here.", "The waterfall backs up toward the lake, leaving the canyon behind it. Circles show how far it got.", "In Year 4 it reaches the lake. The edge gives way and the lake bursts out.", "The lake drains west through the new canyon, and on toward the sea.")):
+    for i, t in enumerate(("Flood water drains west and falls over the cliffs. The waterfall starts here.", "The waterfall backs up toward the lake, leaving the canyon behind it. Circles show how far it got.", "After about 5 1/2 years it reaches the lake. The edge gives way and the lake bursts out.", "The lake drains west through the new canyon, and on toward the sea.")):
         num(X0+12, y-5+i*26, i+1); T(X0+32, y+i*26, t, 14, "start", halo=False)
     tot = int(y+3*26+16)
     head = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 {tot}" width="800" height="{tot}" role="img"><title>Map of northern Arizona showing Hopi Lake in the east, the canyon running west from it, and the cliffs where the waterfall began</title><defs><pattern id="water" width="14" height="8" patternUnits="userSpaceOnUse"><rect width="14" height="8" fill="#b9def2"/><path d="M0 4 Q3.5 1 7 4 T14 4" fill="none" stroke="#1f5f8b" stroke-width="1.1"/></pattern><marker id="blue" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f5f8b"/></marker><marker id="dark" viewBox="0 0 10 10" refX="4" refY="5" markerWidth="3.4" markerHeight="3.4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#222"/></marker></defs><rect width="800" height="{tot}" fill="#fff"/><text x="400" y="22" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#222">Hopi Lake and the canyon, seen from above</text>'''

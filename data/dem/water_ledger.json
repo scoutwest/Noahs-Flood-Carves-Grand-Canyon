@@ -1,0 +1,332 @@
+{
+ "checks": {
+  "canyon_lake_days (observed ~3; excess-stress range of the paper)": [
+   2.3,
+   1.7
+  ],
+  "box_canyon_days (paper 35-160)": [
+   166,
+   35
+  ],
+  "retreat_m_per_day": {
+   "Box Canyon": {
+    "law": [
+     32,
+     75
+    ],
+    "reported": [
+     17,
+     77
+    ]
+   },
+   "Dettifoss area, extreme flood (8.1 m toppling depth)": {
+    "law": 159,
+    "reported": [
+     48,
+     480
+    ]
+   },
+   "Dettifoss between floods, m/yr": {
+    "law_if_threshold_ignored": 21506,
+    "reported": 0.3
+   }
+  },
+  "niagara_stream_power_kW_m2": 76
+ },
+ "sill_m": 1710.0,
+ "rock_below_floor_km3": 1979,
+ "rock_above_floor_km3": 1306,
+ "lake_km3": 2221,
+ "lake_area_km2": 16733,
+ "example_miles": {
+  "1": 0.1,
+  "7": 0.6,
+  "30": 2.8,
+  "90": 12.1,
+  "180": 27.6,
+  "365.25": 54.4,
+  "730.5": 96.8,
+  "1095.75": 141.8,
+  "1461": 176.7,
+  "1826.25": 211.2
+ },
+ "water_needed_km3": {
+  "grinding, % of mass per km": {
+   "0.2": 7500000.0,
+   "0.5": 2500000.0,
+   "1": 1100000.0,
+   "2": 470000.0,
+   "3": 300000.0,
+   "5": 160000.0
+  },
+  "boulder size, m": {
+   "0.3": 350000.0,
+   "0.5": 380000.0,
+   "1": 470000.0,
+   "2": 840000.0
+  },
+  "drain time, yr": {
+   "1": 400000.0,
+   "5": 470000.0,
+   "15": 600000.0,
+   "30": 750000.0
+  },
+  "plucking rate M": {
+   "0.1": 1500000.0,
+   "0.3": 500000.0,
+   "1": 470000.0
+  },
+  "rock threshold, kW/m2": {
+   "22.4": 470000.0,
+   "2200": 500000.0
+  },
+  "ramp drop, m": {
+   "300": 1100000.0,
+   "600": 470000.0,
+   "850": 320000.0
+  },
+  "boulder-forming share": {
+   "0.25": 350000.0,
+   "0.36": 470000.0,
+   "0.6": 750000.0
+  }
+ },
+ "lake_drain_in_example": {
+  "flood_flow_at_arrival": 1280000.0,
+  "peak_m3_s": 91700000.0,
+  "level_m_after_days": {
+   "0.25": 1711,
+   "0.5": 1691,
+   "1": 1303,
+   "2": 1293,
+   "3": 1294
+  }
+ },
+ "runs": {
+  "example 600,000 km3": {
+   "years": 5.45,
+   "miles_cut": 223.5,
+   "limited_by": "carrying boulders",
+   "rock_to_water": 0.0053
+  },
+  "old example's water, 40,000 km3": {
+   "years": null,
+   "miles_cut": 3.0,
+   "limited_by": "carrying boulders",
+   "rock_to_water": 0.0025
+  },
+  "100,000 km3": {
+   "years": null,
+   "miles_cut": 23.4,
+   "limited_by": "carrying boulders",
+   "rock_to_water": 0.0037
+  },
+  "200,000 km3": {
+   "years": null,
+   "miles_cut": 63.4,
+   "limited_by": "carrying boulders",
+   "rock_to_water": 0.0045
+  },
+  "400,000 km3": {
+   "years": null,
+   "miles_cut": 170.7,
+   "limited_by": "carrying boulders",
+   "rock_to_water": 0.005
+  },
+  "1,000,000 km3": {
+   "years": 2.27,
+   "miles_cut": 223.5,
+   "limited_by": "carrying boulders",
+   "rock_to_water": 0.0055
+  },
+  "slow drain, 15 yr": {
+   "years": 36.93,
+   "miles_cut": 223.5,
+   "limited_by": "carrying boulders",
+   "rock_to_water": 0.0045
+  },
+  "M = 0.3": {
+   "years": 6.61,
+   "miles_cut": 223.5,
+   "limited_by": "plucking",
+   "rock_to_water": 0.0053
+  },
+  "M = 0.1": {
+   "years": null,
+   "miles_cut": 137.9,
+   "limited_by": "plucking",
+   "rock_to_water": 0.0053
+  },
+  "massive rock threshold": {
+   "years": 5.45,
+   "miles_cut": 223.5,
+   "limited_by": "carrying boulders",
+   "rock_to_water": 0.0053
+  },
+  "slow grinding 0.5 %/km": {
+   "years": null,
+   "miles_cut": 25.2,
+   "limited_by": "carrying boulders",
+   "rock_to_water": 0.0007
+  },
+  "fast grinding 5 %/km": {
+   "years": 1.54,
+   "miles_cut": 223.5,
+   "limited_by": "plucking",
+   "rock_to_water": 0.0163
+  },
+  "lake alone": {
+   "years": null,
+   "miles_cut": 0.0,
+   "limited_by": "plucking",
+   "rock_to_water": 0.0
+  }
+ },
+ "step_check_years": [
+  5.445,
+  5.423,
+  5.428
+ ],
+ "ensemble": [
+  {
+   "seed": 11,
+   "success": 0.054,
+   "by_water": {
+    "10,000-40,000": 0.0,
+    "40,000-100,000": 0.0,
+    "100,000-300,000": 0.015,
+    "300,000-1,000,000": 0.193
+   },
+   "min_water_km3": 118316,
+   "median_years": 5.3,
+   "limited_by": {
+    "plucking": 0.53,
+    "boulders": 0.47,
+    "sand": 0.0
+   },
+   "rank_correlation": {
+    "M": 0.04,
+    "a": -0.18,
+    "Pc": -0.04,
+    "VF": 0.61,
+    "tau": -0.27,
+    "Qin": 0.03,
+    "alpha": 0.5,
+    "dH": 0.16,
+    "D": -0.28,
+    "d": -0.01,
+    "S": 0.03,
+    "coarse": -0.06,
+    "sandy": 0.04
+   }
+  },
+  {
+   "seed": 1,
+   "success": 0.053,
+   "by_water": {
+    "10,000-40,000": 0.0,
+    "40,000-100,000": 0.0,
+    "100,000-300,000": 0.023,
+    "300,000-1,000,000": 0.184
+   },
+   "min_water_km3": 122966,
+   "median_years": 7.5,
+   "limited_by": {
+    "plucking": 0.52,
+    "boulders": 0.48,
+    "sand": 0.0
+   },
+   "rank_correlation": {
+    "M": -0.0,
+    "a": -0.19,
+    "Pc": -0.06,
+    "VF": 0.61,
+    "tau": -0.23,
+    "Qin": 0.01,
+    "alpha": 0.52,
+    "dH": 0.14,
+    "D": -0.28,
+    "d": 0.01,
+    "S": -0.02,
+    "coarse": -0.1,
+    "sandy": 0.01
+   }
+  },
+  {
+   "seed": 2,
+   "success": 0.049,
+   "by_water": {
+    "10,000-40,000": 0.0,
+    "40,000-100,000": 0.0,
+    "100,000-300,000": 0.031,
+    "300,000-1,000,000": 0.157
+   },
+   "min_water_km3": 116478,
+   "median_years": 5.5,
+   "limited_by": {
+    "plucking": 0.58,
+    "boulders": 0.42,
+    "sand": 0.0
+   },
+   "rank_correlation": {
+    "M": -0.02,
+    "a": -0.2,
+    "Pc": -0.08,
+    "VF": 0.61,
+    "tau": -0.24,
+    "Qin": -0.01,
+    "alpha": 0.53,
+    "dH": 0.14,
+    "D": -0.24,
+    "d": 0.02,
+    "S": -0.03,
+    "coarse": -0.07,
+    "sandy": -0.02
+   }
+  },
+  {
+   "seed": 3,
+   "success": 0.044,
+   "by_water": {
+    "10,000-40,000": 0.0,
+    "40,000-100,000": 0.0,
+    "100,000-300,000": 0.008,
+    "300,000-1,000,000": 0.161
+   },
+   "min_water_km3": 180746,
+   "median_years": 6.2,
+   "limited_by": {
+    "plucking": 0.55,
+    "boulders": 0.45,
+    "sand": 0.0
+   },
+   "rank_correlation": {
+    "M": -0.02,
+    "a": -0.14,
+    "Pc": -0.01,
+    "VF": 0.6,
+    "tau": -0.27,
+    "Qin": -0.03,
+    "alpha": 0.51,
+    "dH": 0.17,
+    "D": -0.25,
+    "d": 0.02,
+    "S": -0.0,
+    "coarse": -0.02,
+    "sandy": 0.0
+   }
+  }
+ ],
+ "water_depth_km_over_plateau": {
+  "40,000": 0.12,
+  "200,000": 0.61,
+  "600,000": 1.82,
+  "1,000,000": 3.03
+ },
+ "lake_km3_at": {
+  "1700": 2058,
+  "1710": 2221,
+  "1750": 2963,
+  "1795": 3963
+ }
+}

@@ -16,7 +16,7 @@ The Grand Canyon is about 277 miles long and a mile deep. Most geologists say th
 
 **Could it have happened much faster?** This idea starts with the Bible's account of the Flood. When the Flood ended, a huge amount of water had to run off the land. **That water did most of the carving. A giant lake left behind by the Flood then burst through and finished the job.**
 
-Could the lake have done it alone? No. We tested that with a computer model 2,000 times, and it never worked. The lake was simply too small, and its water arrived too late.
+Could the lake have done it alone? No. The lake was far too small, and its water arrived too late. Carving a canyon means carrying away the broken rock, and that takes an enormous amount of water. The lake could have carried less than one hundredth of it.
 
 ![The carving of the canyon in five pictures](images/overview_1_at_a_glance.svg)
 
@@ -26,15 +26,19 @@ Could the lake have done it alone? No. We tested that with a computer model 2,00
 
 As the Flood water ran off toward the west, it cut a wide valley across the high ground in northern Arizona. This was not the Grand Canyon yet, only a shallow path for it to follow.
 
-Think of a bathtub after you pull the plug: most of the water leaves, but a puddle stays in the low spot. In the same way, water stayed behind in a great bowl in the land. This was **Hopi Lake**. It held about four-fifths as much water as Lake Michigan, and it was full to the brim.
+Think of a bathtub after you pull the plug: most of the water leaves, but a puddle stays in the low spot. In the same way, water stayed behind in a great bowl in the land. This was **Hopi Lake**. It held a little less than half as much water as Lake Michigan, and it was full to the brim.
 
-More Flood water was still draining from the land. In our example there was enough to fill Lake Superior three times.
+More Flood water was still draining from the land. In our example there was enough to fill Lake Superior about 50 times. Spread over the high country around the canyon, called the Colorado Plateau, it would be a little over a mile deep.
 
 ## Part 2: A waterfall that moves backward
 
 At the west end of the valley, the land dropped off at a line of high cliffs. The water poured over the edge as a giant waterfall, more than half a mile high.
 
 Waterfalls do not stay put. The falling water breaks rock away from the edge, so the waterfall slowly backs up, leaving a canyon behind it. Niagara Falls has done this for as long as people have measured it.
+
+How fast can a waterfall move? It depends on the flood. In ordinary times a big waterfall in Iceland, called Dettifoss, creeps back about a foot a year. But in great floods long ago, the waterfalls in that same canyon jumped back more than a mile. Once the water is deep enough, it topples whole blocks of rock.
+
+Then the flood has to carry those blocks away. **That is what sets the speed.** The blocks bang together as they roll, and slowly grind down to sand and mud.
 
 This waterfall backed up toward the lake. When it got there, nothing was left to hold the lake in.
 
@@ -44,7 +48,7 @@ This waterfall backed up toward the lake. When it got there, nothing was left to
 
 ![Map of Hopi Lake and the canyon, seen from above](images/overview_3_map.svg)
 
-*The lake's shoreline and the canyon's path are drawn from real elevation data. We filled in today's canyons, then let the lake rise to the level our model uses, about 5,900 feet above the sea. The towns are there today, to help you find your way. Winslow would have been under water. The lake covered nearly as much ground as Lake Erie.*
+*The lake's shoreline and the canyon's path are drawn from real elevation data. We filled in today's canyons, then let the lake rise to the level our model uses, about 5,600 feet above the sea. The towns are there today, to help you find your way. Winslow would have been under water. The lake covered nearly as much ground as Lake Ontario.*
 
 ## The carving, step by step
 
@@ -54,18 +58,19 @@ The Flood dates come from Genesis 7 and 8. The dates after the Flood come from o
 |---|---|---|
 | **Flood Days 1-150** | There is no canyon. Water covers the land. | The lake does not exist yet. |
 | **Flood Days 151-371** | The water runs off to the west and cuts a wide, shallow valley. | Water is trapped in a great bowl in the land. Hopi Lake is born. |
-| **Day 1 after the Flood** | Water pours over the cliffs at the west end. The giant waterfall begins to break the rock. | The lake is full to the brim. A little water spills over its edge. |
-| **Day 7** | The waterfall has backed up about 1 mile. | No change, still full. |
-| **Day 30** | The new canyon is about 5 miles long. | No change, still full. |
-| **Day 90** (3 months) | About 16 miles long. | No change, still full. |
-| **Day 180** (6 months) | About 31 miles long. | No change, still full. |
-| **Year 1** | About 61 miles long. | The lake is still full, and still waiting. |
-| **Year 2** | About 119 miles long, more than halfway to the lake. | No change, still full. |
-| **Year 3** | About 173 miles long. | Still full. The waterfall is now about 50 miles away. |
-| **Year 4** | About 223 miles long. The waterfall reaches the lake. | The edge of the lake begins to give way. |
-| **Lake break, Day 1** | More and more water rushes into the canyon. | A gap opens in the edge and gets deeper by the hour. |
-| **Lake break, Day 2** | A towering flood roars down the whole canyon, sweeping out broken rock. | The gap tears wide open. Nearly all of the lake drains away in about a day. |
-| **Lake break, Day 3** | The great flood has passed. The leftover Flood water keeps flowing. | The lake is gone. Only its dry bed and old shorelines remain. |
+| **Day 1 of the waterfall** | Flood water is still draining from the high country. It pours over the cliffs at the west end and begins to break the rock. | The lake is full to the brim. A little water spills over its edge. |
+| **Day 7** | The waterfall has backed up about half a mile. | No change, still full. |
+| **Day 30** | The new canyon is about 3 miles long. | No change, still full. |
+| **Day 90** (3 months) | About 12 miles long. | No change, still full. |
+| **Day 180** (6 months) | About 28 miles long. | No change, still full. |
+| **Year 1** | About 54 miles long. | The lake is still full, and still waiting. |
+| **Year 2** | About 97 miles long. | No change, still full. |
+| **Year 3** | About 142 miles long, well past halfway to the lake. | No change, still full. |
+| **Year 4** | About 177 miles long. | Still full. The waterfall is now about 47 miles away. |
+| **Year 5** | About 211 miles long. | Still full. The waterfall is only about 12 miles away. |
+| **Year 5½** | About 223 miles long. The waterfall reaches the lake. | The edge of the lake begins to give way. |
+| **Lake break, Day 1** | A towering flood roars down the whole canyon, sweeping out broken rock. | A gap opens in the edge, slowly at first. Then it tears wide open, and most of the lake drains away before the day is over. |
+| **Lake break, Day 2** | The great flood has passed. The leftover Flood water keeps flowing. | The lake is gone. Only its dry bed and old shorelines remain. |
 | **The years that follow** | The flow shrinks to an ordinary river, the Colorado. Rocks fall, walls crumble and side canyons grow. | The Little Colorado River crosses the old lake bed. |
 | **Today** | The river is still at work, but very slowly. | The land is high desert. |
 
@@ -76,6 +81,7 @@ The Flood dates come from Genesis 7 and 8. The dates after the Flood come from o
 On a much smaller scale, yes.
 
 - **Texas, 2002:** a flood below Canyon Lake cut a gorge about 23 feet deep through solid rock in about three days.
+- **Iceland, long ago:** great floods pushed waterfalls more than a mile back through solid rock.
 - **Mount St. Helens, 1982:** a mudflow cut a canyon up to 140 feet deep in about a day, through loose ash and rubble.
 - **Idaho, long ago:** a giant lake called Bonneville overflowed, cut through its edge and sent out an enormous flood.
 
@@ -83,11 +89,14 @@ The Grand Canyon is far bigger than any of these, and that is the hardest part o
 
 ## What could prove it wrong
 
-- **The rock may be too hard.** The four-year story works only if the rock broke away nearly as fast as it did in Texas. Niagara Falls backs up only about 3 feet a year. At that speed, this canyon would take hundreds of thousands of years. When we used the measured strength of each rock layer, the same story took about 5 to 14 years. That still assumes rapid cutting like the Texas flood, and we have not found a strength test of the Texas rock.
+- **It takes a huge amount of water.** An earlier version of this story used much less water and took four years. We found a mistake: it let the water carry far too much rock. With less water, the waterfall stops partway. The water must also keep draining for years, and the Bible says the land was dry about a year after the Flood began. We do not have a full answer for that yet.
+- **The boulders may not grind down fast enough.** We have not found a good measurement for this rock. If boulders wear down slowly, they choke the river and the carving stops. In our 2,000 test runs, only about 1 in 20 worked.
+- **The boulders should have left a trail.** Some of them should still lie below the cliffs at the west end. No one has reported a great pile of them there.
+- **The waterfall was very tall.** The real waterfalls we compared it with were less than 200 feet high. This one was more than half a mile.
 - **No one has found the old valley.** We assume it was there. Old river gravel high on the canyon's shoulders would help show it.
-- **There is a lot of mud to explain.** The mud and sand the Colorado River has left near the Gulf of California would fill the canyon more than 50 times.
+- **There is a lot of mud to explain.** The mud and sand the Colorado River has left near the Gulf of California would fill the canyon more than 50 times. It matches the rock missing from the whole region, not just the canyon, so the amount makes sense. The short time is the problem.
 - **Lava once flowed into the canyon.** It reached nearly to the river, so the canyon was already deep by then. All of that has to fit into the time after the Flood.
-- **The lake flood may be too big.** Our model's flood is several times larger than the biggest lake floods geologists know of, so the real one was probably smaller and slower.
+- **The lake flood may be too big.** Our model's lake burst is several times larger than the biggest lake floods geologists know of, so the real one was probably smaller and slower.
 
 ## In one sentence
 

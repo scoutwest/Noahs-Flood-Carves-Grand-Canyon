@@ -1,4 +1,5 @@
-"""Phase 2 with a cutting rate for every rock layer (Outline Section 11U). ~20 s: python -m model.phase2_layers
+"""SET ASIDE: applies an abrasion strength law to a plucked gorge; use model/water_ledger.py (Section 8).
+Phase 2 with a cutting rate for every rock layer (Section 11U). ~20 s: python -m model.phase2_layers
 
 Same water, valley and headcut law as model/phase2_headcut.py (11T), but the face is split into the mapped layers:
   rate of layer j = M (s_ref / s_j)^2 x Canyon Lake Gorge rate     s = tensile strength; inverse-square law, Sklar & Dietrich 2001

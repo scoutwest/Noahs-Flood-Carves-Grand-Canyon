@@ -1,4 +1,5 @@
-"""Phase 2 rebuilt (spec Section 11T): an UPSTREAM-retreating headcut over years to decades.
+"""SUPERSEDED for results by model/water_ledger.py (Section 8), which reuses its terrain and lake drain.
+Phase 2 rebuilt (spec Section 11T): an UPSTREAM-retreating headcut over years to decades.
 
 Sequence (premise A of 11S): a valley already crosses the Kaibab with its floor at the lake sill. Water runs down it
 and falls over the Grand Wash Cliffs. The headcut retreats upstream to the lake; only then can the lake drain.
