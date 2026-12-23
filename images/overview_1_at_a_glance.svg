@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 160" width="800" height="160" role="img">
-<title>Five side views: Flood water drains, a lake is left behind, a waterfall backs up toward it, and the lake drains through the new canyon</title>
+<title>Five side views: Flood water drains, a lake is left behind, a waterfall backs up toward it, and the lake drains through the new canyon</title><defs><pattern id="water" width="14" height="8" patternUnits="userSpaceOnUse"><rect width="14" height="8" fill="#b9def2"/><path d="M0 4 Q3.5 1 7 4 T14 4" fill="none" stroke="#1f5f8b" stroke-width="1.3"/></pattern></defs>
 <rect x="0" y="0" width="800" height="160" fill="#ffffff"/>
 <text x="84" y="18" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">Flood ending</text>
 <rect x="8" y="28" width="152" height="104" fill="#eef6fb"/>
-<rect x="8" y="42" width="152" height="90" fill="#5aa9d6"/>
-<path d="M8 132 L8 50 L16 50 L24 98 L42 98 L52 60 L134 64 L138 118 L160 118 L160 132 Z" fill="#c79a63"/>
+<rect x="8" y="42" width="152" height="90" fill="url(#water)"/>
+<path d="M8 132 L8 50 L16 50 L24 98 L42 98 L52 60 L134 64 L138 118 L160 118 L160 132 Z" fill="#c79a63" stroke="#4a3318" stroke-width="1.5"/>
 <text x="84" y="150" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#222">Water drains west</text>
 <text x="242" y="18" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">Lake left behind</text>
 <rect x="166" y="28" width="152" height="104" fill="#eef6fb"/>
-<rect x="174" y="60" width="34" height="38" fill="#5aa9d6"/>
-<path d="M166 132 L166 50 L174 50 L182 98 L200 98 L210 60 L292 64 L296 118 L318 118 L318 132 Z" fill="#c79a63"/>
+<rect x="174" y="60" width="34" height="38" fill="url(#water)"/>
+<path d="M166 132 L166 50 L174 50 L182 98 L200 98 L210 60 L292 64 L296 118 L318 118 L318 132 Z" fill="#c79a63" stroke="#4a3318" stroke-width="1.5"/>
 <text x="242" y="150" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#222">A full lake</text>
 <text x="400" y="18" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">Year 1</text>
 <rect x="324" y="28" width="152" height="104" fill="#eef6fb"/>
-<rect x="332" y="60" width="34" height="38" fill="#5aa9d6"/>
-<path d="M324 132 L324 50 L332 50 L340 98 L358 98 L368 60 L426 63 L429 110 L454 116 L476 118 L476 132 Z" fill="#c79a63"/>
-<path d="M366 58 L429 61 L433 110 L476 115 L476 119 L429 113 L426 64 L366 61 Z" fill="#5aa9d6"/>
+<rect x="332" y="60" width="34" height="38" fill="url(#water)"/>
+<path d="M324 132 L324 50 L332 50 L340 98 L358 98 L368 60 L426 63 L429 110 L454 116 L476 118 L476 132 Z" fill="#c79a63" stroke="#4a3318" stroke-width="1.5"/>
+<path d="M366 58 L429 61 L433 110 L476 115 L476 119 L429 113 L426 64 L366 61 Z" fill="url(#water)" stroke="#1f5f8b" stroke-width="0.9"/>
 <text x="400" y="150" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#222">Waterfall backs up</text>
 <text x="558" y="18" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">Year 3</text>
 <rect x="482" y="28" width="152" height="104" fill="#eef6fb"/>
-<rect x="490" y="60" width="34" height="38" fill="#5aa9d6"/>
-<path d="M482 132 L482 50 L490 50 L498 98 L516 98 L526 60 L546 63 L549 110 L612 116 L634 118 L634 132 Z" fill="#c79a63"/>
-<path d="M524 58 L549 61 L553 110 L634 115 L634 119 L549 113 L546 64 L524 61 Z" fill="#5aa9d6"/>
+<rect x="490" y="60" width="34" height="38" fill="url(#water)"/>
+<path d="M482 132 L482 50 L490 50 L498 98 L516 98 L526 60 L546 63 L549 110 L612 116 L634 118 L634 132 Z" fill="#c79a63" stroke="#4a3318" stroke-width="1.5"/>
+<path d="M524 58 L549 61 L553 110 L634 115 L634 119 L549 113 L546 64 L524 61 Z" fill="url(#water)" stroke="#1f5f8b" stroke-width="0.9"/>
 <text x="558" y="150" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#222">Nearing the lake</text>
 <text x="716" y="18" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">After Year 4</text>
 <rect x="640" y="28" width="152" height="104" fill="#eef6fb"/>
-<path d="M640 132 L640 50 L648 50 L656 98 L674 100 L770 116 L792 118 L792 132 Z" fill="#c79a63"/>
-<path d="M656 97 L674 97 L770 113 L792 115 L792 119 L770 117 L674 101 L656 99 Z" fill="#5aa9d6"/>
+<path d="M640 132 L640 50 L648 50 L656 98 L674 100 L770 116 L792 118 L792 132 Z" fill="#c79a63" stroke="#4a3318" stroke-width="1.5"/>
+<path d="M656 97 L674 97 L770 113 L792 115 L792 119 L770 117 L674 101 L656 99 Z" fill="url(#water)" stroke="#1f5f8b" stroke-width="0.9"/>
 <text x="716" y="150" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#222">Lake gone, canyon cut</text>
 </svg>
