@@ -18,3 +18,4 @@
 | toutle_wri83_4197.pdf | USGS WRI 83-4197, Toutle River |
 | The Colorado Plateau as a Virtual Laboratory for Mobile Games for.pdf | Bursztyn 2015, Utah State University dissertation, rock strength (App. D); https://digitalcommons.usu.edu/etd/4449/ |
 | review_dec2026/ | Lamb & Fonstad 2010; Lamb et al. 2008, 2014; Dorsey 2010; Dorsey & Lazear 2011 poster; Pells et al. (Copeton Dam spillway); UC Davis chapter on Grand Canyon lava dams. Links in the main document, Section 11 |
+| Journal of Geophysical Research ... Attal ... .pdf | Attal & Lave 2009, pebble abrasion during fluvial transport; https://doi.org/10.1029/2009JF001328 |

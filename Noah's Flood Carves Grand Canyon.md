@@ -20,7 +20,7 @@
 2. **The scenario needs far more water than we thought:** roughly 300,000 to 1,100,000 km3, not 40,000. The old 4-year story is **withdrawn**.
 3. **With 600,000 km3, the example canyon is cut in about 5 1/2 years.** That is a mean depth of 1.8 km over the Colorado Plateau. Only the Flood premise (P2) can supply it.
 4. **Hopi Lake is a minor player.** Its water could carry about 12 km3 of rock, under 1 percent of the canyon.
-5. **One measurement now matters most:** how fast boulders grind down as a flood rolls them.
+5. **The boulder grinding rate matters most.** Flume tests (Attal & Lave 2009) support the 2 percent per km used here, but on pebbles, not boulders.
 
 | Gate | Status | Why |
 |---|---|---|
@@ -306,6 +306,17 @@ Example inputs: boulders 1 m, grinding 2 percent of mass per km, 600 m of drop u
 | Drain time, yr | 1 / 5 / 15 / 30 | 400,000 / 470,000 / 600,000 / 750,000 |
 | Rock threshold, kW/m2 | 22 / 2,200 | 470,000 / 500,000 |
 
+**Is 2 percent per km realistic?** Attal & Lave (2009) measured it in flumes:
+
+| Limestone pebbles | Mass lost per km |
+|---|---|
+| Rolling among other limestone, moderate flow | about 0.5% |
+| Among harder igneous pebbles | 1.15 +/- 0.4% |
+| The authors' own typical value for limestone | **2%** |
+| Extrapolated to very strong flow (10-15 times the force that just moves them) | up to 10%, including breakage |
+
+In the example the flow is 3-4 times that force, so **about 1-5 percent** is a fair range, or 160,000-1,100,000 km3 of water. Weak sandstone loses up to 50 percent per km, which supports treating the sandstones as sand. **Limits:** the pebbles were 1-8 cm, not 1 m. Large stones break more, but in mixed sizes the largest wear slowest. Limestone hardened by silica resists wear, and the Kaibab and Redwall contain chert.
+
 **Ensemble** (2,000 runs, four seeds): **4.4-5.4 percent** succeed. That is 0 percent below 100,000 km3, 1-3 percent at 100,000-300,000, and 16-19 percent at 300,000-1,000,000. The deciding inputs are water (rank correlation 0.61) and grinding (0.5); the plucking rate no longer matters (about 0). These are shares of the swept ranges, **not probabilities**.
 
 ### 8.4 Wrong paths corrected in this review
@@ -343,7 +354,7 @@ Example inputs: boulders 1 m, grinding 2 percent of mass per km, 600 m of drop u
 9. Marble Canyon is not included, and the bed behind the waterfall is set to today's river profile.
 
 ### 8.7 Next steps
-1. **Find measured grinding rates** for limestone boulders. Best source: Attal & Lave 2009, *J. Geophys. Res.* 114, F04023, whose tables could not be read here. It moves the water needed by a factor of 50.
+1. **Grinding rates (pebbles done, Section 8.3).** Still needed: rates for metre-size boulders and for cherty limestone.
 2. **Look for the boulders** below the Grand Wash Cliffs: count, size and rock type downstream.
 3. **Look for the crossing** at or below 1,715 m, and read the cave-drainage papers in full.
 4. **Lava-dam timing** from remnant elevations.
@@ -357,6 +368,7 @@ Example inputs: boulders 1 m, grinding 2 percent of mass per km, 600 m of drop u
 - Lamb & Fonstad 2010, *Nature Geoscience* 3:477-481. https://lamb.caltech.edu/documents/19606/ngeo894.pdf
 - Lamb et al. 2008, Box Canyon, *Science* 320:1067-1070. https://lamb.caltech.edu/documents/19557/Lamb_et_al_Science_2008.pdf
 - Baynes et al. 2015, Iceland canyon, *PNAS* 112:2355-2360. https://pmc.ncbi.nlm.nih.gov/articles/PMC4345614/
+- Attal & Lave 2009, pebble abrasion, *J. Geophys. Res.* 114, F04023. https://doi.org/10.1029/2009JF001328
 - Dorsey 2010, Gulf sediment volume, *Geology*. https://pages.uoregon.edu/rdorsey/Downloads/Dorsey_2010.pdf
 - Dorsey & Lazear 2011 poster, plateau erosion volume (preliminary). https://csdms.colorado.edu/w/images/Dorsey-chapman-poster-2011.pdf
 - Hill, Eberz & Buecher 2008, *Geomorphology* 95; Hill & Polyak 2014, *Geosphere* 10(4). **Abstracts and summaries only.**

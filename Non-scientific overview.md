@@ -90,7 +90,7 @@ The Grand Canyon is far bigger than any of these, and that is the hardest part o
 ## What could prove it wrong
 
 - **It takes a huge amount of water.** An earlier version of this story used much less water and took four years. We found a mistake: it let the water carry far too much rock. With less water, the waterfall stops partway. The water must also keep draining for years. The Bible says the land was dry about a year after the Flood began. We take that to mean the land around Mount Ararat, where Noah was, while other places kept draining. We do not yet know what held so much water back for so long.
-- **The boulders may not grind down fast enough.** We have not found a good measurement for this rock. If boulders wear down slowly, they choke the river and the carving stops. In our 2,000 test runs, only about 1 in 20 worked.
+- **The boulders may not grind down fast enough.** Laboratory tests on limestone pebbles support the speed we used, but our boulders are far bigger than pebbles. If boulders wear down slowly, they choke the river and the carving stops. In our 2,000 test runs, only about 1 in 20 worked.
 - **The boulders should have left a trail.** Some of them should still lie below the cliffs at the west end. No one has reported a great pile of them there.
 - **The waterfall was very tall.** The real waterfalls we compared it with were less than 200 feet high. This one was more than half a mile.
 - **No one has found the old valley.** We assume it was there. Old river gravel high on the canyon's shoulders would help show it.
