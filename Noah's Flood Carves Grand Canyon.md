@@ -1019,6 +1019,10 @@ Taken together, the physics here permits a fast breach only as the last, small p
 3. **With receding Flood water added, it can work in years**, if rock is cut at close to Canyon Lake Gorge's rate. Example: 40,000 km3 over about 5 years reaches the lake in **4.0 years**.
 4. **Everything now rests on that rate.** No run succeeded below about 1/18 of Canyon Lake's rate. Niagara's is about 1/13,000.
 
+![Map of Hopi Lake and the canyon route](images/overview_3_map.svg)
+
+*Map from `model/overview_map.py`: the lake is the 1,795 m shoreline of the canyon-filled terrain (24,100 km2, the same fill used for the lake volume); the canyon is today's river course; year marks are the 4.0-year example.*
+
 ### What the model does
 - Starts from solution A (Section 11S): a valley already crosses the Kaibab, floor at 1,750-1,795 m, sloping 0.3-1 m/km to the Grand Wash Cliffs.
 - The headcut retreats **upstream** for 223.5 miles. Speed is capped both by rock cutting and by how much sediment the water can carry.

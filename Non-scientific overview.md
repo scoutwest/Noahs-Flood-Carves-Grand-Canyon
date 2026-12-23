@@ -20,7 +20,7 @@ Could the lake have done it alone? No. We tested that with a computer model 2,00
 
 ![The carving of the canyon in five pictures](images/overview_1_at_a_glance.svg)
 
-*The pictures here are simple sketches and are not to scale.*
+*The pictures here are simple sketches and are not to scale, except for the map.*
 
 ## Part 1: The Flood leaves a valley and a lake
 
@@ -39,6 +39,12 @@ Waterfalls do not stay put. The falling water breaks rock away from the edge, so
 This waterfall backed up toward the lake. When it got there, nothing was left to hold the lake in.
 
 ![The waterfall backs up toward the lake](images/overview_2_waterfall_backs_up.svg)
+
+## The map
+
+![Map of Hopi Lake and the canyon, seen from above](images/overview_3_map.svg)
+
+*The lake's shoreline and the canyon's path are drawn from real elevation data. We filled in today's canyons, then let the lake rise to the level our model uses, about 5,900 feet above the sea. The towns are there today, to help you find your way. Winslow would have been under water. The lake covered nearly as much ground as Lake Erie.*
 
 ## The carving, step by step
 
