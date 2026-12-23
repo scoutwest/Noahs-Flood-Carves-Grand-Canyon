@@ -1,0 +1,234 @@
+{
+ "map_points_misplaced": 0.015,
+ "check_all_layers_like_Canyon_Lake_yr": {
+  "collapse": 4.03,
+  "hold": 4.1
+ },
+ "relative_rate_mid": {
+  "Kaibab-Toroweap": 0.19,
+  "Coconino": 0.24,
+  "Hermit": 1.2,
+  "Supai": 0.24,
+  "Redwall-Temple Butte": 0.19,
+  "Muav": 0.19,
+  "Bright Angel": 1.2,
+  "Tapeats": 0.24,
+  "Supergroup": 0.4,
+  "Basement": 0.19
+ },
+ "named_runs": [
+  {
+   "run": "mid strengths, M = 1",
+   "collapse_lake_yr": 8.2,
+   "collapse_full_yr": 9.7,
+   "hold_lake_yr": 98.1,
+   "hold_full_yr": 98.4
+  },
+  {
+   "run": "M = 0.3",
+   "collapse_lake_yr": 132.4,
+   "collapse_full_yr": 170.4,
+   "hold_lake_yr": 688.2,
+   "hold_full_yr": 689.4
+  },
+  {
+   "run": "M = 0.1",
+   "collapse_lake_yr": 706.8,
+   "collapse_full_yr": 820.8,
+   "hold_lake_yr": 2374.2,
+   "hold_full_yr": 2377.8
+  },
+  {
+   "run": "basement at 20 MPa",
+   "collapse_lake_yr": 8.2,
+   "collapse_full_yr": 24.6,
+   "hold_lake_yr": 98.1,
+   "hold_full_yr": null
+  },
+  {
+   "run": "all layers at weak end",
+   "collapse_lake_yr": 1.1,
+   "collapse_full_yr": 1.4,
+   "hold_lake_yr": 4.2,
+   "hold_full_yr": 4.2
+  },
+  {
+   "run": "all layers at strong end",
+   "collapse_lake_yr": null,
+   "collapse_full_yr": null,
+   "hold_lake_yr": null,
+   "hold_full_yr": null
+  },
+  {
+   "run": "mid strengths, 150,000 km3",
+   "collapse_lake_yr": 4.7,
+   "collapse_full_yr": 5.5,
+   "hold_lake_yr": 23.6,
+   "hold_full_yr": 23.6
+  }
+ ],
+ "one_layer_at_a_time_full_yr": {
+  "Kaibab-Toroweap": {
+   "weak": {
+    "collapse": 9.7,
+    "hold": 98.4
+   },
+   "strong": {
+    "collapse": 9.7,
+    "hold": null
+   }
+  },
+  "Coconino": {
+   "weak": {
+    "collapse": 9.7,
+    "hold": 98.4
+   },
+   "strong": {
+    "collapse": 9.7,
+    "hold": 98.4
+   }
+  },
+  "Hermit": {
+   "weak": {
+    "collapse": 9.7,
+    "hold": 98.4
+   },
+   "strong": {
+    "collapse": 17.0,
+    "hold": 98.4
+   }
+  },
+  "Supai": {
+   "weak": {
+    "collapse": 9.7,
+    "hold": 98.1
+   },
+   "strong": {
+    "collapse": 9.7,
+    "hold": null
+   }
+  },
+  "Redwall-Temple Butte": {
+   "weak": {
+    "collapse": 9.7,
+    "hold": 97.5
+   },
+   "strong": {
+    "collapse": 9.7,
+    "hold": null
+   }
+  },
+  "Muav": {
+   "weak": {
+    "collapse": 7.5,
+    "hold": 98.0
+   },
+   "strong": {
+    "collapse": null,
+    "hold": null
+   }
+  },
+  "Bright Angel": {
+   "weak": {
+    "collapse": 8.1,
+    "hold": 98.4
+   },
+   "strong": {
+    "collapse": 20.9,
+    "hold": 98.8
+   }
+  },
+  "Tapeats": {
+   "weak": {
+    "collapse": 9.4,
+    "hold": 98.4
+   },
+   "strong": {
+    "collapse": 19.3,
+    "hold": null
+   }
+  },
+  "Supergroup": {
+   "weak": {
+    "collapse": 8.9,
+    "hold": 98.2
+   },
+   "strong": {
+    "collapse": 29.3,
+    "hold": null
+   }
+  },
+  "Basement": {
+   "weak": {
+    "collapse": 9.7,
+    "hold": 98.4
+   },
+   "strong": {
+    "collapse": null,
+    "hold": null
+   }
+  }
+ },
+ "ensemble": [
+  {
+   "seed": 11,
+   "collapse": {
+    "success": 0.024,
+    "success_M_above_third": 0.164,
+    "lake_reached_100yr": 0.1,
+    "min_M": 0.107
+   },
+   "hold": {
+    "success": 0.004,
+    "success_M_above_third": 0.026,
+    "lake_reached_100yr": 0.006,
+    "min_M": 0.281
+   }
+  },
+  {
+   "seed": 1,
+   "collapse": {
+    "success": 0.021,
+    "success_M_above_third": 0.134,
+    "lake_reached_100yr": 0.101,
+    "min_M": 0.083
+   },
+   "hold": {
+    "success": 0.004,
+    "success_M_above_third": 0.035,
+    "lake_reached_100yr": 0.005,
+    "min_M": 0.426
+   }
+  },
+  {
+   "seed": 2,
+   "collapse": {
+    "success": 0.029,
+    "success_M_above_third": 0.165,
+    "lake_reached_100yr": 0.108,
+    "min_M": 0.075
+   },
+   "hold": {
+    "success": 0.004,
+    "success_M_above_third": 0.03,
+    "lake_reached_100yr": 0.005,
+    "min_M": 0.276
+   }
+  },
+  {
+   "seed": 3,
+   "collapse": {
+    "success": 0.029,
+    "success_M_above_third": 0.185,
+    "lake_reached_100yr": 0.103,
+    "min_M": 0.125
+   },
+   "hold": {
+    "success": 0.003,
+    "success_M_above_third": 0.026,
+    "lake_reached_100yr": 0.007,
+    "min_M": 0.661
+   }
+  }
+ ]
+}

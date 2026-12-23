@@ -933,7 +933,7 @@ Note: `apply_lakemead_predam` must run after `phase2_profile.py`, because re-tra
 
 ## 11S. Fresh review (2026-12-23): wrong paths corrected, simpler solutions, revised plan
 
-**The model rebuild and current next steps are in Section 11T.** This section supersedes 11R and any earlier number it corrects. New code: `model/fetch_dem_upper_basin.py`, `model/g1_true_outlet.py`, `model/review_physics.py`, `model/review_scenario.py`. Results: `data/dem/g1_true_outlet_*.json`, `review_physics.json`, `review_scenario.json`.
+**The model rebuild is in Section 11T; current next steps are in 11U.** This section supersedes 11R and any earlier number it corrects. New code: `model/fetch_dem_upper_basin.py`, `model/g1_true_outlet.py`, `model/review_physics.py`, `model/review_scenario.py`. Results: `data/dem/g1_true_outlet_*.json`, `review_physics.json`, `review_scenario.json`.
 
 ### Bottom line
 1. **The lake-level blocker (G1) has a simple way out.** Today's terrain already holds Hopi Lake up to about **1,798 m** (four fill settings: 1,798, 1,798, 1,834, 1,915 m). The measured shoreline terraces at 1,750 m fit under that. Nothing needs to rise 300-583 m. What is needed instead is that the Kaibab crossing was **already a valley with its floor below about 1,798 m** when the lake filled.
@@ -1011,7 +1011,7 @@ Taken together, the physics here permits a fast breach only as the last, small p
 
 ## 11T. Phase 2 rebuilt over years to decades (2026-12-23)
 
-**START HERE.** Decision (user): the "few weeks" limit is dropped and P7 now allows **years to decades**. Code: `model/phase2_headcut.py` (about 5 s), `model/phase2_headcut_figure.py`. Results: `data/dem/phase2_headcut.json`. Figure: `outputs/phase2_years/headcut_rebuild.png`. This replaces `phase2_knickpoint.py`.
+**Layered cutting rates and current next steps are in Section 11U.** Decision (user): the "few weeks" limit is dropped and P7 now allows **years to decades**. Code: `model/phase2_headcut.py` (about 5 s), `model/phase2_headcut_figure.py`. Results: `data/dem/phase2_headcut.json`. Figure: `outputs/phase2_years/headcut_rebuild.png`. This replaces `phase2_knickpoint.py`.
 
 ### Bottom line
 1. **The lake alone does not carve the canyon.** In 0 of 2,000 runs does the cut reach the lake within 100 years, and in about 4 percent within 4,600 years.
@@ -1069,11 +1069,74 @@ These are shares of the swept ranges, **not probabilities**. The inputs that mat
 - The conflicts in 11S still stand, above all the sediment volume in the Gulf and the lava dams.
 
 ### Next steps
-1. **Rates by rock type.** Replace the single rate with one per formation, from published strength and joint data. The schist and granite of the inner gorge are the likeliest place for the scenario to fail.
+1. **Rates by rock type (done, Section 11U).** Replace the single rate with one per formation, from published strength and joint data. The schist and granite of the inner gorge are the likeliest place for the scenario to fail.
 2. **Look for the pre-cut valley:** old gravels, channels or benches below about 1,800 m across the Kaibab.
 3. **Source of the Flood water:** can 11,000 km3 or more drain through this one valley, given the terrain?
 4. **Lava-dam timing test** (11S, step 4).
 5. Add backwater to the lake drain, then extend to Marble Canyon.
+
+## 11U. A cutting rate for every rock layer (2026-12-23)
+
+**START HERE.** This replaces the single rate of 11T; its water, valley and lake drain are unchanged. Code: `model/phase2_layers.py` (under a minute), `model/canyon_layers.py`, `model/fetch_canyon_geology.py`. Results: `data/dem/phase2_layers.json`.
+
+### Bottom line
+1. **Real layers make the scenario harder.** The 4.0-year example becomes **about 10 years at best and about 98 at worst** with mid-range strengths, depending on how the layers fail.
+2. **Success drops from 7.2% to 2-3%** of runs if layers collapse when undercut, and to **about 0.4%** if each must be cut from the top down.
+3. **Muav and basement decide it.** If either sits at the strong end of its range (25 MPa), the example never finishes, even with collapse.
+4. **Still possible at the weak end:** 1.4-4.2 years if every layer is at the bottom of its range.
+
+### Method
+- **Where the layers are:** 1,035 points of USGS mapping (via the Macrostrat API) at 45 stations, each tagged with DEM elevation. 822 are usable bedrock; the fitted contacts misplace 1.5% of comparisons. Mapped ages are not used.
+- **Rate of a layer** = M x (reference strength / layer strength)^2 x Canyon Lake Gorge's rate. The inverse-square law is from abrasion-mill tests (Sklar & Dietrich 2001). It is borrowed here for block plucking, which is a stretch.
+- **Threshold of a layer** scales as strength^0.75 (Annandale). **M** (1 down to Niagara) covers what strength does not: joints, bed thickness, plunge-pool shape.
+- **Two brackets.** *Collapse:* a layer falls once the one below is gone. *Top-down:* a layer waits for the one above. Reality should lie between.
+
+| Layer | Strength range, MPa | Rate vs Canyon Lake (mid, M = 1) | Example if weak, yr (collapse) | Example if strong, yr (collapse) |
+|---|---:|---:|---:|---:|
+| Kaibab-Toroweap | 5-25 | 0.19 | 9.7 | 9.7 |
+| Coconino | 4-25 | 0.24 | 9.7 | 9.7 |
+| Hermit | 2-10 | 1.2 | 9.7 | 17.0 |
+| Supai | 4-25 | 0.24 | 9.7 | 9.7 |
+| Redwall-Temple Butte | 5-25 | 0.19 | 9.7 | 9.7 |
+| **Muav** | 5-25 | 0.19 | 7.5 | **never** |
+| Bright Angel | 2-10 | 1.2 | 8.1 | 20.9 |
+| Tapeats | 4-25 | 0.24 | 9.4 | 19.3 |
+| Supergroup | 2-30 | 0.40 | 8.9 | 29.3 |
+| **Basement** (schist, granite) | 5-25 | 0.19 | 9.7 | **never** |
+
+"Never" means the water falls below that layer's threshold before the cut is finished. In top-down mode, a strong Kaibab, Supai, Redwall, Muav, Tapeats, Supergroup or basement each stops the example.
+
+| Example (40,000 km3 over about 5 yr) | Collapse, yr | Top-down, yr |
+|---|---:|---:|
+| Mid strengths, M = 1 | 9.7 | 98 |
+| M = 0.3 | 170 | 689 |
+| M = 0.1 | 821 | 2,378 |
+| All layers weak | 1.4 | 4.2 |
+| All layers strong | never | never |
+| Mid strengths, 150,000 km3 | 5.5 | 24 |
+
+| Ensemble (2,000 runs, four seeds) | Collapse | Top-down |
+|---|---:|---:|
+| **Success within 100 yr** | **2.1-2.9%** | **0.3-0.4%** |
+| Success when M is above 1/3 | 13-19% | 3-4% |
+| Lowest M that succeeded | 0.075 | 0.28 |
+
+Shares of the swept ranges, **not probabilities**.
+
+### Checks
+- Every layer set to Canyon Lake's rock returns 4.03 (collapse) and 4.10 years (top-down), against 4.0 in 11T.
+- 250, 500 or 2,000 time points: 9.66 years each time. Contacts moved 50 m up or down: 9.7-10.0 years. Basement instead of Supergroup in the first 16 miles: 9.8 years.
+
+### Limits
+- **The strengths are generic, not measured in these formations.** They are textbook ranges by rock type (Penn State "Some Useful Numbers"), and basement uses the granite range. The Canyon Lake reference (3-8 MPa) is an assumption; no Glen Rose value was found. The right data exist: 672 tensile tests along this river (Bursztyn et al. 2015), but the dissertation PDF refused automated download.
+- **M is still the biggest unknown.** Strength alone does not explain why Niagara is so slow.
+- Layer elevations above mile 20 are carried up from mile 20, because the large-scale map does not cover that reach.
+- All other limits and conflicts in 11S and 11T still stand.
+
+### Next steps
+1. **Get the Bursztyn et al. (2015) strength table** (https://digitalcommons.usu.edu/etd/4449/, opens in a normal browser) and replace the generic values. Muav and basement matter most.
+2. **Measure M:** joint spacing by formation, and more gorges and waterfalls with known rates.
+3. Then steps 2-5 of 11T.
 
 ## 12. Assumptions Register and Open Issues
 
