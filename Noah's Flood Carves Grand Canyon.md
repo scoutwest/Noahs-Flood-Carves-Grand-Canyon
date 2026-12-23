@@ -1197,7 +1197,7 @@ Shares of the swept ranges, **not probabilities**. The smallest successful Flood
 - **M is still the biggest unknown,** and the assumed valley, the Flood water and the conflicts in 11S and 11T are unchanged.
 
 ### Next steps
-1. **Find or measure the tensile and compressive strength of the Glen Rose at Canyon Lake Gorge.** The Gorge Preservation Society or Texas geotechnical reports are the likeliest sources. *Status: data request sent to the Gorge Preservation Society through its web form, 2026-12-23; awaiting a reply.*
+1. **Find or measure the tensile and compressive strength of the Glen Rose at Canyon Lake Gorge.** The Gorge Preservation Society or Texas geotechnical reports are the likeliest sources. *Status: the Gorge Preservation Society has no data and referred the request to Southwest Research Institute, whose geologists (Ferrill, Morris, McGinnis, Smart) have published on the gorge.*
 2. **Measure M:** joint spacing by formation (the same dissertation, Table 1C, has scores for it), and more gorges and waterfalls with known rates.
 3. Then steps 2-5 of 11T.
 
