@@ -77,7 +77,7 @@ The Grand Canyon is far bigger than any of these, and that is the hardest part o
 
 ## What could prove it wrong
 
-- **The rock may be too hard.** The four-year story works only if the rock broke away nearly as fast as it did in Texas. Niagara Falls backs up only about 3 feet a year. At that speed, this canyon would take hundreds of thousands of years. When we gave each rock layer its own strength, the same story took about 10 to 100 years with middling rock. It took four years or less only if the rock was weak, and it never finished if the hardest layers were strong.
+- **The rock may be too hard.** The four-year story works only if the rock broke away nearly as fast as it did in Texas. Niagara Falls backs up only about 3 feet a year. At that speed, this canyon would take hundreds of thousands of years. When we gave each rock layer its own strength, the same story took about 10 to 100 years with middling rock. It took about four years or less when all the rock was weak, and it never finished if the hardest layers were strong.
 - **No one has found the old valley.** We assume it was there. Old river gravel high on the canyon's shoulders would help show it.
 - **There is a lot of mud to explain.** The mud and sand the Colorado River has left near the Gulf of California would fill the canyon more than 50 times.
 - **Lava once flowed into the canyon.** It reached nearly to the river, so the canyon was already deep by then. All of that has to fit into the time after the Flood.
