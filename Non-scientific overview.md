@@ -55,13 +55,13 @@ The Flood dates come from Genesis 7 and 8. The dates after the Flood come from o
 | **Flood Days 1-150** | There is no canyon. Water covers the land. | The lake does not exist yet. |
 | **Flood Days 151-371** | The water runs off to the west and cuts a wide, shallow valley. | Water is trapped in a great bowl in the land. Hopi Lake is born. |
 | **Day 1 after the Flood** | Water pours over the cliffs at the west end. The giant waterfall begins to break the rock. | The lake is full to the brim. A little water spills over its edge. |
-| **Day 7** | The waterfall has backed up about 1 mile. | No change. |
-| **Day 30** | The new canyon is about 5 miles long. | No change. |
-| **Day 90** (3 months) | About 16 miles long. | No change. |
-| **Day 180** (6 months) | About 31 miles long. | No change. |
+| **Day 7** | The waterfall has backed up about 1 mile. | No change, still full. |
+| **Day 30** | The new canyon is about 5 miles long. | No change, still full. |
+| **Day 90** (3 months) | About 16 miles long. | No change, still full. |
+| **Day 180** (6 months) | About 31 miles long. | No change, still full. |
 | **Year 1** | About 61 miles long. | The lake is still full, and still waiting. |
-| **Year 2** | About 119 miles long, more than halfway to the lake. | No change. |
-| **Year 3** | About 173 miles long. | The waterfall is now about 50 miles away. |
+| **Year 2** | About 119 miles long, more than halfway to the lake. | No change, still full. |
+| **Year 3** | About 173 miles long. | Still full. The waterfall is now about 50 miles away. |
 | **Year 4** | About 223 miles long. The waterfall reaches the lake. | The edge of the lake begins to give way. |
 | **Lake break, Day 1** | More and more water rushes into the canyon. | A gap opens in the edge and gets deeper by the hour. |
 | **Lake break, Day 2** | A towering flood roars down the whole canyon, sweeping out broken rock. | The gap tears wide open. Nearly all of the lake drains away in about a day. |
