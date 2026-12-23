@@ -94,4 +94,10 @@ The Flood drained away and left a valley and a lake; a giant waterfall cut its w
 - [Noah's Flood Carves Grand Canyon](https://github.com/scoutwest/Noahs-Flood-Carves-Grand-Canyon/blob/main/Noah%27s%20Flood%20Carves%20Grand%20Canyon.md)  
   [github.com/scoutwest/Noahs-Flood-Carves-Grand-Canyon](https://github.com/scoutwest/Noahs-Flood-Carves-Grand-Canyon)
 
-**How the Flood itself might have worked:** [Cascading Keel Decoupling Theory (CKDT)](https://github.com/scoutwest/cascading-keel-decoupling-theory)
+**How the Flood itself might have worked, see:** (at the web addresses below, click the file showing the theory's full name)
+
+- [Cascading Keel Decoupling Theory (CKDT)](https://github.com/scoutwest/cascading-keel-decoupling-theory/blob/main/Cascading%20Keel%20Decoupling%20Theory%20%28CKDT%29.md)  
+  [github.com/scoutwest/cascading-keel-decoupling-theory](https://github.com/scoutwest/cascading-keel-decoupling-theory)
+
+- [Differential Terrane Accretion Theory (DTAT)](https://github.com/scoutwest/differential-terrane-accretion-theory/blob/main/Differential%20Terrane%20Accretion%20Theory%20%28DTAT%29.md)  
+  [github.com/scoutwest/differential-terrane-accretion-theory](https://github.com/scoutwest/differential-terrane-accretion-theory)
