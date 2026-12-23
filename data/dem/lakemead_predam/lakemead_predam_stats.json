@@ -1,0 +1,71 @@
+{
+ "lake_polygon_area_km2": 631.8,
+ "lake_area_on_grid_km2": 601.3,
+ "gap_km2": 490.6,
+ "gap_fraction": 0.816,
+ "sediment": {
+  "min": 0.0009417546098120511,
+  "max": 91.62556457519531,
+  "mean": 12.268257141113281
+ },
+ "predam_in_lake": {
+  "min": 193.2855987548828,
+  "max": 400.9619140625
+ },
+ "present_in_lake": {
+  "min": 212.1531982421875,
+  "max": 400.9619140625
+ },
+ "near_hoover_1km": {
+  "lake_cells": 592,
+  "with_isopach": 18,
+  "sed_max": 21.13200569152832
+ },
+ "basins": {
+  "Boulder Basin / Black Canyon (E < 715 km)": {
+   "lake_km2": 147.3,
+   "gap_km2": 119.4,
+   "sed_min": 0.0,
+   "sed_max": 25.74,
+   "sed_mean": 10.68,
+   "predam_min": 193.3,
+   "predam_max_in_lake": 398.6,
+   "gap_inside_sediment_limit_km2": 0.7
+  },
+  "Boulder-Virgin Canyons, Virgin Basin (715-745 km)": {
+   "lake_km2": 379.6,
+   "gap_km2": 319.3,
+   "sed_min": 0.01,
+   "sed_max": 23.77,
+   "sed_mean": 6.1,
+   "predam_min": 199.0,
+   "predam_max_in_lake": 391.3,
+   "gap_inside_sediment_limit_km2": 1.0
+  },
+  "Gregg Basin / Temple Bar / eastern lake (E >= 745 km)": {
+   "lake_km2": 74.4,
+   "gap_km2": 51.9,
+   "sed_min": 0.04,
+   "sed_max": 91.63,
+   "sed_mean": 30.73,
+   "predam_min": 208.9,
+   "predam_max_in_lake": 401.0,
+   "gap_inside_sediment_limit_km2": 0.4
+  }
+ },
+ "gap_split": {
+  "outside_sediment_limit_km2": 488.4,
+  "inside_sediment_limit_km2": 2.2,
+  "isopach_cells_outside_limit_km2": 2.2
+ },
+ "lake_off_grid_km2": 30.5,
+ "thalweg": {
+  "length_km": 113.0,
+  "points_on_grid": 3688,
+  "points": 3766,
+  "points_with_isopach": 3644,
+  "z_predam_upstream_end": 352.3,
+  "z_predam_hoover_end": 212.9,
+  "z_predam_min": 194.3
+ }
+}

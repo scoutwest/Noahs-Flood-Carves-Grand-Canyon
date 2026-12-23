@@ -1,0 +1,320 @@
+{
+ "R=10,D=250 | raw": {
+  "west_Coconino (36.00-36.10 N, -112.25..-112.15)": {
+   "basin_to_target_saddle_m": 2000.5,
+   "across arch, axis window (36.10-36.35 N, -112.25..-111.95)": {
+    "saddle_m": 1370.0,
+    "at": [
+     36.208,
+     -112.203
+    ]
+   },
+   "south limb window (35.90-36.10 N, -112.05..-111.80)": {
+    "saddle_m": 1370.0,
+    "at": [
+     36.099,
+     -112.049
+    ]
+   }
+  },
+  "canyon_axis_west (36.15-36.30 N, -112.40..-112.30)": {
+   "basin_to_target_saddle_m": 1370.0,
+   "across arch, axis window (36.10-36.35 N, -112.25..-111.95)": {
+    "saddle_m": 1370.0,
+    "at": [
+     36.208,
+     -112.203
+    ]
+   },
+   "south limb window (35.90-36.10 N, -112.05..-111.80)": {
+    "saddle_m": 1370.0,
+    "at": [
+     36.099,
+     -112.049
+    ]
+   }
+  },
+  "north_Kanab_side (36.95-37.15 N, -112.40..-112.30)": {
+   "basin_to_target_saddle_m": 1713.4,
+   "across arch, axis window (36.10-36.35 N, -112.25..-111.95)": {
+    "saddle_m": 1713.4,
+    "at": [
+     36.304,
+     -111.953
+    ]
+   },
+   "south limb window (35.90-36.10 N, -112.05..-111.80)": {
+    "saddle_m": 1713.4,
+    "at": [
+     36.099,
+     -112.049
+    ]
+   }
+  }
+ },
+ "R=10,D=250 | closing": {
+  "west_Coconino (36.00-36.10 N, -112.25..-112.15)": {
+   "basin_to_target_saddle_m": 2000.5,
+   "across arch, axis window (36.10-36.35 N, -112.25..-111.95)": {
+    "saddle_m": 1974.9,
+    "at": [
+     36.349,
+     -111.953
+    ]
+   },
+   "south limb window (35.90-36.10 N, -112.05..-111.80)": {
+    "saddle_m": 1974.9,
+    "at": [
+     35.958,
+     -111.808
+    ]
+   }
+  },
+  "canyon_axis_west (36.15-36.30 N, -112.40..-112.30)": {
+   "basin_to_target_saddle_m": 2076.6,
+   "across arch, axis window (36.10-36.35 N, -112.25..-111.95)": {
+    "saddle_m": 1974.9,
+    "at": [
+     36.349,
+     -111.953
+    ]
+   },
+   "south limb window (35.90-36.10 N, -112.05..-111.80)": {
+    "saddle_m": 1974.9,
+    "at": [
+     35.958,
+     -111.808
+    ]
+   }
+  },
+  "north_Kanab_side (36.95-37.15 N, -112.40..-112.30)": {
+   "basin_to_target_saddle_m": 1828.3,
+   "across arch, axis window (36.10-36.35 N, -112.25..-111.95)": {
+    "saddle_m": 1953.3,
+    "at": [
+     36.338,
+     -111.949
+    ]
+   },
+   "south limb window (35.90-36.10 N, -112.05..-111.80)": {
+    "saddle_m": 1917.2,
+    "at": [
+     35.914,
+     -111.799
+    ]
+   }
+  }
+ },
+ "R=10,D=250 | linear": {
+  "west_Coconino (36.00-36.10 N, -112.25..-112.15)": {
+   "basin_to_target_saddle_m": 2000.5,
+   "across arch, axis window (36.10-36.35 N, -112.25..-111.95)": {
+    "saddle_m": 1974.9,
+    "at": [
+     36.349,
+     -111.953
+    ]
+   },
+   "south limb window (35.90-36.10 N, -112.05..-111.80)": {
+    "saddle_m": 1974.9,
+    "at": [
+     36.099,
+     -111.868
+    ]
+   }
+  },
+  "canyon_axis_west (36.15-36.30 N, -112.40..-112.30)": {
+   "basin_to_target_saddle_m": 1974.9,
+   "across arch, axis window (36.10-36.35 N, -112.25..-111.95)": {
+    "saddle_m": 1974.9,
+    "at": [
+     36.349,
+     -111.953
+    ]
+   },
+   "south limb window (35.90-36.10 N, -112.05..-111.80)": {
+    "saddle_m": 1974.9,
+    "at": [
+     36.099,
+     -111.868
+    ]
+   }
+  },
+  "north_Kanab_side (36.95-37.15 N, -112.40..-112.30)": {
+   "basin_to_target_saddle_m": 1787.1,
+   "across arch, axis window (36.10-36.35 N, -112.25..-111.95)": {
+    "saddle_m": 1953.3,
+    "at": [
+     36.338,
+     -111.949
+    ]
+   },
+   "south limb window (35.90-36.10 N, -112.05..-111.80)": {
+    "saddle_m": 1853.7,
+    "at": [
+     36.099,
+     -111.804
+    ]
+   }
+  }
+ },
+ "R=15,D=250 | raw": {
+  "west_Coconino (36.00-36.10 N, -112.25..-112.15)": {
+   "basin_to_target_saddle_m": 2000.5,
+   "across arch, axis window (36.10-36.35 N, -112.25..-111.95)": {
+    "saddle_m": 1370.0,
+    "at": [
+     36.208,
+     -112.203
+    ]
+   },
+   "south limb window (35.90-36.10 N, -112.05..-111.80)": {
+    "saddle_m": 1370.0,
+    "at": [
+     36.099,
+     -112.049
+    ]
+   }
+  },
+  "canyon_axis_west (36.15-36.30 N, -112.40..-112.30)": {
+   "basin_to_target_saddle_m": 1370.0,
+   "across arch, axis window (36.10-36.35 N, -112.25..-111.95)": {
+    "saddle_m": 1370.0,
+    "at": [
+     36.208,
+     -112.203
+    ]
+   },
+   "south limb window (35.90-36.10 N, -112.05..-111.80)": {
+    "saddle_m": 1370.0,
+    "at": [
+     36.099,
+     -112.049
+    ]
+   }
+  },
+  "north_Kanab_side (36.95-37.15 N, -112.40..-112.30)": {
+   "basin_to_target_saddle_m": 1713.4,
+   "across arch, axis window (36.10-36.35 N, -112.25..-111.95)": {
+    "saddle_m": 1713.4,
+    "at": [
+     36.304,
+     -111.953
+    ]
+   },
+   "south limb window (35.90-36.10 N, -112.05..-111.80)": {
+    "saddle_m": 1713.4,
+    "at": [
+     36.099,
+     -112.049
+    ]
+   }
+  }
+ },
+ "R=15,D=250 | closing": {
+  "west_Coconino (36.00-36.10 N, -112.25..-112.15)": {
+   "basin_to_target_saddle_m": 2000.5,
+   "across arch, axis window (36.10-36.35 N, -112.25..-111.95)": {
+    "saddle_m": 1990.6,
+    "at": [
+     36.349,
+     -111.958
+    ]
+   },
+   "south limb window (35.90-36.10 N, -112.05..-111.80)": {
+    "saddle_m": 1974.9,
+    "at": [
+     35.958,
+     -111.808
+    ]
+   }
+  },
+  "canyon_axis_west (36.15-36.30 N, -112.40..-112.30)": {
+   "basin_to_target_saddle_m": 2341.6,
+   "across arch, axis window (36.10-36.35 N, -112.25..-111.95)": {
+    "saddle_m": 1990.6,
+    "at": [
+     36.349,
+     -111.958
+    ]
+   },
+   "south limb window (35.90-36.10 N, -112.05..-111.80)": {
+    "saddle_m": 1974.9,
+    "at": [
+     35.958,
+     -111.808
+    ]
+   }
+  },
+  "north_Kanab_side (36.95-37.15 N, -112.40..-112.30)": {
+   "basin_to_target_saddle_m": 1832.9,
+   "across arch, axis window (36.10-36.35 N, -112.25..-111.95)": {
+    "saddle_m": 1990.6,
+    "at": [
+     36.349,
+     -111.958
+    ]
+   },
+   "south limb window (35.90-36.10 N, -112.05..-111.80)": {
+    "saddle_m": 1917.2,
+    "at": [
+     35.914,
+     -111.799
+    ]
+   }
+  }
+ },
+ "R=15,D=250 | linear": {
+  "west_Coconino (36.00-36.10 N, -112.25..-112.15)": {
+   "basin_to_target_saddle_m": 2000.5,
+   "across arch, axis window (36.10-36.35 N, -112.25..-111.95)": {
+    "saddle_m": 1974.9,
+    "at": [
+     36.349,
+     -111.953
+    ]
+   },
+   "south limb window (35.90-36.10 N, -112.05..-111.80)": {
+    "saddle_m": 1974.9,
+    "at": [
+     36.099,
+     -111.868
+    ]
+   }
+  },
+  "canyon_axis_west (36.15-36.30 N, -112.40..-112.30)": {
+   "basin_to_target_saddle_m": 1999.6,
+   "across arch, axis window (36.10-36.35 N, -112.25..-111.95)": {
+    "saddle_m": 1974.9,
+    "at": [
+     36.349,
+     -111.953
+    ]
+   },
+   "south limb window (35.90-36.10 N, -112.05..-111.80)": {
+    "saddle_m": 1974.9,
+    "at": [
+     36.099,
+     -111.868
+    ]
+   }
+  },
+  "north_Kanab_side (36.95-37.15 N, -112.40..-112.30)": {
+   "basin_to_target_saddle_m": 1797.9,
+   "across arch, axis window (36.10-36.35 N, -112.25..-111.95)": {
+    "saddle_m": 1953.3,
+    "at": [
+     36.338,
+     -111.949
+    ]
+   },
+   "south limb window (35.90-36.10 N, -112.05..-111.80)": {
+    "saddle_m": 1858.4,
+    "at": [
+     36.099,
+     -111.801
+    ]
+   }
+  }
+ }
+}

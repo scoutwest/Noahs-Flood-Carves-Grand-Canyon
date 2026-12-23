@@ -1,0 +1,145 @@
+[
+ [
+  "156",
+  37.035,
+  -112.165,
+  426,
+  7.22,
+  39.0,
+  "Kaibab Limestone and Toroweap Formation",
+  "Kaibab Limestone; Toroweap Formation",
+  "Major:{limestone}, Minor:{gypsum}, Incidental:{chert}"
+ ],
+ [
+  "156",
+  37.067,
+  -110.996,
+  599,
+  6.36,
+  15.0,
+  "Glen Canyon Group",
+  "Glen Canyon Group",
+  "Major:{arenite}, Minor:{sandstone mudstone}, Incidental:{limestone}"
+ ],
+ [
+  "156",
+  35.787,
+  -109.641,
+  193,
+  3.53,
+  37.0,
+  "Holocene surficial deposits",
+  "",
+  "Major:{silt,clay}, Minor:{gravel,sand}"
+ ],
+ [
+  "156",
+  36.911,
+  -110.795,
+  294,
+  3.16,
+  19.0,
+  "Glen Canyon Group",
+  "Navajo Sandstone; Kayenta Formation; Moenave Formation",
+  "Major:{sandstone}, Minor:{siltstone,sandstone mudstone}"
+ ],
+ [
+  "156",
+  35.69,
+  -111.85,
+  171,
+  2.64,
+  38.0,
+  "Permian sedimentary rocks",
+  "Kaibab Formation; Toroweap Formation; Coconino Sandstone",
+  "Major:{sandstone,limestone}, Minor:{chert}"
+ ],
+ [
+  "156",
+  36.092,
+  -112.148,
+  430,
+  2.12,
+  11.0,
+  "Mississippian, Devonian, and Cambrian sedimentary rocks",
+  "Tapeats Sandstone; Bright Angel Shale; Muav Limestone; Temple Butte Formation; Redwall Limestone; Bolsa Quartzite; Abrigo Formation; Martin Formation; Escabrosa Limestone",
+  "Major:{sandstone,shale,limestone}, Minor:{dolostone,quartzite}"
+ ],
+ [
+  "156",
+  34.195,
+  -110.112,
+  154,
+  1.9,
+  28.0,
+  "Cretaceous sedimentary rocks",
+  "Dakota Formation; Mancos Formation; Pinkard Formation",
+  "Major:{sandstone,shale}"
+ ],
+ [
+  "156",
+  37.584,
+  -112.024,
+  195,
+  1.83,
+  19.0,
+  "Iron Springs Formation of Cedar City Area (Tropic Shale and Dakota Sandstone)",
+  "Iron Springs Formation",
+  "Major:{sandstone,shale}, Incidental:{conglomerate, coal}"
+ ],
+ [
+  "300",
+  37.044,
+  -112.153,
+  282,
+  2.77,
+  18.0,
+  "Kaibab Limestone and Toroweap Formation",
+  "Kaibab Limestone; Toroweap Formation",
+  "Major:{limestone}, Minor:{gypsum}, Incidental:{chert}"
+ ],
+ [
+  "300",
+  36.123,
+  -112.183,
+  213,
+  1.04,
+  10.0,
+  "Mississippian, Devonian, and Cambrian sedimentary rocks",
+  "Tapeats Sandstone; Bright Angel Shale; Muav Limestone; Temple Butte Formation; Redwall Limestone; Bolsa Quartzite; Abrigo Formation; Martin Formation; Escabrosa Limestone",
+  "Major:{sandstone,shale,limestone}, Minor:{dolostone,quartzite}"
+ ],
+ [
+  "300",
+  36.93,
+  -110.823,
+  150,
+  0.86,
+  13.0,
+  "Glen Canyon Group",
+  "Navajo Sandstone; Kayenta Formation; Moenave Formation",
+  "Major:{sandstone}, Minor:{siltstone,sandstone mudstone}"
+ ],
+ [
+  "300",
+  37.159,
+  -112.224,
+  85,
+  0.19,
+  5.0,
+  "Navajo Sandstone, Kayenta and Moenave Formations",
+  "Navajo Sandstone; Kayenta Formation; Moenave Formation",
+  "Major:{arenite,sandstone mudstone}, Incidental:{limestone}"
+ ],
+ [
+  "300",
+  35.603,
+  -111.93,
+  26,
+  0.05,
+  5.0,
+  "Holocene to middle Pliocene basaltic rocks",
+  "",
+  "Major:{basalt}, Minor:{andesite,dacite,rhyolite}"
+ ]
+]

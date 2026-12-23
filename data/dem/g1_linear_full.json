@@ -1,0 +1,32 @@
+{
+ "R=10,D=200": {
+  "mask_frac": 0.271,
+  "H1_lowest_outlet_m": 1296.9,
+  "H_G_min_saddle_m": 1975.0,
+  "H_G_at": [
+   36.6,
+   -112.016
+  ],
+  "differential_m": 678.1
+ },
+ "R=12,D=250": {
+  "mask_frac": 0.24,
+  "H1_lowest_outlet_m": 1281.7,
+  "H_G_min_saddle_m": 1975.0,
+  "H_G_at": [
+   36.6,
+   -112.016
+  ],
+  "differential_m": 693.3
+ },
+ "R=15,D=300": {
+  "mask_frac": 0.288,
+  "H1_lowest_outlet_m": 1284.7,
+  "H_G_min_saddle_m": 1975.0,
+  "H_G_at": [
+   36.6,
+   -112.016
+  ],
+  "differential_m": 690.2
+ }
+}

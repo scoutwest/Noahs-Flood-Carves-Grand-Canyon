@@ -1,0 +1,22 @@
+{
+ "1798.0": {
+  "lake_km2": 96146,
+  "total_catchment_km2": 117640,
+  "contributing_land_km2": 21495
+ },
+ "1860.0": {
+  "lake_km2": 112765,
+  "total_catchment_km2": 133367,
+  "contributing_land_km2": 20602
+ },
+ "1975.0": {
+  "lake_km2": 139876,
+  "total_catchment_km2": 157067,
+  "contributing_land_km2": 17190
+ },
+ "2135.0": {
+  "lake_km2": 170491,
+  "total_catchment_km2": 180779,
+  "contributing_land_km2": 10288
+ }
+}

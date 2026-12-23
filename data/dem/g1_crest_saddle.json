@@ -1,0 +1,30 @@
+{
+ "target: Coconino side, Grand Canyon Village (36.00-36.10 N, -112.25..-112.15) | crest window (35.95-36.10 N, -112.05..-111.85)": {
+  "saddle_m": 1840.6,
+  "lat": 36.102,
+  "lon": -112.048,
+  "B_src": 1840.6,
+  "B_tgt": 1763.8
+ },
+ "target: Coconino side, Grand Canyon Village (36.00-36.10 N, -112.25..-112.15) | whole Kaibab arch south limb (35.90-36.25 N, -112.20..-111.80)": {
+  "saddle_m": 1840.6,
+  "lat": 36.248,
+  "lon": -111.812,
+  "B_src": 1838.5,
+  "B_tgt": 1840.6
+ },
+ "target: north Kaibab, Kanab side (36.90-37.10 N, -112.40..-112.30) | crest window (35.95-36.10 N, -112.05..-111.85)": {
+  "saddle_m": 1840.6,
+  "lat": 36.102,
+  "lon": -112.048,
+  "B_src": 1840.6,
+  "B_tgt": 1840.6
+ },
+ "target: north Kaibab, Kanab side (36.90-37.10 N, -112.40..-112.30) | whole Kaibab arch south limb (35.90-36.25 N, -112.20..-111.80)": {
+  "saddle_m": 1833.2,
+  "lat": 36.225,
+  "lon": -111.798,
+  "B_src": 1833.2,
+  "B_tgt": 1833.2
+ }
+}

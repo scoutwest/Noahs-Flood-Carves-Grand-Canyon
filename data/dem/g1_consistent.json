@@ -1,0 +1,117 @@
+{
+ "R=5 km, depth>250 m": {
+  "canyon_frac": 0.07,
+  "H1_lowest_outlet": 1797.5,
+  "H1_at": [
+   36.328,
+   -111.702
+  ],
+  "H_G_crest_window": {
+   "saddle_m": 2008.0,
+   "at": [
+    35.953,
+    -111.847
+   ]
+  },
+  "H_G_arch_south_limb": {
+   "saddle_m": 1892.7,
+   "at": [
+    36.248,
+    -111.853
+   ]
+  },
+  "differential_H_G_minus_H1": 95.2
+ },
+ "R=10 km, depth>250 m": {
+  "canyon_frac": 0.174,
+  "H1_lowest_outlet": 1831.8,
+  "H1_at": [
+   36.608,
+   -111.418
+  ],
+  "H_G_crest_window": {
+   "saddle_m": 2008.0,
+   "at": [
+    35.953,
+    -111.847
+   ]
+  },
+  "H_G_arch_south_limb": {
+   "saddle_m": 1892.7,
+   "at": [
+    36.248,
+    -111.812
+   ]
+  },
+  "differential_H_G_minus_H1": 60.9
+ },
+ "R=15 km, depth>250 m": {
+  "canyon_frac": 0.283,
+  "H1_lowest_outlet": 1840.1,
+  "H1_at": [
+   37.162,
+   -111.008
+  ],
+  "H_G_crest_window": {
+   "saddle_m": 2008.0,
+   "at": [
+    35.953,
+    -111.847
+   ]
+  },
+  "H_G_arch_south_limb": {
+   "saddle_m": 1926.5,
+   "at": [
+    36.248,
+    -111.812
+   ]
+  },
+  "differential_H_G_minus_H1": 86.4
+ },
+ "R=10 km, depth>120 m": {
+  "canyon_frac": 0.449,
+  "H1_lowest_outlet": 1871.5,
+  "H1_at": [
+   36.532,
+   -111.462
+  ],
+  "H_G_crest_window": {
+   "saddle_m": 2051.5,
+   "at": [
+    36.098,
+    -111.868
+   ]
+  },
+  "H_G_arch_south_limb": {
+   "saddle_m": 1917.8,
+   "at": [
+    36.248,
+    -111.888
+   ]
+  },
+  "differential_H_G_minus_H1": 46.3
+ },
+ "R=15 km, depth>120 m": {
+  "canyon_frac": 0.599,
+  "H1_lowest_outlet": 1986.0,
+  "H1_at": [
+   37.152,
+   -111.008
+  ],
+  "H_G_crest_window": {
+   "saddle_m": 2051.5,
+   "at": [
+    36.098,
+    -111.868
+   ]
+  },
+  "H_G_arch_south_limb": {
+   "saddle_m": 2008.0,
+   "at": [
+    36.248,
+    -111.897
+   ]
+  },
+  "differential_H_G_minus_H1": 22.0
+ }
+}

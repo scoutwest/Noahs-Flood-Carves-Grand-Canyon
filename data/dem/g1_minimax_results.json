@@ -1,0 +1,43 @@
+[
+ {
+  "R_km": 2,
+  "delta_m": 120,
+  "L_star_m": 1975.0,
+  "col_lat": 35.5979,
+  "col_lon": -111.9404,
+  "path_km": 227.0
+ },
+ {
+  "R_km": 2,
+  "delta_m": 200,
+  "L_star_m": 1975.0,
+  "col_lat": 35.5979,
+  "col_lon": -111.9404,
+  "path_km": 227.0
+ },
+ {
+  "R_km": 3,
+  "delta_m": 120,
+  "L_star_m": 1975.0,
+  "col_lat": 35.5979,
+  "col_lon": -111.9404,
+  "path_km": 202.0
+ },
+ {
+  "R_km": 3,
+  "delta_m": 200,
+  "L_star_m": 1975.0,
+  "col_lat": 35.5979,
+  "col_lon": -111.9404,
+  "path_km": 227.0
+ },
+ null,
+ {
+  "R_km": 5,
+  "delta_m": 200,
+  "L_star_m": 1975.0,
+  "col_lat": 35.5979,
+  "col_lon": -111.9404,
+  "path_km": 227.0
+ }
+]

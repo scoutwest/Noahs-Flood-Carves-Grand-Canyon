@@ -1,0 +1,219 @@
+{
+ "156": {
+  "L": 2140.0,
+  "segments": [
+   {
+    "lat": 37.035,
+    "lon": -112.165,
+    "extent_km": 39.0,
+    "max_raise_m": 426,
+    "mean_raise_m": 216,
+    "volume_km3": 7.22,
+    "floor_elev_m": 1714
+   },
+   {
+    "lat": 37.067,
+    "lon": -110.996,
+    "extent_km": 15.0,
+    "max_raise_m": 599,
+    "mean_raise_m": 397,
+    "volume_km3": 6.36,
+    "floor_elev_m": 1541
+   },
+   {
+    "lat": 35.787,
+    "lon": -109.641,
+    "extent_km": 37.0,
+    "max_raise_m": 193,
+    "mean_raise_m": 91,
+    "volume_km3": 3.53,
+    "floor_elev_m": 1947
+   },
+   {
+    "lat": 36.911,
+    "lon": -110.795,
+    "extent_km": 19.0,
+    "max_raise_m": 294,
+    "mean_raise_m": 165,
+    "volume_km3": 3.16,
+    "floor_elev_m": 1846
+   },
+   {
+    "lat": 35.69,
+    "lon": -111.85,
+    "extent_km": 38.0,
+    "max_raise_m": 171,
+    "mean_raise_m": 116,
+    "volume_km3": 2.64,
+    "floor_elev_m": 1969
+   },
+   {
+    "lat": 36.092,
+    "lon": -112.148,
+    "extent_km": 11.0,
+    "max_raise_m": 430,
+    "mean_raise_m": 226,
+    "volume_km3": 2.12,
+    "floor_elev_m": 1710
+   },
+   {
+    "lat": 34.195,
+    "lon": -110.112,
+    "extent_km": 28.0,
+    "max_raise_m": 154,
+    "mean_raise_m": 85,
+    "volume_km3": 1.9,
+    "floor_elev_m": 1986
+   },
+   {
+    "lat": 37.584,
+    "lon": -112.024,
+    "extent_km": 19.0,
+    "max_raise_m": 195,
+    "mean_raise_m": 124,
+    "volume_km3": 1.83,
+    "floor_elev_m": 1945
+   },
+   {
+    "lat": 37.537,
+    "lon": -111.463,
+    "extent_km": 9.0,
+    "max_raise_m": 153,
+    "mean_raise_m": 73,
+    "volume_km3": 0.82,
+    "floor_elev_m": 1987
+   },
+   {
+    "lat": 36.08,
+    "lon": -109.95,
+    "extent_km": 7.0,
+    "max_raise_m": 181,
+    "mean_raise_m": 121,
+    "volume_km3": 0.54,
+    "floor_elev_m": 1959
+   },
+   {
+    "lat": 37.287,
+    "lon": -112.211,
+    "extent_km": 4.0,
+    "max_raise_m": 180,
+    "mean_raise_m": 92,
+    "volume_km3": 0.41,
+    "floor_elev_m": 1960
+   },
+   {
+    "lat": 37.4,
+    "lon": -112.146,
+    "extent_km": 10.0,
+    "max_raise_m": 74,
+    "mean_raise_m": 32,
+    "volume_km3": 0.33,
+    "floor_elev_m": 2066
+   },
+   {
+    "lat": 35.401,
+    "lon": -108.983,
+    "extent_km": 11.0,
+    "max_raise_m": 81,
+    "mean_raise_m": 25,
+    "volume_km3": 0.31,
+    "floor_elev_m": 2059
+   },
+   {
+    "lat": 34.243,
+    "lon": -110.313,
+    "extent_km": 13.0,
+    "max_raise_m": 87,
+    "mean_raise_m": 23,
+    "volume_km3": 0.31,
+    "floor_elev_m": 2053
+   },
+   {
+    "lat": 37.468,
+    "lon": -111.339,
+    "extent_km": 5.0,
+    "max_raise_m": 96,
+    "mean_raise_m": 40,
+    "volume_km3": 0.23,
+    "floor_elev_m": 2044
+   },
+   {
+    "lat": 37.59,
+    "lon": -111.557,
+    "extent_km": 7.0,
+    "max_raise_m": 65,
+    "mean_raise_m": 35,
+    "volume_km3": 0.17,
+    "floor_elev_m": 2075
+   },
+   {
+    "lat": 35.043,
+    "lon": -111.683,
+    "extent_km": 3.0,
+    "max_raise_m": 66,
+    "mean_raise_m": 29,
+    "volume_km3": 0.06,
+    "floor_elev_m": 2074
+   }
+  ]
+ },
+ "300": {
+  "L": 1996.0,
+  "segments": [
+   {
+    "lat": 37.068,
+    "lon": -111.002,
+    "extent_km": 15.0,
+    "max_raise_m": 409,
+    "mean_raise_m": 256,
+    "volume_km3": 4.11,
+    "floor_elev_m": 1587
+   },
+   {
+    "lat": 37.044,
+    "lon": -112.153,
+    "extent_km": 18.0,
+    "max_raise_m": 282,
+    "mean_raise_m": 156,
+    "volume_km3": 2.77,
+    "floor_elev_m": 1714
+   },
+   {
+    "lat": 36.123,
+    "lon": -112.183,
+    "extent_km": 10.0,
+    "max_raise_m": 213,
+    "mean_raise_m": 156,
+    "volume_km3": 1.04,
+    "floor_elev_m": 1783
+   },
+   {
+    "lat": 36.93,
+    "lon": -110.823,
+    "extent_km": 13.0,
+    "max_raise_m": 150,
+    "mean_raise_m": 84,
+    "volume_km3": 0.86,
+    "floor_elev_m": 1846
+   },
+   {
+    "lat": 37.159,
+    "lon": -112.224,
+    "extent_km": 5.0,
+    "max_raise_m": 85,
+    "mean_raise_m": 54,
+    "volume_km3": 0.19,
+    "floor_elev_m": 1911
+   },
+   {
+    "lat": 35.603,
+    "lon": -111.93,
+    "extent_km": 5.0,
+    "max_raise_m": 26,
+    "mean_raise_m": 16,
+    "volume_km3": 0.05,
+    "floor_elev_m": 1970
+   }
+  ]
+ }
+}

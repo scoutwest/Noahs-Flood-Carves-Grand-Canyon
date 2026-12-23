@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+# Third-party papers and web pages: kept locally, not redistributed (see refs/README.md)
+refs/*
+!refs/README.md
+
+# Large rasters that the scripts can re-fetch from USGS (see README.md)
+data/dem/lakemead_predam/src/
+data/dem/lakemead_predam/*_utm11.tif
+data/dem/lakemead_predam/*_utm12.tif
+data/dem/dem_1as_*.tif
+data/dem/dem_6as_full.tif
+data/dem/dem_6as_southwestext.tif
+data/dem/dem_6as_westext.tif

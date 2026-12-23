@@ -1,0 +1,18 @@
+# References held locally (not redistributed here)
+
+| Local file | Work |
+|---|---|
+| austin2020_arj.pdf | Austin, Holroyd & McQueen 2020, *Answers Research Journal* 13:153-188 |
+| crsq_dam_breach_unlikely.pdf | Oard 2021, *CRSQ* 57:206-222 |
+| snelling/ | Snelling 2023-2024, *Answers Research Journal* 16:1-124, 16:301-432, 17:63-192, 17:479-611 |
+| csun_critique.pdf | Collins 2022, critique of Snelling's Tapeats folding model |
+| douglass_lake_overflow.pdf | Meek & Douglass, Lake Overflow hypothesis |
+| balakai_mesa.pdf | Douglass & Gootee 2024, AZGS Open-File Report 24-02 |
+| salton_ross2020.pdf | Ross 2020, Desert Symposium |
+| hrw_eim.pdf | Annandale et al., Erodibility Index Method |
+| usbr_d1.pdf | USBR Best Practices, Chapter D-1, Erosion of Rock and Soil, 2019 |
+| bul1081d.pdf | Wells 1960, USGS Bulletin 1081-D |
+| sim2977_cameron.pdf | USGS SIM 2977, Cameron 30' x 60' quadrangle |
+| sim3035.pdf | USGS SIM 3035, Fredonia 30' x 60' quadrangle |
+| circ850b.pdf | USGS Circular 850-B, Mount St. Helens mudflows |
+| toutle_wri83_4197.pdf | USGS WRI 83-4197, Toutle River |

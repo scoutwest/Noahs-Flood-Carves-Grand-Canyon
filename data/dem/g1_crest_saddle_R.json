@@ -1,0 +1,74 @@
+{
+ "R=10 km": {
+  "canyon_frac": 0.449,
+  "west_via_crest": {
+   "saddle_m": 2015.1,
+   "lat": 36.102,
+   "lon": -111.865
+  },
+  "west_via_arch_south_limb": {
+   "saddle_m": 1913.7,
+   "lat": 36.248,
+   "lon": -111.888
+  },
+  "north_via_crest": {
+   "saddle_m": 2015.1,
+   "lat": 36.102,
+   "lon": -111.865
+  },
+  "north_via_arch_south_limb": {
+   "saddle_m": 1913.7,
+   "lat": 36.248,
+   "lon": -111.888
+  },
+  "first_pour_m": 1865.4
+ },
+ "R=15 km": {
+  "canyon_frac": 0.599,
+  "west_via_crest": {
+   "saddle_m": 2015.1,
+   "lat": 36.102,
+   "lon": -111.865
+  },
+  "west_via_arch_south_limb": {
+   "saddle_m": 2008.0,
+   "lat": 36.248,
+   "lon": -111.902
+  },
+  "north_via_crest": {
+   "saddle_m": 2015.1,
+   "lat": 36.102,
+   "lon": -111.865
+  },
+  "north_via_arch_south_limb": {
+   "saddle_m": 2008.0,
+   "lat": 36.248,
+   "lon": -111.902
+  },
+  "first_pour_m": 1991.0
+ },
+ "R=20 km": {
+  "canyon_frac": 0.701,
+  "west_via_crest": {
+   "saddle_m": 2112.7,
+   "lat": 36.102,
+   "lon": -111.872
+  },
+  "west_via_arch_south_limb": {
+   "saddle_m": 2112.7,
+   "lat": 36.248,
+   "lon": -111.872
+  },
+  "north_via_crest": {
+   "saddle_m": 2112.7,
+   "lat": 36.102,
+   "lon": -111.872
+  },
+  "north_via_arch_south_limb": {
+   "saddle_m": 2112.7,
+   "lat": 36.248,
+   "lon": -111.872
+  },
+  "first_pour_m": 1991.0
+ }
+}

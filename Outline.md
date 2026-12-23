@@ -1,0 +1,1623 @@
+# Hopi Lake Breach Model: Rapid Carving of the Grand Canyon
+
+**Status:** Working model; lab notebook in Sections 11A-11R. **To resume, start at Section 11R (next steps, last updated 2026-09-24).**
+**Working title:** Kaibab Uplift Breach: Hour-by-Hour to Modern Day
+**Project folder:** `Global Flood Models\Grand Canyon`
+
+---
+
+## 1. Purpose and Scope
+
+Build a time-resolved model and a set of illustrations showing how the Grand Canyon could have been carved within a short time when a lake impounded east and northeast of the Kaibab Uplift (Hopi Lake, optionally with Grand Lake) breached the uplift.
+
+The deliverables are:
+
+1. A **simulation** of the breach and incision, run at fine time resolution at first and coarser later.
+2. An **illustration set**: keyframe panels, animations, long profiles, cross-sections and hydrograph charts.
+3. A **feasibility report** the model generates for itself: water budget, discharge, sediment budget and erosion rates, so the scenario can be checked against its own numbers.
+
+This is a **data-grounded scenario model**. It takes only the premises in Section 2 as given and asks what the events would look like and what they would require. Everything else must come from measured geological, topographic and hydrological data, or from established physics (Section 2A). It does not try to prove the premises, and it does not adjust numbers to make the scenario succeed.
+
+---
+
+## 2. Premises (Model Assumptions)
+
+| # | Premise | Notes |
+|---|---------|-------|
+| P1 | Young earth, using Biblical ages. Millions-of-years and billions-of-years timeframes from radiometric dating are rejected. | Applies to the whole timeline. |
+| P2 | A global Flood occurred in Noah's lifetime, about **4,600 years before present**. | Anchors T-flood. |
+| P3 | **Hopi Lake** (NE Arizona, associated with the Bidahochi Formation) held a large freshwater body. Optional second body: **Grand Lake / Canyonlands Lake** to the north. | Lake extents are hypothesized and must be parameterized. |
+| P4 | Lake source is one of two scenarios. **A:** direct runoff of the Flood. **B:** accumulated glacial meltwater from the post-Flood Ice Age. | Selectable, see Section 6.1. |
+| P5 | A natural dam or barrier at the **Kaibab Uplift** impounded the lake. | Dam geometry is an input. |
+| P6 | The dam was overtopped or failed (overtopping or piping), and the breach set the canyon-carving event in motion. | Defines **T0**. |
+| P7 | The bulk of the canyon was cut in a few intense weeks of continuous high-energy flow. Later stabilization took months to years. | Phase structure in Section 4. |
+| P8 | Analog: the 1982 Toutle River canyon at Mount St. Helens, cut in about one day by a mudflow breach. Scaled up conceptually. | Also see other analogs in Section 6.5. |
+| P9 | **Untested assumption (user):** uplift and tilting were faster soon after the Flood and slowed afterward, and the sediment layers were still soft when uplifted. Cited support: bent rock in the Tonto Group (Snelling 2023, 2024: Carbon Canyon, Monument, Whitmore Helipad and Matkatamiba folds). | Tagged `[A]`, untested. Represented as an uplift-history function and a rock-strength-versus-time function, both swept as `[F]` (see Section 14). |
+
+Proponents referenced: Dr. Steve Austin (Grand Canyon: Monument to Catastrophe, ICR, 1994). Citations must be verified before use, see Section 11.
+
+Only the **timeline window** (P1, P2, P7) and the **existence of a lake behind the Kaibab Uplift** (P3, P5, P6) are premises. They are given, not derived from data, and are tagged `[A]` in the parameter register (Section 2A). Every other input must be measured, derived from measurement, or explicitly flagged as unknown.
+
+---
+
+## 2A. Evidence Standard (Governing Rule)
+
+**The model uses measured data and established physics only.** No step may rest on an unexplained event, an unspecified mechanism, or a value chosen because it makes the canyon come out right. If a step needs something that measurement or physics does not support, the model reports that gap instead of filling it.
+
+| Rule | Requirement |
+|------|-------------|
+| **R1. Physics only** | All processes use established hydraulics, sediment transport and rock mechanics (conservation of mass, momentum and energy). No process outside these is allowed. |
+| **R2. Provenance tags** | Every parameter in `params.yaml` carries a tag, a citation, units and an uncertainty range. `[M]` measured, `[D]` derived from measurement by established physics, `[A]` premise (assumed by the project), `[F]` unknown and free (must be swept, never tuned). |
+| **R3. Observed ranges only** | Values must fall inside ranges documented in the literature: rock strength from lab and field tests, sediment concentration from recorded floods and debris flows, roughness from published tables, flood discharges from paleoflood and dam-break records. A value outside its observed range is marked **OUT-OF-RANGE** and shown on every output that depends on it. |
+| **R4. Gates before simulation** | The Gate 0 checks in Section 7 run first. A failed gate is reported as failed, not patched. |
+| **R5. Honest results** | The model may conclude "not achievable inside the stated window with measured parameter ranges". It then reports the **minimum values that would have to be true** (for example, required peak discharge or sediment concentration versus the largest observed values). Results are never adjusted to pass. |
+| **R6. Uncertainty** | Sweep all `[M]`, `[D]` and `[F]` parameters across their ranges (Latin hypercube or Monte Carlo). Report the share of runs that reach the modern canyon form, plus the sensitivity ranking. |
+| **R7. Validate before extrapolating** | Hindcast the analog events (Section 6.5) with the same code and parameter ranges before any Grand Canyon run. Report the error, and the scale ratio to the Grand Canyon. |
+| **R8. Dating data** | Radiometric ages are not used as inputs (P1). Non-dating field evidence is used in full: stratigraphic relationships, superposition, deposit geometry and elevation, lithology, structure. Where such evidence conflicts with the scenario, it goes in the **Evidence Conflict Log** (Section 12). It is not dropped. |
+| **R9. Reproducibility** | Version all data, code and random seeds. Every figure records the run ID and parameter set that produced it. |
+
+---
+
+## 3. Timeline Anchoring (Absolute Chronology)
+
+```
+Creation (Biblical chronology)  ->  Flood (~4,600 yr BP)  ->  [lake forms]  ->  T0 breach  ->  modern day
+                                     T_flood                  lake filling       T0 = T_flood + delta
+```
+
+- **T_flood** = about 4,600 years before present. Reference fixed by P2.
+- **delta** = time from the Flood to the breach. It is a **scenario parameter**, not a fixed value:
+  - Scenario A (direct Flood runoff): delta is short, months to decades. Placeholder range 1-10 yr.
+  - Scenario B (Ice Age glacial runoff): delta is centuries. Placeholder range 500-700 yr, pending confirmation from the cited creationist sources.
+- **Modern day** = today. Time since breach = (4,600 - delta) years, computed by the model, not hard-coded.
+- All simulated times are stored as **elapsed time since T0**, with a separate mapping to calendar-BP for captions.
+
+---
+
+## 4. Simulation Phases
+
+| Phase | Name | Elapsed time from T0 | Source stage | Time step / output cadence |
+|-------|------|----------------------|--------------|----------------------------|
+| 0 | Pre-breach setup | Before T0 | n/a | Static state |
+| 1 | Initial breach, 24-hour days | Day 1 through Day N (default **N = 7**) | "Initial Breach (Days)" | Day 1: 15-min output. Days 2-N: hourly output. |
+| 2 | Catastrophic drainage and canyon incision | Week 2 through about Week 6-8 (parameter, 3-8) | "Catastrophic Drainage (Weeks)" | Daily output |
+| 3 | Residual sifting | About 2 months through about 5 years | "Residual Sifting (Months to Years)" | Monthly, then yearly |
+| 4 | Post-event to modern day | About 5 years through present | Modern configuration | Century or millennium steps, endpoint at present |
+
+### Phase 0: Pre-breach state
+- Lake stage (elevation), extent and volume from the stage-storage curve.
+- Dam geometry at the Kaibab Uplift: crest elevation, width, material (saturated or soft sediment versus bedrock), and any pre-existing low point or spillway notch.
+- Downstream (west) topography before incision.
+- Initial condition is an **input**, chosen by the user, not solved for.
+
+### Phase 1: Initial breach (Days 1-N, 24-hour days)
+Each day is modeled as 24 hours with explicit hour marks. Day 1 gets extra resolution.
+
+Modeled processes:
+- Initiation: overtopping or piping and seepage at the dam.
+- Spillway formation and headcut development.
+- Breach widening and deepening, raising discharge.
+- Peak discharge and the rise in downstream inundation.
+- Early sediment loading and transport.
+
+Illustrated deliverable: a **Day-by-day panel sheet** with a 24-hour strip (hourly stage, discharge, breach width) for each of Days 1 through N.
+
+Storyboard beats to check against simulation output (they are targets to test, not scripted outcomes):
+- Day 1, hours 0-6: seepage or overtopping, first channel, headcut starts.
+- Day 1, hours 6-24: rapid widening, discharge rising.
+- Days 2-3: peak or near-peak flow, dominant erosion phase begins.
+- Days 4-7: sustained high flow, canyon depth increasing.
+
+### Phase 2: Catastrophic drainage (weeks)
+- Main-body incision by continuous high-energy flow, as the Toutle-scale analog, scaled up.
+- Headcut migration upstream and downstream, tributary and side-canyon capture and formation.
+- Progressive lake draw-down and declining inflow versus outflow.
+- Canyon widening (mass wasting of walls) versus deepening.
+- Illustrated deliverable: weekly keyframes and an evolving long profile.
+
+### Phase 3: Residual sifting (months to years)
+- Wall stabilization and slumping, and clearing of heavy gravels.
+- Establishment of an early Colorado River channel.
+- Reduction to a modern-scale base flow regime.
+- Deposition and re-deposition of sediment, terraces and fans.
+- Illustrated deliverable: month and year keyframes converging on the modern configuration.
+
+### Phase 4: Post-event to modern day
+- Slow post-event modification: rockfall, side-canyon adjustment, terrace and fan evolution.
+- Endpoint is compared to the **modern Grand Canyon** (present DEM, river, side canyons, terraces).
+- Runs at coarse steps. This phase is mostly a "settling into the modern state" illustration.
+
+---
+
+## 5. Geographic Domain and Data
+
+**Domain:** Colorado Plateau region from the Hopi Lake area (NE Arizona) west through the Kaibab Uplift and the Grand Canyon to the Lake Mead area, with optional extension north to Canyonlands (Grand Lake) and downstream to the Colorado River delta and Gulf of California.
+
+Key features to include:
+- Hopi Lake (Bidahochi Formation extent), Grand Lake / Canyonlands Lake (optional).
+- Kaibab Uplift and Kaibab Plateau (dam).
+- Marble Canyon, Little Colorado River confluence, Upper and Lower Granite Gorge, Diamond Creek, Lake Mead / Pearce Ferry.
+- Grand Canyon length about **277 river miles** (given premise). Verify river-mile stations against the NPS river-mile log.
+
+Data layers:
+
+| Layer | Candidate source | Use |
+|-------|------------------|-----|
+| Modern DEM | USGS 3DEP (10 m or better) | Endpoint, volumes, base topography |
+| Pre-canyon surface | **Reconstructed** by interpolating rim-to-rim | Initial condition, canyon volume by differencing |
+| Geologic units and rock strength | USGS / Grand Canyon geologic maps, published rock-strength data | Erodibility by layer |
+| Lake extents and shorelines | **Mapped** lake-deposit outcrops and their elevations (Bidahochi Formation, USGS and AZGS mapping). Creationist literature (Section 11) is used for the hypothesis but any stage above the mapped evidence is tagged `[F]` or OUT-OF-RANGE | Stage-storage curve |
+| Dam structure | USGS geologic maps and structural data for the Kaibab Uplift (rock units, dip, faults, joints) | Dam geometry and breach mechanism (Gate G5) |
+| Rock strength and joint spacing | Published lab and field measurements per formation (Redwall, Tapeats, Vishnu, Kaibab and others) | Erosion thresholds (Gate G3) |
+| Flood and sediment analogs | USGS gauge and paleoflood records, published dam-break and debris-flow data | Discharge and concentration limits (R3) |
+| River miles and gauges | NPS river-mile log, USGS gauges | Stationing, modern flow |
+| Imagery | Landsat / Sentinel, NAIP | Illustration base |
+
+---
+
+## 6. Model Components
+
+### 6.1 Lake source and hydrology
+- **Scenario A:** Flood runoff fills the lake. Requires an inflow hydrograph and catchment assumptions.
+- **Scenario B:** Ice Age glacial runoff fills the lake. Requires a meltwater volume and rate over delta years.
+- Output: lake volume at T0 (from stage-storage), and a fill-time check.
+- Optional: Hopi Lake plus Grand Lake as a cascade (upstream lake draining into the primary).
+
+### 6.2 Dam and breach
+- Candidate empirical methods for peak discharge and breach growth from natural and earthen dams: Walder & O'Connor (1997), Costa & Schuster (1988). Verify before use.
+- Breach mechanisms selectable: overtopping, piping, headcut.
+- Inputs: dam height and width, crest material, breach initiation trigger, breach location along the uplift (default: along the present canyon axis at the Kaibab crest, alternatives selectable).
+
+### 6.3 Hydraulics
+- 1D hydraulics for the long profile (fast), optional 2D shallow-water for critical reaches.
+- Candidate tools: HEC-RAS 2D, ANUGA, TELEMAC, or a custom solver in Python.
+- Output: stage, discharge, velocity, shear stress and stream power along the profile through time.
+
+### 6.4 Erosion and sediment
+- Erodibility per rock unit: detachment-limited and plucking incision, headcut migration, cavitation as an option.
+- Wall failure and mass wasting for canyon widening.
+- Sediment transport, deposition, and the fate of the excavated material (Lake Mead area, Colorado River delta, Gulf of California).
+- Candidate frameworks: Landlab, or custom coupling with the hydraulic solver.
+- **Mass balance is mandatory:** excavated volume must equal transported plus deposited volume.
+
+### 6.5 Analog and calibration cases
+Use documented rapid-incision events to calibrate rates and sanity-check parameters:
+- **Toutle River canyon (Mount St. Helens, 1982):** mudflow breach, canyon cut in about one day (given premise P8).
+- **Canyon Lake Gorge, Texas (2002):** bedrock gorge cut in days by a spillway flood (Lamb & Fonstad, 2010).
+- **Burlingame Canyon, Washington (1926):** canyon cut in days by irrigation wastewater.
+- Report scale ratios (analog versus Grand Canyon) so the extrapolation is explicit.
+
+---
+
+## 7. Feasibility Gates and Metrics (Model Self-Report)
+
+### 7.1 Gate 0: checks run before any simulation
+Each gate uses measured data only. A gate result is **PASS**, **FAIL** or **INCONCLUSIVE (data missing)**, and it is reported unchanged.
+
+| Gate | Question | Data used |
+|------|----------|-----------|
+| G1. Lake level | Does the mapped elevation of lake deposits and shorelines reach the spill elevation needed at the Kaibab Uplift? If not, how far is the gap in meters? | DEM, mapped Bidahochi outcrops and elevations |
+| G2. Water volume | At the highest lake stage the evidence supports, is there enough water to move the excavated volume, using the largest sediment concentrations ever recorded? | Stage-storage curve, canyon volume from DEM differencing, recorded flood and debris-flow concentrations |
+| G3. Erosion thresholds | Can the computed shear stress and stream power exceed the thresholds for plucking or abrading each rock unit, based on its measured strength and joint spacing? Run for two states: lithified (measured strengths) and soft (P9, strength taken from measured unlithified analogs). **G3b, wall stability:** can a wall of that rock stand at the observed canyon slopes, or does it slump to a gentler angle? | Rock-strength and joint data per formation; strength of unlithified sand and mud; slope stability calculation |
+| G4. Sediment sink | Is there a receiving basin for the excavated volume, and does its measured deposit volume match? | Delta and basin deposit data, Lake Mead area, Gulf of California |
+| G5. Dam mechanics | The Kaibab Uplift is mapped as a structural uplift of layered rock, not as a debris or earthen dam. Does the mapped rock support the assumed breach mechanism (overtopping of a divide, piping, spillway erosion), and where? | Geologic maps, structure, joints, faults |
+| G6. Water source | **A:** Does Flood-runoff catchment volume fill the lake to the required stage? **B:** Does the ice extent and melt volume documented for the region supply it? | Catchment area, mapped glacial extents, melt-rate data |
+
+### 7.2 Metrics reported for every run
+
+The model reports these regardless of outcome:
+
+1. **Water budget:** lake volume at T0 versus the water needed to carry the excavated sediment (given achievable sediment concentrations).
+2. **Canyon volume:** from DEM differencing against the reconstructed pre-canyon surface.
+3. **Required sediment flux and average erosion rate** over the Phase 1-2 window (canyon volume / duration).
+4. **Peak discharge, shear stress and stream power** compared with the values needed to erode each rock unit.
+5. **Headcut migration speed** versus analog events.
+6. **Sediment fate:** where the material ends up and whether the deposit volume is consistent with observed deposits.
+7. **Match to modern topography:** RMS elevation error, long-profile comparison, cross-section comparison at chosen river miles.
+8. **Required-versus-observed table:** for each key quantity (peak discharge, sediment concentration, erosion rate, lake stage), the value the scenario requires next to the largest documented real-world value.
+9. **OUT-OF-RANGE list:** every parameter that had to leave its observed range for a run to succeed, and by how much.
+10. **Ensemble summary:** share of sweep runs reaching the modern form, and the parameters that drive the outcome most.
+
+---
+
+## 8. Illustration and Output Plan
+
+| Output | Description | Phase |
+|--------|-------------|-------|
+| Plan-view time-lapse | Top-down map of lake, breach, water extent and canyon growth | 1-4 |
+| 3D fly-through | Rendered terrain with water surface, at keyframes | 1-4 |
+| Long profile (elevation vs. river mile) | Evolving bed and rim through time | 1-4 |
+| Cross-sections | At selected river miles (Lees Ferry, LCR confluence, Phantom Ranch area, Havasu area, Diamond Creek, Pearce Ferry) | 1-4 |
+| Hydrograph dashboard | Stage, discharge, breach width, sediment flux, lake volume vs. time | 1-3 |
+| 24-hour day strips | One panel per day for Days 1-N | 1 |
+| Keyframe series | Day 0, H1, H6, H12, H24, D2, D7, W2, W4, W6, M3, Y1, Y5, modern | 1-4 |
+| Comparison overlay | Model endpoint vs. modern DEM and imagery | 4 |
+
+Every output carries a caption: **"Scenario visualization under stated premises"**, plus the scenario parameters (source A or B, delta, breach location) in the frame.
+
+**Suggested toolchain (defaults, changeable):**
+- Python (numpy, rasterio, xarray) for data and analysis; HEC-RAS 2D or Landlab for physics.
+- matplotlib for charts and long profiles; Blender or PyVista for 3D renders; ffmpeg for MP4.
+- Optional interactive web viewer (deck.gl or Three.js) with a time slider.
+
+---
+
+## 9. Proposed Project Structure
+
+```
+Grand Canyon/
+  Outline.md                 <- this spec
+  data/
+    dem/                     modern and reconstructed surfaces
+    geology/                 rock units and erodibility table
+    lakes/                   Hopi Lake, Grand Lake extents
+  model/
+    params.yaml              scenario parameters, each with tag [M]/[D]/[A]/[F], citation, units, range
+    gates.py                 Gate 0 checks G1-G6
+    ensemble.py              parameter sweeps and sensitivity ranking
+    lake_hydrology.py
+    breach.py
+    hydraulics/
+    erosion_sediment/
+    run_phase1.py ... run_phase4.py
+  outputs/
+    phase1_days/  phase2_weeks/  phase3_months_years/  phase4_modern/
+    dashboards/  animations/
+  refs/
+    references.md            verified citations
+  report/
+    feasibility.md
+```
+
+---
+
+## 10. Milestones
+
+0. **M0: Evidence base and Gate 0.** Collect the measured data (DEM, mapped lake deposits, geologic structure, rock strength, flood analogs), build the parameter register with provenance tags, and run gates G1-G6. Later milestones depend on these results.
+1. **M1: Data and geometry.** DEM, reconstructed pre-canyon surface, lake stage-storage, dam geometry.
+2. **M2: Breach model.** Dam breach and peak discharge, with the Phase 0 setup and Day 1 hydrograph.
+3. **M3: Phase 1 simulation.** Days 1-N at hourly resolution, with the 24-hour day strips.
+4. **M4: Phase 2 simulation.** Weeks-scale incision and long-profile evolution.
+5. **M5: Phases 3-4.** Stabilization, then endpoint comparison with the modern canyon.
+6. **M6: Calibration and feasibility report.** Analog calibration, Section 7 metrics.
+7. **M7: Illustration pass.** Final animations, keyframe series, captions.
+
+---
+
+## 11. References (To Be Verified Before Use)
+
+- Austin, S.A. (ed.), *Grand Canyon: Monument to Catastrophe*, Institute for Creation Research, 1994.
+- Walder, J.S. and O'Connor, J.E., 1997, Methods for predicting peak discharge of floods caused by failure of natural and constructed earthen dams, *Water Resources Research*, 33(10).
+- Costa, J.E. and Schuster, R.L., 1988, The formation and failure of natural dams, *GSA Bulletin*, 100.
+- Lamb, M.P. and Fonstad, M.A., 2010, Rapid formation of a modern bedrock canyon by a single flood event, *Nature Geoscience*, 3.
+- USGS Mount St. Helens 1980-82 data (Toutle River mudflow and canyon formation).
+- Additional Hopi Lake / Grand Lake literature from creationist sources to be collected into `refs/references.md`.
+
+---
+
+## 11A. Milestone M1-M2 progress: proceeding with the model despite G1's inconclusive status
+
+**Decision recorded:** the user directed the project to proceed with building the model as-is. G1 remains **INCONCLUSIVE** (Section 14), not resolved. Per R5 and the Section 13 decision ("if a gate fails... run flagged"), the model below is built and run with every load-bearing assumption tagged and flagged, not silently adjusted to work.
+
+### Working scenario adopted for Phase 0-1 (all tags explicit)
+
+| Parameter | Value | Tag | Source |
+|-----------|-------|-----|--------|
+| Lake area | 51,800 km2 | `[A]` | Austin et al. 2020, p.173 n.29, citing a stream-table/documentary figure |
+| Lake volume | 12,500 km3 | `[A]` | same |
+| Pre-breach lake stage / dam crest | 2,135 m | `[A]` | Austin et al. 2020, p.173 ("filled to ~7,000 ft") |
+| Breach location | Grandview / South Rim crest, 35.958 N, -111.955 W | `[M]` location; `[A]` as the breach site | DEM maximum; Douglass and Gootee 2020/2024, Austin et al. 2020 |
+| Day-1 local base level | 2,000 m | `[A]`, Phase-1-only simplification | Represents the initial notch cutting down to the general plateau level, not the full modern river bed (about 800 m). Phase 2 (weeks-scale headcut retreat) is required to reach the modern profile and is **not yet modeled** |
+
+**Consistency flag:** at 2,135 m, this scenario sits almost exactly at the X = 156 m row of the tradeoff frontier (Section 14): about 32 km3 of blocking material across 17 segments is needed to sustain it, at the documented-maximum uplift rate (34 mm/yr). **This scenario is therefore already tagged OUT-OF-RANGE by the G1 analysis above**, carried forward per instruction rather than resolved.
+
+### Lake stage-storage curve (real DEM, `model/lake_hydrology.py`, `data/dem/lake_stage_storage.json`)
+
+Computed by flood-filling the canyon-filled basin DEM from the source cell near Cameron. **Result: the modern topography contains a lake, with no assumptions at all, only up to about 1,798 m** (about 23,500 km2, about 3,840 km3) before it spills at the Marble Platform outlet identified in Gate G1. Above that, the flood-fill leaks broadly across the basin-scale DEM (to about 172,000 km2 / 73,500 km3 by 2,150 m), which **overshoots the literature's own 51,800 km2 lake** by a factor of about 2-3: the flood-fill does not respect real drainage divides beyond simple connectivity, so it likely leaks into adjacent basins (for example toward the San Juan drainage) that were not part of Hopi Lake. **For this reason the model uses the literature's own stated lake geometry (`[A]`, table above) rather than a DEM-derived value above the natural outlet.** A dedicated basin boundary (not just a flood-fill) would be needed to compute this reliably; not yet done.
+
+### Phase 1, Day 1: bedrock-spillway breach model (`model/breach.py`)
+
+**Why not an embankment-dam breach formula:** Gate G5 established the Kaibab Upwarp is mapped layered rock, not an earthen or rockfill structure. Standard dam-breach regressions (for example Froehlich) are calibrated on embankment failures and are the wrong material class, so they are **not used**. Instead:
+
+1. **Discharge:** broad-crested weir equation, `Q = Cd (2/3) sqrt(2g/3) W H^1.5`, `Cd` = 0.36 `[M]`, standard hydraulics.
+2. **Incision:** linear excess-shear erosion, `dZ/dt = K max(tau - tau_c, 0)`, `tau = rho g h S`. `tau_c` = 50 Pa `[F]`, a placeholder inside the documented range for jointed bedrock (about 10-1,000 Pa); a dedicated search for Kaibab/Coconino-specific values is still needed.
+3. **Width growth:** tied to depth via the width:depth ratio **observed** at Canyon Lake Gorge (2002), about 2.5 `[D]`, not assumed.
+4. **Calibration (R7):** `K` is back-calculated so the model reproduces the Canyon Lake Gorge event (peak flow about 2,000 m3/s = 69,300 cfs, Lamb and Fonstad 2010; about 21 m of incision in 3 days) under a comparable slope. This is a coarse, order-of-magnitude calibration using a constant peak discharge, not the real event's full hydrograph, and `K` is tagged `[D]`, not `[M]`.
+
+**Result, central run (5 m initial notch, calibrated `K`):** by the end of Day 1, the notch has reached only **1.9 m deep, 9.8 m wide, discharge 16 m3/s.** This does not match the "raging outlet within days" storyboard in Section 4 (Phase 1). The reason is exposed directly by the model, not asserted: the initial notch size and the erodibility `tau_c`/`K` are essentially unconstrained `[F]` inputs, and the outcome is extremely sensitive to them.
+
+**Sensitivity run (`outputs/phase1_days/day1_sensitivity.png`, three cases):**
+
+| Case | End of Day 1 |
+|------|--------------|
+| Central (5 m notch, calibrated K) | 1.9 m deep, 9.8 m wide, 16 m3/s |
+| Wide initial notch (50 m, for example a piping failure) | 4.0 m deep, 60 m wide, 295 m3/s |
+| **K x10** (more jointed rock) | **135 m deep (hit the Day-1 base-level cap), 343 m wide, 329,000 m3/s: runaway within about 17 hours** |
+
+**Finding:** the system has a strong positive feedback (more discharge deepens the notch, which increases discharge further), and there is a threshold in `K` between "negligible progress" and "complete breakthrough within a day." This is consistent in kind with the young-earth storyboard, but **only for `K` values not yet checked against documented bedrock erodibility data**, and the "K x10" run exhausted the Phase-1 local base level within Day 1, meaning the two-tier (Day-1 notch, then weeks-scale headcut retreat) framing would need to be revisited for that parameter set.
+
+**What is not yet done:** the lake level's actual drawdown coupling (currently a crude single-outlet, flat-area approximation); and Phase 2 (the multi-week profile from the Day-1 notch down to the modern river level, about 800 m, and out to the full 277-mile length). The `tau_c`/`K` question raised here is answered next.
+
+### Gate G3, first pass: erodibility literature search (Annandale Erodibility Index Method)
+
+**Method found and verified from the primary source, not from memory.** The Annandale (1995, 2006) Erodibility Index Method (EIM) is the standard engineering method for predicting whether flowing water will scour rock, used for spillways and plunge pools (USBR *Best Practices, Chapter D-1, Erosion of Rock and Soil*, July 2019, `refs/usbr_d1.pdf`/`.txt`; Comrie, Annandale et al., "Towards quantifying rate of scour using the Erodibility Index Method," HR Wallingford, `refs/hrw_eim.pdf`). The threshold equations were confirmed by **rendering the source PDF page as an image and reading the typeset equations directly** (`refs/hrw_eim_p2.png`), because several PDFs in this project would not extract this equation as text:
+
+```
+K  = Ms . Kb . Kd . Js                    (erodibility index)
+Pc = 0.48 (K)^0.44    for K <= 0.1        (threshold unit stream power, kW/m2)
+Pc = K^0.75           for K > 0.1
+```
+
+`Ms` = mass strength number (UCS in MPa if over 10 MPa, else `0.78 UCS^1.05`). `Kb` = RQD/Jn (Jn from a joint-set-count table). `Kd` = Jr/Ja (joint roughness over joint alteration, both from Barton 1977 tables). `Js` = relative ground structure number (depends on dip angle and block length:thickness ratio). All four tables were read in full from the USBR document and are implemented in `model/erodibility.py`.
+
+**No formation-specific test data (UCS, RQD, joint spacing) for the Kaibab Limestone, Toroweap or Coconino Sandstone was found.** Three cases were built instead, using documented **general** ISRM strength ranges for limestone (30-250 MPa) and sandstone (20-170 MPa), with jointing drawn from the structural description of this exact monocline that was already read in full (Wells 1960: "joints abundant... faults with offsets of several hundred feet... drag folds"). Every input is tagged `[F]`, pending formation-specific testing.
+
+| Case | K | Threshold unit stream power Pc (kW/m2) |
+|------|---:|------------------------------------------:|
+| Massive, lightly jointed plateau limestone (away from the monocline) | 18,000 | **1,554** |
+| Typical faulted/jointed monocline zone (the plausible breach site) | 63 | **22.4** |
+| Intensely sheared fault-gouge zone (most erodible end-member) | 0.21 | **0.3** |
+
+**Compared with the unit stream power the Phase 1 breach runs actually produce** (`P = rho g q S`, notch-face slope 0.05, `model/erodibility.py`):
+
+| Run | Hour 6 | Hour 12 | Hour 24 |
+|-----|-------:|--------:|--------:|
+| Central (5 m notch) | 0.38 kW/m2 | 0.48 kW/m2 | 0.81 kW/m2 |
+| Wide notch (50 m) | 1.10 kW/m2 | 1.43 kW/m2 | 2.41 kW/m2 |
+| K x10 (the "runaway" case) | 3.83 kW/m2 | 57.2 kW/m2 | 471 kW/m2 |
+
+**Finding.** None of the Day-1 runs reaches the 1,554 kW/m2 needed to touch massive plateau limestone; that rock is not eroded by any of these flows on Day 1, in any scenario. **Only the intensely sheared fault-gouge threshold (0.3 kW/m2) is exceeded from the start** in every run; the "typical faulted/jointed monocline" threshold (22.4 kW/m2) is exceeded only by the K x10 run, and only after about hour 10-12. This **reframes** the earlier "K x10" sensitivity finding: rapid Day-1 breakthrough is not a generic possibility, it is **specifically a claim that the breach initiates and stays within intensely sheared, fault-gouge-grade rock** (a `K` about two orders of magnitude below "typical" jointed monocline rock). That is now a checkable geological claim, not just a numerical parameter, and it also means the earlier ad hoc `tau_c = 50 Pa` placeholder in `breach.py` corresponds to an erosion threshold **between** the gouge-zone and typical-zone cases, not yet reconciled with this stream-power criterion.
+
+**What is not yet done:** UCS, RQD and joint-spacing measurements specific to the Kaibab Limestone, Toroweap Formation and Coconino Sandstone (a literature or field-report search that this round did not find); reconciling `breach.py`'s excess-shear-stress erosion law with this stream-power criterion in a single, self-consistent formulation (currently they are two separate checks, not one coupled model); and mapping whether a fault-gouge zone of sufficient width actually exists at the assumed Grandview breach location, which is exactly what the "K x10" scenario requires to be physically real rather than merely numerically possible.
+
+## 11B. Phase 2, first pass: weeks-scale profile (real long profile built; both incision models bracket the storyboard, neither lands inside it)
+
+**Real data built first.** Before any erosion modeling, the actual river corridor was extracted from the DEM, not assumed:
+- **DEM extended** west to Lake Mead (`model/fetch_dem_basin.py`, `data/dem/dem_6as_westext.tif`, merged into `data/dem/dem_6as_full.tif`, about 180 m resolution).
+- **Modern long profile** (`model/phase2_profile.py`): the actual Colorado River course was traced from the confluence to near Lake Mead by a channel-following minimax search on the raw DEM, giving **195 miles** of real, measured bed elevation at 0.5-mile spacing (`data/dem/phase2_profile_modern.npz`). Confluence to about mile 195 corresponds closely to the standard river-mile system (confluence is about standard mile 61.5; this reaches to about standard mile 256, short of Grand Wash Cliffs at mile 277 because the DEM becomes unreliable over the Lake Mead reservoir footprint and was truncated there; `[M]`). **Corrected in Section 11N:** that path cut corners. Its endpoint is actually near Pearce Ferry (about standard mile 280), and at mile 47.5 it left the canyon onto the plateau. The profile now runs 358.5 miles to Laughlin, NV.
+- **Pre-canyon (initial) profile:** the same closing-based reconstruction used in Gate G1 (radius 10 km, depth threshold 250 m), sampled along the same path. **Sanity check:** implied canyon depth along the profile is 1,100-1,550 m (mean about 1,250 m), which matches the real Grand Canyon's known depth range well. A second check: dividing the literature's canyon volume (about 4,100 km3, Meek 1989 as cited by Oard 2021) by this profile's length (about 446 km including the pre-Marble-Canyon reach) and mean depth (1,250 m) implies an average canyon width of about 7.35 km (4.6 mi), which is a plausible Grand Canyon average width. This is an internal consistency check, not new evidence, but the numbers agree well. `[D]`
+
+**Two erosion models were built and run; both fail to land inside the Section 4 storyboard's own "weeks, partial canyon" description, in opposite directions. Neither result was patched to fit; both are reported.**
+
+**v1: local-slope stream power (`model/phase2_incision.py`).** Erosion at each 0.5-mile grid point driven by the local bed slope to its neighbor, same excess-shear law as Phase 1. **Result: after 8 weeks, essentially no downstream incision occurs** (about 0.2-0.3 km3 excavated, against a 4,100 km3 target), even though the origin discharge reaches about 100,000 m3/s. **Why:** the pre-canyon (closing-based) profile is nearly flat at 0.5-mile spacing, because there was no channel yet. A local-slope erosion law has nothing to work with until a real step forms, and the origin's own local slope estimate was computed against the unchanging neighboring grid point, so it could not bootstrap a knickpoint. This is reported as a genuine finding: **a smooth-profile, local-slope erosion law cannot represent a breach cutting into an undissected plateau.**
+
+**v2: retreating knickpoint (`model/phase2_knickpoint.py`).** A discrete headcut retreats downstream from the breach, gated by the same Annandale stream-power threshold, at a rate calibrated against the **retreat rate**, not the incision rate, of the Canyon Lake Gorge analog (about 1,600 m in 3 days at about 2,000 m3/s, so about 533 m/day at that discharge), scaled with discharge as `R = R_ref (Q/Q_ref)^0.5` (`[F]`, an uncalibrated exponent for this setting). **Result: runaway.** Because the origin notch is allowed to erode all the way down toward the real modern bed (822 m) while the 12,500 km3 lake's surface barely drops (as already found in Section 11A), the weir-controlled discharge grows without a physical brake. Uncapped, it reached **about 146 million m3/s** within days.
+
+**That number was checked against the largest documented flood in Earth's geologic history:** the Zanclean flood that refilled the Mediterranean, estimated at about 68-100 million m3/s (Garcia-Castellanos et al. 2009, as reported by search summaries, not read in full). **The uncapped model's peak discharge exceeds the largest flood ever documented on Earth by about 1.5 times.** Capping discharge at 100 million m3/s (`Q_CAP`, an explicit, stated ceiling, not a fitted value) and re-running: **the knickpoint still crosses the full 195-mile profile in under about 3 days**, because the discharge-scaled retreat rate at a capped-but-still-enormous discharge is about 119 km/day.
+
+**What this means, stated plainly.** Neither model produces the "weeks-scale, partial-canyon" behavior the young-earth storyboard itself describes (Section 4, Phase 2: the main incision over "a few intense weeks"). One approach undershoots by a large margin (no meaningful progress in 8 weeks); the other overshoots by a large margin (the whole length in days, even discharge-capped at the most extreme flood documented on Earth). This is the same kind of bracketing failure found at Gate G1: a physically grounded model does not sit inside the required window without an unsupported tuning choice. Likely causes, not yet resolved:
+1. **The retreat-rate law is a single-point calibration extrapolated across many orders of magnitude of discharge** (2,000 m3/s to 100 million m3/s is a 50,000-fold increase; the law only predicts a 224-fold increase in rate, yet that is still enough to cross the whole canyon in days). A retreat law with a real geomorphic derivation, not a bare discharge-power scaling from one analog, is needed.
+2. **No stabilizing mechanism is included.** Gate G3's own wall-stability check (`G3b`, Section 7.1, not yet built) and a sediment-choking feedback (transport capacity limiting further incision once the channel is loaded, standard in stream-power models with a sediment flux term) are both absent. Either could provide the missing brake.
+3. **The origin notch's discharge is not capped by anything except hitting bedrock at the modern elevation.** A real breach would presumably widen and shed energy in ways (bank failure, backwater, choking) not represented by a bare weir equation over an ever-growing width.
+
+**Volume/RMSE metrics, for the record (from the v1 run, since v2's "snap to modern grade" rule makes its own volume number not meaningful as an erosion measure):** at week 8, v1 leaves an RMS error against the real modern profile of about 1,180-1,190 m (that is, the profile has barely moved from its pre-canyon starting point). This is Section 7's metric 7 (match to modern topography), reported here as a large miss, not concealed.
+
+**Not yet done:** a defensible, non-single-point-calibrated knickpoint retreat law; a sediment transport and choking term; tributary inflow along the profile (currently a single discharge value is applied uniformly, which is itself flagged in the code); and formation-by-formation erodibility (a single Pc is used along the whole 195 miles, when the real canyon alternates cliff-forming and slope-forming units of very different resistance).
+
+### 11C. Fixing the runaway: decision and result (wall stability chosen over a new retreat law or sediment choking)
+
+**Decision.** Of the three candidate fixes named at the end of Section 11B, wall stability (Gate G3b) was implemented, because it closes a gap already flagged as owed, and because investigating it surfaced a genuine bug rather than requiring a new, weakly-supported empirical law (a better retreat-rate law) or a model needing data not in hand (sediment choking). Sediment transport/choking is not attempted; it needs grain-size and transport-capacity parameters not yet sourced.
+
+**Three bugs found and fixed in `model/breach.py` and `model/phase2_knickpoint.py` while implementing this:**
+
+1. **Flow depth was allowed to exceed the notch's own depth.** The weir equation was inverted for a flow depth used nowhere near the notch geometry; at large discharge this gave flow depths of hundreds of metres inside a notch a few metres deep, an impossibility. **Fix:** flow depth is capped at the current notch depth; any head in excess of that is a plunging jet (a different, unmodelled regime -- Annandale/Veronese plunge-pool scour), not confined-channel flow.
+2. **The Annandale stream-power threshold (Gate G3) was checked only after the fact, never fed into the running model.** Erosion proceeded on the old `tau_c = 50 Pa` placeholder alone. **Fix:** erosion at both the origin and the downstream knickpoint face is now gated off unless the local unit stream power clears the assigned Pc (model/erodibility.py), exactly as Gate G3 intended.
+3. **The sill elevation was initialised at the full dam-crest height regardless of the stated initial notch depth**, so every run started with zero head no matter what `D0` was set to. Fixed.
+
+**Wall-stability floor added** (Gate G3b, previously flagged as not built): notch width cannot be narrower than a stable slope angle allows. A documented range for jointed/fractured rock slopes is roughly 43-65 degrees (general rock-slope engineering literature, search only, not read in full); 50 degrees is used, `[F]`.
+
+**A fourth, separate inconsistency was found, not a bug in the code but between two earlier pieces of this project:** the DEM-reconstructed pre-canyon ground surface at the origin point (about 1,920 m, from the closing-based reconstruction on the full-length DEM) is **lower** than the working scenario's assumed dam crest and lake stage (2,135 m, Section 11A, adopted from Austin et al.). Using the DEM value directly would start Phase 2 with about 215 m of head that exists purely from this mismatch, before any erosion. This is the same family of finding as Gate G1 (the terrain does not, on its own, support the assumed lake stage) turning up again, independently, in a different part of the model. **For this run, the origin is pinned to the Section 11A working value (2,135 m)** so Phase 2 tests the erosion physics on its own terms, with the mismatch flagged rather than smoothed over.
+
+**Result after all fixes (`outputs/phase1_days/phase2_bifurcation.png`):**
+
+| Rock condition (Gate G3 case) | 8-week outcome |
+|---|---|
+| **Typical faulted/jointed monocline zone** (Pc = 22.4 kW/m2) | **Nothing happens.** Discharge stays at about 6 m3/s (a trickle); zero volume excavated; the knickpoint does not leave the origin. |
+| **Intensely sheared fault-gouge zone** (Pc = 0.3 kW/m2) | **Runaway within about a day**, discharge hitting the explicit 100 million m3/s documented ceiling (the Zanclean flood, the largest known in Earth's geologic history), and the knickpoint crossing the **entire 195-mile profile within the first week**. |
+
+**There is no intermediate regime in this model.** It is a sharp bifurcation, not a dial: either the assigned rock threshold blocks erosion almost entirely, or it permits an essentially instantaneous, physically extreme megaflood. Neither outcome matches the young-earth storyboard's own description of gradual, multi-week catastrophic incision (Section 4, Phase 2). This is now a considered, bug-fixed result, not an artifact of the earlier broken feedback loop: the same sharp on/off character was already visible in the Gate G3 comparison table (Section, "Gate G3, first pass") before any of this Phase 2 work, and fixing the model's physics has sharpened that finding rather than removing it.
+
+**What this means for the project.** Three independent parts of this model (Gate G1's terrain analysis, Gate G3's rock-erodibility analysis, and this Phase 2 profile-evolution model) now agree on the same shape of problem: closing each gap with documented data and correct physics does not produce a scenario that sits inside the young-earth model's own weeks-scale storyboard. Either a gap remains unclosed (an undocumented mechanism is required, as at Gate G1), or the documented physics gives an outcome outside the storyboard's own terms (nothing, or an instant megaflood, as here).
+
+## 11D. Reconsidering soft, recently-deposited rock (user's request, following the Snelling fold papers)
+
+**The question:** if the rim rock (Kaibab Limestone, Toroweap Formation, Coconino Sandstone) was still soft from recent deposition at breach time, as the soft-sediment-deformation evidence in the four Snelling fold papers (Section 14, "P9 evaluated") might suggest, does that change Gate G3's erodibility conclusion?
+
+**First attempt, corrected.** The Annandale rock-mass formula (`K = Ms . Kb . Kd . Js`, Section 14 "Gate G3, first pass") assumes a **blocky, jointed** rock mass. An initial attempt to extend it to unlithified sediment by setting `Kb = RQD/Jn` with RQD = 100 was a **category error**: a structureless, freshly deposited mass has no joint blocks to count, so RQD/Jn does not apply, and that first calculation is **withdrawn**. The right, documented tool for this material class is a **direct critical shear stress from the cohesive-sediment erosion literature**, not the rock-jointing formula.
+
+**Documented value used instead:** freshly deposited, water-saturated mud erodes at a critical shear stress of about **0.1 Pa**, with "surface erosion" observed over a range of 0.1-1 Pa in flume tests on freshly deposited slurry beds (search summaries of the cohesive-sediment erosion literature, not read in full; erosion resistance is documented to rise quickly with bed age through consolidation, meaning **softness is a rapidly time-decaying property**, not a fixed one). Converted to the same unit-stream-power basis as the rest of Gate G3 (`P = tau_c . v`, representative velocity 1-3 m/s): **Pc is about 0.0001-0.003 kW/m2.**
+
+| Case | Threshold Pc (kW/m2) |
+|------|----------------------:|
+| Massive, lightly jointed plateau limestone | 1,554 |
+| Typical faulted/jointed monocline zone | 22.4 |
+| Intensely sheared fault-gouge zone | 0.3 |
+| **Still-soft, freshly deposited sediment** | **0.0001-0.003** |
+
+**Result in the Phase 2 model:** using this threshold (with the existing 50-degree wall-stability angle; see the caveat below), the outcome is the **same runaway as the fault-gouge case**: discharge reaches the 100 million m3/s documented ceiling and the knickpoint crosses the full 195-mile profile within the first week. This is unsurprising given the threshold is about 100-3,000 times lower even than fault gouge; **soft, fresh sediment would offer almost no resistance to any flow at all.**
+
+**A wall-stability caveat not fully implemented:** the documented stable slope angle for saturated, cohesionless sand is much shallower than jointed rock, roughly 15-20 degrees (versus 43-65 degrees used for rock; underwater angle of repose is reported as roughly half the dry value, and recommended sandy-channel side slopes are 20 degrees or less). A shallower angle would force a proportionally wider notch for the same depth, which would somewhat dampen the runaway (Section 11C's mechanism). This was not wired into the code for this test; given the roughly three-orders-of-magnitude margin by which the threshold was already cleared, it is very unlikely to change the outcome category, only the exact volume and timing.
+
+**Two problems with the hypothesis itself, surfaced by taking it seriously rather than by rejecting it outright:**
+
+1. **Wrong rock units.** The physical evidence (soft-sediment deformation in folded beds) is for the **Tonto Group** (Tapeats Sandstone, Bright Angel Shale, Muav Limestone), at the **base** of the sequence, not for the Kaibab, Toroweap or Coconino at the **rim**, which is where the dam and the breach actually are. Applying "still soft" to the rim units is a **reasonable extension of the same logic** (they are deposited later in the sequence, so by the same reasoning would have had less time to cement, not more) but it is an **inference `[A]`, not a finding** the papers themselves make. No fold or thin-section evidence for the rim units was found in this project's searches.
+2. **A timing tension inside the young-earth literature itself.** Snelling's own papers place **cementation** at "late in the Flood year, or as the Flood year ended" (Whitmore Helipad fold paper, Section 14). This model's breach happens **after** the Flood, by at least the Scenario A delay (1-10 years) and, in Scenario B, 500-700 years (Section 3). If cementation is essentially complete by the end of the Flood year, as Snelling states, then **by the earliest breach time this model considers, the rock should already be lithified**, on the young-earth literature's own timeline, not still soft.
+3. **A coherence problem with the standing-lake premise.** Materials with a critical shear stress around 0.1 Pa cannot sustain a topographic barrier holding back a lake of any depth for any meaningful time: such a material would fail by seepage and piping almost immediately. The premises (P3, P5, P6) require the Kaibab Upwarp to stand as a barrier **before** the breach, for long enough for a lake to fill to 1,750-2,296 m. **A rim soft enough to erode this easily is, by the same token, too weak to have impounded the lake in the first place.** This is not a modeling artifact; it follows directly from using the same documented threshold for both roles.
+
+**Conclusion on this question.** Reconsidered fairly: the "still soft" hypothesis, if applied to the rim units, would indeed make the erosion side of Gate G3 trivially easy, matching the fault-gouge/runaway branch already found. But it does so by removing the very property (a stable, resistant rim) the standing-lake premise itself requires, and it applies physical evidence gathered from different, deeper rock units on an inferred basis, not a demonstrated one. It also runs against the cementation timeline the same source papers state for those deeper units. **This does not close Gate G1 or G3's out-of-range findings; it relocates the tension from "the rock will not erode fast enough" to "the rock could not have held back the lake in the first place."**
+
+## 11E. Gate G2: water and sediment budget
+
+**Question:** is there enough water in the lake(s) to carry away the excavated canyon material, at documented sediment-transport concentrations? Code: `model/gate_g2_water_sediment.py`.
+
+**Method.** `V_sediment = V_rock (1 + bulking)`, since broken, transported rock occupies more volume than the same rock intact (documented swell/bulking factors for surficial rock typically do not exceed 40 percent; 20-40 percent used, central 30 percent, `[F]`). `V_water = V_sediment (1 - C_v) / C_v` for a sustained mixture at volumetric sediment concentration `C_v`. Documented concentration classes: normal rivers, under 1-2 percent by volume even in flood; hyperconcentrated flow, 20-60 percent by volume; debris flow, over 60 percent by volume (search summaries of the sedimentology and hazards literature, not read in full).
+
+**Canyon volume:** 4,100 km3 (already cited, Meek 1989 via Oard 2021). At 30 percent bulking, that is about **5,330 km3 of sediment** to move.
+
+**Water required, by concentration:**
+
+| Concentration C_v | Water required (km3, 30% bulking) |
+|-------------------:|------------------------------------:|
+| 1% (ordinary river) | 527,670 |
+| 10% | 47,970 |
+| 20% (hyperconcentrated) | 21,320 |
+| 40% (hyperconcentrated) | 7,995 |
+| 60% (debris-flow threshold) | 3,553 |
+
+**Compared with the lake volumes already established in this project:**
+
+| Lake | Volume | Minimum sustained concentration needed to move all the sediment in one pass |
+|------|-------:|------------------------------------------------------------------------------:|
+| Real DEM-contained lake, no assumptions (Section 14, Gate G1) | 3,840 km3 | **58.1%**, essentially a debris flow |
+| Austin et al. 2020 literature lake (Section 11A working scenario) | 12,500 km3 | **29.9%**, upper hyperconcentrated range |
+| Douglass/Gootee-style lake near 1,800-2,250 m (rough, from the Section 14 flood-fill checks) | 24,700 km3 | **17.7%**, still hyperconcentrated |
+
+**Reading it.** None of the three lake sizes already used in this project needs an ordinary river-like concentration; all three require **sustained hyperconcentrated-to-debris-flow conditions for the entire event**, not a brief pulse. The smallest, most defensible lake (the one the modern terrain actually contains without extra assumptions, 3,840 km3) needs the material moving essentially as a debris flow (58 percent by volume) for the whole multi-week event. The largest lake considered needs the least extreme concentration (about 18 percent) but is itself the least defensible geometrically (Section 14 already flags the flood-fill above the natural outlet as leaking into other basins).
+
+**Flag (R3):** sustained hyperconcentrated-to-debris-flow transport over a 195-plus-mile course for multiple weeks is not a documented natural process. Documented hyperconcentrated flows and debris flows are transient, tied to a single storm or outburst event over hours to days, not sustained continuously over weeks across hundreds of miles. This is a candidate **OUT-OF-RANGE** finding in its own right, independent of the volumes matching or not.
+
+**Tie-in to Gate G4 (sediment sink):** a search for the downstream deposit that should record this material (Grand Wash trough, Muddy Creek Formation) found real formations but no usable volume figure to compare against the 5,300-5,700 km3 required (the Muddy Creek Formation is described as at least 200 m thick locally, averaging about 884 m in one area, but no basin-wide volume was found). This matches, rather than resolves, one of Oard's own four cited objections to the dam-breach hypothesis (Section 14): "the absence of a huge cobble and boulder delta at the mouth of Grand Canyon." Gate G4 remains open pending a basin-wide volume estimate for the Grand Wash trough and related deposits.
+
+**Gate status: G2 does not pass on its own terms.** Every lake volume considered requires the excavated material to move as a sustained hyperconcentrated or near-debris-flow mixture for the whole event, which is itself outside the documented range for how long such flows are observed to persist, and the one downstream deposit search attempted did not find a volume large enough to confirm the material arrived there either.
+
+## 11F. Checking the fault-gouge mapping question
+
+**The question, restated:** Gate G3's only branch that produces any erosion at all needs rock as weak as intensely sheared fault gouge (Pc = 0.3 kW/m2, Section 14) or fresher, unlithified sediment (Section 11D). Does material that weak actually exist, mapped, at the assumed breach location (the Grandview crest, 35.958 N, -111.955 W, 2,296 m)?
+
+**Three real, mapped features were found near Grandview. None sits where the model needs it.**
+
+1. **The Butte Fault** (which Snelling's Carbon Canyon fold paper associates with the East Kaibab Monocline) traces through Carbon Canyon, Chuar Butte and Tanner Creek. That area is well **east** of Grandview, nearer Desert View and Lipan Point, not at the crest used as the breach site. It is a different structure from the one this model breaches.
+
+2. **A documented breccia zone along the Grandview-Phantom monocline flexure** is real: it is the host structure for the historic Grandview (Last Chance) copper-uranium mine. A dedicated academic study exists (a University of Arizona thesis, "Structural Geology and Hydrogeology of the Grandview Breccia Pipe, Grand Canyon National Park, Arizona," not read in full here, only located).
+
+3. **The Grandview Breccia Pipe itself, at Horseshoe Mesa,** is a real, mapped, solution-collapse feature: a roughly cylindrical column of broken, weak rock formed by dissolution of the Redwall Limestone below and collapse of the overlying strata, extending from the Redwall up into the Supai Group and in some Grand Canyon examples as high as the Chinle Formation. Documented breccia pipe diameters in this region average about 90-100 m (a commonly cited range is 60-120 m), with the loosest surface expression (a shallow collapse basin, not the competent-rock core) reported as up to about 800 m across in some cases.
+
+**Measured distance and elevation, checked against this project's own DEM:** Horseshoe Mesa sits at about **1,886 m**, about **410 m below** and **6.2 km from** the assumed breach crest point (2,296 m). The breccia pipe is real, but it sits **below and to the side of the rim crest**, not at it. Overtopping water spilling at the crest would first cross ordinary-strength Kaibab, Toroweap, Coconino, Hermit and much of the Supai section before ever reaching this pipe's depth.
+
+**What this does and does not support.** It gives real, mapped support for the idea that weak, brecciated rock exists **somewhere** in the Grandview area, which matters for Gate G5's breach-initiation question in a general sense: a real geological mechanism for a locally weak zone is not invented, it is observed. But it does not place that weak rock at the crest itself, and its size does not match what Section 11C's runaway scenario needs to sustain itself:
+
+| Quantity | Documented value |
+|----------|-------------------|
+| Fault damage zone width (general, not Grand Canyon-specific) | a few cm to about 80 m (search summaries of the structural geology literature) |
+| Fault gouge core width | typically much narrower than the damage zone, often less than the damage zone's few-metre to tens-of-metre range |
+| Grandview-area breccia pipe diameter | about 90-100 m typical, up to about 800 m for the loosest surface basin |
+| Width the Day-1 "runaway" (fault-gouge) scenario reached in 24 hours alone (Section 11C) | 342.5 m |
+| Width implied by the Phase 2 capped-discharge runaway (100 million m3/s) | hundreds of metres to kilometres (not separately computed here, but far beyond a single pipe) |
+
+**Reading it.** A single breccia pipe, at best about 100 m and in places perhaps a few hundred metres across, could plausibly explain a **local, limited** weak point, roughly consistent with the scale the model reaches within its first day. It **cannot** explain a breach that keeps widening into the surrounding rock, because that surrounding rock reverts to the "typical faulted/jointed monocline zone" threshold (22.4 kW/m2) the moment the notch outgrows the pipe's footprint, and Section 11C already showed that threshold stops erosion almost entirely. Breccia pipes are also roughly circular in plan, not long linear zones, so they cannot be stretched to explain a wide breach the way an extended fault trace might.
+
+**Gate status: the "escape hatch" found in Gate G3 is not supported at the location the model needs it.** Real weak rock exists in the area, but not at the crest, and even the largest mapped example is far smaller than the runaway scenario requires once it grows past its first day.
+
+## 11G. Gate G6: can the water source actually fill the lake?
+
+**Question:** Section 2 (P4) offers two water sources: Scenario A, direct Flood runoff (delta = 1-10 yr after the Flood); Scenario B, accumulated Ice Age glacial meltwater (delta = 500-700 yr). Can either actually deliver the lake volumes already used elsewhere in this project (3,840 km3 real-contained; 12,500 km3 Austin et al.; 24,700 km3 the larger flood-fill scenario) inside its own stated window? Code: `model/gate_g6_catchment.py`, `model/gate_g6_water_source.py`.
+
+**Catchment area, measured two ways.** This project's own DEM-based catchment delineation (steepest-descent flow routing on the canyon-filled basin DEM, to a lake held just below Gate G1's natural outlet) gives a **local contributing catchment of about 7,000 km2**, which only captures the ridgeline-bounded terrain immediately around the lake extent. The **real, documented Little Colorado River watershed is about 69,000 km2** (26,500 sq mi, `[M]`), the more appropriate figure since the LCR and its tributaries are the natural feeder system for a basin at this location. The larger, documented figure is used below.
+
+**Scenario A: Flood runoff, tested against the most extreme sustained rainfall ever documented on Earth.**
+
+| Rate | Basis | 1 year | 10 years |
+|------|-------|-------:|---------:|
+| 25 m/yr | Cherrapunji, single-year world record | 1,725 km3 | 17,250 km3 |
+| 11.4 m/yr | Cherrapunji, long-term average | 787 km3 | 7,866 km3 |
+| 3 m/yr | a generous "extremely wet" sustained rate | 207 km3 | 2,070 km3 |
+| 2 m/yr | a generous large-basin sustained maximum | 138 km3 | 1,380 km3 |
+
+(69,000 km2 catchment, 100 percent runoff efficiency assumed, which is itself generous.)
+
+**Reading it.** At the single most extreme rainfall rate ever measured anywhere on Earth (Cherrapunji's record year), sustained for the low end of the window, the smallest lake (3,840 km3) is reached in a little over 2 years, and even the largest (24,700 km3) is in reach within 10 years. At any more modest, still-generous rate, the numbers fall well short. **The finding is therefore conditional and needs a specific flag:** it only works by assuming the single most extreme, orographically localized rainfall event ever documented (a monsoon front forced up one particular mountain edge in India) occurred **uniformly across an entire 69,000 km2 continental-interior desert basin, continuously, for years**. That combination of location type and duration is not documented anywhere, and it is a materially different, larger claim than the record itself, which is a point measurement in a very specific setting. This is flagged **OUT-OF-RANGE** as a combination, even though the bare rate has a real-world precedent.
+
+**A framing problem with Scenario A, separate from the rate question.** The premise is **direct Flood runoff**, meaning the residual global floodwater draining off the continent, not ordinary post-Flood rainfall. That is a one-time, finite drainage-routing problem (how much of a global inundation's water passes through and pools in this one basin before continuing on), not a sustained annual precipitation rate. This project's rainfall-rate calculation is a reasonable, generous stand-in for an upper bound on atmospheric input, but it does not actually model the stated mechanism, which is not quantified here.
+
+**Scenario B: Ice Age glacial meltwater.**
+
+Documented Pleistocene glaciation in Arizona was **alpine (mountain) glaciation only, confined to isolated high peaks such as San Francisco Mountain** (moraines and cirques are preserved in its "Inner Basin," a few km across); **no continental ice sheet reached Arizona.** No published area or ice-volume figure for these glaciers was found in this round of searching; the estimates below are this project's own order-of-magnitude placeholders, `[F]`.
+
+| Ice volume assumed | Water yield |
+|---------------------|------------:|
+| A single Inner-Basin-scale alpine glacier | about 1 km3 |
+| A generous upper estimate for all San Francisco Peaks glaciation combined | about 10 km3 |
+| A very generous estimate for all documented Arizona alpine glaciation combined | about 50 km3 |
+
+**Reading it.** Even the most generous of these placeholder estimates (50 km3) is **77 to 494 times smaller** than the smallest lake volume this project has used (3,840 km3), and it is 250 to 500 times smaller than the literature or larger flood-fill lake sizes. This gap is large enough that refining the ice-volume estimate with real published data would not change the conclusion: **alpine glaciation of the kind documented in Arizona is not a plausible water source for a lake of this size, by two to three orders of magnitude.**
+
+**Gate status.**
+- **Scenario B fails clearly and by a wide margin.** Alpine glacial meltwater from the only documented Ice Age glaciation in the region is far too small a source, regardless of the exact figure.
+- **Scenario A is conditional.** It is numerically reachable only by combining the single most extreme rainfall rate ever recorded on Earth with an unprecedented combination of area and duration for that rate, and even then it does not actually model the stated mechanism (residual Flood drainage, not ongoing rainfall). It is not a clean pass, but unlike Scenario B it is not ruled out by orders of magnitude either.
+
+## 11H. Reconsidering a cascading upstream lake (Grand Lake / Canyonlands Lake) as the fill mechanism
+
+**The proposal:** a second, upstream lake (Grand Lake, also called Canyonlands Lake, already named in the premises, Section 2 P3) cascades into Hopi Lake and tops it up to overflow. This is not a new idea invented for this check: it is **Austin et al.'s own proposed mechanism** (Section 14, "G1 re-stated under the tilt model"): "Austin and Holroyd believe that Canyonlands Lake failed first... The addition of over 300 ft of new water to Hopi basin... Kaibab Upwarp was the western barrier of Hopi Lake that failed at East Kaibab Spillover #2." This deserves to be taken seriously on its own terms.
+
+**The governing physics, before any numbers:** two basins connected by a cascade equilibrate at the elevation of the **lower** of their two spill points, not higher. Water flowing from a higher lake into a lower one raises the receiving lake only until the combined system finds its own lowest escape route; it cannot push the receiving lake's surface above the donor's own spill elevation, because at that point the "cascade" is just one continuous body of water and it drains out wherever the whole system's lowest outlet is.
+
+**Grand Lake / Canyonlands Lake's own documented spill elevation (from the same paper already read in full):** about **1,950 m (6,400 ft)**, spilling at "Lees Ferry Spillover #1" into the Hopi Lake basin.
+
+**Checked against this project's own outlet ladder (Section 14, "Outlet ladder and wall-volume analysis"):** the lowest natural outlets found on the modern (canyon-filled) terrain range from **1,798 m (Marble Platform) to about 1,986 m**, depending on the fill method used. **1,950 m sits inside this range, not above it.** This means that on the modern terrain, a lake fed from any source, cascade included, would spill out through the Marble Platform route at 1,798 m well before it ever reached 1,950 m, let alone the 2,135 m (Section 11A working value) or 2,296 m (Grandview crest) this project's Phase 0-2 modeling has been using.
+
+**What this means, stated plainly:**
+1. **The cascade does not get water to the Grandview crest.** It cannot, by the same hydraulics that make the mechanism work at all: it cannot raise the receiving lake above its own donor's spill point (1,950 m), and that point is itself below the terrain's own lowest natural escape route.
+2. **Gate G6 (water source) and Gate G1 (terrain) are largely independent questions.** Gate G1's finding was never that there was too little water; it was that the **terrain does not hold a lake above about 1,800-1,986 m** without an unsupported mechanism (uplift, cover, or a dam at the outlet). Supplying more water, from a cascade or any other source, does not change what the terrain does once the water gets there. This reconsideration sharpens that distinction rather than resolving it.
+3. **It does strengthen, rather than rescue, the case for the lowest outlet (Marble Platform, about 1,798 m) as the more defensible breach location**, since that is the stage a cascade (or, per Gate G6, sufficiently extreme runoff) could plausibly reach without extra assumptions. But Section 14's own tradeoff table already shows that even this best-case, least-demanding outlet still needs at least about 245-292 m of uplift, cover removal, or damming to explain why it is not already breached on the modern terrain. Reconsidering the cascade does not close that remaining gap; it only identifies which gap is the one still worth closing.
+4. **Grand Lake's own water volume was not separately confirmed.** Searches for a volume specific to Grand Lake/Canyonlands Lake, distinct from Hopi Lake's own commonly cited 3,000 cubic miles (about 12,500 km3), did not turn up a clean, separately sourced figure; one search result appeared to conflate the two lakes. If a specific Grand Lake volume can be supplied, Gate G6's budget could be recomputed against the lower, 1,798-1,986 m target elevation, where the volume required is much smaller than the 3,840-24,700 km3 range used for the higher Grandview-crest scenarios.
+
+**Gate status: this reconsideration does not change Gate G1's conclusion for the Grandview-crest scenario used in Phase 0-2, but it usefully redirects attention.** The most defensible version of this whole model, if pursued further, would use the Marble Platform outlet (about 1,798 m) as the breach site instead of Grandview, with Grand Lake cascade and/or extreme runoff as the water source, and would still need to close the 245-292 m elevation gap documented in Section 14 for that specific location.
+
+## 11I. Re-running the model at the corrected, more defensible outlet (confluence, 1,842 m, not Grandview)
+
+**A correction made before rebuilding anything.** Re-checking which way the lowest-ranked outlet from Gate G1's ladder actually drains: **rank 1 (1,798 m, "Marble Platform") drains north, to the domain edge near the Utah border, away from the Grand Canyon entirely.** So do ranks 2, 3, 4 and 6. None of these can be "the breach that carves the Grand Canyon"; a lake spilling there carves a different valley in a different state. The lowest outlet that actually drains **toward** the canyon (confirmed by its drain-to-edge point, at the west edge of the DEM near the real canyon corridor) is **rank 5: 1,841.6 m, at 36.175 N, -111.798 W, right at the Colorado/Little Colorado confluence.** This corrects the loose use of "Marble Platform" in the preceding exchange; the confluence point is used from here on.
+
+**A smaller, more favorable elevation gap at this location.** For the confluence route to be the first to spill, the lower, north-draining outlets (ranks 1-4, 1,798-1,832 m) must be closed to at least 1,842 m: a gap of only **44 m**, far smaller than Grandview's 245-583 m range (Section 14). A minimum-cut wall closing this specific gap needs only about **0.33 km3** of material, at most 44 m high, well inside documented natural-dam and uplift limits on its own.
+
+**But a complication that keeps this from being a clean win.** Even with that 44 m gap closed, this project's flood-fill still floods to about **107,726 km2**, far beyond the literature's own stated Hopi Lake extent (about 51,800 km2). This repeats the leakage problem already flagged in Section 11A: the flood-fill follows connectivity, not real drainage divides, so it is finding some other, unidentified escape route into an adjacent basin at this elevation too. The true closure requirement at 1,842 m is therefore understated by this figure, not fully resolved by the "44 m" number alone.
+
+**The model was re-run at this corrected location. Two bugs were found and fixed in the process, both simple and both caught by the same discipline as everything else in this project: the numbers were checked against a hand-traced replica of the same physics before being reported.**
+
+1. `model/phase2_knickpoint.py` calls `model/breach.py`'s Day-1 model with a default `Z_base` (local base level) of 2,000 m, which is **above** the new 1,842 m dam crest, an invalid combination that silently produced negative notch depths and widths. Fixed by passing an explicit, lower `Z_base`.
+2. `z_lake` inside `phase2_knickpoint.py`'s main loop was still hardcoded to 2,135 m (the old Grandview value) even after the dam crest was changed to 1,842 m, giving the origin an unearned 294 m of head from the first step regardless of the stated scenario. Fixed by setting it from the same `Z_DAM_ORIGIN` variable.
+
+**Result after the fixes, at the corrected 1,842 m confluence outlet (`model/phase2_knickpoint.py`):**
+
+| Rock condition | 8-week outcome |
+|---|---|
+| Typical faulted/jointed monocline zone (Pc = 22.4 kW/m2) | **Nothing happens**, exactly as at Grandview: discharge stays at about 6 m3/s, zero volume excavated. |
+| Intensely sheared fault-gouge zone (Pc = 0.3 kW/m2) | **Runaway within days**, discharge reaching the 100 million m3/s documented ceiling, knickpoint crossing the full 195-mile profile within the first week, exactly as at Grandview. |
+
+**Reading it.** Moving the breach to the lower, more defensible, correctly-oriented outlet **does not change Gate G3's bifurcation.** The sharp on/off character found at Grandview (Section 11C) is a property of the rock-erodibility thresholds and the weir/excess-shear feedback, not of the specific elevation chosen. A smaller, more plausible elevation gap (44 m instead of 245-583 m) is a genuine improvement for Gate G1 at this specific location, but it does not touch Gate G3's separate finding, and the flood-fill leakage problem means even the improved gap is likely an underestimate.
+
+**Gate status, consolidated:** relocating the breach site improves Gate G1's numbers at this one location but leaves Gate G3's conclusion unchanged: the model still only produces "nothing" or "an instantaneous megaflood beyond any documented natural analog," with no scenario tested, at either location, landing inside the young-earth model's own stated weeks-scale, gradual storyboard.
+
+## 11J. Proceeding on assumption: unknown water source, unknown trigger, catastrophic cascade (user directive)
+
+**Directive:** stop gating further work on whether the water source, the dam-failure trigger, and the resulting cascade are independently supported by documented data. Proceed by **assuming** all three, build the descriptive/illustrative model on that basis, and **mark plainly which inputs remain unresolved.** This section documents that build and its result. It does not change the status of Gates G1, G3 or G6, which stay as recorded above; it changes what the project does next.
+
+### The three assumed, unresolved inputs (stated explicitly, carried on every output from here on)
+
+| # | Assumed | Status |
+|---|---------|--------|
+| 1 | **An unknown water source** filled the lake to the point of overtopping the Kaibab barrier. | **UNRESOLVED.** Gate G6 (Section 11G) found Scenario B (Ice Age meltwater) short by two to three orders of magnitude, and Scenario A (Flood runoff) reaches the needed volume only by assuming the single most extreme rainfall rate ever documented on Earth, applied uniformly over a 69,000 km2 desert basin, continuously, for years, a combination with no documented precedent. The cascading-lake mechanism (Section 11H) supplies water but cannot raise the receiving lake above its own donor's spill elevation. No source that closes this gap on documented terms has been identified. |
+| 2 | **An unknown trigger** caused the barrier to fail. | **UNRESOLVED.** Gate G5 (Section 7.1) asks whether the mapped rock supports the assumed breach mechanism; Section 11F found real, mapped weak rock (the Grandview breccia pipe) near the assumed breach area, but positioned below and to the side of the crest, not at it, and far smaller than the scale the failure needs to sustain itself. No documented trigger (seismic, piping, or otherwise) at the needed location and scale has been identified. |
+| 3 | **The resulting cascade carves the canyon**, which requires the breach material to be at least as weak as intensely sheared fault gouge or fresh, uncemented sediment. | **UNRESOLVED.** Gate G3 (Section 14, "Gate G3, first pass"; Section 11D) found this is not the erodibility of "typical" jointed Kaibab-area rock (a documented, general range), and no formation-specific test data for the Kaibab Limestone, Toroweap Formation or Coconino Sandstone was found to check whether it is ever this weak at the relevant scale. |
+
+**These are not resolved by proceeding.** They are adopted as the working premises for the descriptive model that follows, the same way Section 2's P1-P8 are adopted as premises rather than derived. The difference is that P1-P8 are the user's stated starting points; these three are **gaps this project's own gates found and could not close**, now promoted to assumptions by direct instruction so the descriptive/illustrative work (Section 4, Section 8) can proceed.
+
+### The build
+
+**Location and inputs used:** the confluence breach site (1,842 m, Section 11I), fault-gouge/soft-sediment erodibility (Pc = 0.3 kW/m2, Section 14 and Section 11D), the same excess-shear rate law calibrated against Canyon Lake Gorge (Section 11C), and the same discharge-scaled knickpoint retreat law (also calibrated against Canyon Lake Gorge, Section 11C), all exactly as already built, with no new tuning. Code: `model/phase2_knickpoint.py`; figure: `outputs/phase1_days/assumed_scenario_timeline.png`.
+
+**Result: the model's own dynamics complete the whole 195-mile profile in under an hour, not "days" (Phase 1) and "a few intense weeks" (Phase 2) as Section 4's storyboard describes.**
+
+| Time since breach | Knickpoint position | Discharge |
+|---|---|---|
+| 0-25 minutes | at the origin (under 1 mile) | about 5-6 m3/s |
+| 25-30 minutes | crosses essentially the entire 195-mile profile | climbs from about 6 to about 34,500,000 m3/s |
+| 30 minutes onward | at the full 195 miles | continues climbing, reaching the 100 million m3/s documented ceiling within about a day |
+
+**This is a genuine model output, not a choice made for this write-up, and it is itself a further, honest divergence from the young-earth storyboard, additional to everything already found.** Once erosion is permitted at all under the fault-gouge/soft-sediment threshold, the same positive feedback already identified in Section 11C (deeper notch to more head to more discharge to faster erosion) has no built-in brake, and the discharge-scaled retreat law (calibrated at Canyon Lake Gorge's scale of about 2,000 m3/s and 1 mile) is being extrapolated across a factor of roughly 50,000 in discharge by the time it reaches the ceiling. **The "weeks" timeline in Section 4 is not something this model reproduces; it is a premise from the cited literature that this build does not independently confirm.**
+
+**The "match to modern topography" metric needs an explicit caveat.** The knickpoint-passage rule in this model sets each passed river-mile segment's elevation directly to the real modern value (Section 11B, "Phase 2, v2," last paragraph). This means the end-of-run profile matches the modern profile by construction wherever the knickpoint has passed, not because an independent physical process was shown to reach that exact grade. This is a **modeling simplification standing in for the unmodeled Phase 3 (residual sifting, months to years)**, not a validated result, and it should not be read as the model "succeeding" at matching modern topography.
+
+**Phase 3 and 4, stated qualitatively rather than separately modeled.** Given the above, Phase 3 (wall stabilization, gravel clearing, establishment of the modern river channel) and Phase 4 (the settled, modern configuration) are not separately simulated in this build. The end-of-run state already stands in for them, via the snap-to-modern-grade rule, which is a placeholder, not a demonstration that walls would actually stabilize, gravels would actually clear, or the river would actually settle into its modern course on that timescale, under the assumed extreme flow conditions.
+
+**What remains open, going forward, carried alongside the three assumed inputs above:**
+- The retreat-rate law's extrapolation range (a documented, physically derived law, not a bare discharge-power scaling from one small analog, per Section 11C).
+- Wall stability and sediment-choking feedbacks beyond the simple angle floor already added (Section 11C), which might slow the process closer to the "weeks" storyboard if implemented.
+- Formation-specific erodibility data, still not found (Section 11D, Section 14).
+- A genuine Phase 3 model, not a placeholder.
+
+## 11K. Pulling down real data for the Toutle River "Little Grand Canyon" analog (user-supplied event)
+
+**This event was already cited as a premise (P8, Section 2) and in the Phase 1 storyboard (Section 4) but had not been separately researched with primary sources until now.** The user supplied the canyon dimensions (140 ft / 43 m deep, about 1,000 ft / 305 m wide); this section adds the rest: timing, trigger, material and a measured sediment concentration.
+
+**Why this check matters here, specifically:** Section 11C found a sharp bifurcation in this model, not a dial. "Typical" jointed rock produces almost no erosion; only rock as weak as fault gouge or fresh sediment produces any canyon-cutting, and once it does, the model runs away within an hour. That is an extreme result, and the natural question is whether anything in the real world actually behaves this way, or whether it is an artifact of the model. Toutle is a real-world cross-check against that specific question, not a new claim invented to support the model. It answers "does very weak material really erode this fast and this deep in about a day," with a real, dated, measured yes, while leaving the separate questions of which rock, how much water, and what trigger untouched.
+
+**What was found (search summaries plus two primary-source PDFs read locally, `refs/circ850b.pdf`/`.txt` and `refs/toutle_wri83_4197.pdf`/`.txt`; the key primary citation, Waitt et al. 1983, was located but not obtained in full text):**
+
+| Item | Value | Source |
+|------|-------|--------|
+| Date | March 19, 1982 | Waitt et al. 1983, *Science* 221:1394-1397, as reported |
+| Trigger | An explosive eruption sent hot pumice, dome rock and gas across crater-wall snow and ice, which avalanched and swiftly melted, forming a transient crater lake that failed catastrophically | same |
+| Initial water released | about 4 x 10^6 m3 | same, as reported |
+| Material eroded | unconsolidated 1980 debris-avalanche and pyroclastic-flow deposits (not bedrock) | same; consistent with the 1980 circular's description of the same valley fill, `refs/circ850b.txt` |
+| Canyon depth, width | 43 m, 305 m (user-supplied, consistent with widely repeated secondary accounts) | multiple secondary sources |
+| **Formation time** | **a single day** | multiple secondary sources, all tracing to Waitt et al. 1983 |
+| Flow velocity cutting through the blockage | about 65 km/h (40 mph) | secondary sources, not independently verified in a primary source here |
+| **Sediment concentration, directly measured** | **about 78 percent by weight (57 percent by volume) at the point, 27 km downstream of the crater, where the flow transitioned from debris flow to hyperconcentrated streamflow** | Pierson, "Downstream Dilution of a Lahar: Transition from Debris Flow to Hyperconcentrated Streamflow," USGS, as reported. This means the flow was at or above the 60 percent debris-flow threshold **closer to the source**, diluting to 57 percent by that point. |
+| 1980 context (different, earlier event, same valley) | North Fork and South Fork Toutle drained a combined 15 sq mi above 4,000 ft before the eruption; peak mudflow velocities of about 2-7 m/s (7 ft/s North Fork, 22 ft/s South Fork) were measured over the Toutle-Cowlitz system on May 18, 1980 | `refs/circ850b.txt`, read directly |
+
+**How this changes the project's own numbers, credited fairly:**
+
+1. **Gate G2 (Section 11E) gets a real, named, measured example, not just a documented range.** The 57-78 percent concentration measured for this actual event sits at or above the debris-flow threshold this project used as its most extreme, least-plausible case. This is a genuine, if partial, point in favor of the young-earth model's own reasoning: catastrophic natural events **do** reach sediment concentrations at the top of this project's own range, in real, dated, measured cases. It does not resolve Gate G2 (that event moved a vastly smaller volume, over 27 km, not 4,100 km3 of rock over 195 miles, and Section 11E's flag about **sustaining** such a concentration for weeks across hundreds of miles, rather than hours across 27 km, still stands), but it is real, supporting evidence for the concentration figures used, and should be credited as such.
+2. **Gate G3 and Section 11D (soft/weak material) gain a real, physical analog, not just a documented shear-stress range from unrelated cohesive-sediment literature.** Toutle demonstrates, in a real, dated, well-documented event, that **unconsolidated volcanic debris** can be cut to tens of metres deep and hundreds of metres wide **within a single day**. This is materially faster than Canyon Lake Gorge (3 days, in jointed limestone) and is consistent, in direction and rough order of magnitude, with the fault-gouge/soft-sediment threshold (Pc = 0.3 kW/m2 or lower) already used as this project's "assumption 3" (Section 11J). **This measurably strengthens assumption 3.** It is a real demonstration that very weak, freshly deposited material can be cut catastrophically fast.
+3. **What Toutle does not transfer.** Its **material** (loose pyroclastic and avalanche debris, deposited only about two years before, still saturated and completely unconsolidated) is a good analog for **assumption 3** (weak breach material), but the Kaibab Limestone, Toroweap Formation and Coconino Sandstone are not fresh volcanic debris; whether they were ever this weak, at the needed scale, is exactly the open, formation-specific question Section 11D and Gate G3 already identified and still have not closed. Its **trigger** (volcanic heat rapidly melting snow and ice in an active crater) has no analog at the Kaibab Upwarp under this project's premises; **assumption 2 (the unknown trigger, Section 11J) remains exactly as unresolved as before.** Its **water source** (a self-contained, already-present crater lake of known, modest volume, 4 x 10^6 m3) is a completely different problem in scale and kind from filling a lake of 3,840-24,700 km3 (a factor of about a million); **assumption 1 (the unknown water source, Section 11J) is also unaffected.**
+
+**Net effect on the three open assumptions from Section 11J:**
+
+| # | Assumption | Effect of the Toutle data |
+|---|------------|-----------------------------|
+| 1 | Unknown water source | **No change.** Different problem, different scale (about 10^6 m3 versus 10^12-10^13 m3). |
+| 2 | Unknown trigger | **No change.** Toutle's trigger does not exist at the Kaibab Upwarp under this project's premises. |
+| 3 | Catastrophic cascade in weak material | **Somewhat strengthened.** A real, dated, well-documented event shows unconsolidated material can be cut this fast and this deep in a single day. It remains unresolved specifically because the **rock units in question are not unconsolidated volcanic debris**, and no formation-specific test data for them has been found; but the general physical plausibility of "very weak material erodes catastrophically" is no longer resting only on general shear-stress literature, it now has a directly named, measured event behind it. |
+
+**Not incorporated into the running code in this pass:** a precise Toutle-based retreat-rate (km/day) recalibration of `model/phase2_knickpoint.py`'s knickpoint-migration law was attempted and set aside. The "canyon system" formed in a day is described as multiple channels ("anastomosing channels," headward-eroding cataracts) in the headwaters, not a single, clearly measured length comparable to Canyon Lake Gorge's roughly 1-mile figure, so a clean length-per-day retreat rate could not be extracted with the same confidence. The existing Canyon Lake Gorge calibration (Section 11C) is retained; Toutle is used here as supporting, qualitative and concentration data, not as a new quantitative rate input.
+
+**In one sentence:** Toutle is real, honest evidence for the one piece of this model that was previously resting only on general shear-stress literature (assumption 3, weak breach material), but by its own scale (about a millionth of the needed water) and cause (volcanic heat, absent at the Kaibab Upwarp) it cannot touch the other two open assumptions, which remain exactly where Section 11J left them.
+
+**Follow-up check, prompted by the user: does Toutle support the model's one-hour full-canyon timeline (Section 11J)? No, and it points the other way.**
+
+| | Toutle (real, measured) | The Section 11J fault-gouge run |
+|---|---|---|
+| Time to form | about a day | about 30-60 minutes for the full 195 miles |
+| Extent covered | a canyon system localized to the headwaters, no measured total length | the entire 195-mile profile, source to Lake Mead |
+| Material | unconsolidated volcanic debris, among the weakest natural material available | the model's own fault-gouge/soft-sediment threshold, comparably weak |
+
+Toutle is the closest real analog available for "how fast does catastrophically weak material erode," and even there, cutting a comparatively small, localized feature took about a day. The model, assuming material of similar weakness, crosses a canyon 195 miles long in under an hour. **The one-hour figure was never calibrated against Toutle**; Section 11K already notes that a Toutle-based retreat rate could not be extracted (no measured total length for its canyon system). The retreat-rate law actually driving the one-hour result remains the one calibrated against Canyon Lake Gorge (about 1 mile in 3 days), extrapolated across roughly a 50,000-fold increase in discharge by the time the model reaches full runaway, exactly the unresolved extrapolation problem already flagged in Sections 11C and 11J. **Toutle should be read as independent evidence that the one-hour timeline is too fast, not as support for it:** the best available real analog took on the order of a day to do far less.
+
+**Status update to Section 11J's open items:** the retreat-rate law's extrapolation range is upgraded from a theoretical concern to one with a concrete, real-world counter-example. This does not change any gate's pass/fail status (Gate G3's bifurcation, and all three assumptions in Section 11J, stand as before), but the model's **specific timeline** (30-60 minutes for the full canyon) should be read as an artifact of that extrapolation, not as a finding this project stands behind.
+
+### The retreat-rate extrapolation, fixed (not just flagged), and re-run
+
+**What changed, in `model/phase2_knickpoint.py`.** The old law, `R = R_ref (Q/Q_ref)^0.5`, was a **separate empirical fit to a single point** (Canyon Lake Gorge's retreat, not its incision), extrapolated across roughly a 50,000-fold range of discharge. It is removed. **Retreat is now computed from the same excess-shear erosion law already calibrated against Canyon Lake Gorge's incision rate** (`model/breach.py`'s `K`, `tau_c` = 50 Pa), applied to the knickpoint face as a near-vertical headwall, with flow depth at the face capped at the **local waterfall height** (the drop between the already-eroded level just upstream and the still-pre-breach level just ahead) -- the same "flow depth cannot exceed the physical feature's own size" principle already used to fix the origin's runaway (Section 11C). This removes a second, independently-fit parameter set entirely: incision and retreat now share one calibration.
+
+**Validated (R7), not fit, against Canyon Lake Gorge's own retreat rate** (`model/validate_retreat_law.py`): evaluated at Canyon Lake Gorge's own conditions (about 2,000 m3/s, 50 m wide, a roughly 21 m headwall), the new law predicts about **237 m/day**, against the real, documented **533 m/day**, a ratio of **0.44**. The law was calibrated only against the incision rate, never against this retreat-rate number, so getting the same order of magnitude, and erring on the conservative (slower) side rather than over-predicting, is a genuine, modest piece of independent support, not a circular check.
+
+**Re-run result, fault-gouge/soft-sediment case (Pc = 0.3 kW/m2), all else unchanged:**
+
+| Day | Knickpoint position | Discharge |
+|-----|----------------------|-----------|
+| 0.04 | 1.3 miles | 183,000 m3/s |
+| 0.5 | 10 miles | 50 million m3/s |
+| 1 | 20 miles | 68 million m3/s |
+| 2 | 39 miles | 100 million m3/s (documented ceiling reached) |
+| 4 | 173 miles | 100 million m3/s |
+| **5.2** | **195 miles, full length reached** | 100 million m3/s |
+
+**The "typical jointed monocline" case is unaffected: still frozen, discharge stays at about 6 m3/s, exactly as before** (that result never depended on the retreat law, since retreat is gated off entirely below the Annandale threshold).
+
+**Reading it.** The fault-gouge case now takes **about 5.2 days** to cut the full 195-mile canyon, not 30-60 minutes. This is a materially more credible number: it is in the same broad range the young-earth storyboard itself describes ("intense weeks" is closer to this than to half an hour), and it is far more consistent with what the Toutle and Canyon Lake Gorge analogs would suggest by extrapolation than the old figure was. **This is a real improvement, made by fixing the physics the check found wanting, not by adjusting a number to look better.**
+
+**What this fix does not resolve, so it is not overclaimed.** The **discharge** still climbs to the 100 million m3/s documented ceiling (the largest flood in Earth's geologic history) within about 2 days, regardless of the retreat-law fix, because that growth comes from the **origin's own weir-feedback loop**, a separate mechanism from the retreat law (Section 11C already named this: "the origin notch's discharge is not capped by anything except hitting bedrock at the modern elevation"). Fixing the retreat law slowed how fast the knickpoint **travels**, but did not address why the discharge **generated at the source** still grows without a physical brake. That remains an open item, distinct from the one just fixed.
+
+**SUPERSEDED (Section 11N): the 5.2-day result above is withdrawn.** It came from a unit error (m/day added to miles), a sign error that pinned the waterfall height at 1 m, a lake that never drained, and a single off-channel point at mile 47.5 that a 1-hour step happened to land on. The corrected model stops at about mile 20 when the lake empties.
+
+**Net status:** one of the two runaway mechanisms identified in this project (the retreat-rate extrapolation) is now fixed and validated; the other (unbounded origin discharge) is not. Gate G3's bifurcation (nothing, or a runaway, with no documented middle case) is unchanged; only the runaway branch's **timeline** is now credible where it previously was not.
+
+## 11L. Researching the 1905-1907 Colorado River break into the Salton Sink (user-supplied event)
+
+**Source read in full:** Ross, J.E., 2020, "Formation of California's Salton Sea in 1905-07 Was Not 'Accidental'," 2020 Desert Symposium (`refs/salton_ross2020.pdf`/`.txt`), plus search summaries of secondary accounts (Wikipedia, California Water Library, a 1907 message from the reclamation engineer Arthur P. Davis).
+
+**What happened, briefly:** in 1904-05 the California Development Company cut an unauthorized, poorly controlled intake from the Colorado River for irrigation. Flood flows overran and breached the headgate; the river was captured and flowed into the Salton Sink (a dry, below-sea-level basin) for nearly two years, creating the Salton Sea, before the Southern Pacific Railroad closed the breach with quarried rock on February 10-11, 1907.
+
+**What was found, with confidence:**
+
+| Item | Value | Source |
+|------|-------|--------|
+| Duration of the diversion | about 2 years (1905 to February 1907) | multiple sources, and Ross 2020 |
+| Peak recorded discharge, 1905 | 101,000-111,000 second-feet (about 2,860-3,140 m3/s) on individual days, with discharge above 90,000-92,400 cfs on several other days | Ross 2020, citing McGlashan and Dean 1913 and Dickinson 1944, read directly |
+| Discharge into the Salton Basin, March 1905 (secondary account) | about 90,000 cfs (about 2,550 m3/s) | search summaries |
+| For comparison, the 1862 Colorado River flood (a different, earlier event) | over 400,000 cfs (about 11,300 m3/s) | Ross 2020, as a cited comparison, not the 1905-07 event itself |
+| Normal annual sediment load of the pre-dam Colorado at Yuma | about 120-160 million tons/yr, "approximately 80,000 acre-feet" by volume, about 0.099 km3/yr | Ross 2020, citing Kniffen 1932, read directly |
+| **A real, documented retreating waterfall/headcut** | grew from about **15 ft (4.6 m) to about 80 ft (24 m) high** while advancing upstream in the New River channel, described as "four or five miles below the separation" of the New and Alamo Rivers and closing on "Sharp's Heading" | search summaries of historical secondary accounts (Arthur P. Davis, 1907, as reported); not found in Ross 2020 itself |
+| Material eroded | soft, unconsolidated Colorado River delta and Imperial Valley alluvium (silt, sand, clay), not bedrock | Ross 2020 and general context |
+| New River, modern length | about 78 miles (125 km), source to the Salton Sea (not all of this length was newly incised in 1905-07; the river existed before, but was massively enlarged) | search summaries |
+
+**The user's cited figure, checked but not independently confirmed:** 450 million cubic yards (about 344 million m3, 0.344 km3) removed in a matter of months. This specific number was not found in the sources read for this pass; it was not contradicted either. As a plausibility check: this is about 3.5 times the pre-dam Colorado's *normal annual* sediment load (0.099 km3/yr), which is a large but not obviously impossible multiple for a flood event of this scale and duration; it is presented here as user-supplied and unverified, not as a confirmed figure.
+
+**What a retreat rate for the waterfall would have added, and why it is not in hand:** no source found in this pass gives a rate (feet/day, miles/month) for the 15-to-80-foot waterfall's upstream advance, only its existence, its growth in height, and its threatened endpoint. This is a real, named, historically documented example of the exact mechanism `model/phase2_knickpoint.py` represents (a headward-retreating knickpoint in soft, unconsolidated material, sustained over months), and it would have been a strong, independent second calibration point for the retreat law fixed in Section 11J's follow-up, better even than Canyon Lake Gorge because it ran for months rather than days. It is flagged here as worth locating (likely in Cory 1913, *The Imperial Valley and the Salton Sink*, or in the engineering record cited by Davis 1907) rather than left for a future pass to forget.
+
+**How this bears on the model, credited and weighed fairly:**
+
+1. **A third real analog for catastrophic erosion of soft, unconsolidated material**, after Toutle (a day) and Canyon Lake Gorge (3 days), this one sustained over **months to about 2 years**. This is the first analog operating on a timescale close to the young-earth storyboard's own "weeks" framing, and it supports, again, the general physical plausibility of assumption 3 (Section 11J): soft material really can be cut catastrophically over an extended, multi-week-to-month event, not only in single-day pulses.
+2. **A real, documented, sustained-duration retreating waterfall in soft alluvium** is now on record as a named historical analog for this project's exact modeling approach (Section 11C's fix), even without a usable rate.
+3. **The discharge scale is the most important number here, and it argues against the model's origin-discharge runaway, not for it.** This is a real, large, sustained, catastrophic river-capture event, big enough to create the Salton Sea and destroy 13,000 acres of farmland, and its peak recorded discharge was about **2,550-3,140 m3/s**, not the tens of millions to 100 million m3/s this project's fault-gouge scenario self-generates within about two days (Section 11J). **Even the largest, most sustained soft-sediment river-capture event located in this research operated at a discharge four to five orders of magnitude smaller than the model's own runaway.** This adds a third, independent, real-world data point (after Toutle's implied discharge and the documented terrestrial-flood maximum used as a ceiling) to the case that the **origin's own unbounded discharge growth (Section 11C, "what this fix does not resolve")** is not just theoretically unconstrained, it is off-scale from every real analog checked so far, small or large, short or sustained.
+
+**Net effect on the open items:** the three assumptions in Section 11J are unchanged (this event's water source, trigger and scale are all different problems, as with Toutle). The **discharge-runaway problem flagged as still-open after the retreat-law fix** is now supported by a second, independent, large-and-sustained real analog, not just a single-event one, strengthening the case that it is the next thing to fix, not a minor footnote.
+
+## 11M. Researching Providence Canyon, Georgia (user-supplied event): a useful contrast, not a supporting analog
+
+**What was found (search summaries):**
+
+| Item | Value |
+|------|-------|
+| Onset | forest cleared for cotton farming beginning in the 1820s, exposing the soil; small farm drainage ditches cut by the 1850s were only 3-5 ft (about 1-1.5 m) deep at that point |
+| Growth | gullies reached their present scale, up to 150 ft (46 m) deep and up to about a quarter mile (400 m) wide (user-supplied, consistent with secondary accounts), over the following decades, and the canyons are **still eroding today**, about two centuries after clearing began |
+| **Measured erosion rate** | **about 8 inches (0.2 m) of vertical erosion per year, 1820-1930** |
+| Material | the Providence Formation: poorly cemented, unconsolidated fine sand with kaolin clay lenses; one of the softest, most erodible sedimentary units commonly cited in North America |
+| **Driving process** | **ordinary rainfall runoff, concentrated by man-made drainage ditches, once the stabilizing forest cover was removed. Not a flood, not a breach, not a single catastrophic discharge event.** |
+
+**Why this event is a useful contrast rather than another supporting analog, and is not added to the running code.** Toutle, Canyon Lake Gorge and the Salton Sink event (Sections 11C, 11K, 11L) are all cases of **very large, concentrated, catastrophic discharge** acting on weak material for hours to months. Providence Canyon isolates the **other** variable: **very weak material, acted on only by ordinary rainfall, with no catastrophic discharge at all.** The result is a measured rate of about 0.2 m/yr, and a canyon that took roughly a century to reach its present size and is **still forming two hundred years later.** At that rate, a single week of erosion would remove less than half a centimeter of material, utterly negligible for canyon-scale carving.
+
+**The lesson for this project, stated directly:** **material weakness alone does not produce catastrophic-fast erosion.** Even in essentially uncemented sand, among the weakest natural sedimentary material there is, the *absence* of a large, sustained, catastrophic water supply results in slow, gully-erosion-style incision over centuries, not canyon-scale carving over days to weeks. This sharpens, rather than adds to, a point already established in this project: **assumption 3 (weak breach material, Section 11J) is necessary but not sufficient.** It must be paired with assumption 1 (a water source large and sustained enough to be catastrophic), and Section 11G already found no documented way to supply that water at the needed scale. Providence Canyon is real, independent evidence for exactly why both assumptions are load-bearing at once: weak material with ordinary water gives a Providence Canyon (centuries), and this project's own runaway scenario needs both weak material **and** a still-unresolved catastrophic water source to give a Grand Canyon (days).
+
+**Not incorporated into the model.** Unlike the Toutle-prompted retreat-law fix (Section 11J's follow-up), no quantitative change is made here. The erosion regime (intermittent, storm-driven, ephemeral gully flow over centuries) does not map cleanly onto this project's continuous-flow, catastrophic-discharge model without additional, unconstrained assumptions about storm frequency and duration that would not be a real validation, only an appearance of one. It is recorded here as interpretive evidence bearing on the balance between assumptions 1 and 3, not as a new rate or threshold fed into `model/breach.py` or `model/phase2_knickpoint.py`.
+
+## 11N. Extending the river to Laughlin, NV (user directive), and three code errors found while doing it
+
+**Directive:** extend the modeled river from its old endpoint in Lake Mead to Laughlin, NV, because deep canyons (Black Canyon below Hoover Dam, Pyramid Canyon at Davis Dam) continue almost that far.
+
+### What was built
+- **DEM extended south-west** (`model/fetch_dem_basin.py -114.8 34.5 -113.4 35.7`, `data/dem/dem_6as_southwestext.tif`), merged by `model/merge_dem_southwest.py` into a **new** file, `data/dem/dem_6as_full_v2.tif`. The old `dem_6as_full.tif` is left unchanged, so earlier runs can still be reproduced (R9). The extension reaches 34.5 N, so the profile can later go past Laughlin (Mohave Valley, Topock Gorge) without another fetch.
+- **Profile re-traced** (`model/phase2_profile.py`). The endpoint is now the river just below Davis Dam (35.14-35.17 N, -114.59 to -114.56 W). The pre-canyon reconstruction (closing, R = 10 km, depth 250 m) used to be run outside the script and is now built into it. The old profile is kept as `data/dem/phase2_profile_modern_to_mile195.npz`.
+- **Path-tracing penalty changed.** With the old linear elevation penalty, the path cut across dry land around Lake Mead (it reached 679 m where the lake surface is about 330 m). The penalty is now exponential: each 20 m of extra height multiplies the step cost by e.
+
+**Result:** the profile is **358.5 miles** from the confluence to Laughlin. Landmark check against the standard river-mile log, taking the confluence as standard mile 61.5:
+
+| Landmark | Traced (standard mile) | Published | Distance from the landmark |
+|---|---:|---:|---:|
+| Diamond Creek | 228.0 | about 225.8 | 0.14 km |
+| Pearce Ferry | 285.0 | about 280 | 2.4 km |
+| Hoover Dam | 352.5 | n/a | 0.07 km |
+| Davis Dam / Laughlin | 418.0 | n/a | 0.24 km |
+
+**Correction to Section 11B.** The old 195-mile profile did not stop "at about standard mile 256." Its endpoint (-113.98 W) sits near Pearce Ferry, at about standard mile 280. The old path cut corners and was about 12 percent short. At mile 47.5 it also climbed out of the canyon onto the plateau: the "modern bed" there reads **2,122 m**, which is plateau, not river. The new path has no such point.
+
+**Reservoir reaches, flagged `[M]`-with-caveat.** From standard mile about 298 to 352 (Lake Mead) and about 364 to 418 (Lake Mohave), the DEM records the **water surface** (about 330 m and 196 m on the DEM's acquisition date), not the pre-dam riverbed. These values are therefore upper bounds on the bed. One measured check: Hoover Dam's crest is at 1,232 ft and the dam stands 726.4 ft above bedrock (USBR), which puts bedrock at the dam at about 506 ft (**154 m**), roughly 170 m below the modeled "bed" there. A pre-dam survey profile (the 1920s USGS plan-and-profile sheets, or *The Colorado and Virgin Rivers before Lake Mead*, J. Maps 2018) would replace this; that paper was not accessible (HTTP 403). The knickpoint results below barely depend on these elevations, because once the knickpoint passes a point, that point is set to modern grade.
+
+### Three code errors in `model/phase2_knickpoint.py`, found when the longer run did not match the 5.2-day result
+Each fix is behind a flag (`fix_units`, `fix_face`, `drain_lake`), so the old behaviour can still be reproduced. All three are on by default.
+
+1. **Unit error.** The retreat rate `R` is computed in **metres/day**, but it was added to a knickpoint position stored in **river miles**, so the knickpoint moved **1,609 times too fast**. Fixed by dividing by 1,609.34. The validation against Canyon Lake Gorge (`model/validate_retreat_law.py`, ratio 0.44) worked in metres and is unaffected.
+2. **Sign error in the waterfall height.** The code used `z[behind] - z0[ahead]`. That is negative wherever the uncut ground ahead is higher than the cut behind, which is everywhere except one bad point, so the height always fell to the 1 m floor. Fixed to `z0[ahead] - z[behind]`, as the module's own description intended.
+3. **The lake never drained.** The 12,500 km3 volume was reduced each step, but the new value was never used. The lake level stayed at the dam crest, and the outlet kept discharging up to 100 million m3/s for weeks after the lake would have been empty (at that rate it empties in about 1.5 days). Fixed: the lake level drops by `Q dt / 51,800 km2`, and outflow cannot exceed the water remaining. **No inflow is added**, because the water source is unresolved (Section 11J, assumption 1).
+
+**The 5.2-day result (Section 11K follow-up) is withdrawn.** It was an artifact. The old code, on the old profile, produces a steady ~19 mi/day (really 19 m/day, because of error 1) and reaches mile 195 in **10.25 days** with 2-, 3- or 6-hour time steps. Only with a **1-hour** step does a step land exactly on the bad mile-47.5 point. The false 121 m "waterfall" there throws the knickpoint **96.7 miles in one hour**, and that jump is what gave 5.2 days (it is visible as the vertical jump at day 2.5 in `phase2_bifurcation_fixed_retreat.png`).
+
+### Results on the Laughlin profile (fault-gouge case, Pc = 0.3 kW/m2; `outputs/phase1_days/phase2_laughlin.png`, `model/phase2_laughlin_figure.py`)
+
+| Code version | Knickpoint outcome | Peak Q |
+|---|---|---:|
+| Legacy (all three errors) | reaches Laughlin at day 18.75 | 100 million m3/s (cap) |
+| Units fixed only | mile 43 after **10 years** | 100 million m3/s (cap) |
+| Units and face fixed, lake never drains | Pearce Ferry day 30, Hoover Dam day 40.5, **Laughlin day 48.5** | 100 million m3/s (cap) |
+| **All fixed (lake drains, no inflow)** | **stops at about mile 20 (standard mile about 81) on day 8-9, when the lake is empty** | 74 million m3/s |
+
+The time-step check passes: a 1-hour step gives mile 20.1 and a 6-hour step gives mile 19.9. The typical jointed rock case (Pc = 22.4 kW/m2) is unchanged: nothing moves.
+
+**Water needed if the flow were somehow sustained** (the "lake never drains" run, which stands in for an unlimited, unexplained inflow): about **200,000 km3 to reach Pearce Ferry** and about **360,000 km3 to reach Laughlin**. That is **16 to 29 times** the assumed 12,500 km3 lake, delivered at the largest discharge documented anywhere on Earth for about 7 weeks. For comparison, Gate G6 (Section 11G) already could not find a documented source for the 12,500 km3 itself.
+
+### Reading it
+- On the physics as written, with its own [A] lake, the corrected model does not carve the canyon in 5 days, or in weeks, or at all. It cuts the first ~20 miles below the confluence, a little over 5 percent of the path to Laughlin, before the lake runs out.
+- A cut to Laughlin in about 7 weeks needs, in addition to Section 11J's three assumptions, roughly **29 lake-volumes of water** at the Zanclean-flood discharge ceiling for the whole period. That is a fourth, quantified requirement. It sharpens assumption 1 (unknown water source) and is not a new premise.
+- Extending to Laughlin adds about 164 miles to the old 195, and about 138 miles past Pearce Ferry. The added reach mostly cuts through Basin-and-Range volcanic and crystalline rock. No erodibility has been assigned to it beyond the single Pc used everywhere (a Section 11B open item that now covers more ground).
+
+**Still open:** the pre-dam bed through Lake Mohave (Lake Mead: done, Section 11O); formation-by-formation Pc along the extended reach; whether to continue past Laughlin (Topock Gorge); and the unbounded growth of origin discharge (Section 11K) up to the moment the lake runs dry.
+
+## 11O. The pre-1935 Lake Mead riverbed (USGS OFR 03-320), replacing the reservoir surface in the profile
+
+**Method:** as specified in `ComputeLakeMeadPre1935Dem.md`. Code: `model/lakemead_predam.py`; outputs, README and previews: `data/dem/lakemead_predam/`. The pre-dam surface is the present-day lake floor (1998 NED plus 2001 swath bathymetry, 30 m) minus the post-1935 sediment isopach (1999-2001 chirp seismic, depth-converted at 1,500 m/s, in metres). Both grids are NAD83 UTM 11N. The lake mask is the USGS 375 m shoreline polygon (water minus islands). `[M]` throughout. The vertical datum is not stated in the metadata (flagged).
+
+**Results:**
+- Sediment removed: 0-92 m, mean 12 m where present. It is thickest in the eastern basins where the Colorado enters the lake, and 10-25 m along the old channel through Boulder Basin.
+- **Coverage gap:** 82 percent of the lake (490.6 km2) has no isopach. 488.4 km2 of that is outside the USGS mapped sediment limit, where the report describes the floor as bare of post-impoundment sediment, so the uncorrected present floor is probably right there. Separately, 30.5 km2 of the lake (the easternmost arm towards Pearce Ferry) is beyond the east edge of the source DEM.
+- **One expected check was not met:** sediment at Hoover Dam is not about 0 m. Within 1 km of the dam it is up to 21 m, which matches the report's statement that sediment along the old riverbed is continuous and usually more than 10 m thick.
+- **Pre-dam river profile** along the USGS pre-impoundment thalweg (the NV-AZ state line, 113 km): about 265 m near Gregg Basin, falling to about 197-200 m just above Hoover Dam (about 0.6 m/km), and 20-90 m below the present floor. Hoover Dam's foundation bedrock is at about 154 m (USBR), which implies about 40-45 m of river fill under the pre-dam bed at the dam site.
+
+**Applied to the Phase 2 profile** (`model/apply_lakemead_predam.py`): the Lake Mead reach, standard miles about 291-352.5, now uses the pre-dam bed instead of the ~330 m reservoir surface. That lowers the bed by 68-137 m (mean 100 m). The result is stored as `z_bed_predam` in `phase2_profile_modern.npz`, and `phase2_knickpoint.py` now uses it. Five profile miles just upstream of the thalweg's coverage (standard miles about 286-290.5) still carry the water surface. Lake Mohave (below Hoover Dam) still carries its reservoir surface; this dataset does not cover it.
+
+**Effect on the Section 11N results:** none on the corrected run (it still stops at about mile 20, far upstream of Lake Mead). In the "lake never drains" run, the time to reach Laughlin changes from 48.5 to 47.0 days.
+
+## 11P. Why the corrected run stops at about mile 20, and where the water would actually go
+
+**Modeled distance, for reference:** 358.7 miles (577 km) from the Colorado / Little Colorado confluence (the breach, about standard mile 61.5) to just below Davis Dam at Laughlin, NV (about standard mile 420): confluence to Pearce Ferry about 223.5 mi, Pearce Ferry to Hoover Dam about 67.5 mi, Hoover Dam to Laughlin about 67.5 mi. The model does **not** yet show how this distance was carved (Section 11N: the corrected run cuts about 20 miles).
+
+**What limits the run to about 20 miles is cutting speed, not how much sediment the water could carry.** In the corrected run (Section 11N):
+1. For about 7 days the breach notch stays small and discharge is low.
+2. The notch then runs away, and discharge reaches about 74 million m3/s.
+3. The 12,500 km3 lake drains in about 1.5 days.
+4. In that window the cutting front, governed by the Canyon Lake Gorge-calibrated erosion law, advances about 20 miles.
+
+Most of the water leaves faster than the rock can be cut. By contrast, the sediment-carrying question (Gate G2, Section 11E) is a separate matter: 12,500 km3 could, on paper, carry the canyon's roughly 5,330 km3 of bulked debris at about 30 percent concentration by volume, but only if that concentration were sustained for longer than any documented flow has sustained it. The 20-mile figure depends on the erosion law, which is the least constrained part of the model, and on the `[A]` lake volume. With the 3,840 km3 lake the DEM actually contains, the distance would be shorter.
+
+**A modeling gap found: the model does not route water downstream.** Outflow from the lake is used to erode the origin notch and to drive the knickpoint, then it leaves the calculation entirely. It is not tracked as a flood, it is not required to flow downhill, and it is not stored anywhere.
+
+**The terrain ahead of the cut is higher than the lake** (pre-canyon closing surface, sampled along the traced river path, `phase2_profile_modern.npz`):
+
+| Model mile | Pre-canyon ground |
+|---:|---:|
+| 0 (confluence, breach) | 1,920 m |
+| 10 | 2,233 m |
+| 15 | 2,284 m |
+| 20 (where the corrected run stops) | 2,222 m |
+| 30 | 2,040 m |
+| 60 | 1,910 m |
+| first point below 1,842 m (the lake's starting level) | mile 78.5 |
+| first point below 1,601 m (the lake's final level in the run) | mile 164.5 |
+
+The lake starts at 1,842 m and drains to about 1,601 m in the model. The 20-mile trench therefore ends against ground about 400 m above the lake. **Physically, the water could not flow on down the canyon line.** It would:
+1. **Fill the trench.** The trench holds at most a few hundred km3, a few percent of the lake. (Rough upper bound: 32 km x about 1.3 km deep x at most 7.35 km wide, about 300 km3; the real notch is narrower.)
+2. **Merge back into the lake.** The lake would then stop falling, so the drop to 1,601 m is not physically possible along this path.
+3. **Spill at the lowest point of its rim.** Gate G1's outlet ladder (`data/dem/g1_outlet_ladder.json`) identifies these. Ranks 1-4 (1,798-1,832 m) drain **north, toward Utah**. Rank 5 (1,842 m, at the confluence, the outlet this model uses) drains to the DEM edge at about **36.96 N, 113.5 W, on the Arizona Strip north of the Grand Canyon, not along the canyon corridor.**
+
+So an outburst would flood across the plateau along whatever low route the terrain offers, most likely north or north-west, not down the line of the modern Grand Canyon. **Even the 20-mile result is probably an overstatement:** once the trench fills, head at the notch collapses and outflow slows or stops. This is the Gate G1 problem (Section 14) turning up again inside Phase 2: the reconstructed terrain gives the lake no downhill route along the canyon line past the Kaibab high.
+
+Caveat: the pre-canyon surface is the closing reconstruction (R = 10 km), which Section 14 describes as a **lower bound** (it fills to the lower rim). A higher true pre-canyon surface would make the barrier larger, not smaller.
+
+## 11Q. Can debris abrasion and cavitation carry the cut the full distance? (user hypothesis, evaluated)
+
+**Hypothesis (user):** debris from the first 20 miles of cutting provides mechanical abrasion that continues the cut beyond, cavitation pulls in more debris, and the growing debris load explains cutting the full distance.
+
+**Assessment: both mechanisms are real, but together they cannot explain the full distance in this scenario.** They were evaluated qualitatively here; nothing has been added to the code yet.
+
+1. **Debris cannot get past the barrier on its own.** Abrasion converts flow energy into erosion. It needs water flowing downhill to drive the tools along the bed. Past mile 20 the ground is several hundred metres above the lake (Section 11P), so the water ponds in the trench and the debris settles. A debris-laden flow that loses velocity drops its load. It would build a fan or plug at the trench end, blocking the channel rather than extending it. Neither mechanism moves water uphill.
+2. **More debris helps only up to a point: the tools effect versus the cover effect** (Sklar and Dietrich 2004, *Water Resources Research*, cited from memory, **to verify**). A modest bedload increases cutting because clasts strike the bed. A heavy load covers the bed and shields it, and cutting slows or stops. "Debris build-up" is therefore self-limiting. Much of the rock involved also breaks down fine (the Coconino Sandstone is fine, well-sorted sand), and suspended fine grains are poor abrasive tools.
+3. **The erosion law already includes a flood's own debris.** `K` is calibrated on Canyon Lake Gorge (Section 11C), a real flood that carried its own sediment. Adding abrasion on top would count it twice unless the model is recalibrated. The one clearly new effect is the higher bulk density of a sediment-laden flow, which raises bed shear stress. At the most extreme measured concentrations (Toutle, 57 percent by volume, Section 11K) that is at most about 2x.
+4. **Cavitation is suppressed in deep flow.** It is documented mainly on dam spillways, which have fast, shallow flow over smooth surfaces. It needs local pressure to fall below the vapour pressure of water, and deep flow raises the ambient pressure at the bed. In flows tens to hundreds of metres deep it would be limited to local features such as steps. It pits and wears surfaces; it does not "pull" debris. Whipple, Hancock and Anderson (2000, *GSA Bulletin*, "River incision into bedrock: mechanics and relative efficacy of plucking, abrasion, and cavitation", cited from memory, **to verify**) rate cavitation the least important of the three in most settings.
+5. **Size of the speed-up needed.** In the corrected run almost all the cutting happens in about the last 1.5 days, at roughly 10 miles/day. Covering the remaining ~340 miles with the same water needs about 225 miles/day, **about 20 times faster**. Plausible debris effects (up to about 2x from density, a bounded tools gain that reverses under cover, and little from cavitation in deep flow) come nowhere near 20x. And none of them matters until a downhill route exists.
+
+**Status:** not adopted as an explanation. It is worth adding as a **sensitivity term** (a tools-and-cover abrasion law with parameters swept across measured ranges, per R6) **after** downstream water routing exists (Section 11R, step 1), so the model can show how much debris actually changes the distance.
+
+## 11R. Where to resume: next steps (as of 2026-09-24)
+
+**State in one paragraph.**
+- **Geometry:** the model runs on a measured 358.7-mile long profile from the confluence to Laughlin, NV (`data/dem/phase2_profile_modern.npz`: `z_modern`, `z_bed_predam` with the pre-1935 Lake Mead bed, `z_precanyon_closing`). The corrected knickpoint model (`model/phase2_knickpoint.py`, Section 11N fixes on by default) cuts about 20 miles before the assumed 12,500 km3 lake empties.
+- **Consistency:** the model is not physically consistent past that point, because it does not route water downstream and the terrain ahead is higher than the lake (Section 11P).
+- **Withdrawn:** the 5.2-day result (Section 11N).
+- **Gates:** G1, G2 and G6 remain FAIL or not passing.
+- **Assumptions still carried:** the three Section 11J assumptions (unknown water source, unknown trigger, fault-gouge-weak rock).
+
+**Suggested next steps, in order.** Each one is tied to a finding above:
+
+1. **Downstream water routing (highest priority; it makes every later result meaningful).** Route the outflow over the pre-canyon surface, or along the profile with storage: fill the trench, rejoin it to the lake when it is below lake level, and let the lake spill at its true lowest rim point (the G1 outlet ladder). Report where the outburst actually goes (north toward Utah? the Arizona Strip?) and whether any configuration sends water down the canyon line. Candidate method: a priority-flood fill plus flow routing on the reconstructed DEM, coupled to the lake stage each time step. Output: a flood-path map and a revised knickpoint distance.
+2. **Tools-and-cover abrasion sensitivity (tests the user's debris hypothesis, Section 11Q).** Add a Sklar-Dietrich-style saltation-abrasion term driven by the eroded volume. Sweep grain size, supply ratio and abrasion coefficient across documented ranges, and recalibrate on Canyon Lake Gorge so debris is not counted twice. Add sediment-laden bulk density to the shear stress. Report the change in distance. First verify the Sklar and Dietrich (2004) and Whipple et al. (2000) citations.
+3. **Pre-canyon surface check along miles 0-80.** The barrier in Section 11P depends on the closing reconstruction (a lower bound). Compare it with the linear (rim-to-rim) reconstruction from `model/g1_reconstruct.py` and with the Kaibab structure contours (Section 14 searches). Confirm how high the ground ahead of the cut really was.
+4. **Lake volume sensitivity.** Re-run with the DEM-contained lake (3,840 km3) and the larger flood-fill estimate (24,700 km3), not only the `[A]` 12,500 km3. Report the distance for each.
+5. **Origin discharge brake (open since Section 11C).** Discharge still jumps to tens of millions of m3/s. Add a physically based limit (wall collapse, backwater, choking) and check it against the documented analogs: the Salton Sink at about 3,000 m3/s, and the Zanclean flood as the ceiling.
+6. **Formation-by-formation erodibility.** Replace the single Pc along the whole profile with values per rock unit, including the new Basin-and-Range reach (volcanic and crystalline rock in Black Canyon). Formation-specific UCS, RQD and joint data are still not found (Section 11D).
+7. **Remaining reservoir bed.** Replace the Lake Mohave water surface (standard miles about 364-418) and standard miles 286-290.5 above the USGS thalweg with pre-dam values. Candidate sources: 1920s USGS plan-and-profile surveys; *The Colorado and Virgin Rivers before Lake Mead* (J. Maps 2018), which was not accessible (HTTP 403).
+8. **Optional extension past Laughlin** (Mohave Valley, Topock Gorge). The DEM already reaches 34.5 N (`dem_6as_full_v2.tif`), so only a new endpoint in `model/phase2_profile.py` is needed.
+9. **Gate G4 (sediment sink).** A basin-wide volume for the Grand Wash trough / Muddy Creek deposits is still missing (Section 11E).
+10. **Recompute the canyon volume from the DEM for the model's own domain.** Every volume comparison so far uses **4,100 km3 (1,000 mi3)**, Meek (1989) as cited by Oard (2021). That is a secondary, round figure, never checked against the primary source. Its extent is unstated: most likely Lees Ferry to the Grand Wash Cliffs, and whether it includes side canyons is unknown. It does **not** match the model's 358.7-mile domain, which starts at the confluence (leaving out Marble Canyon) and continues about 140 miles past the Grand Wash Cliffs to Laughlin. Section 14 already flagged it "to be recomputed from the DEM for Gate G2"; that was never done. Also, the `vol_km3` output of `phase2_knickpoint.py` uses a 7,350 m average width that Section 11B derived **from** the 4,100 km3 figure, so current volume comparisons are partly circular.
+    - **Method:** volume = reconstructed pre-canyon surface minus the modern surface, summed over a canyon mask. Use the pre-1935 floor (`data/dem/lakemead_predam/`) in the Lake Mead reach.
+    - **Bracket:** the closing reconstruction (lower bound) and the linear rim-to-rim reconstruction (`model/g1_reconstruct.py`).
+    - **Report by reach:** Marble Canyon (Lees Ferry to confluence); confluence to Grand Wash Cliffs; Lake Mead reach; Black Canyon to Laughlin. Give main canyon and side canyons separately.
+    - **Caution:** below the Grand Wash Cliffs (Basin and Range), closing with R = 10 km can fill whole valleys that were never canyon. Use a tighter, canyon-specific mask there, for example a corridor around the traced path limited by the rims.
+    - **Then:** replace the 7,350 m back-calculated width in `phase2_knickpoint.py` with measured widths along the profile, and re-run Gate G2 (Section 11E) with the recomputed volume.
+    - Try to obtain Meek (1989) to confirm what the 4,100 km3 actually covers.
+
+**How to re-run the current state (from the project root):**
+```
+python model/phase2_profile.py                 # trace the profile to Laughlin (~3 s)
+python -m model.apply_lakemead_predam          # insert the pre-1935 Lake Mead bed into the profile
+python -m model.phase2_knickpoint              # corrected knickpoint runs
+python -m model.phase2_laughlin_figure         # outputs/phase1_days/phase2_laughlin.png
+python -m model.lakemead_predam                # rebuild the pre-1935 Lake Mead DEM (downloads already in data/dem/lakemead_predam/src)
+```
+Note: `apply_lakemead_predam` must run after `phase2_profile.py`, because re-tracing the profile rewrites `phase2_profile_modern.npz` without the `z_bed_predam` field.
+
+## 12. Assumptions Register and Open Issues
+
+**Context note for captions and any accompanying text:** mainstream geology dates the Bidahochi Formation to the Miocene-Pliocene and holds that the Colorado River integrated through the Grand Canyon over millions of years. This project rejects those timeframes by premise (P1). The timeline is therefore an input, not a finding. What the model tests is whether measured physical quantities allow the events to fit inside it. Illustrations should be labelled as scenario visualizations under stated premises, together with the gate results and any OUT-OF-RANGE flags.
+
+**Evidence Conflict Log:** a running table in `report/evidence_conflicts.md`. Each row holds an observation from non-dating field evidence, the scenario element it bears on, how the model handles it, and its status (accommodated, unresolved, or contradicts the scenario). Candidate entries to investigate first: lake-deposit elevations versus required spill height, lava-flow and river-gravel relationships in the western canyon, cave and terrace deposits, and the structure and mapped rock type of the Kaibab Uplift.
+
+Open issues the model will need to resolve or expose:
+
+- **Lake volume and extent:** the size of Hopi Lake and Grand Lake is not directly measured beyond the mapped deposits. Any stage above the mapped evidence is `[F]` and gets swept, not tuned. The stage-storage curve is the largest uncertainty in the water budget.
+- **Dam geometry and location:** the Kaibab Uplift is a large structural high, and the river currently crosses it. The dam crest elevation, the breach site and what held the water are required inputs and are tested by Gates G1 and G5.
+- **Scale extrapolation:** Toutle River, Canyon Lake Gorge and Burlingame Canyon are small compared with a 277-mile canyon that is about a mile deep. The model should report the scale ratios rather than assume they carry over.
+- **Rock strength:** many Grand Canyon units are hard (Redwall Limestone, Vishnu Schist, Tapeats Sandstone). The erodibility per unit and the assumed state of the rock during erosion (for example whether it was still soft or saturated) must be stated as inputs.
+- **Sediment fate:** the excavated volume must be placed somewhere. The model should track the deposits explicitly.
+- **Delta (time from the Flood to the breach):** to be chosen by the user, see Section 3.
+
+---
+
+## 13. Decisions Needed From You
+
+| Question | Default if unanswered |
+|----------|-----------------------|
+| Lake source: Scenario A (Flood runoff), B (Ice Age meltwater), or both as comparison runs? | Both, run separately |
+| Include Grand Lake as a second, upstream lake? | Yes, optional toggle, off by default |
+| Number of initial 24-hour days modeled hourly (N)? | 7 |
+| Length of the intense-flow phase in weeks? | 6 (range 3-8) |
+| Physics fidelity: fast 1D long-profile model, or 2D hydraulics with erosion coupling? | Start 1D, upgrade to 2D for Phase 1 |
+| If a Gate 0 check fails, should the model still run and illustrate the scenario, with the failure shown prominently on every output? | Yes, run it, with the FAIL and OUT-OF-RANGE labels on all outputs |
+| Which sources should count as the "measured data" baseline (USGS, AZGS, NPS, peer-reviewed papers)? | USGS, AZGS, NPS and peer-reviewed literature; other sources are treated as hypotheses |
+
+**Decided so far (G1 answers):**
+- Lake stage evidence: highest mapped shoreline deposits at about 2,250 m (see Section 14).
+- Spill point: **updated to the Grandview crest on the South Rim** (DEM 2,296 m at 35.958 N, -111.955 W; literature 2,285-2,300 m). This replaces the earlier Cedar Ridge / confluence answer. Cedar Ridge is only where the lake later splits in two (see Section 14).
+- Lake stage: the mapped **2,250 m** is the highest measured deposit. The interval 2,250-2,300 m is treated as unknown `[F]`, not assumed. **Under the tilt model the lake stage at overflow is about 1,860 m (Scarborough 2001, as cited by Austin et al. 2020), not 2,250 m.** Which to use is an open question (Section 14).
+- Elevation change: originally **none**, then erosional lowering. **Now (latest decision): the tectonic tilt of Austin et al. 2020 is adopted** (Kaibab Upwarp and plateaus north of the Colorado River tilted up on the south and down on the north after the lakes drained; more than 300 m each way). The no-tectonic-change rule is dropped. See "G1 re-stated under the tilt model" in Section 14.
+- If a gate fails: **report FAIL and stop**, and request new information.
+
+---
+
+## 14. Gate Log
+
+### CORRECTION (found when starting option 3 again): the Grandview barrier was overstated; G1 is INCONCLUSIVE, not FAIL
+
+**What was wrong.** From the outlet analysis onward I used **2,296 m, the highest point of the South Rim at Grandview Point,** as the Grandview barrier, and compared it with outlets measured on a **canyon-filled** surface. A spill crosses the **lowest saddle** on the least-cost route, not the highest point, and both sides of the comparison must use the **same** pre-canyon surface. The proposed Step 1 defined the barrier correctly (minimax saddle). I applied it to the outlets but not to the crest.
+
+**Consistent recomputation** (basin DEM, about 540 m grid, canyons filled by a closing surface of radius R with depth threshold D; the same fill for both sides):
+
+| Fill | Lowest basin outlet H1 (m) | Route via the Cedar Ridge / confluence side (arch south limb window) (m) | Route via the Desert View to Grandview window (m) | Differential, arch limb minus H1 (m) | Differential, crest window minus H1 (m) |
+|------|---------------------------:|-----------------------------------------:|--------------------------------------------:|-------------------:|-------------------:|
+| R = 5 km, D > 250 m | 1,797.5 | 1,892.7 | 2,008.0 | **95** | 210 |
+| R = 10 km, D > 250 m | 1,831.8 | 1,892.7 | 2,008.0 | **61** | 176 |
+| R = 15 km, D > 250 m | 1,840.1 | 1,926.5 | 2,008.0 | **86** | 168 |
+| R = 10 km, D > 120 m | 1,871.5 | 1,917.8 | 2,051.5 | **46** | 180 |
+| R = 15 km, D > 120 m | 1,986.0 | 2,008.0 | 2,051.5 | **22** | 66 |
+
+For comparison, the raw crest maximum I used (2,296 m) and the literature value (2,285-2,300 m) give a differential of about 310-500 m against these outlets. Two of the searched windows had their minimum on the window edge, so the saddle values are edge-limited and should be refined.
+
+**How to read it.**
+- The fill takes roughly the **lower rim** of the canyon, so it is a **lower bound** of the true pre-canyon saddle across the Kaibab arch. The raw crest maximum is an **upper bound**. The true value is between about 2,010 and 2,300 m, and this DEM cannot narrow it further.
+- The requirement is therefore **22-210 m** (fill-based) and up to about **500 m** (raw crest), not the 498-583 m I reported.
+- **Pass condition inside documented ranges:** the pre-canyon saddle must be no more than the lowest outlet plus what documented mechanisms can supply. Uplift at 34 mm/yr for 4,594 yr gives up to 156 m; if the size of the rebound limits it, about 65 m; cover removal at the 30 mm/yr cap adds up to 138 m. So the allowed differential is about **65 m** (uplift, size-limited) to **294 m** (rate-capped uplift plus cover).
+- Under the fill-based numbers the requirement is inside that range in most settings (all five arch-limb differentials are at most 95 m, and four of five crest-window ones are at most 180 m). Under the literature value it is not.
+
+**What stands and what is withdrawn.**
+
+| Result | Status |
+|--------|--------|
+| Outlet ladder (lowest outlets on the Marble Platform rim) | Stands, but H1 moves from 1,798 to 1,986 m with the fill |
+| Required differential 498-583 m and required rate 108-146 mm/yr | **Withdrawn** as a general requirement. Holds only if the true saddle is at the raw crest value (about 2,300 m) |
+| Tradeoff frontier and wall volumes | Arithmetic stands. The horizontal axis shifts: "X = 0" is the saddle, so an X of about 244-288 in the old table is zero uplift. With uplift 65 m and cover 138 m the paleo crest is about 1,805-1,849 m and the residual wall is at most about 0.7 km3 (raise up to about 60 m) |
+| Combination test | Numbers stand for the L values used. The conclusion ("does not pass") is **withdrawn** and becomes conditional on the true saddle |
+| Marble Platform cover route | Cover needed falls to about 22-95 m at the fill-based values; the time and volume problems in that section were computed for the larger raise |
+| Noah's Pangea Phase 14 verdict ("0 of 15,000") | Computed against the withdrawn requirement. **Needs a re-run.** Its central physics runs gave differentials of +204 to +263 m (north) and +338 m (west), which would meet the smaller requirement, but with the flags it already carries (cover removal rate, present-day residual rate) |
+
+**Gate status: G1 INCONCLUSIVE.** It fails if the true pre-canyon saddle is near the literature value (about 2,300 m). It can pass within documented ranges if the saddle is nearer the fill-based value (about 2,010-2,050 m). Everything hinges on the **pre-canyon surface across the Kaibab arch at the canyon axis**, together with the pre-canyon lowest outlet.
+
+**What would decide it (measured inputs):** structure contours on the top of the Kaibab Formation across the canyon axis (the rim-forming unit), the thickness of any cover that stood on the arch and the Marble Platform at breach time, and a reconstruction of the surface that respects the measured northward dip, rather than a closing filter.
+
+### Option 1 investigated: reconstructing the pre-canyon surface (three methods; one abandoned as an artifact)
+
+**Method.** Three ways to fill the canyon over lat 35.95-36.75 N (the arch box), all on the same 90 m grid (`model/g1_reconstruct.py`):
+- **raw:** modern DEM, canyon open (for reference only).
+- **closing:** morphological closing, radius R km, depth threshold D. Fills to the **lower** of the two rims wherever the canyon is narrower than about 2R; a **lower bound**.
+- **linear:** the masked (canyon) cells are replaced by 2D linear interpolation between the ring of cells just outside the mask, so both rims and the measured dip contribute. More defensible than closing, because it does not silently adopt one rim.
+
+**Result along the actual river course.** I traced the modern Colorado's course through the arch (minimax path on the raw DEM, confluence to the canyon's exit from the window) and sampled each reconstructed surface along that path (`model/g1_river_path.py`). This asks what barrier the historically-evidenced route would have presented, as a cross-check on the window-search saddles above.
+
+| Surface | Maximum along the river's course (m) | Location |
+|---------|--------------------------------------:|----------|
+| raw (reference; this is just the modern river bed) | 821 | at the confluence |
+| closing, R = 10 km | 2,296 | 36.047 N, -111.955 W |
+| closing, R = 15 km | 2,374 | 36.239 N, -112.349 W |
+| **linear, R = 10 km** | **2,149** | 36.054 N, -111.901 W |
+| **linear, R = 15 km** | **2,149** | 36.054 N, -111.901 W |
+
+**Finding: the closing method fails here.** Along the actual river corridor the canyon is wide (tens of km, with tributaries), wider than 2x the 10-15 km radii tried, so closing cannot reach the valley floor and returns a value close to the **raw crest maximum** (2,296-2,374 m) rather than a genuine fill. The **linear** method gives a stable **2,149 m**, unchanged between R = 10 and R = 15, because it does not depend on the closing radius except to define the mask boundary. This is the more defensible number of the two: it is built from both rims and does not need a canyon-width assumption to be smaller than the reconstruction window.
+
+**Consistency check attempted and discarded.** I tried extending the linear reconstruction over a much larger mask (the whole basin-to-outlet corridor, lat 35.15-37.15 N, so the same surface would give both `H1` and `H_G`). Result: `H1` dropped to about **1,282-1,297 m**, versus 1,798-1,986 m from every other method in this project. This is a **linear-interpolation artifact**: over a mask covering 24-29 percent of a large, topographically complex window, `LinearNDInterpolator` draws flat facets across real ridges between distant ring points and can undershoot badly. **This result is discarded, not reported as a finding.** Linear reconstruction is only trustworthy over the smaller, purpose-built arch box used above.
+
+**Revised differential, using the river-path barrier (2,149 m) against the outlet range already established (1,798-1,986 m, Section 14 "CORRECTION"):**
+
+| Outlet basis | H1 (m) | Differential needed (m) |
+|--------------|-------:|--------------------------:|
+| Lowest ladder outlet, most generous fill | 1,986 | **163** |
+| Lowest ladder outlet, least generous fill | 1,798 | **351** |
+
+**Compared with what documented mechanisms can supply** (Section 14, combination test): about 65 m (uplift, physically limited) up to about 294 m (uplift at the 34 mm/yr rate cap plus cover at the 30 mm/yr rate cap, no dams).
+
+- At the **favorable end** (163 m needed), even the physically-limited combination (65 + 138 = 203 m) **clears it**.
+- At the **unfavorable end** (351 m needed), the most generous combination (294 m) **falls short by 57 m, about 1.2 times**, not the 3-4 times found before the correction.
+
+**Gate status: still INCONCLUSIVE, but narrower.** The question now turns on two things, neither yet resolved: (1) which outlet fill is realistic (1,798 vs 1,986 m), and (2) whether the linear reconstruction's 2,149 m is closer to the truth than the raw crest's 2,296-2,300 m, which the literature (Douglass and Gootee) still uses. A shortfall of about 1.2 times, if that is the right pairing, is far more plausible to close with a documented mechanism (for example, a modest amount of dam or additional cover at one location) than the earlier 3-4 times.
+
+**What would resolve this (still the real next step, not yet done):** actual structure contours on the top of the Kaibab Formation (or another mapped datum) across the arch and the Marble Platform, which would replace both DEM-based reconstructions with a geologically mapped pre-canyon surface, and a matching, equally careful recomputation of the lowest outlet on that same surface.
+
+### Search for Kaibab Formation structure contours: no usable numeric map found, but an important clarification surfaced
+
+**What was searched:** USGS and GSA literature on the structure of the East Kaibab Monocline. Two sources read in full via `pdftotext` (they are scanned/image PDFs but had an embedded text layer): Wells, J.D., 1960, "Stratigraphy and Structure of the House Rock Valley Area, Coconino County, Arizona," USGS Bulletin 1081-D (`refs/bul1081d.pdf`, `.txt`); Billingsley, G.H., Priest, S.S. and Felger, T.J., *Geologic Map of the Fredonia 30' x 60' Quadrangle*, USGS SIM 3035 (`refs/sim3035.pdf`, `.txt`). A third source, Huntoon, P.W., 2003, "Post-Precambrian tectonism in the Grand Canyon region" (in *Grand Canyon Geology*, 2nd ed.), was found only through search-result summaries, **not read directly**; its figures below need verification against the original.
+
+**Measured structural relief found (real data, but the wrong quantity for G1, see below):**
+
+| Location on the East Kaibab Monocline | Structural relief (offset across the fold) | Source |
+|----------------------------------------|----------------------------------------------|--------|
+| Regional (San Francisco Peaks to Bryce Canyon, 150 mi) | 2,000-5,000 ft (610-1,524 m), east side down | Huntoon, as reported (unverified) |
+| Utah segment (50 km) | 1,600 m, anticlinal crest to synclinal trough | Huntoon, as reported (unverified) |
+| House Rock Valley (read in full, Wells 1960) | **"maximum structural relief of about 3,500 feet [1,067 m]; the west side is upthrown"** over a 130-mile fold; footwall flexure adds about 300 m more locally | Wells 1960, p. 129, `[M]` for this paper's own mapping |
+| **At the Grand Canyon itself, the "Phantom-Grandview branch"** (the monocline segment that passes through Grandview Point and Phantom Ranch, i.e., our crest location) | **at least 750 m (about 2,500 ft) offset, up to about 1,200 m (about 3,935 ft) vertical displacement** | Huntoon 2003, as reported (unverified) |
+| Layer thickness across the monocline limb | Cambrian-Pennsylvanian section (Tapeats to Supai) thinned 30-60% | Huntoon 2003, as reported (unverified) |
+
+**Why this does not resolve G1, even though the numbers are large.** This is the **pre-existing Laramide (mainstream) or Flood-year (Snelling, Austin) structural relief of the monocline itself.** Both the mainstream and the young-earth sources I have already read place this folding **before** the canyon, and Austin explicitly states the Kaibab Upwarp and monocline "formed before Canyon erosion" (Section 14, "G1 re-stated under the tilt model"). That means this relief is **already reflected in the modern DEM** I have been using as the baseline for every calculation in this project. It explains **why** Grandview is high, for a real, measured, structural reason, rather than being a DEM artifact. It is **not** an additional, undiscovered source of **post-breach** differential elevation change, which is what Gate G1 needs (Section 14, "CORRECTION"). Citing it as if it closed the gap would double-count structure that is already in the numbers.
+
+**Net result of this search: no usable numeric structure-contour map was found.** What exists in the literature located so far is regional relief figures (thousands of feet) in narrative form, not a contour dataset with elevations at specific coordinates that could replace the DEM-based `closing` or `linear` reconstructions with a true folded-surface model. The one source most likely to contain an actual contour map on a marker horizon (Huntoon 2003) was not obtained.
+
+**Still open, and now the real bottleneck:** obtaining Huntoon (2003) or an equivalent structure-contour map on a specific stratigraphic datum (for example, top of the Kaibab Formation or top of the Redwall Limestone) across the Phantom-Grandview branch and the Marble Platform, so that a genuinely geology-based (not DEM-filter-based) pre-canyon surface can be built and compared with the outlet elevations on the same basis.
+
+### Follow-up search: Huntoon 2003 not obtained, but a directly relevant local number found instead
+
+**Huntoon (2003), "Post-Precambrian Tectonism in the Grand Canyon Region," in *Grand Canyon Geology*, 2nd ed. (Oxford University Press, p. 222-259), was searched for but is not freely available; it sits behind the publisher.** No PDF, preprint or repository copy was located. The 750-1,200 m "Phantom-Grandview branch" figure reported earlier remains unverified.
+
+**A better substitute was found and read in full:** Priest, S.S., Billingsley, G.H. and Felger, T.J. (or similar authors credited in the pamphlet), *Geologic Map of the Cameron 30' x 60' Quadrangle*, USGS SIM 2977 (`refs/sim2977_cameron.pdf`, `.txt`). This map covers the Little Colorado River basin, Cedar Ridge, Gray Mountain and the northwest segment of the **Grandview Monocline as it enters the Grand Canyon**, which is our crest location, and it cites Huntoon (1990, 2003) directly for the structural model.
+
+**Measured values for the Grandview Monocline (read in full, `[M]`):**
+
+| Segment | Structural relief / dip | 
+|---------|---------------------------|
+| Near Gray Mountain (east, toward Cameron) | Folding has elevated the Coconino Plateau **an average of 275 m (900 ft) up-to-the-south** |
+| **Northwest segment, approaching the Grand Canyon** (our crest location) | **Elevated highlands 122-153 m (400-500 ft) high** |
+| Dip, upper part of the fold | 20-30 degrees northeast |
+| Dip, lower part of the fold | up to 75 degrees northeast |
+| Offset on associated small faults | generally less than 30 m (100 ft) |
+| Mechanism (as reported, citing Huntoon 1990, 2003) | East- and north-dipping monoclines over deep reverse faults, displaced up-to-the-west and south in the Late Cretaceous and early Tertiary; reactivated by east-west extensional faulting in the Pliocene and Pleistocene (mainstream dating, less than 3 Ma), which locally **reversed part of the older offset** and added normal-fault throw of up to about 30 m (100 ft) in the Mesa Butte Graben |
+
+**How this bears on G1.**
+1. **It is a real, local, measured number for the exact structure at the crest** (122-153 m near the Grand Canyon), smaller than the unverified 750-1,200 m figure quoted earlier, which likely refers to a different or larger stretch of the monocline system. The discrepancy is not resolved without the Huntoon original.
+2. **It changes nothing about the gate's status**, for the same reason as before: this is the **pre-existing** structural relief (Late Cretaceous-early Tertiary by mainstream dating; before the canyon under Austin's own model), already reflected in the modern DEM used throughout this project. It is not an available source of **post-breach** differential.
+3. **One documented modification mechanism does appear here**, not noted before: Pliocene-Pleistocene (mainstream, less than 3 Ma) **extensional reactivation** of the reverse faults, which measurably changed the fold's throw. But the only magnitude given for it, up to about 30 m (100 ft) at the Mesa Butte Graben, is far too small to matter, and it reduces relief in places rather than adding the needed amount at the crest.
+4. **It is useful as a calibration check**, not as new evidence for the gate: it confirms the DEM-based reconstruction is looking at a real, mapped fold of roughly the right general order of magnitude at this location, rather than an artifact.
+
+**Status: search exhausted for this round.** No public-domain structure-contour map matching Huntoon (2003) itself was found. The Cameron quadrangle pamphlet is the best local, directly-read substitute obtained so far, and it does not change the INCONCLUSIVE status of Gate G1.
+
+### G1. Lake level (first pass, superseded): **FAIL (literature spill gap 50 m; DEM containment gap about 275 m), model stopped**
+
+See "G1 update: DEM results" below for the second finding. The table that follows is the first pass, from the literature.
+
+| Item | Value | Provenance |
+|------|-------|-----------|
+| Z_lake (highest mapped lake evidence) | about 2,250 m (about 7,382 ft): beach sand, beachrock and capping tufa on Balakai Mesa | Published: "Discovery of beach sand, beachrock, and capping tufa on Balakai Mesa" (University of Arizona repository, 2024). Found by search. **Elevation to be confirmed against the paper itself.** |
+| Z_spill (required spill elevation) | about 2,300 m (about 7,545 ft) | Same literature. Exact saddle elevation **not yet extracted from the DEM**. |
+| Gap | **50 m short** | Z_spill - Z_lake |
+| Elevation change assumed | None (user decision) | `[A]` |
+| Result | **FAIL by 50 m**, per the stop-on-fail rule (R5 and decision #4) | |
+
+**Caveats that go with this result, not to soften it:**
+- The mapped deposits are a **minimum** for lake level, not a measured maximum. The source authors themselves note that deposits between 2,250 and 2,300 m may be eroded, unmapped or poorly preserved. New mapping could close the gap, and could also fail to.
+- A 50 m gap is small compared with the total relief. It is still a FAIL under the gate definition, because the evidence in hand does not reach the spill elevation.
+- The spill-point elevation is a literature estimate. One source reports the highest rim of the southern Kaibab limb near the Grandview Monocline at about 2,285 m as the key spill area, which differs slightly in location and value from the Cedar Ridge / confluence description. The correct saddle must be found in the DEM.
+
+**Information needed to continue (blocking):**
+1. The two papers themselves (or DOIs) so exact deposit elevations, positions and uncertainty can be entered as `[M]` values.
+2. DEM extraction of the divide's lowest saddle elevation and location along the East Kaibab paleodivide, with vertical error.
+3. Any additional mapped lake evidence between 2,250 and 2,300 m, or an argument with evidence for why the gap can be closed under the stated premises.
+
+### G1 update: DEM results (run 2026-09-21)
+
+**Data:** USGS 3DEP elevation service (best-available bare-earth, resampled to 1 arc-second, about 30 m). Window lat 35.2 to 36.6 N, lon -112.4 to -111.4 W. Files in `data/dem/`, scripts `model/fetch_dem.py` and `model/g1_minimax.py`. Spot checks agree with expected landmark values: confluence 819 m, Cameron 1,266 m, Desert View local maximum 2,276 m. These are still to be checked formally against published benchmarks.
+
+**Directive applied:** the mainstream dating and the "lake fed by the Colorado River" assertions are excluded as inputs. Only elevations and geometry are used.
+
+| Measurement (modern DEM) | Value | Location |
+|--------------------------|-------|----------|
+| Colorado / Little Colorado confluence (channel) | 819 m | 36.140 N, -111.816 W |
+| Highest ground within 6 km of the confluence | **1,985 m** | 36.187 N, -111.827 W |
+| South Rim high, Desert View to Grandview box | **2,296 m** | 35.958 N, -111.955 W |
+| Kaibab Plateau maximum in window | 2,807 m | 36.396 N, -112.151 W |
+| **Lowest route from the LCR basin floor (Cameron) into the Grand Canyon corridor** | **about 1,975 m** | col at 35.598 N, -111.940 W |
+
+**Method for the last row:** the incised canyons (Marble Canyon, the LCR gorge, the inner Grand Canyon) are masked out, and a minimum-spanning-tree route search finds the path from the basin to the canyon corridor whose highest point is lowest. That highest point is the spill level. The result is the same (1,975 m, same col) for every mask setting tested (closing radius 2, 3 and 5 km; depth threshold 120 and 200 m). The route runs about 200-230 km around the south side of the Desert View / Grandview high, across the Coconino Plateau, to the canyon's south rim.
+
+**What the DEM shows:**
+- **G1a, literature spill (unchanged):** the roughly 2,300 m figure matches the South Rim / Grandview crest (2,296 m), not a saddle at the confluence. Highest ground within 6 km of the confluence is 1,985 m. Mapped lake evidence at 2,250 m is still about 50 m short of 2,300 m.
+- **G1b, containment (new): FAIL by about 275 m.** Under decision #3 (no elevation change), water in the basin could escape over a col at about 1,975 m. A lake standing at the mapped 2,250 m needs every rim around the basin to be at least that high. The modern topography does not provide that. Because 1,975 m is a lower bound on the outlet only within the DEM window, the true gap is at least this size.
+- **Consequence for the breach location:** if the lake were limited by the modern topography, the first spill would be at the southern col, not at the Kaibab crest near the confluence.
+
+**Caveats:**
+- The result covers only routes inside the DEM window, so 1,975 m is an upper bound on the lowest outlet. A lower one outside the window would make the gap larger.
+- The DEM was block-averaged to about 90 m for the route search. Vertical error of the 3DEP product must still be documented (`[M]` uncertainty).
+- The col and the route have not yet been checked against the geologic map (rock type, any natural dam material such as volcanic deposits) or against the 1/3 arc-second data.
+- The source cell is the LCR floor near Cameron. Whether it belongs to the same water body as the Balakai Mesa deposits is an assumption to check.
+
+**New information needed to continue (blocking):** choose one.
+1. **Elevation change:** drop decision #3. State how much uplift, tilting or subsidence took place (the col would have to stand at least about 275 m higher than now, relative to the basin), the evidence for it, and when it happened inside the young-earth window.
+2. **Lower lake stage:** model the lake at 1,975 m or below and treat the southern col as the spill point. This changes the breach geometry and the location of the first flow.
+3. **A blocking dam at the col:** provide evidence (geologic map units, deposits) of a dam at the southern col that held water to at least 2,250 m, with its height and material.
+
+### G1 research review: reconstructed paleodivide saddle (user-supplied)
+
+**Claim under review:** the lowest structural saddle on the East Kaibab paleodivide, at the Kaibab Plateau / Cedar Ridge junction, stood at about **2,240 to 2,285 m** before the breach. The claim is a **reconstruction** (restoring eroded caprock), not a measurement, so it is tagged `[D]`, not `[M]`.
+
+**Source check (searches, not full reads):**
+- Douglass et al., 2020, *Geomorphology* (ScienceDirect S0169555X20303342) is real. It evaluates overflow evidence across the East Kaibab monocline paleodivide. I have not yet read the saddle elevation or the reconstruction method in it.
+- Austin, Holroyd, Folks and Loper, 2023, "Shoreline Transgressive Terraces: Tufa-encrusted Landforms Indicate Rapid Filling and Failure of Hopi Lake, Western Bidahochi Basin, NE Arizona," Proc. Ninth Int. Conf. on Creationism (Cedarville, open access) is real. It is the closest published source for this model's own lake and dam elevations, and I have not read it yet.
+- The linked "Karst piracy" paper appears to be a different hypothesis from the "two-lake bifurcation" claim it is cited for. Verify before citing.
+
+**How it changes G1:**
+
+| Gate part | Effect of the research | Status |
+|-----------|------------------------|--------|
+| G1a, lake reaches spill | Mapped shoreline 2,250 m versus reconstructed saddle 2,240-2,285 m. The lake reaches the saddle if it stood at the low end, and falls up to 35 m short at the high end. | **INCONCLUSIVE** (range straddles the evidence) |
+| G1b, containment | The research does not address the southern col at about 1,975 m. Restoring eroded rock would raise it too, but only if the same missing section lay over that route. | **Open** (FAIL on the modern DEM until a restored surface is built) |
+
+**Points that need care:**
+1. **The stratigraphic argument as pasted does not add up.** A 10 m Shinarump member cannot account for the roughly 255-300 m between the modern ground at the confluence (1,985 m) and the reconstructed saddle. The restoration would have to add back several hundred meters of missing Mesozoic section. The actual thicknesses and units are in the paper and are not yet in hand.
+2. **A restored surface changes the elevation assumption.** Decision #3 said no elevation change. This research replaces tectonic change with **erosional lowering of 255-300 m at the saddle**. That rock must then be removed within the young-earth window, either during or after the breach. It **adds to the excavation volume** and to the sediment budget (Section 7, metric 2).
+3. **The reconstruction must be applied to the whole rim, not only the saddle.** Otherwise G1b is inconsistent. This needs a mapped isopach (thickness of missing section) over the Kaibab arch and the Coconino Plateau route.
+4. **Excluded by directive:** the strontium-isotope and Bouse Formation timing arguments rest on the Colorado River feeding the lake and on the dating framework. They are not used as inputs. The Bouse Formation deposits themselves can still be used as a measured downstream sediment sink for Gate G4 (locations and volumes only).
+5. **Two-lake bifurcation** (northern arm to Marble Canyon, southern arm to the LCR gorge) is kept as an optional Phase 2 geometry, tagged as a hypothesis.
+
+**Next steps if you approve:**
+1. Read the two papers above (the Austin et al. paper is open access) and extract each stated lake stage, spill elevation, dam material and method.
+2. Build a **restored pre-breach surface** from the geologic map and structure, tagged `[D]`, with the missing-section thickness as the uncertain input.
+3. Rerun G1a and G1b on the restored surface, and report both.
+
+### G1 follow-up: papers read and geologic map check
+
+**What was read:** Douglass and Gootee (2024), AZGS Open-File Report 24-02, full text. Meek and Douglass, "Lake Overflow: An Alternative Hypothesis for Grand Canyon Incision and Development of the Colorado River" (10-page paper, full text; publication year to be confirmed). Austin et al. (2023) and Douglass et al. (2020): **abstracts only**. The Austin paper had no retrievable PDF, and the Douglass 2020 paper is paywalled. Copies of the two full-text papers are in `refs/`.
+
+| # | Finding | Source | Effect |
+|---|---------|--------|--------|
+| 1 | The spill point is **near Grandview Point on the South Rim**, at about 2,300 m on the present Kaibab Plateau near the Grandview Monocline. The lake **later splits into two across Cedar Ridge** as its level drops. Cedar Ridge is a later stage, not the spill point. | Meek and Douglass; Douglass and Gootee, Fig. 1 | **Corrects the earlier spill-point answer** (Cedar Ridge / confluence). DEM at Grandview: 2,296 m. The confluence saddle is not the controlling sill. |
+| 2 | Douglass and Gootee use **present-day elevations**. They do not restore a saddle. The 2,240-2,285 m reconstructed saddle and the 10 m Shinarump argument are **not in either paper read**. | Both papers | Claim stays **unverified** (possibly in Douglass 2020). Use the measured 2,296-2,300 m. |
+| 3 | The only restoration in these sources is a **scarp-retreat rate times time** reconstruction, with the caption noting the lake's surface elevation and extent "is unknown". | Meek and Douglass, Fig. 3 | Rates-times-time is a dating-framework method. **Not usable** under P1. A restoration must come from measured stratigraphic thickness. |
+| 4 | Earlier literature put the lake highstand at about 2,000 m. Dickinson (2013) objected to the lack of lake sediment above that. Douglass and Gootee assume erosion removed higher deposits and report deposits at nearly 2,250 m. | Douglass and Gootee | 2,250 m is the highest **mapped** stage. The 2,250-2,300 m interval is inferred, not observed. |
+| 5 | Hopi Lake was about 300 km long. Transgressive shoreline terraces with tufa at about **1,750 m** (5,740 ft) near Wagon Box Draw, read as rapid filling when an upstream lake in Utah breached. No dam elevation in the abstract. | Austin et al. 2023 (abstract only) | 1,750 m is a **rising-lake** level, not a highstand. It is below both the 1,975 m col and the 2,296 m spill, so it does not clear G1 alone. Full text needed. |
+| 6 | Generalized geologic map (Macrostrat): the Grandview spill point is **Permian Kaibab / Toroweap / Coconino** rock. The **1,975 m col is on basaltic volcanic rock**. | Macrostrat (generalized map, mapped ages not used) | The col sits on **volcanic terrain**. If those flows postdate the lake, the modern col is not the pre-breach surface. That is decided by field relations (what overlies what), not by mapped ages. |
+
+**Restoration cuts both ways:** restoring eroded rock over the Grandview crest **raises** the spill height (worse for G1a). Restoring it over the southern col **raises** the containment barrier (better for G1b). The result depends on the difference in missing thickness between the two, which is not yet measured. Step 2 (restored surface) is therefore **blocked on data**, not just effort. Generalized Macrostrat columns are too coarse (one column covers about 56,000 km2).
+
+**Gate status after follow-up:**
+- **G1a:** measured spill 2,296-2,300 m versus mapped lake 2,250 m: **FAIL by about 46-50 m** (the unverified 2,240-2,285 m saddle claim is set aside).
+- **G1b:** **FAIL on the modern DEM**. The col sits on basalt, and whether it is older or younger than the lake is **unknown**.
+
+**Open questions (blocking):**
+1. Adopt the **Grandview crest** as the spill point (correcting the Cedar Ridge answer)?
+2. Which lake stage: the mapped **2,250 m**, with the 2,250-2,300 m interval treated as unknown `[F]`?
+3. For the basalt col: do the volcanic flows there **overlie or underlie** the upper Bidahochi lake deposits? I can search the geologic maps for the relationship, or you may already have the answer.
+
+### G1 follow-up 2: the col, the volcanic question, and a young-earth source (Oard 2021)
+
+**New source read in full:** Oard, M.J., 2021, "A Dam Breach Unlikely for the Origin of Grand Canyon," *Creation Research Society Quarterly* 57:206-222 (copy in `refs/`). It is a young-earth critique of the dam-breach model, and it **secondhand-describes** Douglass et al. 2020 and Austin et al. 2020. Those two are not accessible to me, so every detail below taken from Oard is tagged "as reported".
+
+**1. The DEM col was found independently in the literature.** Oard reports the low point on the eastern Coconino Plateau as **1,975 m (6,500 ft)**. My DEM route search gave 1,975 m. Two independent routes agree.
+
+**2. Where the "reconstructed saddle" numbers come from (as reported by Oard).** To make Grandview Point (2,285 m) the spill point, Douglass et al. 2020 need the Coconino Plateau low point raised from 1,975 m to **2,290 m** (a rise of about 315 m), with Grandview unchanged. They also propose a "half-circular cuesta scarp" to steer the water west and then northwest around the south end of the Kaibab Plateau. Oard calls this ad hoc and asks for evidence of such a channel. The earlier pasted "2,240-2,285 m saddle at the Cedar Ridge junction" is therefore **not** a Cedar Ridge saddle. It appears to be a garbled form of this Coconino Plateau requirement.
+
+**3. Measured support for restoring that much cover (new).** Red Butte is an erosional remnant on the Coconino Plateau. DEM: summit **2,233 m** (35.820 N, -112.090 W), surrounding plateau median about **1,915-1,930 m**. That is **about 300-320 m of relief**, close to the 315 m needed. It shows that at least that much cover once stood at that spot. It does **not** show that the cover was continuous to the col about 25 km away, or how thick it was there. The rock types in the butte, including any volcanic cap, are not yet verified. Tag: `[M]` for relief, `[F]` for continuity.
+
+**4. Volcanic timing cannot rescue G1b.** The col sits on basaltic volcanic rock, with cinder-cone and flow-lobe forms visible in shaded relief (`data/dem/col_area.png`). If the flows postdate the lake, the surface at the time was **lower** than the modern one, which makes containment worse. If they predate it, the modern surface roughly stands. So the unknown timing can only keep G1b the same or make it worse. Regional statements found: basalt locally caps Bidahochi outcrops, and lavas are also interbedded through the formation. No field relation was found for this specific col.
+
+**5. What the young-earth model itself assumes (as reported by Oard about Austin et al. 2020):**
+- Hopi Lake at about **2,135 m** at breach, with a lake area near 51,200 km2. Canyonland Lake at about **1,940 m**, held by a rock dam east of Lees Ferry.
+- The breach occurs at intermediate altitude when the **southern Kaibab Plateau was 300 m lower and the northern part 300 m higher**. That is a **tectonic tilt of about 300 m each way**, not erosional lowering, so it conflicts with the decision that no tectonic change is assumed.
+- Oard's own objections, useful as required checks: no lake-bottom sediments in the deepest part of the basin, Bidahochi deposits higher (2,250 m) than the proposed shoreline (about 1,860 m), no boulder delta at the canyon mouth (Gate G4), and the deep Kanab and Havasu tributary canyons.
+- Published canyon volume cited: about **4,100 km3 (1,000 mi3)** (Meek 1989, as cited by Oard). To be recomputed from the DEM for Gate G2.
+
+**Gate status:**
+- **G1a: FAIL** on measured evidence. Mapped lake 2,250 m against a spill crest of 2,296 m (about 46 m short, interval `[F]`).
+- **G1b: FAIL** on the modern DEM. It passes only if the Coconino col is raised by about **315 m** (1,975 to 2,290 m) while Grandview stays put. The only measured support so far is the Red Butte relief, which is suggestive but not continuous evidence. The alternative in the young-earth literature (300 m tilt) is tectonic and outside the current constraint.
+
+**What would clear G1b (blocking):** one of the following, with measured evidence.
+1. **Restored cover:** thickness of removed strata over the Coconino low point of about 315 m or more, mapped (isopach), with the scarp geometry that steers water to Grandview.
+2. **Tilt:** drop the no-tectonic-change constraint and adopt the Austin et al. 2020 southern-lowered / northern-raised tilt (about 300 m each way), with evidence and a timing inside the young-earth window.
+3. **Stop:** accept G1 FAIL as the final result. The model then reports the gap table and does not simulate the breach.
+
+### G1 re-stated under the tilt model (decision: option 2, Austin et al. 2020)
+
+**Primary source, read in full:** Austin, S.A., Holroyd III, E.W. and McQueen, D.R., 2020, "Remembering Spillover Erosion of Grand Canyon," *Answers Research Journal* 13:153-188 (copy in `refs/austin2020_arj.pdf`, text in `refs/austin2020.txt`). Page numbers below are journal pages.
+
+**Method:** the paleo-surface at breach time is `z_paleo = z_modern - dZ(x, y)`, where `dZ` is the uplift since the lakes drained (positive on the south, negative on the north). Gate G1 is then recomputed on `z_paleo`.
+
+**Parameters taken from the paper:**
+
+| Parameter | Value in the paper | Tag | Page |
+|-----------|--------------------|-----|------|
+| Tilt at the spillover: remove more than 1,000 ft (300 m) from the south end of the Kaibab Plateau, and add more than 1,000 ft to the north end near Telegraph Flat | at least 305 m each way | `[A]` (hypothesis; a lower bound: "more than") | 163 |
+| Tilt applies to Kaibab Plateau, Kanab Plateau and Marble Platform (plateaus north of the Colorado River) | more than 300 m since the lakes drained | `[A]` | 177 |
+| Additional uplift from isostatic rebound (removed canyon sediment and lake water) and faulting | "hundreds of feet", "many hundreds of feet" | `[F]` | 163 |
+| Hopi Lake overflow elevation | 6,100 ft (**1,860 m**), from Scarborough (2001) | `[A]` | 177, note 43 |
+| Canyonlands (Grand) Lake | 6,400 ft (1,950 m), behind the Echo Cliffs Monocline; fails first at Lees Ferry and adds more than 300 ft of water to the Hopi basin | `[A]` | 177 |
+| Douglass et al. 2020 for comparison | breach at about 7,400 ft (2,260 m), **no tilt** | context | 177, note 43 |
+| Lake size at about 7,000 ft | area 20,000 mi2 (about 51,800 km2), volume 3,000 mi3 (about 12,500 km3) | `[A]`, recompute from DEM for G2 | 173, note 29 |
+| Spillover sequence | Lees Ferry #1, East Kaibab #2, Nankoweap #3, Little Colorado #4, Toroweap #5, then Havasu #6 and Kanab #7 | `[A]`, use for Phase 2 storyboard | 177-178 |
+
+**Measured checks from the DEM (extended to 37.2 N):**
+- Telegraph Flat, the northern low pass: **1,713 m (5,621 ft)** at the paper's coordinate (37.0659 N, -112.1563 W). The paper's footnote gives 5,616 ft. Agreement within 5 ft. `[M]`
+- The Kaibab Plateau top slopes north from about 2,770 m near 36.35 N to about 1,930 m near 37.05 N. That is about 840 m over roughly 75 km, or **about 11 m/km**, matching the paper's "over 10 m per km". `[M]`. This is the present dip. It does not by itself show when the tilting happened.
+
+**Recomputed gate numbers (all elevations in m):**
+
+| Item | Calculation | Result |
+|------|-------------|--------|
+| North pass at breach | 1,713 + 305 | **2,018**, above the 1,860 lake: contained on the north |
+| South crest at breach, tilt only | 2,296 - 305 | **1,991**, which is **131 m above** the 1,860 lake: **FAIL** on tilt alone |
+| Extra uplift needed at the crest | 1,991 - 1,860 | **at least 131 m (about 430 ft)**. The paper says "hundreds of feet", so this is consistent but not measured. `[F]` |
+| Coconino col, if not tilted | 1,975 vs lake 1,860 | contained by 115 m |
+| Coconino col, **if the tilt plane extends south** (extrapolated linearly at about 5 m/km, my extension, not in the paper) | 1,975 - about 503 | about **1,470**, which is about 390 m **below** the lake: **FAIL** (the lake would drain south first) |
+
+**New flags:**
+1. **Rate check (R3):** 305 m of tilt inside the young-earth window (at most 4,600 years, less the delay) is an average of about **66-78 mm/yr**. Typical documented uplift on the plateau is on the order of a millimeter per year or less (to be verified from GPS and InSAR data). The required rate is likely **OUT-OF-RANGE** by about two orders of magnitude unless a documented catastrophic tectonic or isostatic mechanism is supplied.
+2. **The 2,250 m deposits contradict a 1,860 m lake.** Bidahochi deposits at up to 2,250 m sit about 390 m above the paper's lake level. The paper does not say how the basin surface changed. Douglass et al. do not invoke tilt.
+3. **Evidence for the tilt in the paper is indirect:** the present northward dip of the Kaibab (measured above), a cluster of recent earthquakes under the upwarp, an appeal to published Pliocene-Pleistocene uplift of the southern plateau margin (the dating is excluded), and Crow et al. 2014 (not read). None dates the tilt to after the breach.
+
+**Gate status:**
+- **G1a (spill crest reachable): CONDITIONAL.** FAIL by 131 m on tilt alone. PASS only if additional uplift of at least 131 m is supported.
+- **G1b (containment): OPEN.** PASS if the tilt does not extend south of the river. FAIL by about 390 m if it does.
+- **Rate flag:** OUT-OF-RANGE (candidate).
+
+**Blocking questions:**
+1. Does the tilt (south side uplifted) extend south of the Colorado River to the Coconino Plateau and the col? The paper describes it for plateaus north of the river.
+2. Is the additional uplift of at least 131 m at the Grandview crest (isostatic plus faulting) accepted as a swept unknown `[F]`, with what range?
+3. Lake stage: adopt the paper's **1,860 m** at overflow in place of the mapped 2,250 m? If so, how should the deposits up to 2,250 m be treated (post-breach uplift of the basin, or not lake highstand)?
+4. Accept the OUT-OF-RANGE flag on the tilt rate, or supply a documented mechanism and timing?
+
+### G1 and the "don't know" answers: unknowns become swept parameters
+
+You could not answer the four tilt questions. Under R2 an unknown is tagged `[F]` and swept, never guessed. So G1 is now a **feasible-region calculation**, not a single pass or fail.
+
+**Conditions** (all in m): `T` = tilt at the south crest, `U` = extra uplift at the Grandview crest (isostatic plus faulting), `L` = lake stage at overflow.
+- **A (spill at the crest):** 2,296 - T - U <= L
+- **B (north contained):** 1,713 + T >= L
+- **C (south contained):** the Coconino col, 1,975 m if untilted, must stay above L. If the tilt plane extends south, it is lowered by about 1.65 m per meter of `T` (my extrapolation, not in the paper).
+
+| Lake stage L | Tilt extends south? | Result |
+|--------------|---------------------|--------|
+| 1,750 m (mapped rising-lake terraces) | No | Feasible if T >= 37 and T + U >= 546 |
+| 1,750 m | Yes | Feasible only for T between 37 and 136, which needs U of 410-509 m |
+| **1,860 m (Austin et al. overflow level)** | **No** | **Feasible if T >= 147 and T + U >= 436.** With T = 305, U >= 131 m |
+| 1,860 m | Yes | **No feasible T or U** (needs T >= 147 and T <= 70) |
+| 1,975 m (the col itself) | No | Feasible if T >= 262 and T + U >= 321. With T = 305, U >= 16 m |
+| 1,975 m | Yes | **No feasible T or U** |
+| 2,100 m and above, including the mapped 2,250 m | Either | **No feasible T or U.** The lake would drain over the 1,975 m col first |
+
+**What this says:**
+1. **A pass exists only if the tilt does not extend south of the river** and the lake stage sits between about 1,750 m and 1,975 m. Higher stages, including the 2,250 m Bidahochi deposits, cannot be contained by the modern col under any tilt of the north side alone.
+2. The needed extra uplift `U` falls from 131 m at L = 1,860 m to about 16 m at L = 1,975 m, at T = 305 m. So the result is very sensitive to the lake stage.
+3. **G1 status: CONDITIONAL.** The gate passes inside the region above and fails outside it. Nothing later can be reported as a tested result outside that region.
+
+**How the untested assumption P9 enters the model:**
+- **Uplift history:** `dZ(t)` is a front-loaded function (fast right after the Flood, slowing later). Total uplift and decay time are `[F]`. For 305 m, a decay time of 300 yr gives an initial rate of about 1 m/yr, 100 yr about 3 m/yr, 1,000 yr about 0.3 m/yr. The flat average over the whole window is 66-78 mm/yr (95-112 mm/yr if `T + U` = 436 m).
+- **Rate flag (R3):** rates like these are far above documented long-term tectonic and glacial-rebound rates (my recollection: about 10 mm/yr for the fastest mountain uplift and about 30-40 mm/yr for the fastest glacial rebound; to be verified). A documented mechanism is needed. One candidate that stays inside R1 is repeated fault slip in large earthquakes (single events of a few to about 10 m are documented). The model would then count the events needed, for example 30 or more to reach 305 m, and report the count.
+- **Soft sediment:** rock strength becomes a function of time since deposition, with a "soft" multiplier `[F]` bounded by measured strengths of unlithified sand and mud. It feeds Gate G3, and the wall-stability check G3b.
+
+**What the Snelling folds can and cannot support:**
+- **Read so far:** the titles you gave, plus a search summary. Snelling's Carbon Canyon paper concerns whether the Tapeats Sandstone was lithified before or after folding, arguing it was folded while soft. I have **not** read the four papers. A published critique of this model exists (California State University, Northridge, "Critical Analysis of Snelling's Model for the Folding and..."; and a Peaceful Science review). I have not read those either.
+- **The interpretation is contested,** because lithified sandstone can also bend slowly under burial pressure. The deciding evidence is microscopic (whether grains fractured or slid past each other, and when the cement formed). That must come from the papers.
+- **Even if the Tonto layers were soft when folded,** that dates the folding relative to their deposition. It does not date the **post-breach tilt** of the Kaibab region. In Austin et al. the Kaibab monocline and upwarp form **before** canyon erosion (they confined the lake), and the more than 300 m tilt comes **after** the breach (p. 163). The folds bear on the first event, not on the tilt rate.
+- **Soft layers at the base do not show the upper layers were soft.** The strata that matter for the breach (Kaibab Limestone, Coconino Sandstone) need their own evidence.
+- **Wall stability is a physical check.** Soft sand slumps at gentle angles (roughly 30-35 degrees), while the canyon walls are steep. The model must show whether the walls stood as cliffs during and after carving, or slumped and widened. G3b tests this against the modern canyon shape.
+
+**Sweep ranges to use unless you say otherwise:** `T` 0-450 m, `U` 0-300 m, `L` 1,750-1,975 m (plus a comparison run at 2,250 m to show the failure), tilt extends south: yes or no, uplift decay time 50-2,000 yr, soft-strength multiplier 0.01-1.
+
+### P9 evaluated: the Snelling fold papers and a critique
+
+**Read (abstracts, timing sections, post-Flood tectonics, conclusions):** Snelling, A.A., *Answers Research Journal*: Carbon Canyon Fold (16:1-124, 2023); Monument Fold (16:301-432, 2023); Whitmore Helipad Fold (17:63-192, 2024); Matkatamiba Fold (17:479-611, 2024). Extracted text in `refs/snelling/` (the four PDFs, about 110 MB each, were deleted to save disk space; re-download from the Answers Research Journal site if figures are needed). Critique read: Collins, L.G., 2022, "Critical Analysis of Snelling's Model for the Folding and Origin of the Tapeats Sandstone" (`refs/csun_critique.pdf`). I have **not** read the Peaceful Science review, and I searched for no independent replication.
+
+**What the papers claim (as stated by the author):**
+- Bent beds in the Tapeats (Carbon Canyon, Monument), Bright Angel (Whitmore Helipad) and Muav (Matkatamiba) show none of the expected ductile features (no slickensides in most cases, no hinge thickening, no deformation lamellae or kink bands, no grain-boundary sliding), and the quartz or calcite cement is undisturbed. He concludes they were folded **before cementation**.
+- **Timing in his model:** deposition in the first weeks of the Flood year; folding "late in the Flood year, or as the Flood year ended" (Laramide uplift and monoclines), "less than a year after rapid burial"; cementation "only subsequently". He notes a debate: Whitmore and Garner (2008) put the Laramide at the end of the Flood year and into the early post-Flood years, and Clarey (2020) puts it inside the Flood year.
+- The folded beds sat under an estimated 3,300-4,500 m of overburden at about 110-130 C in his model.
+
+**Measured post-Flood tectonic data cited in the same papers (Whitmore Helipad paper, pp. 177-178):**
+
+| Item | Value |
+|------|-------|
+| Hurricane Fault slip rate (Amoroso et al. 2004, as cited) | **0.15-0.25 mm/yr** |
+| Displacement of Quaternary basalts, Uinkaret Plateau (Billingsley and Wellmeyer 2003, as cited) | **6-8 m** |
+| Micro-earthquakes in the region | slips of several centimeters |
+| 1992 St. George earthquake, Hurricane Fault | magnitude 5.8 |
+| Butte Fault (East Kaibab Monocline) | no similar micro-earthquakes: not seismically active |
+| Snelling's own summary | "imperceptible earth movements" since the Laramide uplift and since the canyon was carved |
+
+**What this means for P9:**
+1. **Supports:** the Kaibab monocline and upwarp formed early, before the layers were cemented (if the microscopic evidence stands). That matches Austin et al., who form the upwarp **before** the canyon.
+2. **Does not support a post-breach tilt or a fast early post-breach uplift.** The soft-state evidence dates the **folding** (Flood year, per the author). The 300 m tilt is a separate post-breach event with no evidence in these papers.
+3. **Measured rates contradict the tilt:** over 4,600 years, 0.15-0.25 mm/yr gives about **0.7-1.2 m** of slip, and the largest cited offset is 6-8 m. The tilt needs at least T = 147 m (about 32 mm/yr) and probably 305 m (66-78 mm/yr). That is **about 130-520 times** the measured fault rate, and 40-50 times the largest cited offset. **OUT-OF-RANGE on the measured record** under R3.
+4. **Conflict inside the young-earth literature:** Snelling calls post-Flood movement "imperceptible", while Austin et al. need more than 300 m of post-breach tilt.
+5. **Layer mismatch:** the papers cover the Tonto Group at the base. The layers that form the dam and walls (Kaibab, Toroweap, Coconino) are not tested, and the folded beds were deep and hot in his model, unlike near-surface conditions at breach.
+6. **No time limit on softness:** the papers say cementation came "subsequently" but give no duration. So the soft-state multiplier at breach time stays `[F]`. It is most plausible for Scenario A (breach within years) and least for Scenario B (500-700 years).
+7. **Contested cementation:** Collins (2022, a website essay, not peer reviewed, and aimed at Snelling's earlier Tapeats work and a summary article, not these four papers) argues silica cement cannot form in days or months. That is a claim about rates that the model can test against measured cementation rates.
+8. **Provenance (R2):** the four papers appear in the publisher's own journal. Sample descriptions and thin-section observations are usable as data. The interpretation (soft-sediment versus ductile) is a hypothesis until independently checked.
+
+**Updated G1 status:** on the **measured** post-Flood tectonic rates, G1 **FAILS** (the crest needs T + U of at least 321-436 m, and the measured record supports about 1 m, or 6-8 m at most). It passes only if the tilt is allowed to be an OUT-OF-RANGE parameter.
+
+### Support for option 3: searching for a documented mechanism for the post-breach tilt
+
+**The invariant requirement.** Without a tilt, the modern terrain spills **north** over Telegraph Flat (1,713 m) long before the lake could reach the Grandview crest (2,296 m). Whatever the lake stage, a Kaibab breach needs the crest to end up at or below the lake and the north pass at or above it. Adding the two conditions gives a **minimum differential movement of 2,296 - 1,713 = 583 m** between the crest and the north pass since the breach (unless something else blocks the north pass; Austin et al. mention a rock dam east of Lees Ferry, which is a separate hypothesis). Over 4,599 years that is at least **127 mm/yr**.
+
+**Documented rates and amounts found (searches, not full reads):**
+
+| Observation | Value | Source |
+|-------------|-------|--------|
+| Fastest documented glacial-rebound uplift, upper Glacier Bay, Alaska | **32 mm/yr** (peak 34 mm/yr near Yakutat); about 5.5 m in about 250 years | NPS; Larsen et al. 2004/2005, *Geophys. J. Int.* 158:1118 |
+| Ice removed there | at least 2,500 km3 | Larsen et al. |
+| Largest single-earthquake uplift, 1964 Alaska (subduction megathrust) | **13-15 m** (Montague Island) | USGS |
+| Lake Bonneville rebound under a 300 m deep lake | about **80 m** (ratio about 0.27), little at the edge | Oard 2021 citing Austermann et al. 2020 |
+| Regional fault rate, Hurricane Fault | 0.15-0.25 mm/yr; 6-8 m offset in Quaternary basalts | Snelling, as cited |
+
+**Candidate mechanisms tested:**
+
+| # | Mechanism | Documented limit | What it can supply here | Verdict |
+|---|-----------|------------------|-------------------------|---------|
+| 1 | **Rebound after the lake drained** (Austin et al.'s isostatic term) | Up to about 0.27-0.3 times the water depth at the lake center, little at the edge. Rate up to about 32 mm/yr for decades to centuries | Published mean depth 241 m (12,500 km3 over 51,800 km2, at the 2,135 m stage) gives about 65-70 m at the center and roughly 35 m or less at the crest. It is a **bulge under the basin, not a north-south tilt.** My rough DEM check (canyon leakage not fully excluded) gives depths of the same order. | Can supply **tens of meters of `U`**, not the tilt. Rate within the documented maximum. |
+| 2 | **Rebound after canyon carving** (removed rock) | Physically established. Magnitude depends on plate flexure. The 4,100 km3 canyon is narrow compared with the plate's flexural wavelength, which cuts the response. Published flexural estimates (Lazear et al. 2013) not retrieved | Raises **both rims** about equally along the canyon axis. It does **not** tilt the north plateau down relative to the south. | Contributes to `U` only. To be computed with a flexure model. |
+| 3 | **Fault slip in large earthquakes** | 13-15 m per event on a subduction megathrust. Regional faults show 6-8 m cumulative since the basalts | 583 m needs about 40 events at the megathrust maximum, or about 70-100 times the largest regional offset. No megathrust under the plateau. Butte Fault is quiet. | **OUT-OF-RANGE.** |
+| 4 | **Young-earth "isostatic re-equilibration" after the Flood-year plate motions** (Whitmore and Garner 2008, as cited by Snelling; ICR reports about 5,000 ft of rise for the Four Corners late in the Flood) | No modern analog. About 1,500 m in a year is about 1.5 m/yr, roughly 45 times the fastest documented rate | The only stated source for fast uplift soon after the Flood. It places the uplift at the end of the Flood year and into early post-Flood years, so it fits a breach within years (Scenario A). The north-south differential is not specified. | **Candidate, unquantified,** rate OUT-OF-RANGE. |
+| 5 | Mainstream plateau tilting (Karlstrom et al. 2014) | Over millions of years (rates near 0.05-0.1 mm/yr) | Confirms the present northward geometry, but on a timescale P1 rejects | Not usable for timing. |
+
+**Result of the search:** **no documented mechanism supplies a 583 m north-south differential inside the window.** The best partial support is basin rebound, which can plausibly add tens of meters of `U` (not `T`) within the documented rate limit. Fast tilt must come from mechanism 4, which has no measured analog and no published north-south amplitude.
+
+**Gate status (unchanged on measured data):** G1 **FAILS**. Even the most favorable stage in the feasible region (1,975 m) still needs `T` of at least 262 m. The differential requirement of 583 m is about 4 times the fastest documented sustained rate and about 500-850 times the measured regional fault rate.
+
+**What to supply for option 3:** the primary text of Whitmore and Garner (2008), or any source that gives (a) the north-south amplitude of post-Flood uplift and (b) its decay time and a physical basis for it.
+
+### Can the "Noah's Pangea" uplift model be used? (user's own unverified model)
+
+**What I looked at (read only):** `Noah's Pangea/model/phase4_uplift.py`, `data/reference/mountain_uplift_checkpoints.csv`, and Section 4.2 of that project's `Outline.md`.
+
+**What it is:** an elevation-versus-time curve `h(t)` for three points (Mt. Elbert in the Rockies, Mont Blanc, Everest). The equilibrium height comes from standard Airy isostasy with real crustal thickness data. The rise is a fitted two-stage decay curve, followed by a damped-oscillation "bounce". Time constants are ordered using real present-day GNSS uplift rates (Rockies 100 yr, Alps 150 yr, Everest 250 yr). Present-day rates are injected as the final rate (Rockies 0.25 mm/yr). Its own author notes this "makes the present-day predicted rate match real data by construction, not by independent derivation" and is "NOT validation".
+
+**Rockies (Elbert) values in the file, and the rates they imply:**
+
+| Interval | Elevation change | Average rate | Versus fastest documented (32-34 mm/yr) |
+|----------|------------------|--------------|------------------------------------------|
+| Flood year (Day 0 to Day 371) | 500 to 527 m | 0.03 m/yr | below |
+| Year 1 to Year 10 | 527 to 1,084 m | about 62 m/yr | about 1,900 times |
+| Year 10 to Year 100 | 1,084 to 3,051 m | about 22 m/yr | about 650 times |
+| Year 100 to Year 400 | 3,051 to 4,420 m | about 4.6 m/yr | about 140 times |
+| After Year 400 | flat at about 4,400 m (0.25 mm/yr tail) | 0.25 mm/yr | matches GNSS |
+
+**Verdict: usable in a limited way, not as evidence, and not to clear G1.**
+
+**Can be used (tagged `[A]`, never `[M]`):**
+1. **Time base:** Day 0 as the start of the Flood, so Grand Canyon events can be placed on the same clock as the Pangea model.
+2. **Uplift-history shape for the sweep:** a front-loaded curve with decay time about 100 yr (Rockies) to 250 yr (Everest). This fits inside the planned 50-2,000 yr sweep.
+3. **Tail constraint:** measured present-day GNSS rates (Rockies below 1 mm/yr) are real data `[M]` and can bound the late part of the curve.
+
+**Cannot be used:**
+1. **It has no north-south differential.** The curve is for a point proxy (Elbert, about 600 km away), not the Colorado Plateau or the Kaibab Upwarp. **If the whole plateau rose in proportion to one curve, the crest would stay above the Telegraph Flat pass at every time,** so the lake would always spill north first. G1 needs a post-breach **differential** of at least 583 m. A uniform rise cannot supply it, and earlier in the curve it would shrink the crest-pass difference (at Year 10 only about 15 percent of the modern relief exists).
+2. **Rates are out of range.** Even the slowest useful stretch (about 4.6 m/yr) is about 140 times the fastest documented rate. It replaces one unsupported assumption with another at higher rates.
+3. **It is calibrated to its end state,** so it is not an independent test.
+4. **Timeline conflict with the fold papers (P9):** Snelling places the Laramide folding within the Flood year (beds soft less than a year after burial). In the Pangea curve the Rockies gain only 27 m in the Flood year and most of the rise happens in Years 1-400. If the Kaibab monocline formed on that schedule, the Tonto beds would have to stay soft for decades, which no paper reviewed supports. The Himalaya curve also overshoots to 12,105 m at Year 100 against a real 8,849 m.
+
+**What would make it useful for G1:** a spatial model for the Colorado Plateau region with a north-south differential and a stated physical basis. Candidates: the plate underplating pattern Snelling describes, or crustal thickness differences from the CRUST1.0 data already used in that project.
+
+### Regional field for G1 (work started at your request)
+
+**Formulation.** At breach time each barrier's elevation is `modern + D`, where `D` = (missing cover restored) minus (uplift since the breach). G1 passes only if the Grandview crest is the **lowest** outlet: `crest_paleo <= min(north_paleo, west_paleo)`. Code: `model/g1_field.py`. Output: `data/dem/g1_barriers.json`. Two treatments of the incised canyons were run: as walls, and filled by a rim-to-rim closing surface (a pre-canyon proxy).
+
+**Barrier elevations (m) and their method spread:**
+
+| Barrier | Value | How found |
+|---------|-------|-----------|
+| Crest (Grandview / South Rim high) | **2,296** | DEM maximum `[M]` |
+| Lowest outlet to the north | **1,713** (Austin's Telegraph Flat point, DEM-checked) to **1,798** (route search, canyons filled, bottleneck on the Marble Platform, 36.33 N, -111.71 W) | `[M]` / `[D]` |
+| Lowest outlet to the west and south (Coconino col) | **1,975** (canyons walled, col at 35.598 N, -111.940 W) to **1,887** (canyons filled, 5 km closing gives 1,975 again) | `[D]` |
+
+The method spread is about 90 m. It does not change the conclusion below. Routes leaving the DEM window were not seen, so these are upper bounds.
+
+**Requirement at breach time.** The crest must go from the **highest** of the three barriers to the **lowest**:
+- `D_north - D_crest >= 498 to 583 m`
+- `D_west - D_crest >= 321 to 409 m`
+
+**Field families tested against this:**
+
+| Field | Outcome | Rate or size needed |
+|-------|---------|---------------------|
+| **Uniform or proportional uplift** (the Pangea curve) | Preserves the ordering (crest stays highest). **Cannot pass.** | n/a |
+| **Planar north-south tilt** (Austin et al.) | Meets the north requirement (2T of at least 583 m) but tilts the southern col down as well. **Fails the west requirement** unless the tilt stops at the river. | T of at least 249-292 m; at least 108-127 mm/yr average |
+| **Local post-breach upwarp of the crest region** (Austin's faulting plus isostasy) | Meets both, but the crest must rise 498-583 m against the north and 321-409 m against the col, over a wavelength of about 60-120 km, a gradient of at least 5 m/km | at least 108-127 mm/yr; about 3-4 times the fastest documented sustained rate |
+| **Cover restoration** (Douglass-style, cover removed after the breach) | Needs `E_north - E_south` of missing cover. Measured remnant relief (a crude lower bound, volcanic cones not removed): p99 about 493 m in the north, about 288 m in the south, so about **200 m** N-S differential in the DEM, below the 498-583 m needed. Isostatic rebound recovers up to about 82 percent of removed rock, so a **net** 583 m of lowering needs 583 to about 3,240 m of removal | Data gap: no measured isopach. Conflicts with Snelling (Mesozoic strata stripped in the Flood year) |
+| **Blocking dams at the outlets** (Austin's rock dam east of Lees Ferry is a related idea) | Dam heights of 498-583 m (north) and 321-409 m (west) | The tallest natural dam I recall (Usoi, Tajikistan) is about 560 m, to be verified. Two at once is outside the documented range |
+
+**Result.** No regional field found is both physically documented and able to invert the barrier order. The **specification** a candidate field must meet is now explicit (above). The Pangea project can be checked against it if it can output `D(x, y)` for the Colorado Plateau region.
+
+**Gate status:** G1 unchanged, **FAIL on measured data.** Feasible only with a field meeting the two differentials, at rates 3-4 times the fastest documented (local upwarp), or with data that do not yet exist (isopach, dam evidence).
+
+### Regional field result from Noah's Pangea Phase 14 (hand-back received)
+
+**Source:** `Noah's Pangea/results/grand_canyon_field_handoff.md` (generated by `phase14_handoff.py`). I read the hand-back and checked the arithmetic (needed rates, and the 34 mm/yr times the window); it is consistent. I did not re-run their code, and their inputs tagged `[F]` include secondary-source values.
+
+**Correction to my own files:** the Pangea project found that `data/dem/g1_barriers.json` listed `north_pass` = 2,255.9 m at 35.208 N. That was an artifact of a canyons-walled route wandering to the far south edge of the DEM, and it did not match the Outline. It is **withdrawn**. `model/g1_field.py` and the JSON were regenerated. With canyons walled there is no route to the north-west target inside the window. With canyons filled the north outlet is 1,798 m at 36.33 N, -111.71 W. The Telegraph Flat point is 1,713 m. The Outline values were right, and the file now agrees with them.
+
+**Verdict of Phase 14: the requirement is not met by any physically documented parameter set.**
+
+| Finding | Value |
+|---------|-------|
+| Runs reaching both differentials with `[F]` swept over documented **ranges** (six ensembles of 2,500) | 23-29 percent, but only through restoring and then stripping cover: at least about 542 m (median about 1,452 m) at a window-mean rate of at least about 121 mm/yr (median about 336). Highest documented denudation rate cited: about 30 mm/yr. No run had every input inside its documented range |
+| Same draws **capped at documented rates** (cover removal at most 30 mm/yr, fault slip at most 0.25 mm/yr) | **0 of 15,000 runs** |
+| Best joint fraction of the requirement inside documented rates | 0.24-0.36; short by a factor of 2.8-4.1 |
+| Fastest documented sustained rate (34 mm/yr) over the whole window | at most 156 m (Scenario A) or 136 m (B), against 499-583 m needed |
+
+**Mechanisms (central values, Scenario A):**
+
+| Mechanism | North (N1) | North (N2) | West | Note |
+|-----------|-----------:|-----------:|-----:|------|
+| (a) CRUST1.0 isostatic footprint | -408 | -340 | +236 | Wrong sign for the north |
+| Lake unloading | +13 | +1 | -2 | Tens of m at most |
+| Canyon unloading | +33 | +7 | +30 | Tens of m |
+| Fault slip | +0.3 | 0 | -0.1 | Centimeters to decimeters |
+| Removal of restored cover | +216 | +197 | +310 | Right sign and size, but at rates above the documented maximum |
+
+**Other findings carried into this project:**
+- The west differential alone can be reached inside documented rates (mechanism a, thin crust under the col), but that same choice worsens the north differential. Hence the joint result.
+- **Stage conflict:** in Scenario A with the Pangea timing the paleo crest at breach is about 870 m, far below any claimed lake stage (1,750-2,250 m).
+- **Residual present-day rate:** the physics runs leave 1.8-3.2 mm/yr, against a GNSS bound below 1 mm/yr.
+- The Austin tilt gives north differentials of +610 (N1) and +205 (N2) but fails the west differential when the plane extends south (-198), and needs 133-153 mm/yr with no mechanism.
+
+**My assessment.** This is an independent check of my own analysis. It reaches the same conclusion by a different route, and it includes the case I expected to be the strongest (cover removal). Two points I would keep open:
+1. **The 30 mm/yr cap is a long-term denudation rate.** The scenario's own premise is catastrophic erosion, and documented catastrophic analogs (Toutle 1982, Canyon Lake Gorge 2002, the Missoula floods) erode far faster **locally**. None of them strips hundreds of meters across a region. Stripping about 500 m of cover over even 10,000 km2 is about 5,000 km3, more than the 4,100 km3 canyon, and it would add to the sediment budget (Gates G2 and G4). A rerun of the cover mechanism with a cap taken from documented **regional-scale** catastrophic erosion would be a fair test.
+2. **Unverified inputs:** cover-thickness maximum (about 1.6 km) and the rock-density range rest on secondary sources.
+
+**Gate status: G1 FAIL, now confirmed by two independent analyses inside documented ranges.**
+
+**Options:**
+1. **Stop** with G1 recorded as FAIL. Section 14 becomes the final gap table ("what would have to be true").
+2. **Run flagged:** simulate and illustrate the scenario with FAIL and OUT-OF-RANGE labels on every output.
+3. **Rerun the cover mechanism** with a documented catastrophic regional-erosion cap, and add its sediment volume to G2 and G4.
+
+### Outlet ladder and wall-volume analysis (user's Steps 1-7 implemented)
+
+**Code and data:** `model/fetch_dem_basin.py` (6 arc-second DEM, lat 34.0-37.6, lon -113.5 to -107.5, `data/dem/dem_6as_basin.tif`); `model/g1_outlets.py` (outlet ladder, `data/dem/g1_outlet_ladder.json`); `model/g1_mincut.py` and `model/g1_tradeoff.py` (minimum wall volume, `g1_mincut_results.json`, `g1_tradeoff.json`). Canyons are filled with a rim-to-rim closing surface. Grids are block-averaged to about 360 m (ladder) and about 720 m (wall volume).
+
+**Sign correction to the proposed equation.** With erosion `dE`, deposition `dS` and uplift `dU` all measured **since the breach**, the modern surface is `z_modern = z_breach - dE + dS + dU`, so `z_breach = z_modern + dE - dS - dU`. The pasted version had the `dE` and `dU` signs reversed. In the same way, the required erosion difference is `E_i - E_G >= D_i - (U_G - U_i) + (S_i - S_G)`: uplift at the crest **reduces** what is needed, and deposition at an outlet after the breach **increases** it. This is what I used.
+
+**Step 1: outlet ladder (minimax saddle H_i to the domain edge, each outlet blocked in turn).**
+
+| Rank | H_i (m) | Pour cell | Region |
+|------|--------:|-----------|--------|
+| 1 | 1,797.8 | 36.328 N, -111.705 W | Marble Platform / Cedar Ridge rim, drains north |
+| 2 | 1,827.5 | 36.365 N, -111.518 W | Marble Platform, north |
+| 3 | 1,828.1 | 36.298 N, -111.768 W | Nankoweap / Cedar Ridge |
+| 4 | 1,831.7 | 36.612 N, -111.418 W | Marble Platform, north |
+| 5 | 1,841.6 | 36.175 N, -111.798 W | Colorado / LCR confluence |
+| 6-13 | 1,857-1,913 | 36.1-36.5 N, -111.8 to -111.1 W | Marble Platform / Echo Cliffs rim |
+| 14 | 1,949.5 | 35.745 N, -109.642 W | Eastern rim |
+
+**Findings:** the **lowest outlets are a long, broad rim from 36.1 to 36.6 N on the Marble Platform, draining north at 1,798-1,950 m.** Telegraph Flat (1,713 m) lies downstream of that rim, so it is not an independent outlet: water has to cross the Marble Platform first. The Grandview crest (2,296 m) is above every ladder outlet. A full outlet set below 2,296 m contains dozens of segments.
+
+**Steps 2-4: differential and missing term (maximum documented uplift difference 34 mm/yr times 4,594 yr = 156 m, all at the crest, none at the outlets, no deposition).**
+
+| Outlet | H_i (m) | D_i = 2,296 - H_i | Missing term R_i = D_i - 156 |
+|--------|--------:|-------------------:|------------------------------:|
+| Marble Platform (rank 1) | 1,798 | 498 | **342 m** |
+| Telegraph Flat point | 1,713 | 583 | 427 m |
+| Colorado / LCR confluence rim (rank 5) | 1,842 | 454 | 298 m |
+| Coconino col | 1,887-1,975 | 321-409 | 165-253 m |
+
+**Step 5: minimum volume (minimum vertical-wall cut that closes every outlet at level L).** `L` is the paleo crest elevation, so `X = 2,296 - L` is the uplift at the crest since the breach. The volume is a **lower bound** (a wall about 0.65 km thick; a real embankment or cover sheet is wider, by a factor of about 1-3 for a 1:3 embankment).
+
+| X (m) | Average rate (mm/yr) | L (m) | Wall volume (km3) | Largest raise (m) | Segments of at least 0.05 km3 | Largest segment (km3) |
+|------:|---------------------:|------:|------------------:|------------------:|------------------------------:|----------------------:|
+| 0 | 0 | 2,296 | 88.1 | 628 | 19 | 41.9 |
+| 100 | 22 | 2,196 | 48.5 | 655 | 19 | 8.8 |
+| **156** | **34 (documented maximum)** | 2,140 | **32.2** | 599 | 17 | 7.2 |
+| 200 | 44 | 2,096 | 22.6 | 555 | 15 | 5.9 |
+| 300 | 65 | 1,996 | 9.2 | 409 | 6 | 4.1 |
+| 400 | 87 | 1,896 | 2.0 | 98 | 4 | 1.3 |
+| 436 | 95 | 1,860 | 0.7 | 62 | 2 | 0.6 |
+
+**Reading the tradeoff:** every row breaks a documented limit. Below X = 156 m the uplift rate is legal, but at least 32 km3 of blocking material (up to about 600 m high, in 17 separate stretches, several of 5-7 km3) must have stood and then disappeared. For reference, the tallest natural dam I recall is about 560 m and about 2 km3 (Usoi; to be verified). Above 156 m the wall shrinks (0.7 km3 at X = 436 m), but the uplift rate is up to 2.8 times the documented maximum. **No point on this frontier satisfies both.** The wall segments near the largest raises (for example 36.54 N, -111.24 W, 204 km long, mean raise 322 m at X = 0) sit along the Marble Platform / Echo Cliffs rim, which is where the Douglass-style scarp-retreat restoration would apply.
+
+**Caveat:** at the 3 km closing radius the widest reaches of the Grand Canyon are not fully filled, so a few wall segments (for example near 36.09 N, -112.15 W) may cross unfilled canyon. Treat segment locations as candidates to inspect, not findings.
+
+**Step 6: rates.** The rate for any raise `R` is `R / 4,594 yr`: 342 m needs 74 mm/yr (Marble Platform), 427 m needs 93 mm/yr, and the mean segment raises (216-322 m) need 47-70 mm/yr. Every one exceeds the documented maximum for the process that would supply it (34 mm/yr for rebound; about 30 mm/yr for long-term denudation).
+
+**Step 7: what an event would leave (evidence to look for).** The question is no longer a rate but whether an event capable of the required volume left physical evidence:
+- **Uplift of X = 150-450 m after the breach:** tilted or warped post-breach features (lava-dam remnants, river gravels, terraces, cave levels), geodetic and fault-offset records, seismites.
+- **Blocking dams or cover at the ranked outlets:** dam or landslide or lava deposits and scars at the listed segments, and outburst or overtopping deposits below them.
+- **Removed material (32-88 km3 for the wall, much more for a cover sheet):** matching deposits in the downstream sinks (lower Colorado corridor, Lake Mead area, delta) with the right provenance, plus scour surfaces and channels through the outlet regions. The canyon itself is 4,100 km3, so any additional volume is measurable against it.
+
+**Gate status:** G1 unchanged (FAIL inside documented ranges). The analysis now gives an explicit **Pareto frontier**, so any proposed mechanism can be located on it and its physical evidence sought.
+
+### Option 3 investigated: the Marble Platform cover route
+
+**Why this route:** the Marble Platform rim (36.1-36.6 N) holds the lowest outlets (1,798-1,950 m) and is where scarp-retreat restoration (Vermilion and Echo Cliffs) would apply. Rank 1 needs a raise of 342 m at X = 156 m (Step 4).
+
+**Geometry check (measured, canyon-filled DEM, about 360 m grid).**
+
+| Latitude | Platform level (m) | Nearest escarpment east | Escarpment crest above platform | Distance from the saddle longitude |
+|---------:|-------------------:|-------------------------|--------------------------------:|-----------------------------------:|
+| 36.33 (the saddle) | 1,797 | none within 36 km | not found | up to 36 km |
+| 36.45 | 1,809 | -111.58 W | **222 m** | 10.7 km |
+| 36.55 | 1,720 | -111.65 W | **379 m** | 4.7 km |
+| 36.65 | 1,494 | -111.68 W | **429 m** | 2.0 km |
+
+**Result A: the geometry is supported.** The needed raise (342 m) lies inside the measured remnant relief (222-429 m) a few tens of km north of the saddle. Cover thickness **at the saddle itself** is unknown `[F]`, because no remnant stands within 36 km of it. The relief is a lower bound of the original cover only where a remnant survives.
+
+**Result B: the sheet volume.** Lifting the platform region (36.10-36.70 N, -111.85 to -111.35 W) to the crest level needs cover of **797 km3** (L = 1,996), **1,227 km3** (L = 2,140) or **1,696 km3** (L = 2,296). This is region-limited, so a lower bound. Compare the 0.7-88 km3 of the wall analysis: a sheet costs 15-40 times more than a wall.
+
+**Result C: rates.**
+
+| Quantity | Required (breach to present, 4,594 yr) | Documented | Factor |
+|----------|----------------------------------------|------------|-------:|
+| Scarp retreat of 5-36 km | 1.1-7.9 m/yr | 0.5-6.7 mm/yr (Colorado Plateau, one 2006 study as reported; Kaibab cliff 0.5-0.6 mm/yr) | **about 160 to 16,000 times** |
+| Time at documented retreat rates | 4,594 yr | 0.75 to 72 million years for 5-36 km | n/a |
+| Sediment removed, 797-1,696 km3 | 0.17-0.37 km3/yr | Pre-dam Colorado River at Lees Ferry: 65.4 Mt/yr (1948-1962), about 0.026 km3/yr as rock | **about 7-14 times**, sustained 4,594 yr, for the platform sheet alone |
+| Catastrophic analog | one Canyon Lake Gorge (Texas, 2002): more than 1 mile long, more than 20 ft deep, 130-200 ft wide, cut in 3 days, about 0.0005 km3 | 1,227 km3 is about **2.6 million** such gorges | n/a |
+
+**Interpretation.** The Marble Platform route is the first one in which the **shape** of the answer is measured: enough cover survives nearby to have raised the rim by the needed 342 m. What fails is **time and volume**: the retreat needs millions of years at documented rates, and the removal needs 7-14 times the whole pre-dam Colorado sediment supply. This is exactly the geometry the Douglass-style model uses, with the millions of years the premise rejects. Catastrophic channel cutting is documented, but it removes about a thousandth of a cubic kilometer per event, and it is channelized, not a retreat of a 60 km cliff front.
+
+**Step 7 (evidence an event would have left):** a downstream deposit of at least 800-1,700 km3 of Moenkopi, Chinle and related material with the right provenance in the lower Colorado corridor, Lake Mead area and delta, on top of the 4,100 km3 canyon volume; scour surfaces across the platform; and cliff-line positions between the saddle and the present cliffs.
+
+**Gate status:** G1 unchanged (FAIL inside documented ranges). The cover route now has a measured shape and two quantified failures (rate and volume).
+
+### Option 3 investigated (second option 3): the dam route
+
+**Question:** can natural dams (landslide or lava) of the sizes the minimum-cut analysis needs, at the places it puts them, be matched by documented natural dams and by the local geology?
+
+**Documented natural dams used for comparison (from searches, not full reads):**
+- **Usoi (Tajikistan, 1911):** 567 m high, about 2 km3, about 1.4 km crest length. The largest natural dam on record.
+- **Grand Canyon lava dams (Hamblin 1994; Fenton et al.; Crow et al.):** at least 13 dams, 60-600 m high, mostly in a 15 km reach (Toroweap to Whitmore Canyon), the largest impounding a lake more than 600 m deep. These sit in the narrow **inner canyon**, after it was cut. The mainstream ages (100-630 ka) are excluded by P1; Snelling calls the basalts "Quaternary (post-Flood)".
+
+**Dam segments needed (X = 156 m, the documented uplift maximum; L = 2,140 m), with local geology:**
+
+| Location | Generalized geology | Extent | Largest raise | Volume | Versus Usoi (567 m, 2 km3, 1.4 km) |
+|----------|---------------------|-------:|--------------:|-------:|-------------------------------------|
+| 37.04 N, -112.17 W (Telegraph Flat) | Kaibab Limestone, Toroweap Formation | 39 km | 426 m | 7.2 km3 | 3.6 times the volume, about 28 times the length |
+| 37.07 N, -111.00 W | Glen Canyon Group sandstone | 15 km | **599 m** | 6.4 km3 | height at the record, 3.2 times the volume |
+| 35.79 N, -109.64 W | Holocene surficial deposits | 37 km | 193 m | 3.5 km3 | 1.8 times the volume |
+| 36.91 N, -110.80 W | Navajo, Kayenta, Moenave sandstones | 19 km | 294 m | 3.2 km3 | 1.6 times the volume |
+| 35.69 N, -111.85 W | Permian Kaibab / Toroweap / Coconino | 38 km | 171 m | 2.6 km3 | 1.3 times the volume |
+| 36.09 N, -112.15 W | Cambrian to Mississippian sedimentary | 11 km | 430 m | 2.1 km3 | probably a canyon-crossing artifact |
+
+Seventeen segments in all. **Every large segment sits on sedimentary rock.** Only the smallest segment on the frontier (35.60 N, -111.93 W, 26 m at X = 300, 0.05 km3) sits on basalt. So lava dams are geologically plausible for almost none of the requirement, and the rest would have to be landslide dams from sandstone or limestone terrain.
+
+**Along the frontier:**
+
+| X (m) | Rate (mm/yr) | Dam segments (at least 0.05 km3) | Tallest | Largest volume | Widest | Versus documented dams |
+|------:|-------------:|---------------------------------:|--------:|---------------:|-------:|------------------------|
+| 156 | 34 | 17 | 599 m | 7.2 km3 | 39 km | volume up to 3.6 times, width up to 28 times |
+| 300 | 65 | 6 | 409 m | 4.1 km3 | 18 km | volume 2.1 times, width up to 13 times |
+| 400 | 87 | 4 | **98 m** | **1.3 km3** | 25 km | height and volume within the record, width 18 times |
+| 436 | 95 | 2 | **62 m** | **0.6 km3** | 16 km | height and volume within the record, width 12 times |
+
+**Verdict.** The dam route fails on **either** side of the frontier:
+- **At legal uplift (X = 156 m or less)** the dams are too big: up to 3.6 times Usoi's volume, 8-28 times its length, in 17 places, on sedimentary rock.
+- **At dam sizes inside the record (X = 400-436 m)** the uplift rate is 87-95 mm/yr, which is 2.6-2.8 times the documented maximum. Those four dams are all on the Marble Platform rim (36.32 N, -111.75 W is 25 km long and up to 98 m high). At that size the "dam" is really a low sheet of cover, which is the cover route again.
+- No single documented dam spans the 10-40 km widths needed. Wide low structures exist for lava sheets, but the terrain here is not volcanic.
+
+**Step 7 (evidence a dam would have left):** landslide scars and debris fans on the flanking cliffs at each listed location; outburst-flood deposits and channels downstream when each dam failed; and, for the one basalt-covered segment, lava remnants (which persist and would already be in the modern DEM). None has been searched for at these locations.
+
+**Gate status:** G1 unchanged (FAIL inside documented ranges). All three main routes (uplift, cover, dams) have now been given measured shapes and quantified failures.
+
+### Option 3 investigated (third option 3): combination test
+
+**Question:** if each mechanism is used at its documented maximum, do the small shortfalls add up to a pass?
+
+**Caps used (all generous):**
+- **Uplift at the crest, `U`:** rate cap 34 mm/yr for the whole 4,594 yr = **156 m** (the fastest documented glacial rebound, sustained for the full window). Amplitude cap about **65 m** (lake unloading at most about 35 m at the crest, canyon unloading about 30 m; my Airy bound and the Pangea central values, `[F]`). Fault slip adds about 1 m at 0.25 mm/yr.
+- **Cover removal, `C`:** 30 mm/yr for the whole window = **138 m** (the highest cosmogenic denudation rate cited in the Pangea hand-back, in steep terrain; typical values are far lower).
+- **Dams:** the largest documented natural dam, Usoi: 567 m, 2 km3, 1.4 km crest length.
+
+The paleo crest is `L = 2,296 - U - C`. The dam residual is the minimum vertical wall needed at that `L`.
+
+| Case | L (m) | Wall volume (km3) | Segments | Tallest | Largest | Widest | Over volume cap | Over width cap |
+|------|------:|------------------:|---------:|--------:|--------:|-------:|----------------:|---------------:|
+| U = 156, C = 0 | 2,140 | 32.2 | 17 | 599 m | 7.2 km3 | 39 km | 5 | 17 |
+| **U = 156, C = 138 (everything at its rate cap)** | 2,002 | **9.7** | **6** | 415 m | 4.2 km3 | 23 km | **2** | **6** |
+| U = 65, C = 138 (amplitude-limited uplift) | 2,093 | 22.0 | 14 | 552 m | 5.8 km3 | 36 km | 3 | 14 |
+| U = 65, C = 0 | 2,231 | 61.2 | 17 | 690 m | 11.7 km3 | 67 km | 10 | 17 |
+
+**Reading it:**
+1. **Even with every mechanism at its documented maximum** (`U` = 156 m, `C` = 138 m), six dam segments remain. None exceeds the height record. Two exceed Usoi's volume (4.2 and 2.8 km3, that is 2.1 and 1.4 times). **All six are 4-16 times wider than Usoi's 1.4 km crest**, at 5-23 km.
+2. **With physically limited uplift** (`U` = 65 m) the residual grows to 14 segments and 22 km3, and three exceed the volume cap.
+3. **The cost of the cover part is itself large.** 138 m off the Marble Platform sheet (about 3,000 km2) is about 415 km3, or 0.09 km3/yr. That is about **3.5 times the pre-dam Colorado River sediment load at Lees Ferry** (about 0.026 km3/yr), for that one sheet.
+4. **No dams at all** (uplift and cover only): the Marble Platform needs `R` = 498 - 156 = **342 m** of cover, against a cap of 138 m: **short by 204 m (2.5 times).** Telegraph Flat needs 427 m: short by 289 m (3.1 times). With amplitude-limited uplift the shortfall is 295-380 m.
+
+**Verdict.** The shortfalls do **not** add up to a pass. At the most generous combination, thickness is 2.5-3.1 times short without dams, and with dams six dam segments remain that are too wide by 4-16 times and two too large by 1.4-2.1 times. Realistic uplift makes it worse. The residual is dominated by width: the terrain needs broad low sheets or embankments, not valley dams.
+
+**Gate status:** G1 unchanged. FAIL inside documented ranges, now also with all three mechanisms combined at their maximum.
+
+### Evidence Conflict Log (seed entries)
+
+| # | Observation | Scenario element | Status |
+|---|-------------|------------------|--------|
+| 1 | The published G1 evidence (Balakai Mesa deposits) and the spill-over model come from mainstream literature that places the lake at about 8 to less than 6 million years ago. | P1 (no millions-of-years timeframes) | **Excluded by user directive.** Only geometry and elevations are used as inputs (R8). The published dating is not used. Kept in the log for the record. |
+| 2 | Those sources say the lake was **fed by the Colorado River** (sediment fingerprinting of detrital zircons). | P4 (lake fed by Flood runoff or Ice Age meltwater) | **Excluded by user directive.** Water source stays A or B (P4). Kept in the log for the record. |
+| 3 | Present-day elevations are assumed unchanged (decision #3). The DEM shows a col at about 1,975 m, so a lake at 2,250 m is not contained by modern topography. One source also cites tectonic warping of the saddle. | Elevation-change assumption | **Contradicts the scenario as stated.** Blocking, see G1b. |
+| 5 | Reconstructed saddle at 2,240-2,285 m versus modern ground of 1,985 m within 6 km of the confluence. | Elevation-change assumption (decision #3) | **Unresolved.** Implies 255-300 m of missing rock at the saddle. Needs the missing-section thickness from the papers, and it adds excavation volume. |
+| 7 | Tilt model needs about 66-78 mm/yr average uplift inside the young-earth window. | R3 (observed ranges) | **Candidate OUT-OF-RANGE.** Needs documented mechanism. |
+| 8 | Bidahochi deposits at up to 2,250 m versus the 1,860 m lake stage in the tilt model. | Lake stage | **Unresolved.** See G1 re-stated under the tilt model. |
+| 9 | Snelling: post-Flood movement is "imperceptible"; measured fault rate 0.15-0.25 mm/yr, largest offset 6-8 m. Austin et al. need 300 m or more of post-breach tilt. | R3; tilt parameter T | **Contradicts the scenario on measured data.** |
+| 10 | Soft-sediment folding is dated by the author to the Flood year, not to the breach. | P9 (soft rock at breach) | **Unresolved.** Duration of softness not given. |
+| 11 | Noah's Pangea uplift curve (most rise in Years 1-400) versus Snelling (Laramide folding in the Flood year, beds soft under a year). | P9 timing | **Unresolved.** Needs a stated lithification time. |
+| 12 | Phase 14: paleo crest at breach about 870 m (Scenario A, Pangea timing) versus lake stages of 1,750-2,250 m. | Lake stage | **Contradicts the scenario.** |
+| 13 | Phase 14: physics runs leave a present-day residual uplift of 1.8-3.2 mm/yr versus a GNSS bound below 1 mm/yr. | R3, validation | **Unresolved.** |
+| 6 | Strontium-isotope and Bouse Formation timing arguments. | P1, P4 | **Excluded by user directive.** Bouse deposits kept only as a possible sediment sink (G4). |
+| 4 | Lake volume in the young-earth literature appears in Cedarville ICC 2025 poster and Canyon Ministries (Loper) material on shoreline elevation. | P3 | **To be reviewed** as hypothesis sources (not baseline data). |
+| Primary output medium: MP4 animation, static panels, interactive web viewer? | Static panels plus MP4 first, web viewer later |

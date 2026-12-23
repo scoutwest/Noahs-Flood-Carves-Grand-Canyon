@@ -1,0 +1,195 @@
+{
+ "U=156 (rate cap), C=138": {
+  "L": 2002.0,
+  "total_wall_km3": 9.65,
+  "n_segments": 6,
+  "tallest_m": 415,
+  "largest_km3": 4.2,
+  "widest_km": 23,
+  "n_over_volume_cap": 2.0,
+  "n_over_height_cap": 0,
+  "n_over_width_cap": 6,
+  "segments": [
+   {
+    "lat": 37.068,
+    "lon": -111.002,
+    "extent_km": 15,
+    "max_raise_m": 415,
+    "volume_km3": 4.2
+   },
+   {
+    "lat": 37.03,
+    "lon": -112.15,
+    "extent_km": 23,
+    "max_raise_m": 288,
+    "volume_km3": 2.93
+   },
+   {
+    "lat": 36.123,
+    "lon": -112.183,
+    "extent_km": 10,
+    "max_raise_m": 219,
+    "volume_km3": 1.08
+   },
+   {
+    "lat": 36.93,
+    "lon": -110.823,
+    "extent_km": 13,
+    "max_raise_m": 156,
+    "volume_km3": 0.92
+   },
+   {
+    "lat": 37.159,
+    "lon": -112.224,
+    "extent_km": 5,
+    "max_raise_m": 91,
+    "volume_km3": 0.21
+   },
+   {
+    "lat": 35.597,
+    "lon": -111.93,
+    "extent_km": 7,
+    "max_raise_m": 32,
+    "volume_km3": 0.07
+   }
+  ]
+ },
+ "U=65 (amplitude cap), C=138": {
+  "L": 2093.0,
+  "total_wall_km3": 21.99,
+  "n_segments": 14,
+  "tallest_m": 552,
+  "largest_km3": 5.75,
+  "widest_km": 36,
+  "n_over_volume_cap": 3.0,
+  "n_over_height_cap": 0,
+  "n_over_width_cap": 14,
+  "segments": [
+   {
+    "lat": 37.054,
+    "lon": -112.17,
+    "extent_km": 35,
+    "max_raise_m": 379,
+    "volume_km3": 5.75
+   },
+   {
+    "lat": 37.068,
+    "lon": -110.999,
+    "extent_km": 15,
+    "max_raise_m": 552,
+    "volume_km3": 5.63
+   },
+   {
+    "lat": 36.912,
+    "lon": -110.798,
+    "extent_km": 19,
+    "max_raise_m": 247,
+    "volume_km3": 2.31
+   },
+   {
+    "lat": 36.111,
+    "lon": -112.182,
+    "extent_km": 12,
+    "max_raise_m": 310,
+    "volume_km3": 1.75
+   },
+   {
+    "lat": 35.687,
+    "lon": -111.85,
+    "extent_km": 36,
+    "max_raise_m": 124,
+    "volume_km3": 1.59
+   },
+   {
+    "lat": 35.772,
+    "lon": -109.709,
+    "extent_km": 25,
+    "max_raise_m": 146,
+    "volume_km3": 1.54
+   },
+   {
+    "lat": 37.58,
+    "lon": -112.031,
+    "extent_km": 17,
+    "max_raise_m": 128,
+    "volume_km3": 1.15
+   },
+   {
+    "lat": 34.205,
+    "lon": -110.045,
+    "extent_km": 11,
+    "max_raise_m": 96,
+    "volume_km3": 0.57
+   }
+  ]
+ },
+ "U=65 (amplitude cap), C=0": {
+  "L": 2231.0,
+  "total_wall_km3": 61.24,
+  "n_segments": 17,
+  "tallest_m": 690,
+  "largest_km3": 11.71,
+  "widest_km": 67,
+  "n_over_volume_cap": 10.0,
+  "n_over_height_cap": 2,
+  "n_over_width_cap": 17,
+  "segments": [
+   {
+    "lat": 37.122,
+    "lon": -112.215,
+    "extent_km": 67,
+    "max_raise_m": 596,
+    "volume_km3": 11.71
+   },
+   {
+    "lat": 37.07,
+    "lon": -110.997,
+    "extent_km": 16,
+    "max_raise_m": 690,
+    "volume_km3": 7.84
+   },
+   {
+    "lat": 35.789,
+    "lon": -109.624,
+    "extent_km": 42,
+    "max_raise_m": 284,
+    "volume_km3": 7.17
+   },
+   {
+    "lat": 34.255,
+    "lon": -110.262,
+    "extent_km": 61,
+    "max_raise_m": 234,
+    "volume_km3": 6.52
+   },
+   {
+    "lat": 36.888,
+    "lon": -110.762,
+    "extent_km": 24,
+    "max_raise_m": 385,
+    "volume_km3": 5.36
+   },
+   {
+    "lat": 35.735,
+    "lon": -111.879,
+    "extent_km": 42,
+    "max_raise_m": 259,
+    "volume_km3": 4.86
+   },
+   {
+    "lat": 37.501,
+    "lon": -111.412,
+    "extent_km": 41,
+    "max_raise_m": 244,
+    "volume_km3": 4.79
+   },
+   {
+    "lat": 37.59,
+    "lon": -112.033,
+    "extent_km": 22,
+    "max_raise_m": 301,
+    "volume_km3": 3.24
+   }
+  ]
+ }
+}

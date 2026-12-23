@@ -1,0 +1,13 @@
+# Hopi Lake Breach Model: testing a rapid carving of the Grand Canyon
+
+A data-grounded test of a young-earth scenario in which a lake east of the Kaibab Uplift (Hopi Lake) overtops
+its rim and carves the Grand Canyon quickly. The young-earth timeline is a stated premise, not a finding.
+Terrain, water, rock and sediment are checked against measured data, and failures are reported as failures.
+
+- **[Outline.md](Outline.md)** is the specification and lab notebook. Start with its status line.
+- `Gate-G1-Fail.md`, `Gate-G1-Fail2.md`: short briefs on the lake-level problem.
+- `model/`: Python code (numpy, scipy, rasterio). Run from this folder, for example `python -m model.phase2_knickpoint`.
+- `data/dem/`: USGS elevation data and derived results. `outputs/`: figures.
+
+Not included: third-party papers (`refs/README.md` lists them) and large rasters that `model/fetch_dem.py`,
+`model/fetch_dem_basin.py`, the merge scripts and `model/lakemead_predam.py` rebuild from USGS sources.

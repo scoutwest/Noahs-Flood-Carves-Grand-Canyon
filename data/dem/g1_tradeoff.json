@@ -1,0 +1,30 @@
+{
+ "100": {
+  "L": 2196.0,
+  "total_wall_km3": 48.47,
+  "max_raise_m": 655,
+  "n_segments_over_0p05_km3": 19,
+  "largest_segment_km3": 8.84
+ },
+ "200": {
+  "L": 2096.0,
+  "total_wall_km3": 22.55,
+  "max_raise_m": 555,
+  "n_segments_over_0p05_km3": 15,
+  "largest_segment_km3": 5.85
+ },
+ "300": {
+  "L": 1996.0,
+  "total_wall_km3": 9.21,
+  "max_raise_m": 409,
+  "n_segments_over_0p05_km3": 6,
+  "largest_segment_km3": 4.11
+ },
+ "400": {
+  "L": 1896.0,
+  "total_wall_km3": 2.01,
+  "max_raise_m": 98,
+  "n_segments_over_0p05_km3": 4,
+  "largest_segment_km3": 1.31
+ }
+}
