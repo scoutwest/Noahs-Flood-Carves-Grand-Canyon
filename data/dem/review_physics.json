@@ -1,0 +1,53 @@
+{
+ "weir_coeff": {
+  "textbook": 1.705,
+  "code": 0.614,
+  "code_is_low_by": 2.78
+ },
+ "calibration_depth_m": {
+  "code": 12.36,
+  "critical_depth": 5.46
+ },
+ "K_m_per_Pa_s": {
+  "old": 2.2585334094695247e-08,
+  "measured_inputs": 2.3211818354875052e-08,
+  "ratio": 1.03,
+  "tau_new_Pa": 1247
+ },
+ "G2_min_Cv": {
+  "3840": {
+   "old": 0.581,
+   "corrected": 0.516
+  },
+  "12500": {
+   "old": 0.299,
+   "corrected": 0.247
+  },
+  "24700": {
+   "old": 0.177,
+   "corrected": 0.142
+  }
+ },
+ "yield_rock_per_water": {
+  "Canyon Lake Gorge 2002 (2.3e5 m3 rock / 3 d at 1461 m3/s)": 0.0006073550164355549,
+  "Channeled Scabland, one 2500 km3 flood credited with everything (200 loess + 84 rock)": 0.1136,
+  "Grand Canyon from 12,500 km3": 0.328
+ },
+ "water_km3_at_Cv": {
+  "1%": 405900,
+  "2%": 200900,
+  "5%": 77900,
+  "10%": 36900,
+  "15%": 23233
+ },
+ "sink_ratio_to_canyon": [
+  54,
+  83
+ ],
+ "lake_energy_J_per_m3_rock_MPa": 44.0,
+ "river_4600yr_km3_rock": 315,
+ "sink_flux_needed_km3_per_yr_in_4600yr": [
+  48,
+  74
+ ]
+}

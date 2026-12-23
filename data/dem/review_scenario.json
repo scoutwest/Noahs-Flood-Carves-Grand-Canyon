@@ -1,0 +1,58 @@
+{
+ "canyon_volume_km3_R5_D120": {
+  "total": 2985,
+  "below_1798m": 2518,
+  "area_km2": 6212
+ },
+ "canyon_volume_km3_R10_D120": {
+  "total": 4787,
+  "below_1798m": 3809,
+  "area_km2": 11189
+ },
+ "canyon_volume_km3_R10_D250": {
+  "total": 3716,
+  "below_1798m": 3011,
+  "area_km2": 6201
+ },
+ "canyon_volume_km3_R15_D250": {
+  "total": 5742,
+  "below_1798m": 4544,
+  "area_km2": 9943
+ },
+ "q_needed_m2_s_on_a_face": {
+  "massive": 158.41,
+  "typical jointed": 2.28,
+  "gouge": 0.03
+ },
+ "K": 2.321181835487505e-08,
+ "headcut": [
+  {
+   "flow": "ordinary large river",
+   "Q": 5000.0,
+   "W": 200,
+   "retreat_m_per_day": 78,
+   "years_for_360km": 12.56,
+   "water_km3": 1982,
+   "km_cut_by_3900km3_lake": 708.5
+  },
+  {
+   "flow": "Bonneville-size",
+   "Q": 1000000.0,
+   "W": 1000,
+   "retreat_m_per_day": 919,
+   "years_for_360km": 1.07,
+   "water_km3": 33848,
+   "km_cut_by_3900km3_lake": 41.5
+  },
+  {
+   "flow": "Missoula-size",
+   "Q": 15000000.0,
+   "W": 5000,
+   "retreat_m_per_day": 1912,
+   "years_for_360km": 0.52,
+   "water_km3": 244070,
+   "km_cut_by_3900km3_lake": 5.8
+  }
+ ],
+ "law_at_Niagara_m_per_yr": 10675
+}

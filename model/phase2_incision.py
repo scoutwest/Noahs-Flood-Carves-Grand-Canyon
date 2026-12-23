@@ -54,7 +54,7 @@ def run(weeks=8, dt_hr=6.0, Pc_kWm2=22.4, K_rate=None, W0_origin=5.0, D0_origin=
         Q = b.weir_discharge(width[0], H_head)
         Q_hist.append(Q)
         # advance the origin notch (same ODE as Phase 1, continued)
-        h0 = (Q / (b.CD * max(width[0], 1e-6))) ** (2/3) / (2*G/3) ** (1/3) if Q > 0 else 0.0
+        h0 = b.critical_depth(Q / max(width[0], 1e-6))
         S0 = max((z0[0] - z[1]) / DX_M, 1e-4) if n > 1 else 0.05
         tau0 = RHO * G * h0 * S0
         dz0 = K_rate * max(tau0 - erod.b.TAU_C, 0.0) * dt_s if False else K_rate * max(tau0 - 50.0, 0.0) * dt_s
@@ -67,7 +67,7 @@ def run(weeks=8, dt_hr=6.0, Pc_kWm2=22.4, K_rate=None, W0_origin=5.0, D0_origin=
             S = max((z[i-1] - z[i]) / DX_M, 1e-5)
             P_kWm2 = RHO * G * q * S / 1000.0
             if P_kWm2 < Pc_kWm2: continue
-            h = (q / b.CD) ** (2/3) / (2*G/3) ** (1/3)
+            h = b.critical_depth(q)
             tau = RHO * G * h * S
             dz = K_rate * max(tau - 50.0, 0.0) * dt_s
             z[i] = max(z[i] - dz, z_modern[i])

@@ -1,5 +1,7 @@
 # Gate G1 Fail, Part 2: Outlet Ladder and the Tradeoff Frontier
 
+> **UPDATE 2026-12-23:** superseded by `Outline.md` Section 11S. Hopi Lake is contained up to about 1,798 m on today's terrain, so G1 passes conditionally if the Kaibab crossing was already a valley at or below that level. The "north" outlets lead to Canyonlands and exit at Telegraph Flat.
+
 > **CORRECTION.** The differentials, rates and "no point on the frontier passes" conclusions in this file assumed the raw South Rim maximum (2,296 m) as the barrier. On a consistent pre-canyon surface the requirement is about 22-210 m (up to about 500 m at the raw crest value). **G1 is INCONCLUSIVE.** The outlet ladder and the wall-volume arithmetic stand, but the horizontal axis of the tradeoff table shifts (X = 0 should be the saddle, about 2,010-2,050 m), and the combination and cover-route conclusions are conditional on the true saddle. See `Outline.md`, Section 14, "CORRECTION".
 
 Follows `Gate-G1-Fail.md`. Full record: `Outline.md`, Section 14 ("Outlet ladder and wall-volume analysis").

@@ -4,7 +4,7 @@ A data-grounded test of a young-earth scenario in which a lake east of the Kaiba
 its rim and carves the Grand Canyon quickly. The young-earth timeline is a stated premise, not a finding.
 Terrain, water, rock and sediment are checked against measured data, and failures are reported as failures.
 
-- **[Outline.md](Outline.md)** is the specification and lab notebook. Start with its status line.
+- **[Outline.md](Outline.md)** is the specification and lab notebook. Start at **Section 11S** (latest review, solutions table and next steps).
 - `Gate-G1-Fail.md`, `Gate-G1-Fail2.md`: short briefs on the lake-level problem.
 - `model/`: Python code (numpy, scipy, rasterio). Run from this folder, for example `python -m model.phase2_knickpoint`.
 - `data/dem/`: USGS elevation data and derived results. `outputs/`: figures.

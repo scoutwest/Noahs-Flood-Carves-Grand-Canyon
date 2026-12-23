@@ -54,7 +54,8 @@ def load_profile():
 LAKE_AREA_KM2 = 51800.0              # [A] Section 11A working scenario (Austin et al. 2020), treated as constant with stage
 
 def run(weeks=8, dt_hr=6.0, Pc_kWm2=22.4, K_rate=None, verbose=True,
-        fix_units=True, fix_face=True, drain_lake=True):
+        fix_units=True, fix_face=True, drain_lake=True,
+        lake_km3=12500.0, lake_area_km2=LAKE_AREA_KM2):
     """The three fix_* / drain_lake flags exist only so the pre-Section-11N behaviour can be reproduced for
     comparison. All three default to the corrected physics (Section 11N):
       fix_units  : R is in m/day but x_knick is in river miles; the old code added metres to miles (1,609x too fast).
@@ -87,7 +88,7 @@ def run(weeks=8, dt_hr=6.0, Pc_kWm2=22.4, K_rate=None, verbose=True,
                                         # regardless of Z_DAM_ORIGIN, giving every confluence-outlet run an
                                         # unearned ~294 m head from step 0. Caught when this run's numbers
                                         # would not reproduce a hand-traced replica of the same physics.
-    lake_vol_km3 = 12500.0
+    lake_vol_km3 = lake_km3            # Section 11S: 12,500 km3 belongs to a ~2,135 m stage; the DEM holds ~4,000 km3 at 1,797 m
     steps = int(weeks * 7 * 24 / dt_hr); dt_s = dt_hr * 3600.0
     dt_day = dt_hr / 24.0
     hist = dict(t_days=[], Q=[], x_knick=[], vol_km3=[], z_lake=[])
@@ -102,7 +103,7 @@ def run(weeks=8, dt_hr=6.0, Pc_kWm2=22.4, K_rate=None, verbose=True,
         # flow depth capped at the notch's own depth (a plunging jet, not a confined channel, above that);
         # width floored by a wall-stability angle; erosion gated by the Annandale stream-power threshold.
         D_origin = max(z0[0] - z[0], 0.01)
-        h_weir0 = (Q / (b.CD * max(width0, 1e-6))) ** (2/3) / (2*G/3) ** (1/3) if Q > 0 else 0.0
+        h_weir0 = b.critical_depth(Q / max(width0, 1e-6))
         h0 = min(h_weir0, D_origin)
         tau0 = RHO * G * h0 * 0.05
         q0 = Q / max(width0, 1e-6)
@@ -118,7 +119,7 @@ def run(weeks=8, dt_hr=6.0, Pc_kWm2=22.4, K_rate=None, verbose=True,
             face_height = max(z0[i_k] - z[max(i_k - 1, 0)], 1.0)   # height of the uncut face ahead of the eroded reach
         else:
             face_height = max(z[max(i_k - 1, 0)] - z0[i_k], 1.0)   # legacy (sign error): almost always the 1 m floor
-        h_weir_face = (q_face / b.CD) ** (2 / 3) / (2 * G / 3) ** (1 / 3) if q_face > 0 else 0.0
+        h_weir_face = b.critical_depth(q_face)
         h_face = min(h_weir_face, face_height)               # flow depth cannot exceed the drop itself
         tau_face = RHO * G * h_face * FACE_SLOPE
         P_face_kWm2 = RHO * G * q_face * FACE_SLOPE / 1000.0
@@ -129,7 +130,7 @@ def run(weeks=8, dt_hr=6.0, Pc_kWm2=22.4, K_rate=None, verbose=True,
             z[:i_k] = z_modern[:i_k]     # passed reaches re-equilibrate to modern grade (Phase-2 simplification)
             z[0] = max(z[0], z_modern[0])  # keep the origin's own notch-depth tracking consistent
         if drain_lake:
-            z_lake -= Q * dt_s / (LAKE_AREA_KM2 * 1e6)
+            z_lake -= Q * dt_s / (lake_area_km2 * 1e6)
         lake_vol_km3 = max(lake_vol_km3 - Q * dt_s / 1e9, 0.0)
         hist["t_days"].append(t_days); hist["Q"].append(Q); hist["x_knick"].append(x_knick)
         hist["vol_km3"].append(float(np.sum(np.clip(z0 - z, 0, None)) * DX_M * 7350.0 / 1e9))  # 7,350 m: literature-consistent avg width (Section 14 cross-check)

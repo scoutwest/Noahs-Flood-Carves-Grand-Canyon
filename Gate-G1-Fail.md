@@ -1,5 +1,7 @@
 # Gate G1 Fail: The Problem in Brief
 
+> **UPDATE 2026-12-23:** superseded by `Outline.md` Section 11S. Hopi Lake is contained up to about 1,798 m on today's terrain, so G1 passes conditionally if the Kaibab crossing was already a valley at or below that level. The "north" outlets lead to Canyonlands and exit at Telegraph Flat.
+
 > **CORRECTION.** This file says G1 fails. That conclusion used the highest point of the South Rim (2,296 m) as the Grandview barrier, which overstated the requirement. On a consistent pre-canyon surface the requirement is about 22-210 m (fill-based lower bound) up to about 500 m (raw crest, upper bound). **G1 is INCONCLUSIVE**: it fails if the true saddle is near the literature value (about 2,300 m) and can pass within documented ranges if it is nearer 2,010-2,050 m. The rates and differentials below are withdrawn as general requirements. See `Outline.md`, Section 14, "CORRECTION".
 
 **Goal:** model a Hopi Lake breach at the Kaibab Uplift that carves the Grand Canyon in days to weeks, using only measured data and documented physics.

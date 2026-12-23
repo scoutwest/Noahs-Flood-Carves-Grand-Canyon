@@ -1,6 +1,6 @@
 # Hopi Lake Breach Model: Rapid Carving of the Grand Canyon
 
-**Status:** Working model; lab notebook in Sections 11A-11R. **To resume, start at Section 11R (next steps, last updated 2026-09-24).**
+**Status:** Working model; lab notebook in Sections 11A-11S. **To resume, start at Section 11S (fresh review, 2026-12-23), which corrects several earlier results.**
 **Working title:** Kaibab Uplift Breach: Hour-by-Hour to Modern Day
 **Project folder:** `Global Flood Models\Grand Canyon`
 
@@ -317,6 +317,8 @@ Computed by flood-filling the canyon-filled basin DEM from the source cell near 
 
 ### Phase 1, Day 1: bedrock-spillway breach model (`model/breach.py`)
 
+> **Corrected in Section 11S:** the weir discharge was 2.8 times too low, and Canyon Lake Gorge incised 7.2 m on average, not 21 m. The table below predates both fixes.
+
 **Why not an embankment-dam breach formula:** Gate G5 established the Kaibab Upwarp is mapped layered rock, not an earthen or rockfill structure. Standard dam-breach regressions (for example Froehlich) are calibrated on embankment failures and are the wrong material class, so they are **not used**. Instead:
 
 1. **Discharge:** broad-crested weir equation, `Q = Cd (2/3) sqrt(2g/3) W H^1.5`, `Cd` = 0.36 `[M]`, standard hydraulics.
@@ -396,6 +398,8 @@ Pc = K^0.75           for K > 0.1
 
 ### 11C. Fixing the runaway: decision and result (wall stability chosen over a new retreat law or sediment choking)
 
+> **Corrected in Section 11S:** the "nothing or runaway" split comes from a 1 m notch on a 5 percent slope. Typical jointed rock passes the threshold on a steep face at 2.3 m2/s.
+
 **Decision.** Of the three candidate fixes named at the end of Section 11B, wall stability (Gate G3b) was implemented, because it closes a gap already flagged as owed, and because investigating it surfaced a genuine bug rather than requiring a new, weakly-supported empirical law (a better retreat-rate law) or a model needing data not in hand (sediment choking). Sediment transport/choking is not attempted; it needs grain-size and transport-capacity parameters not yet sourced.
 
 **Three bugs found and fixed in `model/breach.py` and `model/phase2_knickpoint.py` while implementing this:**
@@ -447,6 +451,8 @@ Pc = K^0.75           for K > 0.1
 **Conclusion on this question.** Reconsidered fairly: the "still soft" hypothesis, if applied to the rim units, would indeed make the erosion side of Gate G3 trivially easy, matching the fault-gouge/runaway branch already found. But it does so by removing the very property (a stable, resistant rim) the standing-lake premise itself requires, and it applies physical evidence gathered from different, deeper rock units on an inferred basis, not a demonstrated one. It also runs against the cementation timeline the same source papers state for those deeper units. **This does not close Gate G1 or G3's out-of-range findings; it relocates the tension from "the rock will not erode fast enough" to "the rock could not have held back the lake in the first place."**
 
 ## 11E. Gate G2: water and sediment budget
+
+> **Corrected in Section 11S:** void bulking was double counted, and the river's real sink is the Salton Trough and northern Gulf.
 
 **Question:** is there enough water in the lake(s) to carry away the excavated canyon material, at documented sediment-transport concentrations? Code: `model/gate_g2_water_sediment.py`.
 
@@ -547,6 +553,8 @@ Documented Pleistocene glaciation in Arizona was **alpine (mountain) glaciation 
 
 ## 11H. Reconsidering a cascading upstream lake (Grand Lake / Canyonlands Lake) as the fill mechanism
 
+> **Corrected in Section 11S:** the northern outlets do not leave the basin; they lead to Canyonlands, whose exit is Telegraph Flat (1,715 m with 3-5 km fills).
+
 **The proposal:** a second, upstream lake (Grand Lake, also called Canyonlands Lake, already named in the premises, Section 2 P3) cascades into Hopi Lake and tops it up to overflow. This is not a new idea invented for this check: it is **Austin et al.'s own proposed mechanism** (Section 14, "G1 re-stated under the tilt model"): "Austin and Holroyd believe that Canyonlands Lake failed first... The addition of over 300 ft of new water to Hopi basin... Kaibab Upwarp was the western barrier of Hopi Lake that failed at East Kaibab Spillover #2." This deserves to be taken seriously on its own terms.
 
 **The governing physics, before any numbers:** two basins connected by a cascade equilibrate at the elevation of the **lower** of their two spill points, not higher. Water flowing from a higher lake into a lower one raises the receiving lake only until the combined system finds its own lowest escape route; it cannot push the receiving lake's surface above the donor's own spill elevation, because at that point the "cascade" is just one continuous body of water and it drains out wherever the whole system's lowest outlet is.
@@ -564,6 +572,8 @@ Documented Pleistocene glaciation in Arizona was **alpine (mountain) glaciation 
 **Gate status: this reconsideration does not change Gate G1's conclusion for the Grandview-crest scenario used in Phase 0-2, but it usefully redirects attention.** The most defensible version of this whole model, if pursued further, would use the Marble Platform outlet (about 1,798 m) as the breach site instead of Grandview, with Grand Lake cascade and/or extreme runoff as the water source, and would still need to close the 245-292 m elevation gap documented in Section 14 for that specific location.
 
 ## 11I. Re-running the model at the corrected, more defensible outlet (confluence, 1,842 m, not Grandview)
+
+> **Corrected in Section 11S:** ranks 1-4 "drain north" only because the map ended there. The 12,500 km3 volume also does not belong to a 1,842 m stage.
 
 **A correction made before rebuilding anything.** Re-checking which way the lowest-ranked outlet from Gate G1's ladder actually drains: **rank 1 (1,798 m, "Marble Platform") drains north, to the domain edge near the Utah border, away from the Grand Canyon entirely.** So do ranks 2, 3, 4 and 6. None of these can be "the breach that carves the Grand Canyon"; a lake spilling there carves a different valley in a different state. The lowest outlet that actually drains **toward** the canyon (confirmed by its drain-to-edge point, at the west edge of the DEM near the real canyon corridor) is **rank 5: 1,841.6 m, at 36.175 N, -111.798 W, right at the Colorado/Little Colorado confluence.** This corrects the loose use of "Marble Platform" in the preceding exchange; the confluence point is used from here on.
 
@@ -592,6 +602,8 @@ Documented Pleistocene glaciation in Arizona was **alpine (mountain) glaciation 
 **Directive:** stop gating further work on whether the water source, the dam-failure trigger, and the resulting cascade are independently supported by documented data. Proceed by **assuming** all three, build the descriptive/illustrative model on that basis, and **mark plainly which inputs remain unresolved.** This section documents that build and its result. It does not change the status of Gates G1, G3 or G6, which stay as recorded above; it changes what the project does next.
 
 ### The three assumed, unresolved inputs (stated explicitly, carried on every output from here on)
+
+> **Corrected in Section 11S:** with a brim-full lake and a pre-cut valley, inputs 2 (trigger) and 3 (gouge-weak rock) are no longer needed. Erosion rate replaces them as the open question.
 
 | # | Assumed | Status |
 |---|---------|--------|
@@ -677,6 +689,8 @@ Toutle is the closest real analog available for "how fast does catastrophically 
 
 ### The retreat-rate extrapolation, fixed (not just flagged), and re-run
 
+> **Corrected in Section 11S:** the validation is withdrawn. 533 m/day was not a measured headwall retreat, and the law is about 10,000 times faster than Niagara.
+
 **What changed, in `model/phase2_knickpoint.py`.** The old law, `R = R_ref (Q/Q_ref)^0.5`, was a **separate empirical fit to a single point** (Canyon Lake Gorge's retreat, not its incision), extrapolated across roughly a 50,000-fold range of discharge. It is removed. **Retreat is now computed from the same excess-shear erosion law already calibrated against Canyon Lake Gorge's incision rate** (`model/breach.py`'s `K`, `tau_c` = 50 Pa), applied to the knickpoint face as a near-vertical headwall, with flow depth at the face capped at the **local waterfall height** (the drop between the already-eroded level just upstream and the still-pre-breach level just ahead) -- the same "flow depth cannot exceed the physical feature's own size" principle already used to fix the origin's runaway (Section 11C). This removes a second, independently-fit parameter set entirely: incision and retreat now share one calibration.
 
 **Validated (R7), not fit, against Canyon Lake Gorge's own retreat rate** (`model/validate_retreat_law.py`): evaluated at Canyon Lake Gorge's own conditions (about 2,000 m3/s, 50 m wide, a roughly 21 m headwall), the new law predicts about **237 m/day**, against the real, documented **533 m/day**, a ratio of **0.44**. The law was calibrated only against the incision rate, never against this retreat-rate number, so getting the same order of magnitude, and erring on the conservative (slower) side rather than over-predicting, is a genuine, modest piece of independent support, not a circular check.
@@ -753,6 +767,8 @@ Toutle is the closest real analog available for "how fast does catastrophically 
 
 ## 11N. Extending the river to Laughlin, NV (user directive), and three code errors found while doing it
 
+> **Corrected in Section 11S:** the "mile 20" result becomes mile 9.8 after the hydraulics fixes, and the headcut runs the wrong way (it should retreat upstream).
+
 **Directive:** extend the modeled river from its old endpoint in Lake Mead to Laughlin, NV, because deep canyons (Black Canyon below Hoover Dam, Pyramid Canyon at Davis Dam) continue almost that far.
 
 ### What was built
@@ -818,6 +834,8 @@ The time-step check passes: a 1-hour step gives mile 20.1 and a 6-hour step give
 
 ## 11P. Why the corrected run stops at about mile 20, and where the water would actually go
 
+> **Corrected in Section 11S:** water leaves through Canyonlands and Telegraph Flat, not "toward Utah" and off the map.
+
 **Modeled distance, for reference:** 358.7 miles (577 km) from the Colorado / Little Colorado confluence (the breach, about standard mile 61.5) to just below Davis Dam at Laughlin, NV (about standard mile 420): confluence to Pearce Ferry about 223.5 mi, Pearce Ferry to Hoover Dam about 67.5 mi, Hoover Dam to Laughlin about 67.5 mi. The model does **not** yet show how this distance was carved (Section 11N: the corrected run cuts about 20 miles).
 
 **What limits the run to about 20 miles is cutting speed, not how much sediment the water could carry.** In the corrected run (Section 11N):
@@ -868,6 +886,8 @@ Caveat: the pre-canyon surface is the closing reconstruction (R = 10 km), which 
 
 ## 11R. Where to resume: next steps (as of 2026-09-24)
 
+> **Corrected in Section 11S:** superseded by the next steps in Section 11S. Item 10 (canyon volume) is done.
+
 **State in one paragraph.**
 - **Geometry:** the model runs on a measured 358.7-mile long profile from the confluence to Laughlin, NV (`data/dem/phase2_profile_modern.npz`: `z_modern`, `z_bed_predam` with the pre-1935 Lake Mead bed, `z_precanyon_closing`). The corrected knickpoint model (`model/phase2_knickpoint.py`, Section 11N fixes on by default) cuts about 20 miles before the assumed 12,500 km3 lake empties.
 - **Consistency:** the model is not physically consistent past that point, because it does not route water downstream and the terrain ahead is higher than the lake (Section 11P).
@@ -903,6 +923,84 @@ python -m model.phase2_laughlin_figure         # outputs/phase1_days/phase2_laug
 python -m model.lakemead_predam                # rebuild the pre-1935 Lake Mead DEM (downloads already in data/dem/lakemead_predam/src)
 ```
 Note: `apply_lakemead_predam` must run after `phase2_profile.py`, because re-tracing the profile rewrites `phase2_profile_modern.npz` without the `z_bed_predam` field.
+
+## 11S. Fresh review (2026-12-23): wrong paths corrected, simpler solutions, revised plan
+
+**START HERE. This section supersedes the next steps in 11R and any earlier number it corrects.** New code: `model/fetch_dem_upper_basin.py`, `model/g1_true_outlet.py`, `model/review_physics.py`, `model/review_scenario.py`. Results: `data/dem/g1_true_outlet_*.json`, `review_physics.json`, `review_scenario.json`.
+
+### Bottom line
+1. **The lake-level blocker (G1) has a simple way out.** Today's terrain already holds Hopi Lake up to about **1,798 m** (four fill settings: 1,798, 1,798, 1,834, 1,915 m). The measured shoreline terraces at 1,750 m fit under that. Nothing needs to rise 300-583 m. What is needed instead is that the Kaibab crossing was **already a valley with its floor below about 1,798 m** when the lake filled.
+2. **The lake cannot be the main carver.** It holds about 4,000 km3 at that level. At the highest rock-per-water yield found for a real megaflood, that removes about 450 km3, roughly 12 percent of the canyon. This is a volume limit, and no rock strength or trigger fixes it.
+3. **The scenario therefore needs two stages:** retreating Flood water cuts the valley and most of the volume, then the lake breach finishes the job. This is consistent with the premises (P2 supplies the water). It is **not demonstrated**: no evidence here shows the first stage happened, and the conflicts listed below are serious.
+
+### Wrong paths found, and the corrections
+
+| # | Earlier claim | What is wrong | Correction |
+|---|---|---|---|
+| 1 | Outlets 1-4 "drain north, toward Utah" and away (11I, 11P, 14) | The DEM stopped at 37.6 N, **upstream** on the Colorado. The map edge acted as a false drain | Those saddles lead into the Canyonlands basin. With 3 and 5 km fills, water then leaves over **Telegraph Flat (1,715 m)** to the Virgin River side and rejoins the Colorado near model mile 265, below the Grand Canyon. It follows 0 percent of the canyon line |
+| 2 | Telegraph Flat "is not an independent outlet" (14) | Same cause | It is the master outlet of the **combined** Hopi + Canyonlands lake. Hopi Lake alone is held by the 1,798 m saddle |
+| 3 | The crest must have risen 300-583 m, or outlets been raised to match (14) | Only one side of the inequality was tried: raising things. **Lowering the crossing** was never tested | A crossing floor at or below 1,798 m passes with no uplift, tilt, cover or dams |
+| 4 | Lake of 12,500 km3 with a 1,842 m dam (11I onward) | 12,500 km3 belongs to Austin's ~7,000 ft (2,135 m) stage | The DEM holds 2,950 km3 at 1,750 m and about 4,000 km3 at 1,797 m |
+| 5 | Weir discharge (`breach.py`) | `Cd` = 0.36 was paired with the wrong form: 0.61 W H^1.5 instead of about 1.6 | Fixed. Discharge had been 2.8 times too low |
+| 6 | Calibration on "21 m in 3 days, 2,000 m3/s" | Lamb & Fonstad 2010 measured **7.2 m** mean incision (upper reach, over 12 m locally), 1,461 m3/s peak daily flow, 53.5 m width | Fixed. Errors 5 and 6 nearly cancel in `K` (ratio 1.03) |
+| 7 | Retreat law "validated" at 0.44 of 533 m/day (11K) | 533 m/day is flood length divided by duration. The paper reports no undercut, retreating waterfall | **Validation withdrawn.** Against a real one, Niagara (~1 m/yr), the law is **about 10,000 times too fast** |
+| 8 | The cutting front marches **downstream** from the lake (11B onward) | Headcuts retreat **upstream**, from the low side back to the lake. This is also what Austin et al. describe | Rebuild with the headcut starting at the Grand Wash Cliffs (step 2 below) |
+| 9 | Only gouge-weak rock erodes; "nothing or runaway" (G3, 11C, 11J) | The test used a 1 m notch on a 5 percent slope. On a steep face, typical jointed rock passes the 22.4 kW/m2 threshold at only **2.3 m2/s** (about 115 m3/s over 50 m) | Gouge-weak rock is **not required** to start. The open question is the **rate**, not the threshold |
+| 10 | G2 needs 29.9 percent sediment by volume | Void bulking was added to a solids concentration (double counting) | 24.7 percent for 12,500 km3; about 51 percent for 4,000 km3. G2 still fails for the lake alone |
+| 11 | G4: no downstream deposit found (11E) | The search looked at Grand Wash and Muddy Creek only | The Colorado's measured sink is the **Salton Trough and northern Gulf: 2.2-3.4 x 10^5 km3** (Dorsey 2010, via a 2011 poster). That is 54-83 canyon volumes. **Volume passes**, but see conflict 1 |
+| 12 | Canyon volume 4,100 km3 never checked | | DEM gives **3,716 km3** (R = 10 km, D = 250 m), range 2,985-5,742. The cited figure is sound |
+
+**Effect on the old model.** With 5 and 6 fixed, the gouge case stops at **mile 9.8** (was about 20) with 12,500 km3, and at **mile 4.1** with 4,000 km3. Time steps of 1, 2 and 6 h agree. Typical rock still does not move. This model still has error 8, so use it only for comparison.
+
+### Candidate solutions
+
+| # | Solution | Blocker addressed | Numbers | Status |
+|---|---|---|---|---|
+| **A** | **Pre-cut valley:** Flood runoff cut a valley across the Kaibab before the lake | G1 | Floor at or below 1,798 m for about 132 miles; mean cut 204 m, max 495 m; about 220-435 km3 if 5-10 km wide | **Best lead.** Physically allowed, evidence indirect |
+| **B** | **Two-stage carving:** Flood recession removes most of the rock, the lake the rest | G2 | About 23,000 km3 of water at 15 percent sediment, 201,000 km3 at 2 percent. Over one year, 0.7-6.4 million m3/s, within Bonneville-Missoula flood discharges | Water available only by premise P2 |
+| **C** | **Left-behind lake:** the basin stays full as Flood water drops below its rim | G6 | 4,000 km3 with no rainfall or ice needed | Testable: should have started salty |
+| **D** | **Brim-full overflow:** any inflow to a full lake spills | Trigger (11J #2) | No failure event needed. About 115 m3/s starts cutting typical rock on a steep face | Resolved, given A |
+| **E** | **Upstream headcut** in typical jointed rock | G3 | 360 km takes 1.1 yr at 1 million m3/s, or 13 yr at 5,000 m3/s, **if** Canyon Lake rates apply. At Niagara's rate, about 360,000 yr | **Decisive unknown** |
+| **F** | **Drop "a few weeks" (P7)** for years to decades | G2, G3 | Weeks need about 8.6 km/day of retreat. Slower flow also cuts farther per km3 of water | User decision |
+| G | Coconino col to Havasu route | G1 | If Telegraph Flat is closed above ~1,978 m, water enters the canyon at about mile 98 (one fill setting) | Fallback. Skips the eastern canyon |
+| H | Tilt, cover sheets, giant dams, Canyonlands cascade | G1 | See Section 14 and 11H | **Retire.** Unneeded if A holds |
+
+**Volume ledger, best case:** lake about 450 km3 (12 percent; yield 0.11, from crediting one 2,500 km3 Missoula flood with all the scabland loess and coulee rock, which is generous); 4,600 years of river at the measured pre-dam load about 315 km3 (8 percent, also generous because most of that load comes from upstream). **About 80 percent is left for the Flood-recession stage.**
+
+**Indirect support for A:** the river curves around the south-plunging nose of the Kaibab uplift. Babenroth and Strahler (1945) and Lucchitta explain this by an older valley following soft Moenkopi and Chinle beds, and Austin et al. 2020 (note 43) adopt the same explanation. It supports a pre-existing course. It does not show who cut it, when, or that its floor was below 1,798 m.
+
+### Evidence that still counts against the scenario
+1. **The sink is too full.** 2.2-3.4 x 10^5 km3 in 4,600 years is 48-74 km3/yr, about **700-1,100 times** the measured pre-dam load (0.07 km3/yr). Nearly all of it would have to arrive during the Flood stage.
+2. **Lava dams.** Lava remnants reach down to about river level in the western canyon, so the canyon was near its present depth before they erupted. At least 13 dams then formed and were removed, all of which must fit after the breach.
+3. **Lake deposits up to 2,250 m** stand about 450 m above the level the terrain can hold.
+4. **Fresh-water fossils** in the Bidahochi Formation, against a lake left by the sea (C).
+5. **Niagara.** Strong, layered rock under a large, steady flow retreats about 1 m/yr.
+6. **No coarse boulder delta** at the Grand Wash Cliffs (Oard 2021).
+
+Taken together, the physics here permits a fast breach only as the last, small part of the carving. It does not independently support a young canyon, and conflicts 1, 2 and 5 are the ones most likely to defeat it.
+
+### Revised gate status
+
+| Gate | Was | Now |
+|---|---|---|
+| G1 lake level | FAIL / INCONCLUSIVE | **CONDITIONAL PASS** at a 1,750-1,798 m stage, if A holds |
+| G2 water | FAIL | **FAIL for the lake alone.** Conditional with B |
+| G3 erosion | "nothing or runaway" | **Threshold PASS; rate INCONCLUSIVE** (Canyon Lake to Niagara spans about 10,000 times) |
+| G4 sink | open | **Volume PASS; timing conflict** |
+| G5 dam | open | **Recast:** a brim-full rock sill needs no dam failure |
+| G6 source | FAIL / conditional | **CONDITIONAL PASS** with C |
+
+### Next steps, in order
+1. **Test A.** Look for old river gravels, abandoned channels or a bench across the arch at or below about 1,800 m, and map the top of the Kaibab along the river's curve. A valley floor shown to be above 1,834 m would defeat A for three of the four fills.
+2. **Rebuild Phase 2 with an upstream headcut** from the Grand Wash Cliffs, the DEM stage-storage curve, and downstream routing. Swap the wall-to-wall `K` for a swept range from Canyon Lake to Niagara.
+3. **Pin the rate.** Find published rock strength and joint spacing by formation (a Colorado River study measured 84 sites in Glen and Grand canyons), and add more real headcut rates.
+4. **Date-free lava-dam test.** Use remnant elevations to fix how deep the canyon was when the lava came, then ask whether 13 dams fit afterwards.
+5. **Decide P7:** weeks, or years to decades?
+6. Get Dorsey (2010), the full Austin et al. (2023) and Lamb & Fonstad's flood volume, to replace figures taken from secondary sources.
+
+**Limits of this review.** The outlet test uses a ~740 m grid and closing-filled canyons, and results vary with fill radius (hence four settings). The slope used to calibrate `K` (0.03) is still an assumption. The 0.11 yield, Niagara rate, sink volumes and lava-dam elevations come from search summaries or secondary sources, except where a paper is named as read (Lamb & Fonstad 2010 and O'Connor et al. 2021, read in part).
+
+**Re-run:** `python -m model.g1_true_outlet 3 120 14` (also `5 250`, `10 250`, `10 120`), `python -m model.review_physics`, `python -m model.review_scenario`.
 
 ## 12. Assumptions Register and Open Issues
 
@@ -943,6 +1041,8 @@ Open issues the model will need to resolve or expose:
 ---
 
 ## 14. Gate Log
+
+> **Corrected in Section 11S:** this log tests only ways to raise the outlets or drop the crest by tectonics. A pre-cut valley at or below 1,798 m needs none of them. See the revised gate table in 11S.
 
 ### CORRECTION (found when starting option 3 again): the Grandview barrier was overstated; G1 is INCONCLUSIVE, not FAIL
 
@@ -1451,6 +1551,8 @@ The method spread is about 90 m. It does not change the conclusion below. Routes
 3. **Rerun the cover mechanism** with a documented catastrophic regional-erosion cap, and add its sediment volume to G2 and G4.
 
 ### Outlet ladder and wall-volume analysis (user's Steps 1-7 implemented)
+
+> **Corrected in Section 11S:** Telegraph Flat is the controlling exit of the combined basin, not a dependent one.
 
 **Code and data:** `model/fetch_dem_basin.py` (6 arc-second DEM, lat 34.0-37.6, lon -113.5 to -107.5, `data/dem/dem_6as_basin.tif`); `model/g1_outlets.py` (outlet ladder, `data/dem/g1_outlet_ladder.json`); `model/g1_mincut.py` and `model/g1_tradeoff.py` (minimum wall volume, `g1_mincut_results.json`, `g1_tradeoff.json`). Canyons are filled with a rim-to-rim closing surface. Grids are block-averaged to about 360 m (ladder) and about 720 m (wall volume).
 

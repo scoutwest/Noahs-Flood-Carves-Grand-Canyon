@@ -18,7 +18,7 @@ Q_REAL, W_REAL, FACE_HEIGHT_REAL = 2000.0, 50.0, 21.0     # [M], as used elsewhe
 R_REAL_M_PER_DAY = 1600.0 / 3.0
 
 q_face = Q_REAL / W_REAL
-h_weir_face = (q_face / b.CD) ** (2/3) / (2*G/3) ** (1/3)
+h_weir_face = b.critical_depth(q_face)
 h_face = min(h_weir_face, FACE_HEIGHT_REAL)
 tau_face = RHO * G * h_face * 1.0
 R_predicted = K_rate * max(tau_face - 50.0, 0.0) * 86400.0
@@ -27,5 +27,7 @@ print(f"K_rate (from vertical-incision calibration): {K_rate:.3e} m/(Pa.s)")
 print(f"At Canyon Lake Gorge conditions: q_face={q_face:.2f} m2/s, h_weir={h_weir_face:.2f} m, "
       f"h_face(capped at {FACE_HEIGHT_REAL} m)={h_face:.2f} m, tau_face={tau_face:.1f} Pa")
 print(f"Predicted retreat rate: {R_predicted:.1f} m/day")
-print(f"Real, documented retreat rate: {R_REAL_M_PER_DAY:.1f} m/day")
+print("NOTE (Section 11S): the 533 m/day below is flood length / duration (1,600 m / 3 d), NOT a measured headwall retreat;\n"
+      "Lamb & Fonstad 2010 report no undercut, retreating waterfall. Against Niagara (~1 m/yr, a real one) this law is ~10,000x too fast.")
+print(f"Length / duration rate: {R_REAL_M_PER_DAY:.1f} m/day")
 print(f"Ratio (predicted/real): {R_predicted/R_REAL_M_PER_DAY:.2f}")

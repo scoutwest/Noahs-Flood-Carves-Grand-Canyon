@@ -30,12 +30,20 @@ TAU_C = 50.0                  # [F] critical shear stress for jointed limestone/
 def weir_discharge(W, H, Cd=CD):
     """Broad-crested weir discharge (m3/s). W = notch width (m), H = head above the sill (m)."""
     H = max(H, 0.0)
-    return Cd * (2.0 / 3.0) * np.sqrt(2 * G / 3.0) * W * H ** 1.5
+    # Fixed (Section 11S): Cd = 0.36 belongs with sqrt(2g) (1.59 W H^1.5; textbook critical flow is 1.705).
+    # The old line paired it with (2/3)sqrt(2g/3), which gave 0.61 W H^1.5, 2.8 times too little discharge.
+    return Cd * np.sqrt(2 * G) * W * H ** 1.5
 
-def calibrate_K(Q_ref=2000.0, W_ref=50.0, S_ref=0.03, target_depth_m=21.0, duration_s=3 * 86400):
+def critical_depth(q):
+    """Flow depth (m) at critical flow for unit discharge q (m2/s)."""
+    return (max(q, 0.0) ** 2 / G) ** (1.0 / 3.0)
+
+def calibrate_K(Q_ref=1461.0, W_ref=53.5, S_ref=0.03, target_depth_m=7.2, duration_s=3 * 86400):
     """Back-calculate K from the Canyon Lake Gorge analog: constant Q_ref over a channel of width W_ref
     and slope S_ref should erode target_depth_m in duration_s seconds, under the same excess-shear law."""
-    h = (Q_ref / (CD * W_ref)) ** (2.0 / 3.0) / (2 * G / 3.0) ** (1.0 / 3.0)   # invert weir eq. for flow depth proxy
+    # Section 11S: inputs are now the measured ones in Lamb & Fonstad 2010 (7.2 m mean incision, 1,461 m3/s peak
+    # daily flow, 53.5 m wide); they were 21 m and 2,000 m3/s. Depth is critical depth. S_ref is still an [F] choice.
+    h = critical_depth(Q_ref / W_ref)
     tau = RHO * G * h * S_ref
     excess = max(tau - TAU_C, 1e-6)
     K = target_depth_m / (excess * duration_s)
@@ -62,7 +70,7 @@ def run_day(hours=24, dt_s=60.0, Z_dam=2135.0, Z_base=2000.0, S=0.05,
     while t <= hours * 3600 + 1e-6:
         H = max(z_lake - z_sill, 0.0)
         Q = weir_discharge(W, H)
-        h_weir = (Q / (CD * max(W, 1e-6))) ** (2.0 / 3.0) / (2 * G / 3.0) ** (1.0 / 3.0) if Q > 0 else 0.0
+        h_weir = critical_depth(Q / max(W, 1e-6))
         # Physical constraint (fixes a runaway found in Phase 2): confined-channel flow depth cannot
         # exceed the notch's own depth. If the weir equation implies a deeper flow than the notch is
         # deep, the excess head is expressed as a PLUNGING JET over the notch crest, a different regime
