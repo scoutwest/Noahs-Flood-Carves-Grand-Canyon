@@ -1,12 +1,12 @@
 """Aerial map for the plain-language overview: images/overview_3_map.svg. ~10 s: python -m model.overview_map
-Lake outline = the 1,710 m shoreline of the filled terrain used for the lake volume in model/water_ledger.py (same fill, same level).
-Canyon = today's river course. Year marks = miles cut in the 5.4-year example of Section 8. Hatched so it prints in black and white."""
+Lake outline = the 1,710 m shoreline of the filled terrain used for the lake volume in model/one_drop.py (same fill, same level).
+Canyon = today's river course. Year marks = miles cut in the 6-year example of Section 8. Hatched so it prints in black and white."""
 import numpy as np, rasterio, contourpy
 from scipy import ndimage as ndi
 W0, E0, S0, N0 = -114.95, -108.75, 34.2, 37.45; KX, KY = 111.32*np.cos(np.radians(36.0)), 111.32
 SC = 780/((E0-W0)*KX); X0, Y0 = 10, 34; H = (N0-S0)*KY*SC
 px = lambda lo, la: (X0+(np.asarray(lo)-W0)*KX*SC, Y0+(N0-np.asarray(la))*KY*SC)
-CUT = {1: 54.4, 2: 96.8, 3: 141.8, 4: 176.7}; LIP = 223.5; LEVEL = 1710.
+CUT = {1: 55.2, 2: 98.3, 3: 141.4, 4: 171.6}; LIP = 223.5; LEVEL = 1710.
 
 def lake():
     r = rasterio.open("data/dem/dem_12as_upper_basin.tif"); Z = r.read(1).astype(float); s = r.res[0]; L, T = r.bounds.left, r.bounds.top
@@ -51,7 +51,7 @@ if __name__ == "__main__":
     T(cx+4, cy+66, "Cliffs", 13, bold=True); T(X0+762, 300, "N.M.", 13, it=True)
     nx, ny = X0+755, Y0+24; o.append(f'<path d="M{nx} {ny+22:.0f} V{ny} M{nx-6} {ny+9} L{nx} {ny-2} L{nx+6} {ny+9}" fill="none" stroke="#222" stroke-width="2.5"/>'); T(nx, ny+38, "N", 14, bold=True)
     y = Y0+H+24
-    for i, t in enumerate(("Flood water drains west and falls over the cliffs. The waterfall starts here.", "The waterfall backs up toward the lake, leaving the canyon behind it. Circles show how far it got.", "After about 5 1/2 years it reaches the lake. The edge gives way and the lake bursts out.", "The lake drains west through the new canyon, and on toward the sea.")):
+    for i, t in enumerate(("Flood water drains west and falls over the cliffs. The waterfall starts here.", "The waterfall backs up toward the lake, leaving the canyon behind it. Circles show how far it got.", "After about 6 years it reaches the lake. The edge gives way and the lake bursts out.", "The lake drains west through the new canyon, and on toward the sea.")):
         num(X0+12, y-5+i*26, i+1); T(X0+32, y+i*26, t, 14, "start", halo=False)
     tot = int(y+3*26+16)
     head = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 {tot}" width="800" height="{tot}" role="img"><title>Map of northern Arizona showing Hopi Lake in the east, the canyon running west from it, and the cliffs where the waterfall began</title><defs><pattern id="water" width="14" height="8" patternUnits="userSpaceOnUse"><rect width="14" height="8" fill="#b9def2"/><path d="M0 4 Q3.5 1 7 4 T14 4" fill="none" stroke="#1f5f8b" stroke-width="1.1"/></pattern><marker id="blue" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#1f5f8b"/></marker><marker id="dark" viewBox="0 0 10 10" refX="4" refY="5" markerWidth="3.4" markerHeight="3.4" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#222"/></marker></defs><rect width="800" height="{tot}" fill="#fff"/><text x="400" y="22" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#222">Hopi Lake and the canyon, seen from above</text>'''

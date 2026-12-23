@@ -1,4 +1,5 @@
-"""Phase 2 simplified (spec Section 8): the canyon as a WATER LEDGER.  ~10 s: python -m model.water_ledger
+"""SUPERSEDED for results by model/one_drop.py (Section 8), which reuses its transport formulas and gorge checks. Section 11W.
+Phase 2 simplified: the canyon as a WATER LEDGER.  ~10 s: python -m model.water_ledger
 
 Lamb & Fonstad (2010): at Canyon Lake Gorge "bedrock strength did not limit the rate of erosion"; the flood's ability to CARRY
 the plucked blocks did. So strength sets only the plucking THRESHOLD, and speed is the slower of plucking and carrying.

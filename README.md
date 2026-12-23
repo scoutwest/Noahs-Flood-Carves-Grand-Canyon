@@ -10,7 +10,7 @@ Terrain, water, rock and sediment are checked against measured data, and failure
 - **[Noah's Flood Carves Grand Canyon](<Noah's Flood Carves Grand Canyon.md>)** is the current model. Start at **Section 0**, then **Section 8**.
 - **[Set-aside ideas and lab notebook](<Set-aside ideas and lab notebook.md>)** keeps every earlier path, with what would bring each one back.
 - `Gate-G1-Fail.md`, `Gate-G1-Fail2.md`: short briefs on the lake-level problem.
-- `model/`: Python code (numpy, scipy, rasterio). Run from this folder, for example `python -m model.water_ledger`.
+- `model/`: Python code (numpy, scipy, rasterio). Run from this folder, for example `python -m model.one_drop`.
 - `data/dem/`: USGS elevation data and derived results. `outputs/`: figures.
 
 Not included: third-party papers (`refs/README.md` lists them) and large rasters that `model/fetch_dem.py`,

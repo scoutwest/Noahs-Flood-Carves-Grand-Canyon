@@ -28,17 +28,17 @@ As the Flood water ran off toward the west, it cut a wide valley across the high
 
 Think of a bathtub after you pull the plug: most of the water leaves, but a puddle stays in the low spot. In the same way, water stayed behind in a great bowl in the land. This was **Hopi Lake**. It held a little less than half as much water as Lake Michigan, and it was full to the brim.
 
-More Flood water was still draining from the land. In our example there was enough to fill Lake Superior about 50 times. Spread over the high country around the canyon, called the Colorado Plateau, it would be a little over a mile deep.
+More Flood water was still draining from the land. In our example there was enough to fill Lake Superior about 25 times. Spread over the high country around the canyon, called the Colorado Plateau, it would be more than half a mile deep.
 
 ## Part 2: A waterfall that moves backward
 
-At the west end of the valley, the land dropped off at a line of high cliffs. The water poured over the edge as a giant waterfall, more than half a mile high.
+At the west end of the valley, the land dropped off at a line of high cliffs. The water poured over the edge, more than half a mile down to where the river runs today. It was not one giant waterfall. It was **a waterfall about as tall as Niagara, with miles of steep, roaring rapids below it**.
 
 Waterfalls do not stay put. The falling water breaks rock away from the edge, so the waterfall slowly backs up, leaving a canyon behind it. Niagara Falls has done this for as long as people have measured it.
 
 How fast can a waterfall move? It depends on the flood. In ordinary times a big waterfall in Iceland, called Dettifoss, creeps back about a foot a year. But in great floods long ago, the waterfalls in that same canyon jumped back more than a mile. Once the water is deep enough, it topples whole blocks of rock.
 
-Then the flood has to carry those blocks away. **That is what sets the speed.** The blocks bang together as they roll, and slowly grind down to sand and mud.
+Then the flood has to carry those blocks away. **That is what sets the speed.** The blocks bang together as they roll, and slowly grind down to sand and mud. The steep rapids do most of this work.
 
 This waterfall backed up toward the lake. When it got there, nothing was left to hold the lake in.
 
@@ -60,17 +60,17 @@ The Flood dates come from Genesis 7 and 8. The dates after the Flood come from o
 | **Flood Days 151-371** | The water runs off to the west and cuts a wide, shallow valley. | Water is trapped in a great bowl in the land. Hopi Lake is born. |
 | **Day 1 of the waterfall** | Flood water is still draining from the high country. It pours over the cliffs at the west end and begins to break the rock. | The lake is full to the brim. A little water spills over its edge. |
 | **Day 7** | The waterfall has backed up about half a mile. | No change, still full. |
-| **Day 30** | The new canyon is about 3 miles long. | No change, still full. |
-| **Day 90** (3 months) | About 12 miles long. | No change, still full. |
-| **Day 180** (6 months) | About 28 miles long. | No change, still full. |
-| **Year 1** | About 54 miles long. | The lake is still full, and still waiting. |
-| **Year 2** | About 97 miles long. | No change, still full. |
-| **Year 3** | About 142 miles long, well past halfway to the lake. | No change, still full. |
-| **Year 4** | About 177 miles long. | Still full. The waterfall is now about 47 miles away. |
-| **Year 5** | About 211 miles long. | Still full. The waterfall is only about 12 miles away. |
-| **Year 5½** | About 223 miles long. The waterfall reaches the lake. | The edge of the lake begins to give way. |
-| **Lake break, Day 1** | A towering flood roars down the whole canyon, sweeping out broken rock. | A gap opens in the edge, slowly at first. Then it tears wide open, and most of the lake drains away before the day is over. |
-| **Lake break, Day 2** | The great flood has passed. The leftover Flood water keeps flowing. | The lake is gone. Only its dry bed and old shorelines remain. |
+| **Day 30** | The new canyon is about 2½ miles long. | No change, still full. |
+| **Day 90** (3 months) | About 11 miles long. | No change, still full. |
+| **Day 180** (6 months) | About 27 miles long. | No change, still full. |
+| **Year 1** | About 55 miles long. | The lake is still full, and still waiting. |
+| **Year 2** | About 98 miles long. | No change, still full. |
+| **Year 3** | About 141 miles long, well past halfway to the lake. | No change, still full. |
+| **Year 4** | About 172 miles long. | Still full. The waterfall is now about 52 miles away. |
+| **Year 5** | About 200 miles long. | Still full. The waterfall is only about 23 miles away. |
+| **Year 6** | About 223 miles long. The waterfall reaches the lake. | The edge of the lake begins to give way. |
+| **Lake break, first days** | A great flood roars down the whole canyon, sweeping out broken rock. | A gap opens in the edge and grows. The lake pours out, about as fast as the great Bonneville flood in Idaho, or a little faster. |
+| **About a month later** | The great flood has passed. The leftover Flood water keeps flowing. | The lake is nearly gone. Only its bed and old shorelines remain. |
 | **The years that follow** | The flow shrinks to an ordinary river, the Colorado. Rocks fall, walls crumble and side canyons grow. | The Little Colorado River crosses the old lake bed. |
 | **Today** | The river is still at work, but very slowly. | The land is high desert. |
 
@@ -89,14 +89,14 @@ The Grand Canyon is far bigger than any of these, and that is the hardest part o
 
 ## What could prove it wrong
 
-- **It takes a huge amount of water.** An earlier version of this story used much less water and took four years. We found a mistake: it let the water carry far too much rock. With less water, the waterfall stops partway. The water must also keep draining for years. The Bible says the land was dry about a year after the Flood began. We take that to mean the land around Mount Ararat, where Noah was, while other places kept draining. We do not yet know what held so much water back for so long.
-- **The boulders may not grind down fast enough.** Laboratory tests on limestone pebbles support the speed we used, but our boulders are far bigger than pebbles. If boulders wear down slowly, they choke the river and the carving stops. In our 2,000 test runs, only about 1 in 20 worked.
-- **The boulders should have left a trail.** Some of them should still lie below the cliffs at the west end. No one has reported a great pile of them there.
-- **The waterfall was very tall.** The real waterfalls we compared it with were less than 200 feet high. This one was more than half a mile.
+- **It takes a huge amount of water.** With too little water, the waterfall stops partway. We now need about half as much as our last version did, because we had counted the same drop twice. But it is still an enormous amount. In our example it keeps draining for years, though one year could also work. The Bible says the land was dry about a year after the Flood began. We take that to mean the land around Mount Ararat, where Noah was, while other places kept draining. We do not yet know where so much water was held.
+- **The boulders may not grind down fast enough.** Laboratory tests on limestone pebbles support the speed we used, but our boulders are far bigger than pebbles. If boulders wear down slowly, they choke the river and the carving stops. In our 2,000 test runs, only about 1 in 10 worked.
+- **The boulders should have left a trail.** By our count, about 30 cubic miles of them went past the cliffs at the west end, and some should still be there. No one has reported a pile like that.
+- **Some rock layers may be too solid.** The rapids are strong enough to pull apart cracked rock, but not thick, unbroken rock. We do not know yet how cracked the thickest layers were.
 - **No one has found the old valley.** We assume it was there. Old river gravel high on the canyon's shoulders would help show it.
 - **There is a lot of mud to explain.** The mud and sand the Colorado River has left near the Gulf of California would fill the canyon more than 50 times. It matches the rock missing from the whole region, not just the canyon, so the amount makes sense. The short time is the problem.
-- **Lava once flowed into the canyon.** It reached nearly to the river, so the canyon was already deep by then. All of that has to fit into the time after the Flood.
-- **The lake flood may be too big.** Our model's lake burst is several times larger than the biggest lake floods geologists know of, so the real one was probably smaller and slower.
+- **Lava once flowed into the canyon.** It dammed the river at least 13 times, so the canyon was already deep by then. The river could have filled all 13 lakes in about 27 years. But the dams also had to form, cool and wash away, and we have not worked out how long that took.
+- **The lake left no known mud of its own.** The old lake beds in the area sit hundreds of feet higher than our lake. They may belong to an earlier, higher lake.
 
 ## In one sentence
 
