@@ -4,8 +4,8 @@
 <text x="400" y="22" font-family="Arial, Helvetica, sans-serif" font-size="16" text-anchor="middle" fill="#222" font-weight="bold">The waterfall works its way backward, toward the lake</text>
 <rect x="10" y="34" width="780" height="236" fill="#eef6fb"/>
 <rect x="40" y="86" width="148" height="104" fill="url(#water)"/>
-<path d="M10 270 L10 66 L40 66 L70 190 L150 190 L190 88 L470 98 L474 122 L540 172 L620 208 L700 228 L790 240 L790 270 Z" fill="#c79a63" stroke="#4a3318" stroke-width="1.5"/>
-<path d="M186 84 L476 95 L480 118 L542 167 L621 203 L700 223 L790 235 L790 241 L700 229 L620 209 L540 173 L474 123 L470 99 L186 89 Z" fill="url(#water)" stroke="#1f5f8b" stroke-width="0.9"/>
+<path d="M10 270 L10 66 L40 66 L70 190 L150 190 L190 88 L470 98 L474 122 L520 150 L523 162 L590 190 L593 202 L680 222 L683 231 L790 242 L790 270 Z" fill="#c79a63" stroke="#4a3318" stroke-width="1.5"/>
+<path d="M186 84 L476 95 L480 118 L525 145 L529 158 L595 185 L599 197 L685 217 L689 226 L790 236 L790 243 L683 232 L680 223 L593 203 L590 191 L523 163 L520 151 L474 123 L470 99 L186 89 Z" fill="url(#water)" stroke="#1f5f8b" stroke-width="0.9"/>
 <path d="M470 98 L700 106 L712 230" fill="none" stroke="#7a5a30" stroke-width="2" stroke-dasharray="7 5"/>
 <text x="112" y="140" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Hopi Lake</text>
 <text x="328" y="78" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#222">Old valley floor</text>
@@ -15,5 +15,5 @@
 <text x="596" y="88" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#222">Already cut away</text>
 <text x="330" y="240" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#222">Rock not yet cut</text>
 <text x="753" y="220" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#222">To the sea</text>
-<text x="585" y="172" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#222" font-weight="bold">Steep rapids</text>
+<text x="535" y="142" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="start" fill="#222" font-weight="bold">Rapids with small falls</text>
 </svg>

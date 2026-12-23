@@ -5,12 +5,12 @@ plt.rcParams.update({"font.size": 10, "axes.edgecolor": "#c2c2c2", "text.color":
 e = np.load("data/dem/one_drop_example.npz"); s = np.load("data/dem/one_drop_ensemble.npz"); YR = 365.25*86400
 fig, (a, b) = plt.subplots(2, 1, figsize=(9.5, 9), constrained_layout=True); mi = e["x"]/1609.34
 a.plot(mi, e["rim"], color="#9c9c9c", lw=1); a.plot(mi, e["z0"], color=BLUE, lw=2, ls="--"); a.plot(mi, e["bed"], color=ORG, lw=2)
-a.text(3, 2330, "Plateau before the canyon (reconstructed)", color=SEC); a.text(98, 1490, "Valley floor (assumed)"); a.text(3, 610, "Riverbed today")
+a.text(3, 2330, "Plateau before the canyon (reconstructed)", color=SEC); a.text(25, 1790, "Valley floor (assumed)"); a.text(3, 610, "Riverbed today")
 t, X = e["hist"][:, 0]/YR, e["hist"][:, 1]/1609.34
-for yr in (1, 2, 3, 4, 5, 6):
+for yr in (1, 2, 3, 4, 6, 8):
     x = np.interp(yr, t, X); lo, hi = np.interp(x, mi, e["bed"]), np.interp(x, mi, e["z0"]); a.plot([x, x], [hi-54, hi], color=INK, lw=3); d = np.linspace(0, 224-x, 60); a.plot(x+d, np.interp(x+d, mi, e["bed"])+(hi-54-lo)*np.exp(-d*1.609*.02), color=INK, lw=1, ls=":"); a.text(x+2, hi+35, f"{yr} yr", va="center")
 a.set(ylim=(200, 2500), xlim=(0, 224), xlabel="River miles below the Little Colorado confluence (lake at left, Grand Wash Cliffs at right)", ylabel="Elevation (m)")
-a.set_title(f"With 300,000 km³ of Flood water the cut reaches the lake in {t[-1]:.1f} years,\nif boulders grind down by 2% per km", loc="left", fontsize=11, fontweight="bold")
+a.set_title(f"With 300,000 km³ of Flood water the cut reaches the lake in {t[-1]:.1f} years,\nif boulders start at 0.65 m and grind down by 2% per km", loc="left", fontsize=11, fontweight="bold")
 ed = np.array([1e4, 2e4, 5e4, 1e5, 2e5, 5e5, 1e6]); v, ok = s["VF"], s["ok"]; pc = [100*ok[(v >= l) & (v < u)].mean() for l, u in zip(ed[:-1], ed[1:])]
 bars = b.bar(range(6), pc, width=.7, color=BLUE)
 for i, p in enumerate(pc): b.text(i, p+.8, f"{p:.0f}%", ha="center")

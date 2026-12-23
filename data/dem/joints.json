@@ -1,0 +1,65 @@
+{
+ "share_of_outcrops_spaced_1m_or_less": {
+  "Kaibab-Toroweap": "5 of 6",
+  "Supai (with Esplanade)": "8 of 9",
+  "Redwall": "5 of 6",
+  "Muav": "7 of 7",
+  "Tapeats": "7 of 7",
+  "Basement": "23 of 23"
+ },
+ "threshold_kW_m2": {
+  "Redwall": {
+   "low": 329,
+   "middle": 926,
+   "high": 1607
+  },
+  "Muav": {
+   "low": 264,
+   "middle": 745,
+   "high": 1293
+  }
+ },
+ "canyon_lake": {
+  "slope": 0.0256,
+  "power_on_average_slope": [
+   1.8,
+   7.0
+  ],
+  "power_on_a_step": [
+   70,
+   275
+  ],
+  "threshold": [
+   156,
+   608
+  ],
+  "critical_depth_m": [
+   1.7,
+   4.3
+  ],
+  "step_heights_seen_m": [
+   7,
+   9
+  ]
+ },
+ "example": {
+  "years": [
+   0,
+   3,
+   6,
+   9
+  ],
+  "power_on_a_step": [
+   4509,
+   3340,
+   2475,
+   1833
+  ],
+  "critical_depth_m": [
+   27.8,
+   22.8,
+   18.6,
+   15.3
+  ]
+ }
+}
