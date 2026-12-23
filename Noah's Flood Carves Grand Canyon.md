@@ -1,7 +1,7 @@
 # Noah's Flood Carves Grand Canyon
 
 **Author:** Ray White  
-**Contact:** strdtime@hotmail.com  
+**Contact:** strdtime@outlook.com  
 **Copyright 2026. All Rights Reserved.**
 
 *A young-earth scenario tested against measured data. The title is the hypothesis, not a proven result; Section 11T gives what the model does and does not support.*
