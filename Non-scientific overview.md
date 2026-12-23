@@ -1,0 +1,97 @@
+# Noah's Flood: How It Could Have Carved the Grand Canyon
+
+**A plain-language overview of the Hopi Lake breach idea**
+
+**Author:** Ray White  
+**Contact:** strdtime@hotmail.com  
+**Copyright 2026. All Rights Reserved.**
+
+*Please note: these ideas are speculative and unverified. This is a picture of how the canyon might have been carved, not proof that it was.*
+
+---
+
+## The big idea
+
+The Grand Canyon is about 277 miles long and a mile deep. Most geologists say the Colorado River took millions of years to carve it.
+
+**Could it have happened much faster?** This idea starts with the Bible's account of the Flood. When the Flood ended, a huge amount of water had to run off the land. **That water did most of the carving. A giant lake left behind by the Flood then burst through and finished the job.**
+
+Could the lake have done it alone? No. We tested that with a computer model 2,000 times, and it never worked. The lake was simply too small, and its water arrived too late.
+
+![The carving of the canyon in five pictures](images/overview_1_at_a_glance.svg)
+
+*The pictures here are simple sketches and are not to scale.*
+
+## Part 1: The Flood leaves a valley and a lake
+
+As the Flood water ran off toward the west, it cut a wide valley across the high ground in northern Arizona. This was not the Grand Canyon yet, only a shallow path for it to follow.
+
+Think of a bathtub after you pull the plug: most of the water leaves, but a puddle stays in the low spot. In the same way, water stayed behind in a great bowl in the land. This was **Hopi Lake**. It held about four-fifths as much water as Lake Michigan, and it was full to the brim.
+
+More Flood water was still draining from the land. In our example there was enough to fill Lake Superior three times.
+
+## Part 2: A waterfall that moves backward
+
+At the west end of the valley, the land dropped off at a line of high cliffs. The water poured over the edge as a giant waterfall, more than half a mile high.
+
+Waterfalls do not stay put. The falling water breaks rock away from the edge, so the waterfall slowly backs up, leaving a canyon behind it. Niagara Falls has done this for as long as people have measured it.
+
+This waterfall backed up toward the lake. When it got there, nothing was left to hold the lake in.
+
+![The waterfall backs up toward the lake](images/overview_2_waterfall_backs_up.svg)
+
+## The carving, step by step
+
+The Flood dates come from Genesis 7 and 8. The dates after the Flood come from one run of our computer model, the kind where everything goes well. They show what might have happened, not what is known.
+
+| When | In the canyon | At the lake |
+|---|---|---|
+| **Flood Days 1-150** | There is no canyon. Water covers the land. | The lake does not exist yet. |
+| **Flood Days 151-371** | The water runs off to the west and cuts a wide, shallow valley. | Water is trapped in a great bowl in the land. Hopi Lake is born. |
+| **Day 1 after the Flood** | Water pours over the cliffs at the west end. The giant waterfall begins to break the rock. | The lake is full to the brim. A little water spills over its edge. |
+| **Day 7** | The waterfall has backed up about 1 mile. | No change. |
+| **Day 30** | The new canyon is about 5 miles long. | No change. |
+| **Day 90** (3 months) | About 16 miles long. | No change. |
+| **Day 180** (6 months) | About 31 miles long. | No change. |
+| **Year 1** | About 61 miles long. | The lake is still full, and still waiting. |
+| **Year 2** | About 119 miles long, more than halfway to the lake. | No change. |
+| **Year 3** | About 173 miles long. | The waterfall is now about 50 miles away. |
+| **Year 4** | About 223 miles long. The waterfall reaches the lake. | The edge of the lake begins to give way. |
+| **Lake break, Day 1** | More and more water rushes into the canyon. | A gap opens in the edge and gets deeper by the hour. |
+| **Lake break, Day 2** | A towering flood roars down the whole canyon, sweeping out broken rock. | The gap tears wide open. Nearly all of the lake drains away in about a day. |
+| **Lake break, Day 3** | The great flood has passed. The leftover Flood water keeps flowing. | The lake is gone. Only its dry bed and old shorelines remain. |
+| **The years that follow** | The flow shrinks to an ordinary river, the Colorado. Rocks fall, walls crumble and side canyons grow. | The Little Colorado River crosses the old lake bed. |
+| **Today** | The river is still at work, but very slowly. | The land is high desert. |
+
+*Our model covers the 223 miles from the lake to the cliffs. The upper part of the canyon, called Marble Canyon, is not in it yet.*
+
+## Has anything like this ever happened?
+
+On a much smaller scale, yes.
+
+- **Texas, 2002:** a flood below Canyon Lake cut a gorge about 23 feet deep through solid rock in about three days.
+- **Mount St. Helens, 1982:** a mudflow cut a canyon up to 140 feet deep in about a day, through loose ash and rubble.
+- **Idaho, long ago:** a giant lake called Bonneville overflowed, cut through its edge and sent out an enormous flood.
+
+The Grand Canyon is far bigger than any of these, and that is the hardest part of the idea.
+
+## What could prove it wrong
+
+- **The rock may be too hard.** The four-year story works only if the rock broke away nearly as fast as it did in Texas. Niagara Falls backs up only about 3 feet a year. At that speed, this canyon would take hundreds of thousands of years.
+- **No one has found the old valley.** We assume it was there. Old river gravel high on the canyon's shoulders would help show it.
+- **There is a lot of mud to explain.** The mud and sand the Colorado River has left near the Gulf of California would fill the canyon more than 50 times.
+- **Lava once flowed into the canyon.** It reached nearly to the river, so the canyon was already deep by then. All of that has to fit into the time after the Flood.
+- **The lake flood may be too big.** Our model's flood is several times larger than the biggest lake floods geologists know of, so the real one was probably smaller and slower.
+
+## In one sentence
+
+The Flood drained away and left a valley and a lake; a giant waterfall cut its way back up the valley; and when it reached the lake, the lake burst through and swept the new canyon clean.
+
+*Again, this idea is speculative and unverified. It is offered as an idea to explore, not as established fact.*
+
+**For the full scientific model, see:** (at the web address below, click the file showing the full name)
+
+- [Noah's Flood Carves Grand Canyon](https://github.com/scoutwest/Noahs-Flood-Carves-Grand-Canyon/blob/main/Noah%27s%20Flood%20Carves%20Grand%20Canyon.md)  
+  [github.com/scoutwest/Noahs-Flood-Carves-Grand-Canyon](https://github.com/scoutwest/Noahs-Flood-Carves-Grand-Canyon)
+
+**How the Flood itself might have worked:** [Cascading Keel Decoupling Theory (CKDT)](https://github.com/scoutwest/cascading-keel-decoupling-theory)

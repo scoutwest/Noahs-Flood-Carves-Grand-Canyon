@@ -6,6 +6,7 @@ A data-grounded test of a young-earth scenario in which a lake east of the Kaiba
 its rim and carves the Grand Canyon quickly. The young-earth timeline is a stated premise, not a finding.
 Terrain, water, rock and sediment are checked against measured data, and failures are reported as failures.
 
+- **[Non-scientific overview](<Non-scientific overview.md>)** tells the whole story in plain language.
 - **[Noah's Flood Carves Grand Canyon](<Noah's Flood Carves Grand Canyon.md>)** is the specification and lab notebook. Start at **Section 11T** (rebuilt model and next steps), then **11S** (review and solutions table).
 - `Gate-G1-Fail.md`, `Gate-G1-Fail2.md`: short briefs on the lake-level problem.
 - `model/`: Python code (numpy, scipy, rasterio). Run from this folder, for example `python -m model.phase2_headcut`.

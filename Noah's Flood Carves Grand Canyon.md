@@ -1,5 +1,9 @@
 # Noah's Flood Carves Grand Canyon
 
+**Author:** Ray White  
+**Contact:** strdtime@hotmail.com  
+**Copyright 2026. All Rights Reserved.**
+
 *A young-earth scenario tested against measured data. The title is the hypothesis, not a proven result; Section 11T gives what the model does and does not support.*
 
 **Status:** Working model; lab notebook in Sections 11A-11T. **To resume, start at Section 11T (rebuilt model, 2026-12-23), then 11S (the review behind it).**
@@ -249,6 +253,7 @@ Every output carries a caption: **"Scenario visualization under stated premises"
 ```
 Grand Canyon/
   Noah's Flood Carves Grand Canyon.md   <- this spec
+  Non-scientific overview.md            <- plain-language version
   data/
     dem/                     modern and reconstructed surfaces
     geology/                 rock units and erodibility table
@@ -1059,7 +1064,7 @@ These are shares of the swept ranges, **not probabilities**. The inputs that mat
 - **The two key inputs are assumed.** The pre-cut valley and the Flood water have no independent evidence yet. The valley stage must also remove about 1,020 km3 above its floor (more than the 220-435 km3 guessed in 11S); the headcut stage then removes about 2,260 km3.
 - **One rate for all rock.** Canyon Lake Gorge is thin-bedded limestone, 7 m deep. Here the same rate is applied to a face about 1 km high, through Redwall Limestone and hard basement rock. That is a very large extrapolation, and probably too fast for the schist and granite.
 - **Finished form is assumed.** Behind the headcut the bed is set to today's river profile. Wall retreat is counted only as volume to be carried.
-- **OUT-OF-RANGE:** once reached, the lake drains in days at 54-72 million m3/s, more than 50 times Bonneville. The real peak would probably be lower, because backwater is not modeled.
+- **OUT-OF-RANGE:** once reached, the lake drains in days at 54-72 million m3/s, more than 50 times Bonneville. The real peak would probably be lower, because backwater is not modeled. With the Flood flow still running when the headcut arrives in the 4-year example (114,000 m3/s), the lake is nearly empty about 2 days after arrival, with a peak of 89 million m3/s. `Non-scientific overview.md` uses these timings.
 - **Marble Canyon** and the reach below the Grand Wash Cliffs are not included.
 - The conflicts in 11S still stand, above all the sediment volume in the Gulf and the lava dams.
 
