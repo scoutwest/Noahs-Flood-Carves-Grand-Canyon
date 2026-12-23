@@ -16,3 +16,4 @@
 | sim3035.pdf | USGS SIM 3035, Fredonia 30' x 60' quadrangle |
 | circ850b.pdf | USGS Circular 850-B, Mount St. Helens mudflows |
 | toutle_wri83_4197.pdf | USGS WRI 83-4197, Toutle River |
+| The Colorado Plateau as a Virtual Laboratory for Mobile Games for.pdf | Bursztyn 2015, Utah State University dissertation, rock strength (App. D); https://digitalcommons.usu.edu/etd/4449/ |

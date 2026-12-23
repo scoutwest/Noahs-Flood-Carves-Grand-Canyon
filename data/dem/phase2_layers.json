@@ -5,167 +5,181 @@
   "hold": 4.1
  },
  "relative_rate_mid": {
-  "Kaibab-Toroweap": 0.19,
-  "Coconino": 0.24,
-  "Hermit": 1.2,
-  "Supai": 0.24,
-  "Redwall-Temple Butte": 0.19,
-  "Muav": 0.19,
-  "Bright Angel": 1.2,
-  "Tapeats": 0.24,
-  "Supergroup": 0.4,
-  "Basement": 0.19
+  "Kaibab-Toroweap": 1.24,
+  "Coconino": 2.08,
+  "Hermit": 5.44,
+  "Supai": 1.43,
+  "Redwall-Temple Butte": 1.0,
+  "Muav": 0.38,
+  "Bright Angel": 0.96,
+  "Tapeats": 0.5,
+  "Supergroup": 0.48,
+  "Basement": 0.4
  },
  "named_runs": [
   {
    "run": "mid strengths, M = 1",
-   "collapse_lake_yr": 8.2,
-   "collapse_full_yr": 9.7,
-   "hold_lake_yr": 98.1,
-   "hold_full_yr": 98.4
+   "collapse_lake_yr": 2.0,
+   "collapse_full_yr": 5.3,
+   "hold_lake_yr": 14.2,
+   "hold_full_yr": 14.3
   },
   {
    "run": "M = 0.3",
-   "collapse_lake_yr": 132.4,
-   "collapse_full_yr": 170.4,
-   "hold_lake_yr": 688.2,
-   "hold_full_yr": 689.4
-  },
-  {
-   "run": "M = 0.1",
-   "collapse_lake_yr": 706.8,
-   "collapse_full_yr": 820.8,
-   "hold_lake_yr": 2374.2,
-   "hold_full_yr": 2377.8
-  },
-  {
-   "run": "basement at 20 MPa",
-   "collapse_lake_yr": 8.2,
-   "collapse_full_yr": 24.6,
-   "hold_lake_yr": 98.1,
+   "collapse_lake_yr": 8.0,
+   "collapse_full_yr": null,
+   "hold_lake_yr": null,
    "hold_full_yr": null
   },
   {
-   "run": "all layers at weak end",
-   "collapse_lake_yr": 1.1,
-   "collapse_full_yr": 1.4,
-   "hold_lake_yr": 4.2,
-   "hold_full_yr": 4.2
-  },
-  {
-   "run": "all layers at strong end",
+   "run": "M = 0.1",
    "collapse_lake_yr": null,
    "collapse_full_yr": null,
    "hold_lake_yr": null,
    "hold_full_yr": null
   },
   {
+   "run": "Canyon Lake rock 3 MPa",
+   "collapse_lake_yr": 6.0,
+   "collapse_full_yr": 23.8,
+   "hold_lake_yr": null,
+   "hold_full_yr": null
+  },
+  {
+   "run": "Canyon Lake rock 8 MPa",
+   "collapse_lake_yr": 0.7,
+   "collapse_full_yr": 1.8,
+   "hold_lake_yr": 3.9,
+   "hold_full_yr": 3.9
+  },
+  {
+   "run": "no threshold",
+   "collapse_lake_yr": 2.0,
+   "collapse_full_yr": 5.3,
+   "hold_lake_yr": 14.2,
+   "hold_full_yr": 14.3
+  },
+  {
+   "run": "all layers at weak end",
+   "collapse_lake_yr": 0.5,
+   "collapse_full_yr": 1.2,
+   "hold_lake_yr": 2.9,
+   "hold_full_yr": 2.9
+  },
+  {
+   "run": "all layers at strong end",
+   "collapse_lake_yr": 6.8,
+   "collapse_full_yr": 27.5,
+   "hold_lake_yr": null,
+   "hold_full_yr": null
+  },
+  {
    "run": "mid strengths, 150,000 km3",
-   "collapse_lake_yr": 4.7,
-   "collapse_full_yr": 5.5,
-   "hold_lake_yr": 23.6,
-   "hold_full_yr": 23.6
+   "collapse_lake_yr": 1.3,
+   "collapse_full_yr": 3.2,
+   "hold_lake_yr": 7.5,
+   "hold_full_yr": 7.5
   }
  ],
  "one_layer_at_a_time_full_yr": {
   "Kaibab-Toroweap": {
    "weak": {
-    "collapse": 9.7,
-    "hold": 98.4
+    "collapse": 5.3,
+    "hold": 14.3
    },
    "strong": {
-    "collapse": 9.7,
-    "hold": null
+    "collapse": 5.3,
+    "hold": 14.3
    }
   },
   "Coconino": {
    "weak": {
-    "collapse": 9.7,
-    "hold": 98.4
+    "collapse": 5.3,
+    "hold": 14.3
    },
    "strong": {
-    "collapse": 9.7,
-    "hold": 98.4
+    "collapse": 5.3,
+    "hold": 14.3
    }
   },
   "Hermit": {
    "weak": {
-    "collapse": 9.7,
-    "hold": 98.4
+    "collapse": 5.3,
+    "hold": 14.3
    },
    "strong": {
-    "collapse": 17.0,
-    "hold": 98.4
+    "collapse": 5.3,
+    "hold": 14.3
    }
   },
   "Supai": {
    "weak": {
-    "collapse": 9.7,
-    "hold": 98.1
+    "collapse": 5.3,
+    "hold": 14.3
    },
    "strong": {
-    "collapse": 9.7,
-    "hold": null
+    "collapse": 5.3,
+    "hold": 14.3
    }
   },
   "Redwall-Temple Butte": {
    "weak": {
-    "collapse": 9.7,
-    "hold": 97.5
+    "collapse": 5.3,
+    "hold": 14.3
    },
    "strong": {
-    "collapse": 9.7,
-    "hold": null
+    "collapse": 5.3,
+    "hold": 14.3
    }
   },
   "Muav": {
    "weak": {
-    "collapse": 7.5,
-    "hold": 98.0
+    "collapse": 2.9,
+    "hold": 5.2
    },
    "strong": {
-    "collapse": null,
+    "collapse": 12.1,
     "hold": null
    }
   },
   "Bright Angel": {
    "weak": {
-    "collapse": 8.1,
-    "hold": 98.4
+    "collapse": 3.9,
+    "hold": 14.3
    },
    "strong": {
-    "collapse": 20.9,
-    "hold": 98.8
+    "collapse": 8.4,
+    "hold": 21.7
    }
   },
   "Tapeats": {
    "weak": {
-    "collapse": 9.4,
-    "hold": 98.4
+    "collapse": 4.9,
+    "hold": 14.3
    },
    "strong": {
-    "collapse": 19.3,
-    "hold": null
+    "collapse": 5.3,
+    "hold": 15.0
    }
   },
   "Supergroup": {
    "weak": {
-    "collapse": 8.9,
-    "hold": 98.2
+    "collapse": 5.0,
+    "hold": 14.3
    },
    "strong": {
-    "collapse": 29.3,
-    "hold": null
+    "collapse": 5.8,
+    "hold": 15.2
    }
   },
   "Basement": {
    "weak": {
-    "collapse": 9.7,
-    "hold": 98.4
+    "collapse": 5.0,
+    "hold": 14.3
    },
    "strong": {
-    "collapse": null,
-    "hold": null
+    "collapse": 5.3,
+    "hold": 16.5
    }
   }
  },
@@ -173,61 +187,61 @@
   {
    "seed": 11,
    "collapse": {
-    "success": 0.024,
-    "success_M_above_third": 0.164,
-    "lake_reached_100yr": 0.1,
-    "min_M": 0.107
+    "success": 0.051,
+    "success_M_above_third": 0.276,
+    "lake_reached_100yr": 0.159,
+    "min_M": 0.047
    },
    "hold": {
-    "success": 0.004,
-    "success_M_above_third": 0.026,
-    "lake_reached_100yr": 0.006,
-    "min_M": 0.281
+    "success": 0.029,
+    "success_M_above_third": 0.172,
+    "lake_reached_100yr": 0.043,
+    "min_M": 0.061
    }
   },
   {
    "seed": 1,
    "collapse": {
-    "success": 0.021,
-    "success_M_above_third": 0.134,
-    "lake_reached_100yr": 0.101,
-    "min_M": 0.083
+    "success": 0.053,
+    "success_M_above_third": 0.29,
+    "lake_reached_100yr": 0.158,
+    "min_M": 0.039
    },
    "hold": {
-    "success": 0.004,
-    "success_M_above_third": 0.035,
-    "lake_reached_100yr": 0.005,
-    "min_M": 0.426
+    "success": 0.026,
+    "success_M_above_third": 0.16,
+    "lake_reached_100yr": 0.049,
+    "min_M": 0.083
    }
   },
   {
    "seed": 2,
    "collapse": {
-    "success": 0.029,
-    "success_M_above_third": 0.165,
-    "lake_reached_100yr": 0.108,
-    "min_M": 0.075
+    "success": 0.061,
+    "success_M_above_third": 0.329,
+    "lake_reached_100yr": 0.159,
+    "min_M": 0.036
    },
    "hold": {
-    "success": 0.004,
-    "success_M_above_third": 0.03,
-    "lake_reached_100yr": 0.005,
-    "min_M": 0.276
+    "success": 0.035,
+    "success_M_above_third": 0.212,
+    "lake_reached_100yr": 0.058,
+    "min_M": 0.088
    }
   },
   {
    "seed": 3,
    "collapse": {
-    "success": 0.029,
-    "success_M_above_third": 0.185,
-    "lake_reached_100yr": 0.103,
-    "min_M": 0.125
+    "success": 0.059,
+    "success_M_above_third": 0.341,
+    "lake_reached_100yr": 0.156,
+    "min_M": 0.054
    },
    "hold": {
-    "success": 0.003,
-    "success_M_above_third": 0.026,
-    "lake_reached_100yr": 0.007,
-    "min_M": 0.661
+    "success": 0.037,
+    "success_M_above_third": 0.237,
+    "lake_reached_100yr": 0.057,
+    "min_M": 0.119
    }
   }
  ]

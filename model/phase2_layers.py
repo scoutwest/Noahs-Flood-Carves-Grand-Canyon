@@ -2,7 +2,7 @@
 
 Same water, valley and headcut law as model/phase2_headcut.py (11T), but the face is split into the mapped layers:
   rate of layer j = M (s_ref / s_j)^2 x Canyon Lake Gorge rate     s = tensile strength; inverse-square law, Sklar & Dietrich 2001
-  threshold of j  = Pc (s_j / s_limestone)^0.75                    Annandale: K ~ strength, Pc = K^0.75
+  threshold of j  = Pc (C_j / 50 MPa)^0.75                        C = compressive strength. Annandale: K ~ C, Pc = K^0.75
 M (1 down to Niagara) stands for everything strength does not cover: joint spacing, bed thickness, plunge-pool shape.
 Each layer has its own front. Two brackets for how layers interact:
   'collapse'  a layer falls as soon as the one below it is cut away (fast)
@@ -12,11 +12,24 @@ import json, numpy as np
 import model.phase2_headcut as h
 from model.canyon_layers import layers, GROUPS
 YR, MI = h.YR, h.MI
-# [F] generic lab tensile strength by rock type, MPa (Penn State 'Some Useful Numbers': limestone 5-25, sandstone 4-25, shale 2-10,
-# granite 7-25, gneiss 5-20, quartzite 10-30). NOT formation tests: those (Bursztyn et al. 2015) could not be obtained.
-S = {"Kaibab-Toroweap": (5, 25), "Coconino": (4, 25), "Hermit": (2, 10), "Supai": (4, 25), "Redwall-Temple Butte": (5, 25), "Muav": (5, 25),
-     "Bright Angel": (2, 10), "Tapeats": (4, 25), "Supergroup": (2, 30), "Basement": (5, 25)}
-LO, HI = np.array([S[g] for g in GROUPS], float).T; MID = np.sqrt(LO*HI); REF = (3., 8.)      # [F] Glen Rose: marly, softer limestone
+# [M] unless marked. Measured along this river: Bursztyn (2015) USU dissertation, App. D Tables 1A (Brazilian tensile, MPa) and 1B
+# (Schmidt-hammer compressive, MPa). Tensile = (low, mean, high): mean -/+ 1 sd, except basement = weakest and strongest of 4 sites.
+S = {"Kaibab-Toroweap": (3.3, 4.4, 5.5),        # Kaibab, 11 tests
+     "Coconino": (2.0, 3.4, 4.8),               # 11 tests
+     "Hermit": (0.8, 2.1, 4.1),                 # [F] never tested in tension; compressive x 0.027, the ratio of the layers around it
+     "Supai": (2.2, 4.1, 5.4),                  # Esplanade 4.37 (11 tests) and lower Supai 3.70 (14 tests)
+     "Redwall-Temple Butte": (4.2, 4.9, 5.6),   # Redwall, 11 tests
+     "Muav": (3.7, 7.9, 12.1),                  # 17 tests
+     "Bright Angel": (2.2, 5.0, 10.5),          # sandstone beds 6.85 (14 tests); [F] low and middle scaled down for its shale by compressive strength
+     "Tapeats": (3.9, 6.9, 9.9),                # 7 tests
+     "Supergroup": (4.5, 7.1, 9.7),             # Dox only, 13 tests; Shinumo quartzite and Bass never tested in tension
+     "Basement": (3.8, 7.7, 11.2)}              # schist, granite, pegmatite: 21 tests
+C = {"Kaibab-Toroweap": (143, 151, 161), "Coconino": (133, 142, 154), "Hermit": (30, 77, 152), "Supai": (102, 143, 157), "Redwall-Temple Butte": (130, 151, 165),
+     "Muav": (94, 113, 153), "Bright Angel": (41, 94, 140), "Tapeats": (104, 141, 183), "Supergroup": (122, 149, 174), "Basement": (128, 159, 191)}
+LO, MID, HI = np.array([S[g] for g in GROUPS], float).T; CLO, CMID, CHI = np.array([C[g] for g in GROUPS], float).T
+REF = (3., 8.)                                  # [A] tensile strength of the Glen Rose at Canyon Lake Gorge: no test found
+C0 = 50.                                        # the 22.4 kW/m2 case in model/erodibility.py is for 50 MPa compressive strength
+PC = (22.4, 1554*(C0/100)**.75)                 # ensemble range of jointing, both ends expressed at C0
 NL = len(GROUPS)
 
 def bases(T):
@@ -49,7 +62,7 @@ def clock(p, tmax=4600*YR, m=500):
     n = len(p["M"]); t = np.r_[0, np.geomspace(1e4, tmax, m)]; Q = p["Qin"][:, None]+(p["VF"]/p["tau"])[:, None]*np.exp(-t/p["tau"][:, None])
     q = np.sqrt(Q)/p["a"][:, None]; R = h.K*np.maximum(h.RHO*h.G*(q*q/h.G)**(1/3)-h.b.TAU_C, 0)
     E = np.c_[np.zeros(n), np.cumsum((R[:, 1:]+R[:, :-1])/2*np.diff(t), 1)]; P = h.RHO*h.G*q/1000
-    pc = p["Pc"][:, None]*(p["s"]/MID[0])**.75; cut = np.array([[E[r, -1]*(1+1e-9) if P[r, -1] >= c else (np.interp(-c, -P[r], E[r]) if P[r, 0] >= c else -1) for c in pc[r]] for r in range(n)])
+    pc = p["Pc"][:, None]*(p["C"]/C0)**.75; cut = np.array([[E[r, -1]*(1+1e-9) if P[r, -1] >= c else (np.interp(-c, -P[r], E[r]) if P[r, 0] >= c else -1) for c in pc[r]] for r in range(n)])
     return t, E, cut
 
 def run(T, B, p, horizon=100*YR):
@@ -64,22 +77,23 @@ def run(T, B, p, horizon=100*YR):
 
 def sample(T, n, seed):
     q = h.sample(n, T, "flood", seed); rng = np.random.default_rng(seed+1000); lh = lambda: (rng.permutation(n)+rng.random(n))/n
-    q["M"] = q.pop("f"); q["ref"] = REF[0]*(REF[1]/REF[0])**lh(); q["s"] = np.array([LO[j]*(HI[j]/LO[j])**lh() for j in range(NL)]).T; return q
+    q["M"] = q.pop("f"); q["ref"] = REF[0]*(REF[1]/REF[0])**lh(); q["Pc"] = PC[0]*(PC[1]/PC[0])**(np.log(q["Pc"]/22.4)/np.log(1554/22.4))
+    u = np.array([lh() for _ in range(NL)]).T; q["s"] = LO*(HI/LO)**u; q["C"] = CLO*(CHI/CLO)**u; return q      # strong in tension = strong in compression
 def one(T, **k):
-    d = dict(M=1., a=3., Pc=22.4, Cv=.1, Qin=100., VF=4e13, tau=5*YR, ref=float(np.sqrt(REF[0]*REF[1]))); s = k.pop("s", MID); d.update(k)
-    p = {a: np.array([v]) for a, v in d.items()}; p["s"] = np.array([s], float); p["z0"] = h.floor(T, 1790, .6)[None]; return p
+    d = dict(M=1., a=3., Pc=22.4, Cv=.1, Qin=100., VF=4e13, tau=5*YR, ref=float(np.sqrt(REF[0]*REF[1]))); s = k.pop("s", MID); c = k.pop("C", CMID); d.update(k)
+    p = {a: np.array([v]) for a, v in d.items()}; p["s"] = np.array([s], float); p["C"] = np.array([c], float); p["z0"] = h.floor(T, 1790, .6)[None]; return p
 
 if __name__ == "__main__":
     T = h.terrain(); B, err = bases(T); out = dict(map_points_misplaced=round(err, 3)); y = lambda v: None if not np.isfinite(v) else round(float(v/YR), 1)
-    ref = float(np.sqrt(REF[0]*REF[1])); c = run(T, B, one(T, s=[ref]*NL, Pc=5.)); out["check_all_layers_like_Canyon_Lake_yr"] = {m: round(float(c[m]["full"][0]/YR), 2) for m in c}
+    ref = float(np.sqrt(REF[0]*REF[1])); c = run(T, B, one(T, s=[ref]*NL, C=[C0]*NL, Pc=5.)); out["check_all_layers_like_Canyon_Lake_yr"] = {m: round(float(c[m]["full"][0]/YR), 2) for m in c}
     out["relative_rate_mid"] = {g: round(float((ref/m)**2), 2) for g, m in zip(GROUPS, MID)}; tab = []
-    for name, k in (("mid strengths, M = 1", {}), ("M = 0.3", dict(M=.3)), ("M = 0.1", dict(M=.1)), ("basement at 20 MPa", dict(s=np.r_[MID[:-1], 20.])), ("all layers at weak end", dict(s=LO)), ("all layers at strong end", dict(s=HI)), ("mid strengths, 150,000 km3", dict(VF=1.5e14))):
+    for name, k in (("mid strengths, M = 1", {}), ("M = 0.3", dict(M=.3)), ("M = 0.1", dict(M=.1)), ("Canyon Lake rock 3 MPa", dict(ref=3.)), ("Canyon Lake rock 8 MPa", dict(ref=8.)), ("no threshold", dict(Pc=.01)), ("all layers at weak end", dict(s=LO, C=CLO)), ("all layers at strong end", dict(s=HI, C=CHI)), ("mid strengths, 150,000 km3", dict(VF=1.5e14))):
         r = run(T, B, one(T, **k)); tab.append(dict(run=name, **{f"{m}_{w}_yr": y(r[m][w][0]) for m in r for w in ("lake", "full")}))
     out["named_runs"] = tab; sens = {}                    # one layer at a time to its weak / strong end, all others mid
     for j, g in enumerate(GROUPS):
         sens[g] = {}
-        for w, v in (("weak", LO[j]), ("strong", HI[j])):
-            s = MID.copy(); s[j] = v; r = run(T, B, one(T, s=s)); sens[g][w] = {m: y(r[m]["full"][0]) for m in r}
+        for w, v, c in (("weak", LO[j], CLO[j]), ("strong", HI[j], CHI[j])):
+            s, cc = MID.copy(), CMID.copy(); s[j], cc[j] = v, c; r = run(T, B, one(T, s=s, C=cc)); sens[g][w] = {m: y(r[m]["full"][0]) for m in r}
     out["one_layer_at_a_time_full_yr"] = sens; out["ensemble"] = []
     for seed in (11, 1, 2, 3):
         p = sample(T, 2000, seed); r = run(T, B, p); e = dict(seed=seed)

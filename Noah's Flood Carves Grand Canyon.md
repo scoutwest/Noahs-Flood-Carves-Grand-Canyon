@@ -933,7 +933,7 @@ Note: `apply_lakemead_predam` must run after `phase2_profile.py`, because re-tra
 
 ## 11S. Fresh review (2026-12-23): wrong paths corrected, simpler solutions, revised plan
 
-**The model rebuild is in Section 11T; current next steps are in 11U.** This section supersedes 11R and any earlier number it corrects. New code: `model/fetch_dem_upper_basin.py`, `model/g1_true_outlet.py`, `model/review_physics.py`, `model/review_scenario.py`. Results: `data/dem/g1_true_outlet_*.json`, `review_physics.json`, `review_scenario.json`.
+**The model rebuild is in Section 11T; current next steps are in 11V.** This section supersedes 11R and any earlier number it corrects. New code: `model/fetch_dem_upper_basin.py`, `model/g1_true_outlet.py`, `model/review_physics.py`, `model/review_scenario.py`. Results: `data/dem/g1_true_outlet_*.json`, `review_physics.json`, `review_scenario.json`.
 
 ### Bottom line
 1. **The lake-level blocker (G1) has a simple way out.** Today's terrain already holds Hopi Lake up to about **1,798 m** (four fill settings: 1,798, 1,798, 1,834, 1,915 m). The measured shoreline terraces at 1,750 m fit under that. Nothing needs to rise 300-583 m. What is needed instead is that the Kaibab crossing was **already a valley with its floor below about 1,798 m** when the lake filled.
@@ -1011,7 +1011,7 @@ Taken together, the physics here permits a fast breach only as the last, small p
 
 ## 11T. Phase 2 rebuilt over years to decades (2026-12-23)
 
-**Layered cutting rates and current next steps are in Section 11U.** Decision (user): the "few weeks" limit is dropped and P7 now allows **years to decades**. Code: `model/phase2_headcut.py` (about 5 s), `model/phase2_headcut_figure.py`. Results: `data/dem/phase2_headcut.json`. Figure: `outputs/phase2_years/headcut_rebuild.png`. This replaces `phase2_knickpoint.py`.
+**Layered cutting rates and current next steps are in Section 11V.** Decision (user): the "few weeks" limit is dropped and P7 now allows **years to decades**. Code: `model/phase2_headcut.py` (about 5 s), `model/phase2_headcut_figure.py`. Results: `data/dem/phase2_headcut.json`. Figure: `outputs/phase2_years/headcut_rebuild.png`. This replaces `phase2_knickpoint.py`.
 
 ### Bottom line
 1. **The lake alone does not carve the canyon.** In 0 of 2,000 runs does the cut reach the lake within 100 years, and in about 4 percent within 4,600 years.
@@ -1077,7 +1077,7 @@ These are shares of the swept ranges, **not probabilities**. The inputs that mat
 
 ## 11U. A cutting rate for every rock layer (2026-12-23)
 
-**START HERE.** This replaces the single rate of 11T; its water, valley and lake drain are unchanged. Code: `model/phase2_layers.py` (under a minute), `model/canyon_layers.py`, `model/fetch_canyon_geology.py`. Results: `data/dem/phase2_layers.json`.
+**Superseded by Section 11V, which uses measured strengths. The numbers below used textbook ranges.** This replaces the single rate of 11T; its water, valley and lake drain are unchanged. Code: `model/phase2_layers.py` (under a minute), `model/canyon_layers.py`, `model/fetch_canyon_geology.py`. Results: `data/dem/phase2_layers.json`.
 
 ### Bottom line
 1. **Real layers make the scenario harder.** The 4.0-year example becomes **about 10 years at best and about 98 at worst** with mid-range strengths, depending on how the layers fail.
@@ -1136,6 +1136,69 @@ Shares of the swept ranges, **not probabilities**.
 ### Next steps
 1. **Get the Bursztyn et al. (2015) strength table** (https://digitalcommons.usu.edu/etd/4449/, opens in a normal browser) and replace the generic values. Muav and basement matter most.
 2. **Measure M:** joint spacing by formation, and more gorges and waterfalls with known rates.
+3. Then steps 2-5 of 11T.
+
+## 11V. Rerun with measured rock strengths (2026-12-23)
+
+**START HERE.** The textbook strengths in 11U are replaced by laboratory and field tests on these same formations along this river: Bursztyn (2015), Utah State University dissertation, Appendix D, Tables 1A and 1B (https://digitalcommons.usu.edu/etd/4449/). The method and code are those of 11U (`model/phase2_layers.py`); `data/dem/phase2_layers.json` now holds these results.
+
+### Bottom line
+1. **The real rock is weaker in tension than the textbook values,** so the example improves from 10-98 years to **5.3 years (collapse) to 14 years (top-down)**.
+2. **Success rises to 5-6% (collapse) and about 3% (top-down)** of runs, from 2-3% and 0.4%.
+3. **The Muav Limestone is now the deciding layer.** Basement matters much less than 11U suggested.
+4. **The weak link has moved to Texas.** Every rate is relative to the rock at Canyon Lake Gorge, and no strength test of that rock was found.
+
+| Layer | Tensile, MPa (low / mean / high) | Tests | Compressive, MPa (mean) | Rate vs Canyon Lake (M = 1) |
+|---|---:|---:|---:|---:|
+| Kaibab-Toroweap | 3.3 / 4.4 / 5.5 | 11 | 151 | 1.2 |
+| Coconino | 2.0 / 3.4 / 4.8 | 11 | 142 | 2.1 |
+| Hermit | 0.8 / 2.1 / 4.1 | **none** | 77 | 5.4 |
+| Supai | 2.2 / 4.1 / 5.4 | 25 | 143 | 1.4 |
+| Redwall-Temple Butte | 4.2 / 4.9 / 5.6 | 11 | 151 | 1.0 |
+| **Muav** | 3.7 / 7.9 / 12.1 | 17 | 113 | **0.38** |
+| Bright Angel | 2.2 / 5.0 / 10.5 | 14 (sandstone beds only) | 94 | 0.96 |
+| Tapeats | 3.9 / 6.9 / 9.9 | 7 | 141 | 0.50 |
+| Supergroup | 4.5 / 7.1 / 9.7 | 13 (Dox only) | 149 | 0.48 |
+| Basement | 3.8 / 7.7 / 11.2 | 21 | 159 | 0.40 |
+
+Low and high are one standard deviation either side of the mean; for basement they are the weakest and strongest of four sites. Hermit, and the low and middle Bright Angel values, are estimated from compressive strength because the shale was too weak to test in tension.
+
+| Example (40,000 km3 over about 5 yr) | Collapse, yr | Top-down, yr |
+|---|---:|---:|
+| **Mean measured strengths, M = 1** | **5.3** | **14** |
+| All layers weak | 1.2 | 2.9 |
+| All layers strong | 28 | never |
+| Muav weak / strong, others mean | 2.9 / 12 | 5.2 / never |
+| Basement weak / strong, others mean | 5.0 / 5.3 | 14 / 17 |
+| Canyon Lake rock at 3 MPa / 8 MPa | 24 / 1.8 | never / 3.9 |
+| M = 0.3 | never | never |
+| 150,000 km3 | 3.2 | 7.5 |
+
+| Ensemble (2,000 runs, four seeds) | Collapse | Top-down |
+|---|---:|---:|
+| **Success within 100 yr** | **5.1-6.1%** | **2.6-3.7%** |
+| Success when M is above 1/3 | 28-34% | 16-24% |
+| Lowest M that succeeded | 0.036 | 0.061 |
+
+Shares of the swept ranges, **not probabilities**. The smallest successful Flood volume was about 11,000 km3.
+
+### Correction to 11U: the erosion threshold
+11U scaled each layer's threshold from tensile strength. Annandale's method uses **compressive** strength, and the 22.4 kW/m2 case was built for 50 MPa rock. The measured rock is 77-159 MPa, so thresholds **rise by about 1.4 to 2.4 times**. This does not change the main example, but it is why slower cases (M = 0.3) now stall as the Flood water fades.
+
+### Checks
+- The old inputs still return the 11U result (9.7 and 98 years); every layer set to Canyon Lake's rock still returns 4.0 and 4.1.
+- 250, 500 or 2,000 time points: identical. Contacts moved 50 m: 5.2-5.3 and 14 years. Supergroup raised to 15 MPa, for its untested quartzite: 7.2 and 20 years.
+- Table values were read from scanned pages and checked at higher magnification; formation means match the dissertation's Table 1.
+
+### Limits
+- **Canyon Lake's rock strength (3-8 MPa) is still an assumption.** Moving it across that range changes the example from 1.8 years to never.
+- **The source itself warns that lab tests may understate this rock.** It says the canyon's limestones may be harder to erode than their tensile strength suggests, and that lab tests may miss the true strength of the basement. Both would slow the cut.
+- Small samples from hand-size discs. Weak beds that broke during sampling are not represented.
+- **M is still the biggest unknown,** and the assumed valley, the Flood water and the conflicts in 11S and 11T are unchanged.
+
+### Next steps
+1. **Find or measure the tensile and compressive strength of the Glen Rose at Canyon Lake Gorge.** The Gorge Preservation Society or Texas geotechnical reports are the likeliest sources.
+2. **Measure M:** joint spacing by formation (the same dissertation, Table 1C, has scores for it), and more gorges and waterfalls with known rates.
 3. Then steps 2-5 of 11T.
 
 ## 12. Assumptions Register and Open Issues
