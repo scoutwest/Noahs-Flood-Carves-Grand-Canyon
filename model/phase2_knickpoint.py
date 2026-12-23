@@ -1,4 +1,4 @@
-"""SUPERSEDED by model/phase2_headcut.py (Outline 11T): this one moves the cut downstream; headcuts retreat upstream.
+"""SUPERSEDED by model/phase2_headcut.py (spec 11T): this one moves the cut downstream; headcuts retreat upstream.
 
 Phase 2, v2: a retreating knickpoint (headcut/waterfall), not a local-slope diffusion model.
 
@@ -8,7 +8,7 @@ spacing (there was no channel yet), so the local slope stayed near zero everywhe
 breach, and almost no downstream incision occurred in 8 weeks even at ~100,000 m3/s. This is reported as
 a genuine finding, not patched away: a smooth-profile, local-slope erosion law cannot represent a
 breach cutting into an undissected plateau. The physically appropriate representation is a headward-
-retreating knickpoint (waterfall), which is how the Outline's own Phase 2 storyboard describes it
+retreating knickpoint (waterfall), which is how the spec's own Phase 2 storyboard describes it
 ("headcuts that rapidly worked their way upstream/downstream" -- Section 6.5, and Douglass et al.'s
 "top-down spillover" stream-table model, Section 14).
 

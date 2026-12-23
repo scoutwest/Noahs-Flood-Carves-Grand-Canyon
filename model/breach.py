@@ -53,7 +53,7 @@ def run_day(hours=24, dt_s=60.0, Z_dam=2135.0, Z_base=2000.0, S=0.05,
             W0=5.0, D0=1.0, K=None, area_km2=51800.0, vol_km3=12500.0, Pc_kWm2=22.4):
     """Simulate the first `hours` of overtopping and notch growth.
     Z_dam: pre-breach dam-crest / lake-surface elevation at t=0 (m). Z_base: local base the Day-1 notch
-    cuts toward (m; NOT the modern river bed -- see the Phase-1 scope note in Outline.md). S: notch face slope.
+    cuts toward (m; NOT the modern river bed -- see the Phase-1 scope note in the spec). S: notch face slope.
     Returns a list of hourly rows."""
     if K is None:
         K, _ = calibrate_K()

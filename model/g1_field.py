@@ -48,7 +48,7 @@ def route(canyon, target, src=SRC):
     return round(float(zz[k]), 1), round(float(lac[i, j]), 4), round(float(loc[i, j]), 4)
 
 if __name__ == "__main__":
-    out = {"note": 'With canyons WALLED there is no route from the basin to the north-west target inside the DEM window (null). An earlier version of this file reported north_pass = 2,255.9 m at 35.208 N; that was an artifact of a route wandering to the far south edge and is withdrawn. Use the filled-canyon route (1,798 m at 36.33 N, -111.71 W) or the Telegraph Flat point (1,713 m). See Outline.md Section 14.'}
+    out = {"note": 'With canyons WALLED there is no route from the basin to the north-west target inside the DEM window (null). An earlier version of this file reported north_pass = 2,255.9 m at 35.208 N; that was an artifact of a route wandering to the far south edge and is withdrawn. Use the filled-canyon route (1,798 m at 36.33 N, -111.71 W) or the Telegraph Flat point (1,713 m). See spec Section 14.'}
     def at(la, lo):
         i = int((r.bounds.top - la) / r.res[1]); j = int((lo - r.bounds.left) / r.res[0]); return round(float(Z[i, j]), 1)
     m = (LAT >= 35.95) & (LAT <= 36.08) & (LON >= -112.05) & (LON <= -111.80)

@@ -1,5 +1,5 @@
 """Whole upper Colorado River basin DEM (12 arc-second, ~370 m) from USGS 3DEP, fetched as parallel tiles.
-Purpose (Outline Section 11S): the earlier basin DEM stopped at 37.6 N, inside the upper Colorado basin, so the
+Purpose (spec Section 11S): the earlier basin DEM stopped at 37.6 N, inside the upper Colorado basin, so the
 domain edge acted as a false outlet. This one reaches past the Continental Divide on every side."""
 import io, os, time, urllib.request, numpy as np, rasterio
 from concurrent.futures import ThreadPoolExecutor

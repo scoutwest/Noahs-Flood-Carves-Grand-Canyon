@@ -1,5 +1,5 @@
 {
- "note": "With canyons WALLED there is no route from the basin to the north-west target inside the DEM window (null). An earlier version of this file reported north_pass = 2,255.9 m at 35.208 N; that was an artifact of a route wandering to the far south edge and is withdrawn. Use the filled-canyon route (1,798 m at 36.33 N, -111.71 W) or the Telegraph Flat point (1,713 m). See Outline.md Section 14.",
+ "note": "With canyons WALLED there is no route from the basin to the north-west target inside the DEM window (null). An earlier version of this file reported north_pass = 2,255.9 m at 35.208 N; that was an artifact of a route wandering to the far south edge and is withdrawn. Use the filled-canyon route (1,798 m at 36.33 N, -111.71 W) or the Telegraph Flat point (1,713 m). See spec Section 14.",
  "crest_grandview": [
   2296.4,
   35.9576,
