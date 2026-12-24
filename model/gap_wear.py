@@ -5,7 +5,7 @@ from rasterio.windows import from_bounds
 from . import catchment as c
 
 LAT, LON, LEVEL, CREDIT, YEARS = 37.08, -112.18, 2700., 437., 4370.
-TREE_RING_YEARS = 1000.  # pit house on Park Wash, tree ring AD 1022
+TREE_RING_YEARS = 1000.  # pit house near Kanab, about 33 km west, tree ring AD 1022
 RATES = {"Chinle reservoirs, whole basins": .95, "Badland average": 3.5, "Fastest badland pit": 8.5, "Credit in 8.16": 100.}  # mm/yr
 
 

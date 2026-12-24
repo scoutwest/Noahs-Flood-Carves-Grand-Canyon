@@ -10,6 +10,11 @@
 **Formerly:** `Outline.md`, "Hopi Lake Breach Model" (renamed 2026-12-23)
 **Project folder:** `Global Flood Models\Grand Canyon`
 
+> **Open task for a new Claude session: check the "missing plugs" findings.** The plugged-reservoir scenario needs giant plugs in the low gaps of the rim, and a first search found no trace of them (8.16, 8.17). Unless Ray asks for something else, start here:
+> 1. Read [Check-missing-plugs](Check-missing-plugs.md): the claims, how to check each, the known weak spots and the fixed rules.
+> 2. Run `python -m model.check_plugs`, then `python -m model.check_plugs map`.
+> 3. Try to overturn each claim, and report it as confirmed, corrected or overturned.
+
 ---
 
 ## 0. Where things stand (2026-12-24, after the plugged-reservoir test)
@@ -979,6 +984,8 @@ About 31 percent of the plugged rim needs plugs that tall.
 
 ### 8.17 Has Telegraph Flat worn down since the Flood? Not by enough
 
+**Second check of the heights** (`model/check_plugs.py`, finer terrain): Telegraph Flat 1,714 m and the gap near Show Low 2,009 m, so their plugs are 986 and 691 m, slightly taller than the 2 km grid gives below. The verdicts do not change.
+
 **The idea.** If the ground at the lowest gap was once 437 m higher, its plug was shorter, and its remains went with the rock beneath. Rule fixed before measuring (`model/gap_wear.py`); radiometric ages not used.
 
 | Question | Measured | Result |
@@ -987,7 +994,7 @@ About 31 percent of the plugged rim needs plugs that tall.
 | Does the land show the flat was once higher? | The stream leaving it crosses Buckskin Mountain below ground only about 60 m above the flat. Undated | Partial |
 | Can wear explain the missing plug? | Plug and rock would both have to go: 949 m, twice the credit of 437 m | **Fail** |
 | Can it happen in 4,370 years? | Needs 100 mm a year for the rock alone, 217 with the plug. Measured on similar shale: about 1 mm a year over whole basins on Chinle rock, 3.5 on Mancos badlands, 8.5 at the fastest pit | **Fail**, 12 times too slow at best |
-| Do old human sites sit on today's ground? | A farmstead on nearby Park Wash, at 1,743 m, has a tree-ring date of AD 1022. Little has worn away there in 1,000 years | Shortens the time |
+| Do old human sites sit on today's ground? | A pit house on Kanab Creek's stream deposits near Kanab, about 33 km west, has a tree-ring date of AD 1022. Little has worn away there in 1,000 years. No tree-ring date was found at the flat itself | Weak sign that the time is shorter; not used in the verdict |
 | Would the tallest plug on the rim drop to 600 m? | No. The next gap, near Show Low (2,037 m), still needs 663 m | **Fail** |
 
 **Verdict: not supported.** At the fastest measured pace the flat loses about 37 m in 4,370 years. All ground within 10 km is now below 2,063 m, so the whole landscape, hard limestone included, would have had to drop, not just the flat.
@@ -1081,7 +1088,7 @@ About 31 percent of the plugged rim needs plugs that tall.
 - Austin, Holroyd, Folks & Loper 2023, Hopi Lake terraces, *Proceedings of the International Conference on Creationism* 9. **Search summary, one page read.** https://publications.cedarville.edu/icc_proceedings/vol_9_2023/359/
 - Godfrey et al. 2008, wear on Mancos Shale badlands, Utah. **Rates read.** https://wpg.forestry.oregonstate.edu/sites/default/files/seminars/2008_Godfreyetal.pdf
 - Sediment in small reservoirs, Little Colorado basin, USGS Water-Supply Paper 1110-D. **Chinle rate read** (over 2 acre-feet per square mile a year, about 1 mm). https://pubs.usgs.gov/wsp/1110d/report.pdf
-- McFadden et al., Road Kill site on Park Wash, BLM Utah Cultural Resource Series 32. **Height and date passages read.**
+- McFadden et al., Road Kill site, BLM Utah Cultural Resource Series 32; page 26 gives the AD 1022 date for site 42KA6293 near Kanab (Nash 2013). **Those passages read.**
 - World tree count (5 trillion) and brush (0.2 km3): from the user. Wood per tree (0.18 m3), density and friction of mud: assumed.
 
 **Earlier list, to be verified before use:**

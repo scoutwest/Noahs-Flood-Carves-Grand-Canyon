@@ -2575,6 +2575,10 @@ With falls never faster than 85 m/day, none finishes. **The cutting works; the w
 
 > **What might answer it.** Telegraph Flat is cut in soft shale and siltstone. If the ground there has itself worn down since, the gap was once higher, its plug shorter, and its remains gone with the rock beneath. The same 10 cm a year would make it 437 m higher and the plug about 510 m tall. **Not tested.** The land around it would need to show that much recent loss too.
 
+**Second mistake:** a tree-ring date from site 42KA6293 near Kanab was given to a farmstead on Park Wash. Row replaced in 8.17, word for word:
+
+> | Do old human sites sit on today's ground? | A farmstead on nearby Park Wash, at 1,743 m, has a tree-ring date of AD 1022. Little has worn away there in 1,000 years | Shortens the time |
+
 ## 14. Gate Log
 
 > **Corrected in Section 11S:** this log tests only ways to raise the outlets or drop the crest by tectonics. A pre-cut valley at or below 1,798 m needs none of them. See the revised gate table in 11S.
