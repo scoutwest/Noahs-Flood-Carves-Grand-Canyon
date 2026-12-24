@@ -1,5 +1,5 @@
 """A reservoir behind plugged exits, let out slowly, with lakes bursting along the canyon and rain refilling it.  (main document, Section 8.15)
-python -m model.plugged PART, parts independent, run them side by side: funnel | lakes | levels | bad | draws10 | draws20      1 to 3.5 min each with 3 processes; run two at a time
+python -m model.plugged PART, parts independent, run them side by side: funnel | lakes | levels | bad | bad4 | story | fastest0 | fastest10 | draws10 | draws20      1 to 3.5 min each with 3 processes; run two at a time
 
 Same physics as model/ledge.py; only the flow history changes. Everything is cut from the rim; 80 percent of every flow passes Lees Ferry.
   reservoir  water above the 2,293 m crest is let out evenly over the first 90 percent of the time allowed; water below the crest only after the run itself has cut the crest. An even release is ASSUMED: something must still meter it.
@@ -32,12 +32,20 @@ def parts():
     o["levels"] = [(f"{r} rock, {l or 'no reservoir'}, {T} yr", "rain", R, dict(k, T=float(T), **(dict(zip(("up", "low"), held(l))) if l else {}), n=20 if l else 0)) for r, k in (("middle", {}), ("helpful", HELP)) for l in (0, 2350, 2510, 2700, 3000) for T in (4, 10)]
     u, w = held(2510); b = dict(HELP, T=10., up=u, low=w, n=20)
     o["bad"] = [(n, "rain", R, {**b, **k}) for n, k in (("scenario", {}), ("no lakes", dict(n=0)), ("half pace", dict(M=.5)), ("no falls in the limestone", dict(falls="none")), ("never faster than 85 m/day", dict(Rcap=85.)), ("all 74 basement miles at 0.05", dict(slow=al, pace=.05)), ("blocks 0.65 m", dict(D=.65)), ("grinding 2%", dict(alpha=.02)), ("36 percent boulders", dict(coarse=.36, Dcoarse=.36)))]
+    b4 = dict(HELP, T=4., up=held(2700)[0], low=held(2700)[1], n=20)
+    o["bad4"] = [(n, "rain", R, {**b4, **k}) for n, k in (("overview version, 2,700 m, 4 years", {}), ("no lakes", dict(n=0)), ("half pace", dict(M=.5)), ("no falls in the limestone", dict(falls="none")), ("never faster than 85 m/day", dict(Rcap=85.)), ("all 74 basement miles at 0.05", dict(slow=al, pace=.05)), ("blocks 0.65 m", dict(D=.65)), ("grinding 2%", dict(alpha=.02)), ("36 percent boulders", dict(coarse=.36, Dcoarse=.36)))]
+    t = np.round(np.arange(.5, 8, .1), 1)
+    for r in (0, 10): o[f"fastest{r}"] = [(f"helpful rock, {l} m, {r} m of rain", "T", t, dict(HELP, rain=float(r), up=held(l)[0], low=held(l)[1], n=20)) for l in (2510, 2700, 3000, 3500)]
     from model.fast_drain import draws
     for T in (10, 20): o[f"draws{T}"] = [(str(i), dict(q, T=float(T), rain=13., up=u, low=w, n=20)) for i, q in enumerate(draws())]          # rain 13 m: the top of the wettest region today
     return o
 if __name__ == "__main__":
     from concurrent.futures import ProcessPoolExecutor
-    p = sys.argv[1]; J = parts()[p]
+    p = sys.argv[1]
+    if p == "story":          # the run behind the overview's step-by-step table and map: 2,700 m, helpful rock, 10 m of rain a year, 4 years
+        g.load(); tr = []; r = go(4., rain=10., up=held(2700)[0], low=held(2700)[1], n=20, track=tr, **HELP); t = [v[0] for v in tr]; end = g.c.R["x"][-1]/g.c.MI; X = [end-v[1] for v in tr]
+        out = dict(run=r, miles_at_day={d: round(float(np.interp(d/365.25, t, X)), 1) for d in (7, 30, 90, 180, 365, 548, 731, 913, 1096, 1278)}); json.dump(out, open("data/dem/plugged_story.json", "w"), indent=1); print(out); sys.exit()
+    J = parts()[p]
     with ProcessPoolExecutor(3, initializer=g.load) as e: out = dict(e.map(job, J))
     if p.startswith("draws"): out = {"13 m of rain": dict(runs=120, reach_lake=sum(v["wall_miles"] >= 223 for v in out.values()), both=sum(v["ends"] == "finished" for v in out.values()))}
     json.dump(out, open(f"data/dem/plugged_{p}.json", "w"), indent=1); [print(k, "|", *(f"{a}={b}" for a, b in v.items()) if v else ["never"]) for k, v in out.items()]

@@ -1,0 +1,53 @@
+{
+ "overview version, 2,700 m, 4 years": {
+  "least": 5.25,
+  "fine": "finished",
+  "all_cut_yr": 4.0,
+  "crest_yr": 3.72,
+  "miles": 290
+ },
+ "no lakes": {
+  "least": 31.9,
+  "fine": "finished",
+  "all_cut_yr": 4.0,
+  "crest_yr": 3.77,
+  "miles": 290
+ },
+ "half pace": {
+  "least": 194.0,
+  "fine": "finished",
+  "all_cut_yr": 4.0,
+  "crest_yr": 3.35,
+  "miles": 290
+ },
+ "no falls in the limestone": {
+  "least": 30.4,
+  "fine": "finished",
+  "all_cut_yr": 4.0,
+  "crest_yr": 3.7,
+  "miles": 290
+ },
+ "never faster than 85 m/day": null,
+ "all 74 basement miles at 0.05": null,
+ "blocks 0.65 m": {
+  "least": 11.5,
+  "fine": "finished",
+  "all_cut_yr": 4.0,
+  "crest_yr": 3.82,
+  "miles": 290
+ },
+ "grinding 2%": {
+  "least": 108.0,
+  "fine": "finished",
+  "all_cut_yr": 4.0,
+  "crest_yr": 3.77,
+  "miles": 290
+ },
+ "36 percent boulders": {
+  "least": 37.0,
+  "fine": "finished",
+  "all_cut_yr": 4.0,
+  "crest_yr": 3.8,
+  "miles": 290
+ }
+}

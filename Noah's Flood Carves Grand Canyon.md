@@ -22,7 +22,7 @@
 
 **New lead: a river that rain keeps refilling, not a pool that empties (8.13).** A steady 300,000 m3/s cuts both canyons in 48 years, inside premise P7 (years to decades). The sea supplies the water again and again, so no huge store, high rim or brake is needed. It also passes most of the slow-rock cases that stop the draining flood. **The price:** about 26 m of rain a year over the whole basin for decades, seen only at one spot on Earth for one year, and a valley already cut across the Kaibab.
 
-**Newest scenario: a plugged reservoir with rain (8.15).** Logs, brush and mud plug the low exits, the water stands above the Kaibab crest, lakes along the canyon burst from west to east, and rain tops it all up. With every rock input at its helpful end it cuts both canyons in **10 years on about 5 m of rain a year**, or in 4 years on 45. **No Kaibab valley is needed, and about 217,000 km3 is enough.** **The price:** mud plugs up to 760 m tall that hold for 9 years, something to meter the outflow, and favourable rock. With middle rock inputs it needs 77 m of rain a year, and only 1 of 120 random draws succeeds.
+**Newest scenario: a plugged reservoir with rain (8.15).** Logs, brush and mud plug the low exits, the water stands above the Kaibab crest, lakes along the canyon burst from west to east, and rain tops it all up. With every rock input at its helpful end it cuts both canyons in **10 years on about 5 m of rain a year**, or in 4 years on 45. **No Kaibab valley is needed, and about 217,000 km3 is enough.** **The price:** plugs up to 760 m tall that hold for 9 years (mud alone fails; sand and gravel sealed with brush and mud could stand), something to meter the outflow, and favourable rock. With middle rock inputs it needs 77 m of rain a year, and only 1 of 120 random draws succeeds. The plain-language overview now tells a 4-year version of it, with higher water; the draining flood stays the working example here.
 
 | Blocker | Now | Why |
 |---|---|---|
@@ -631,7 +631,7 @@ Three times today's flow stays below the largest old flood reported near Lees Fe
 4. **Look for a boulder bed** between the Grand Wash Cliffs and Hoover Dam, and get stone counts from the Bullhead Alluvium.
 5. **Block sizes in the lava-dam remnants.**
 6. Grinding rates for metre-size and cherty limestone.
-7. **Test the plugs (8.15).** (a) Can a mud and brush plug stand, or does it slump and wash out? (b) Look for remains: thick mud with matted plant debris at Telegraph Flat and the other low exits. (c) What meters the outflow at the Kaibab?
+7. **Find the plugs (8.15).** (a) Look for banks of sand and gravel, with mud and matted plant debris, at Telegraph Flat and the other low exits. (b) Could currents pile sand that high? (c) What meters the outflow at the Kaibab?
 
 ### 8.11 Tried and closed
 
@@ -857,6 +857,23 @@ For scale: 8-13 m falls in the wettest region today, and 26.5 m is the one-year 
 
 **Named example: 2,510 m, helpful rock, 10 years, 5 m of rain a year.** About 217,000 km3 in all.
 
+**Shortest time that cuts both canyons, helpful rock, years**
+
+| Water stands at | No rain | 10 m of rain a year |
+|---|---:|---:|
+| 2,510 m | Not finished in 7.9 | 7.0 |
+| 2,700 m | 4.4 | 3.8 |
+| 3,000 m | 1.7 | 1.6 |
+| 3,500 m | 0.6 | 0.6 |
+
+**The version told in the plain-language overview: 2,700 m, helpful rock, 4 years, 10 m of rain a year,** about 272,000 km3 in all (`python -m model.plugged story`). It cuts the crest and reaches the lake in 3.6 years and Lees Ferry in 3.9. It asks more than the 10-year example: plugs up to 949 m tall, whose sand is rated **open**, not passed. Rain needed, one change at a time, m a year (`bad4`):
+
+| None | No lakes | Blocks 0.65 m | No falls in limestone | 36 percent boulders | Grinding 2 percent | Half pace | 74 slow miles at 0.05 | Never faster than 85 m/day |
+|---:|---:|---:|---:|---:|---:|---:|---|---|
+| 5 | 32 | 12 | 30 | 37 | 108 | 194 | **Fails** | **Fails** |
+
+Shorter means higher water and taller plugs. It does not mean more carving per km3: with middle rock and a steady flow, 1 year takes 663,000 km3 and 4 years 523,000 (11AL).
+
 **What the plugs would take**
 
 | Water stands at | Rim to plug, km | Average / tallest plug, m | Mud, base twice the height, km3 | Same, spread over the basin, m |
@@ -868,9 +885,23 @@ For scale: 8-13 m falls in the wettest region today, and 26.5 m is the one-year 
 | 2,700 m | 1,630 | 348 / 949 | 248 | 0.7 |
 | 3,000 m | 2,077 | 540 / 1,249 | 748 | 2.1 |
 
-- **Mud lifts the limit set by the trees.** Five trillion trees worldwide give the basin about 12 billion, or 2.2 km3 of wood. Alone, that plugs the exits only to 2,255-2,510 m, and the higher figure needs log piles a tenth as thick as they are tall. With mud as the bulk there is plenty of material.
+- **Mud lifts the limit set by the trees.** Five trillion trees worldwide give the basin about 12 billion, or 2.2 km3 of wood. Alone, that plugs the exits only to 2,255-2,510 m, and the higher figure needs log piles a tenth as thick as they are tall. With mud or sand as the bulk there is plenty of material.
 - **Leaks are not the problem.** Brush of 0.2 km3, as a quarter of a mud skin, coats every plug to 2,510 m about 2.8 m thick. Leakage is 16-16,000 m3/s, against a flow of some 270,000.
-- **Weight is what holds a plug.** Logs float, so they add none. Saturated mud must be at least 0.8-1.2 times as thick as it is tall if sealed and drained, or 2.5-3.9 times if water soaks through.
+- **Strength decides it, and mud alone fails.** Next table.
+
+**Can the plugs stand?** (`model/plug_strength.py`; rule fixed before running: pass = stands with strengths typical of the material, using a layer of 1 m or less over the basin)
+
+| Water stands at | Tallest plug, m | Thickness from 3 billion trees and 0.25 km3 of brush alone, m | Body of brush-bound mud (50 kPa): layer over the basin, m | Body of sand and gravel, brush-and-mud skin: layer over the basin, m |
+|---|---:|---:|---:|---:|
+| 2,510 m | 759 | 2.7 | 4.3, **fails** | **0.5, passes** |
+| 2,700 m | 949 | 1.4 | 17, **fails** | 1.4, **open** |
+| 3,000 m | 1,249 | 0.7 | 74, **fails** | 4.2, **open** |
+
+- **Why mud fails:** a plug 100 m thick would take about 800 years to drain. Until then it is only as strong as wet mud. With a base 4 times its height, brush-bound mud stands to about 41 m and fresh mud to about 4 m, the height of a beaver dam.
+- **Why sand and gravel can stand:** water drains out of it, so friction holds it. Brush and mud then do what they do best, sealing the face. This is how engineers build tall earth dams.
+- **Ribs and planks** (Ray's idea: trees held upright by rock in their roots, logs lying across). They work on low plugs. Logs tied through the sand let a plug stand twice as steep, which halves the sand. With 3 billion trees that holds to 27 m at the usual allowance and 109 m at breaking strength; with the basin's full 12 billion, 109-436 m. At 2,510 m, 19 percent of the rim needs plugs under 110 m. A wall of upright trees alone holds back about 7 m of water.
+- **Their best use may be starting the plug.** Upright trees act as a comb: they catch logs and brush, slow the water and make it drop its sand. But rooted trees are swept away at about 1-4 m/s (11Z), so this works only where the current is still gentle.
+- **Still not shown:** how currents would pile sand 760 m high at each exit, and that no water ever ran over the top. Strengths are textbook values from memory, to verify.
 
 **Do the lakes help?**
 
@@ -913,11 +944,11 @@ For scale: 8-13 m falls in the wettest region today, and 26.5 m is the one-year 
 - **Size, OUT-OF-RANGE.** The tallest natural dam known, Usoi in Tajikistan, is about 570-600 m, and is a rockslide, not mud. The tallest earth dam is 300 m. Beaver dams reach about 4-5 m. This needs up to 760 m, along 1,266 km of rim, with no failure for about 9 years.
 - **Natural dams rarely last.** Of 73 landslide dams that failed, 27 percent went within a day and about half within 10 days, mostly by water going over the top.
 - **One break ends it.** The water would leave by that exit instead.
-- **Mud settles in still water; exits are where water runs fast.** How mud builds up there is not explained.
+- **The sand and gravel must arrive.** Currents do drop sand where a log jam slows them, but nothing shows piles this high.
 - **The funnel is assumed.** The release is taken as even. At 2,510 m the gap must be only about 50 m wide at first, with water leaving at some 38 m/s, and must not widen too fast. The one test of a gap that cuts itself failed (8.11).
 - **Standing water:** the reservoir stays high for about 9 of the 10 years.
 
-**Verdict: a scenario, not a solution.** It needs less water than any other version and no old valley. It moves the burden from the water's source to the plugs. **Those would leave remains, so it can be checked:** thick mud matted with plant debris at Telegraph Flat and the other low exits.
+**Verdict: a scenario, not a solution.** It needs less water than any other version and no old valley. It moves the burden from the water's source to the plugs. Mud plugs fail; sand and gravel plugs sealed with brush and mud could stand at 2,510 m. **Those would leave remains, so it can be checked:** great banks of sand and gravel, with mud and plant debris on the basin side, at Telegraph Flat and the other low exits.
 
 ---
 
@@ -1017,7 +1048,7 @@ For scale: 8-13 m falls in the wettest region today, and 26.5 m is the one-year 
 |---|---|
 | Amount and drain time of the Flood water `[F]` | Everything |
 | Storm river: steady rain for decades, OUT-OF-RANGE in area and duration; a valley across the Kaibab below about 1,700 m `[F]`, looked for and not found | 8.13, 8.14 |
-| Plugged reservoir: mud plugs up to 760 m tall holding about 9 years, OUT-OF-RANGE; an evenly metered outflow; 20 lakes of Hopi Lake's size along the canyon; three rock inputs at their helpful ends together `[F]` | 8.15 |
+| Plugged reservoir: sand and gravel plugs, sealed with brush and mud, up to 760 m tall holding about 9 years, OUT-OF-RANGE; an evenly metered outflow; 20 lakes of Hopi Lake's size along the canyon; three rock inputs at their helpful ends together `[F]` | 8.15 |
 | Plucking rate from one short flood, held for years `[D]`, OUT-OF-RANGE in duration | 8.8 |
 | Grinding of 2 percent per km for 0.65 m boulders `[D]`, extrapolated from pebbles | 8.3 |
 | Small falls along the rapids and in the limestone `[F]` | 8.4, 8.6 |

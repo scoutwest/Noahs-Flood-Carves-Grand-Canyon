@@ -2555,6 +2555,18 @@ With falls never faster than 85 m/day, none finishes. **The cutting works; the w
 
 | Which water case should lead: the draining flood (working example) or the storm river of 8.13? | Keep both; the draining flood stays the working example |
 
+**6. Plugs of mud (strength test).** The first version of 8.15 said mud plugs need be only 0.8-3.9 times as thick as tall. That assumed the mud drains; at this size it takes centuries or more. Replaced text:
+
+- **Weight is what holds a plug.** Logs float, so they add none. Saturated mud must be at least 0.8-1.2 times as thick as it is tall if sealed and drained, or 2.5-3.9 times if water soaks through.
+
+- **Mud settles in still water; exits are where water runs fast.** How mud builds up there is not explained.
+
+**Named example: 2,510 m, helpful rock, 10 years, 5 m of rain a year.** About 217,000 km3 in all.
+
+**Verdict: a scenario, not a solution.** It needs less water than any other version and no old valley. It moves the burden from the water's source to the plugs. **Those would leave remains, so it can be checked:** thick mud matted with plant debris at Telegraph Flat and the other low exits.
+
+7. **Test the plugs (8.15).** (a) Can a mud and brush plug stand, or does it slump and wash out? (b) Look for remains: thick mud with matted plant debris at Telegraph Flat and the other low exits. (c) What meters the outflow at the Kaibab?
+
 ## 14. Gate Log
 
 > **Corrected in Section 11S:** this log tests only ways to raise the outlets or drop the crest by tectonics. A pre-cut valley at or below 1,798 m needs none of them. See the revised gate table in 11S.

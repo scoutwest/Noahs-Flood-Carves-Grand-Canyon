@@ -1,0 +1,30 @@
+{
+ "helpful rock, 2510 m, 10 m of rain": {
+  "least": 7.0,
+  "fine": "finished",
+  "all_cut_yr": 7.0,
+  "crest_yr": 6.73,
+  "miles": 290
+ },
+ "helpful rock, 2700 m, 10 m of rain": {
+  "least": 3.8,
+  "fine": "finished",
+  "all_cut_yr": 3.8,
+  "crest_yr": 3.51,
+  "miles": 290
+ },
+ "helpful rock, 3000 m, 10 m of rain": {
+  "least": 1.6,
+  "fine": "finished",
+  "all_cut_yr": 1.6,
+  "crest_yr": 1.43,
+  "miles": 290
+ },
+ "helpful rock, 3500 m, 10 m of rain": {
+  "least": 0.6,
+  "fine": "finished",
+  "all_cut_yr": 0.6,
+  "crest_yr": 0.48,
+  "miles": 290
+ }
+}

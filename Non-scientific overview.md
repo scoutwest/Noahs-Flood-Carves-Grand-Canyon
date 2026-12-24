@@ -1,6 +1,6 @@
 # Noah's Flood: How It Could Have Carved the Grand Canyon
 
-**A plain-language overview of the Hopi Lake breach idea**
+**A plain-language overview: a plugged reservoir, a chain of lakes and a four-year flood**
 
 **Author:** Ray White  
 **Contact:** strdtime@outlook.com  
@@ -14,70 +14,85 @@
 
 The Grand Canyon is about 277 miles long and a mile deep. Most geologists say the Colorado River took millions of years to carve it.
 
-**Could it have happened much faster?** This idea starts with the Bible's account of the Flood. When the Flood ended, a huge amount of water had to run off the land. **That water did most of the carving. A giant lake left behind by the Flood then burst through and finished the job.**
+**Could it have happened in about four years?** This idea starts with the Bible's account of the Flood. When the Flood ended, a huge amount of water had to run off the land. **Sand, logs, brush and mud plugged the low gaps around the high country and trapped that water in a giant reservoir. It had one way out, and it carved the canyon as it left.**
 
-Could the lake have done it alone? No. The lake was far too small, and its water arrived too late. Carving a canyon means carrying away the broken rock, and that takes an enormous amount of water. The lake could have carried less than one hundredth of it.
+Think of a bathtub with several drains. Plug all but one, and all the water has to go down that one drain.
 
 ![The carving of the canyon in five pictures](images/overview_1_at_a_glance.svg)
 
 *The pictures here are simple sketches and are not to scale, except for the map.*
 
-## Part 1: The Flood leaves a valley and a lake
+## Part 1: The gaps are plugged
 
-As the Flood water ran off toward the west, it cut a wide valley across the high ground in northern Arizona. This was not the Grand Canyon yet, only a shallow path for it to follow.
+The Flood tore up whole forests. As the water ran off, the currents swept trees, brush, sand and mud toward the lowest gaps in the rim of the high country. There they jammed and piled up, like a beaver dam on a giant scale.
 
-Think of a bathtub after you pull the plug: most of the water leaves, but a puddle stays in the low spot. In the same way, water stayed behind in a great bowl in the land. This was **Hopi Lake**. It held a little less than half as much water as Lake Michigan, and it was full to the brim.
+Each part of the dam had a job:
 
-More Flood water was still draining from the land. In our example there was enough to fill Lake Superior about 25 times. Spread over the high country around the canyon, called the Colorado Plateau, it would be more than half a mile deep.
+- **Upright trees**, held up by the rock in their roots, caught the first logs and slowed the water.
+- **Logs lying across** tied the pile together, like planks nailed to posts.
+- **Sand and gravel** made up most of the dam, and their weight held the water back.
+- **Brush and mud** sealed the side facing the water, the way a beaver seals its dam.
 
-## Part 2: A waterfall that moves backward
+![Inside a plugged gap](images/overview_4_plug.svg)
 
-At the west end of the valley, the land dropped off at a line of high cliffs. The water poured over the edge, more than half a mile down to where the river runs today. It was not one giant waterfall. It was **a waterfall about as tall as Niagara, with miles of steep, roaring rapids below it**. Here and there the rapids dropped over smaller falls.
+## Part 2: A giant reservoir and a chain of lakes
+
+With the gaps plugged, the water could not run off. It stood about 8,900 feet above the sea, over parts of Utah, Colorado, Wyoming, Arizona and New Mexico. The reservoir covered a little more ground than the state of Arizona.
+
+The only way out was over the high ground in northern Arizona, where the canyon is today. Water spilled west through that one gap. Three things kept it flowing:
+
+- **Small dams upstream.** Thousands of little log-and-mud dams held back water of their own. They leaked and broke over the years, feeding the reservoir.
+- **A chain of about twenty lakes.** They lay along the canyon's path, each behind its own dam.
+- **Rain.** About 33 feet fell each year, as much as in the rainiest places on Earth today.
+
+In all, there was enough water to fill Lake Superior about 22 times.
+
+## Part 3: A waterfall that moves backward
+
+In the west, the land dropped off at a line of high cliffs. The water poured over the edge, more than half a mile down to where the river runs today. It was not one giant waterfall. It was **a waterfall about as tall as Niagara, with miles of steep, roaring rapids below it**. Here and there the rapids dropped over smaller falls.
 
 Waterfalls do not stay put. The falling water breaks rock away from the edge, so the waterfall slowly backs up, leaving a canyon behind it. Niagara Falls has done this for as long as people have measured it.
 
 How fast can a waterfall move? It depends on the flood. In ordinary times a big waterfall in Iceland, called Dettifoss, creeps back about a foot a year. But in great floods long ago, the waterfalls in that same canyon jumped back more than a mile. Once the water is deep enough, it topples whole blocks of rock.
 
-Then the flood has to carry those blocks away. **That is what sets the speed.** The blocks bang together as they roll, and slowly grind down to sand and mud. The steep rapids do most of this work.
+Then the flood has to carry those blocks away. **That is what sets the speed.** The blocks bang together as they roll, and grind down to sand and mud. The steep rapids do most of this work.
 
 What about the thickest layers of rock, the ones that make the canyon's tallest cliffs? They look solid, but they are full of cracks, mostly one to three feet apart. The rapids alone could not pull them apart. **The smaller falls could**, because falling water hits much harder. The flood in Texas in 2002 broke its rock the same way.
 
-This waterfall backed up toward the lake. When it got there, nothing was left to hold the lake in.
+## Part 4: The lakes burst, one by one
 
-![The waterfall backs up toward the lake](images/overview_2_waterfall_backs_up.svg)
+As the waterfall backed up, it reached the first lake in the chain. The dam gave way, and the lake poured down the new canyon. Then the waterfall reached the next lake, and the next, from west to east. A lake burst about every ten weeks.
+
+At last the waterfall cut through the high ground and reached the big reservoir itself. The water level fell fast. **Hopi Lake**, in the low bowl of northeastern Arizona, was the last of the lakes to drain.
+
+![The waterfall backs up toward the lakes](images/overview_2_waterfall_backs_up.svg)
 
 ## The map
 
-![Map of Hopi Lake and the canyon, seen from above](images/overview_3_map.svg)
+![Map of the big reservoir and the canyon, seen from above](images/overview_3_map.svg)
 
-*The lake's shoreline and the canyon's path are drawn from real elevation data. We filled in today's canyons, then let the lake rise to the level our model uses, about 5,600 feet above the sea. The towns are there today, to help you find your way. Winslow would have been under water. The lake covered nearly as much ground as Lake Ontario.*
+*The reservoir's shoreline, the gaps and the canyon's path are drawn from real elevation data. The towns are there today, to help you find your way. Green River and Gallup would both have been under water.*
 
 ## The carving, step by step
 
-The Flood dates come from Genesis 7 and 8. The dates after the Flood come from one run of our computer model, the kind where everything goes well. They show what might have happened, not what is known.
+The Flood dates come from Genesis 7 and 8. The dates after the Flood come from one run of our computer model, in which the rock breaks into small blocks that grind down quickly.
 
-| When | In the canyon | At the lake |
+| When | In the canyon | At the reservoir |
 |---|---|---|
-| **Flood Days 1-150** | There is no canyon. Water covers the land. | The lake does not exist yet. |
-| **Flood Days 151-371** | The water runs off to the west and cuts a wide, shallow valley. | Water is trapped in a great bowl in the land. Hopi Lake is born. |
-| **Day 1 of the waterfall** | Flood water is still draining from the high country. It pours over the cliffs at the west end and begins to break the rock. | The lake is full to the brim. A little water spills over its edge. |
-| **Day 7** | The waterfall has backed up about half a mile. | No change, still full. |
-| **Day 30** | The new canyon is about 2 miles long. | No change, still full. |
-| **Day 90** (3 months) | About 7½ miles long. | No change, still full. |
-| **Day 180** (6 months) | About 20 miles long. | No change, still full. |
-| **Year 1** | About 40 miles long. | The lake is still full, and still waiting. |
-| **Year 2** | About 76 miles long. | No change, still full. |
-| **Year 3** | About 105 miles long, almost halfway to the lake. | No change, still full. |
-| **Year 5** | About 152 miles long. The flood is weaker now, so the cutting slows down. | Still full. The waterfall is about 72 miles away. |
-| **Year 7** | About 191 miles long. | Still full. The waterfall is about 32 miles away. |
-| **Year 9** | About 217 miles long. | Still full. The waterfall is only about 7 miles away. |
-| **Year 10** | About 223 miles long. The waterfall reaches the lake. | The edge of the lake begins to give way. |
-| **Lake break, first days** | A great flood roars down the whole canyon, sweeping out broken rock. | A gap opens in the edge and grows. The lake pours out, about as fast as the great Bonneville flood in Idaho, or a little faster. |
-| **About a month later** | The great flood has passed. The leftover Flood water keeps flowing. | The lake is nearly gone. Only its bed and old shorelines remain. |
-| **The years that follow** | The flow shrinks to an ordinary river, the Colorado. Rocks fall, walls crumble and side canyons grow. | The Little Colorado River crosses the old lake bed. |
+| **Flood Days 1-150** | There is no canyon. Water covers the land. | There is no reservoir yet. |
+| **Flood Days 151-371** | The water runs off to the west. | Trees, sand, brush and mud plug the low gaps. The reservoir is trapped. |
+| **Day 1 of the waterfall** | Water pours over the western cliffs and begins to break the rock. | The reservoir is full and spills west through its one open gap. |
+| **Day 7** | The waterfall has backed up almost a mile. | The level has hardly changed. |
+| **Day 30** | The new canyon is about 3 miles long. | Small dams upstream leak and break, feeding the reservoir. |
+| **Day 90** (3 months) | About 10 miles long. The first of the twenty lakes has burst. | Slowly going down. |
+| **Day 180** (6 months) | About 25 miles long. | Slowly going down. |
+| **Year 1** | About 55 miles long. | Still far above the high ground. The plugs must hold. |
+| **Year 2** | About 111 miles long, halfway to the reservoir. About ten lakes have burst. | Still above the high ground. |
+| **Year 3** | About 183 miles long. | Close to the level of the high ground. |
+| **Year 3½** | About 223 miles long. The waterfall cuts through the high ground. | The reservoir breaks out, and its level drops fast. |
+| **Just before Year 4** | The cut runs on up Marble Canyon to Lees Ferry, 290 miles in all. **The carving is done.** | Hopi Lake, the last low pool, drains away. |
+| **The years that follow** | The flow shrinks to an ordinary river, the Colorado. Rocks fall, walls crumble and side canyons grow. | The plugs wash out or wear down. The Little Colorado River crosses the old lake bed. |
 | **Today** | The river is still at work, but very slowly. | The land is high desert. |
-
-*This table covers the 223 miles from the cliffs to the lake. The upper part of the canyon, called Marble Canyon, runs another 67 miles to Lees Ferry. The amount of water in this table is not enough to finish it: the cutting stops about a third of the way up. The table also leaves out a stone floor that stood in the way (see below). With twice as much water, and that floor counted, the waterfall reaches the lake in about 5½ years and Lees Ferry in about 7. That is enough water to fill Lake Superior about 50 times. The least that works is about 39 times.*
 
 ## Has anything like this ever happened?
 
@@ -87,42 +102,35 @@ On a much smaller scale, yes.
 - **Iceland, long ago:** great floods pushed waterfalls more than a mile back through solid rock.
 - **Mount St. Helens, 1982:** a mudflow cut a canyon up to 140 feet deep in about a day, through loose ash and rubble.
 - **Idaho, long ago:** a giant lake called Bonneville overflowed, cut through its edge and sent out an enormous flood.
+- **Tajikistan, 1911:** a rockslide dammed a river with a wall about 2,000 feet tall. It still holds today.
 
 The Grand Canyon is far bigger than any of these, and that is the hardest part of the idea.
 
-## Another way it could work: plugging the drains
+## The older versions
 
-The story above needs a huge amount of water. This newer version needs less than half as much.
+This story grew out of two earlier ones. Both are still in the full model.
 
-Picture a bathtub with several drains. The Flood ripped up forests, and the currents swept logs, brush and mud toward the lowest gaps around the high country. There they jammed. **Mud and brush sealed the jams, the way a beaver seals its dam.** With the other drains plugged, the water rose until the only way out was over the high ground where the canyon is today.
-
-- **The big reservoir** stood about 8,200 feet above the sea and drained slowly through that one gap.
-- **Thousands of small log-and-mud dams** upstream, as far as Green River, Utah, and Gallup, New Mexico, held back more water. They leaked and broke over the years, feeding the reservoir.
-- **A chain of about twenty lakes** lay along the canyon's path. As the waterfall backed up, they burst one after another, from west to east. Hopi Lake was the last.
-- **Rain** kept topping up the reservoir.
-
-In our model, when the rock breaks into small blocks that grind down quickly, this cuts the whole canyon in about **10 years**, with about 16 feet of rain a year. It takes enough water to fill Lake Superior about 18 times, and it needs no old valley.
+- **The draining Flood.** Water simply drained off the land with no plugs. It needs about twice as much water, and takes 7 years or more.
+- **The storm river.** Rain alone did the work. It takes 48 years, about 85 feet of rain a year, and an old valley through the high ground.
 
 ## What could prove it wrong
 
-- **Water:** draining all at once takes at least 110,000 cubic miles, with no known source.
-- **Rain instead:** storms could supply it in 48 years, but need about 85 feet of rain a year.
-- **Old valley:** the storm idea needs a valley already cut through the high ground; none is found.
-- **Plugged drains:** mud plugs up to 2,500 feet tall would have to hold for about 9 years.
-- **Plug remains:** thick mud full of plant bits should lie in the old gaps; none is known.
-- **Kinder rock:** with average rock, the plugged version needs about 250 feet of rain a year.
-- **Boulders:** if they grind down too slowly, they choke the river and the carving stops.
-- **Boulder trail:** about 25 cubic miles of boulders should lie near the canyon; none are reported.
+- **Plug height:** some plugs were 3,100 feet tall; the tallest natural dam known is about 2,000.
+- **Plug life:** nearly 1,000 miles of plugged rim had to hold for about 3½ years without one break.
+- **Plug remains:** great banks of sand, logs and mud should lie in the old gaps; none are known.
+- **The open gap:** it had to let the water out slowly, not wash wide open all at once.
+- **Kinder rock:** with average rock, this version needs over 600 feet of rain a year.
+- **Rain:** 33 feet a year had to fall over the whole high country, not just in one spot.
+- **Boulder trail:** many cubic miles of boulders should lie near the canyon; none are reported.
 - **Stone floor:** a limestone lake bed at the western cliffs had to be cut through as well.
 - **Cutting speed:** small floods in Spain and Kansas cut about ten times slower than our model.
 - **Hard bottom rock:** 74 miles of it could be left behind as a ledge that dams the river.
 - **Mud:** the mud near the Gulf of California had to arrive in a very short time.
 - **Lava dams:** the river could clear 13 of them only if the lava broke into 6-inch pieces.
-- **Lake mud:** the old lake beds in the area sit hundreds of feet higher than our lake.
 
 ## In one sentence
 
-The Flood drained away and left a valley and a lake; a giant waterfall cut its way back up the valley; and when it reached the lake, the lake burst through and swept the new canyon clean.
+Sand, logs, brush and mud trapped the Flood's water in a giant reservoir; it spilled west over the cliffs, and in about four years a waterfall cut its way back through a chain of bursting lakes, until it reached the reservoir and let the last of the water go.
 
 *Again, this idea is speculative and unverified. It is offered as an idea to explore, not as established fact.*
 

@@ -1,0 +1,32 @@
+{
+ "run": {
+  "ends": "finished",
+  "wall_at_lake_yr": 3.6,
+  "wall_at_lees_yr": 3.9,
+  "all_cut_yr": 3.9,
+  "wall_miles": 290,
+  "wall_rock_km3": 3372,
+  "water_left_when_wall_done_km3": 275959,
+  "left_standing_km3": 0.0,
+  "ledge_miles_left": 0.0,
+  "dam_at_little_colorado_m": 0,
+  "dam_at_lees_ferry_m": 0,
+  "crest_yr": 3.58,
+  "crest_share_gone": 0.512,
+  "below_1759_yr": 3.7,
+  "below_1759_share_gone": 0.523,
+  "buried_share": null
+ },
+ "miles_at_day": {
+  "7": 0.8,
+  "30": 2.9,
+  "90": 9.6,
+  "180": 24.6,
+  "365": 55.1,
+  "548": 83.9,
+  "731": 111.2,
+  "913": 147.3,
+  "1096": 182.6,
+  "1278": 218.0
+ }
+}
