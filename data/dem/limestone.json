@@ -1,0 +1,1164 @@
+{
+ "no limestone (check: 5.8 / 8.3 yr)": {
+  "ends": "Lees Ferry",
+  "lake_yr": 5.8,
+  "lees_yr": 8.3,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    347,
+    51
+   ],
+   "2": [
+    347,
+    94
+   ],
+   "5": [
+    347,
+    203
+   ]
+  },
+  "landing_end": 347,
+  "rock_below_cliffs_km3": 0,
+  "rock_canyon_km3": 2182
+ },
+ "400,000 km3, straight, falls all": {
+  "ends": "stalled",
+  "lake_yr": 9.5,
+  "lees_yr": null,
+  "miles_main": 224,
+  "miles_marble": 53,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    825,
+    30
+   ],
+   "2": [
+    635,
+    61
+   ],
+   "5": [
+    427,
+    144
+   ]
+  },
+  "landing_end": 401,
+  "rock_below_cliffs_km3": 234,
+  "rock_canyon_km3": 2176
+ },
+ "400,000 km3, straight, falls fast": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 169,
+  "miles_marble": 0,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    900,
+    30
+   ],
+   "2": [
+    900,
+    57
+   ],
+   "5": [
+    900,
+    114
+   ]
+  },
+  "landing_end": 900,
+  "rock_below_cliffs_km3": 0,
+  "rock_canyon_km3": 1630
+ },
+ "400,000 km3, straight, falls none": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 169,
+  "miles_marble": 0,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    900,
+    30
+   ],
+   "2": [
+    900,
+    57
+   ],
+   "5": [
+    900,
+    114
+   ]
+  },
+  "landing_end": 900,
+  "rock_below_cliffs_km3": 0,
+  "rock_canyon_km3": 1630
+ },
+ "400,000 km3, land, falls all": {
+  "ends": "stalled",
+  "lake_yr": 8.0,
+  "lees_yr": null,
+  "miles_main": 224,
+  "miles_marble": 65,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    666,
+    38
+   ],
+   "2": [
+    564,
+    73
+   ],
+   "5": [
+    407,
+    160
+   ]
+  },
+  "landing_end": 390,
+  "rock_below_cliffs_km3": 206,
+  "rock_canyon_km3": 2181
+ },
+ "400,000 km3, land, falls fast": {
+  "ends": "stalled",
+  "lake_yr": 11.2,
+  "lees_yr": null,
+  "miles_main": 224,
+  "miles_marble": 12,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    666,
+    38
+   ],
+   "2": [
+    659,
+    73
+   ],
+   "5": [
+    659,
+    149
+   ]
+  },
+  "landing_end": 659,
+  "rock_below_cliffs_km3": 47,
+  "rock_canyon_km3": 2090
+ },
+ "400,000 km3, land, falls none": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 169,
+  "miles_marble": 0,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    900,
+    30
+   ],
+   "2": [
+    900,
+    57
+   ],
+   "5": [
+    900,
+    114
+   ]
+  },
+  "landing_end": 900,
+  "rock_below_cliffs_km3": 0,
+  "rock_canyon_km3": 1630
+ },
+ "400,000 km3, flat, falls all": {
+  "ends": "stalled",
+  "lake_yr": 10.5,
+  "lees_yr": null,
+  "miles_main": 224,
+  "miles_marble": 32,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    899,
+    30
+   ],
+   "2": [
+    708,
+    58
+   ],
+   "5": [
+    457,
+    139
+   ]
+  },
+  "landing_end": 421,
+  "rock_below_cliffs_km3": 403,
+  "rock_canyon_km3": 2148
+ },
+ "400,000 km3, flat, falls fast": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 169,
+  "miles_marble": 0,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    900,
+    30
+   ],
+   "2": [
+    900,
+    57
+   ],
+   "5": [
+    900,
+    114
+   ]
+  },
+  "landing_end": 900,
+  "rock_below_cliffs_km3": 113,
+  "rock_canyon_km3": 1630
+ },
+ "400,000 km3, flat, falls none": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 169,
+  "miles_marble": 0,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    900,
+    30
+   ],
+   "2": [
+    900,
+    57
+   ],
+   "5": [
+    900,
+    114
+   ]
+  },
+  "landing_end": 900,
+  "rock_below_cliffs_km3": 0,
+  "rock_canyon_km3": 1630
+ },
+ "400,000 km3, straight, falls all, canyon boulders ignored": {
+  "ends": "Lees Ferry",
+  "lake_yr": 7.6,
+  "lees_yr": 12.2,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    618,
+    35
+   ],
+   "2": [
+    481,
+    72
+   ],
+   "5": [
+    376,
+    166
+   ]
+  },
+  "landing_end": 370,
+  "rock_below_cliffs_km3": 255,
+  "rock_canyon_km3": 2182
+ },
+ "400,000 km3, straight, soft rock": {
+  "ends": "Lees Ferry",
+  "lake_yr": 6.4,
+  "lees_yr": 9.2,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    355,
+    39
+   ],
+   "2": [
+    349,
+    84
+   ],
+   "5": [
+    348,
+    189
+   ]
+  },
+  "landing_end": 348,
+  "rock_below_cliffs_km3": 287,
+  "rock_canyon_km3": 2182
+ },
+ "400,000 km3, land, soft rock": {
+  "ends": "Lees Ferry",
+  "lake_yr": 6.3,
+  "lees_yr": 9.2,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    362,
+    41
+   ],
+   "2": [
+    357,
+    85
+   ],
+   "5": [
+    354,
+    190
+   ]
+  },
+  "landing_end": 354,
+  "rock_below_cliffs_km3": 243,
+  "rock_canyon_km3": 2182
+ },
+ "400,000 km3, straight, soft, canyon boulders ignored": {
+  "ends": "Lees Ferry",
+  "lake_yr": 6.3,
+  "lees_yr": 9.1,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    347,
+    40
+   ],
+   "2": [
+    347,
+    84
+   ],
+   "5": [
+    347,
+    190
+   ]
+  },
+  "landing_end": 347,
+  "rock_below_cliffs_km3": 286,
+  "rock_canyon_km3": 2182
+ },
+ "400,000 km3, straight, water below Laughlin stands at 550 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 195,
+  "miles_marble": 0,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    900,
+    30
+   ],
+   "2": [
+    870,
+    57
+   ],
+   "5": [
+    763,
+    120
+   ]
+  },
+  "landing_end": 751,
+  "rock_below_cliffs_km3": 77,
+  "rock_canyon_km3": 1799
+ },
+ "400,000 km3, straight, plucking 0.3": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 150,
+  "miles_marble": 0,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    874,
+    19
+   ],
+   "2": [
+    782,
+    38
+   ],
+   "5": [
+    545,
+    82
+   ]
+  },
+  "landing_end": 479,
+  "rock_below_cliffs_km3": 198,
+  "rock_canyon_km3": 1500
+ },
+ "600,000 km3, straight, falls all": {
+  "ends": "Lees Ferry",
+  "lake_yr": 4.8,
+  "lees_yr": 6.2,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    699,
+    47
+   ],
+   "2": [
+    492,
+    95
+   ],
+   "5": [
+    347,
+    230
+   ]
+  },
+  "landing_end": 347,
+  "rock_below_cliffs_km3": 303,
+  "rock_canyon_km3": 2182
+ },
+ "600,000 km3, straight, falls fast": {
+  "ends": "stalled",
+  "lake_yr": 8.7,
+  "lees_yr": null,
+  "miles_main": 224,
+  "miles_marble": 36,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    900,
+    46
+   ],
+   "2": [
+    900,
+    85
+   ],
+   "5": [
+    900,
+    169
+   ]
+  },
+  "landing_end": 900,
+  "rock_below_cliffs_km3": 0,
+  "rock_canyon_km3": 2157
+ },
+ "600,000 km3, straight, falls none": {
+  "ends": "stalled",
+  "lake_yr": 8.7,
+  "lees_yr": null,
+  "miles_main": 224,
+  "miles_marble": 36,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    900,
+    46
+   ],
+   "2": [
+    900,
+    85
+   ],
+   "5": [
+    900,
+    169
+   ]
+  },
+  "landing_end": 900,
+  "rock_below_cliffs_km3": 0,
+  "rock_canyon_km3": 2157
+ },
+ "600,000 km3, land, falls all": {
+  "ends": "Lees Ferry",
+  "lake_yr": 4.3,
+  "lees_yr": 5.7,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    607,
+    57
+   ],
+   "2": [
+    450,
+    109
+   ],
+   "5": [
+    347,
+    252
+   ]
+  },
+  "landing_end": 347,
+  "rock_below_cliffs_km3": 263,
+  "rock_canyon_km3": 2182
+ },
+ "600,000 km3, land, falls fast": {
+  "ends": "Lees Ferry",
+  "lake_yr": 4.9,
+  "lees_yr": 7.0,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    655,
+    57
+   ],
+   "2": [
+    655,
+    107
+   ],
+   "5": [
+    655,
+    225
+   ]
+  },
+  "landing_end": 655,
+  "rock_below_cliffs_km3": 54,
+  "rock_canyon_km3": 2182
+ },
+ "600,000 km3, land, falls none": {
+  "ends": "stalled",
+  "lake_yr": 8.7,
+  "lees_yr": null,
+  "miles_main": 224,
+  "miles_marble": 36,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    900,
+    46
+   ],
+   "2": [
+    900,
+    85
+   ],
+   "5": [
+    900,
+    169
+   ]
+  },
+  "landing_end": 900,
+  "rock_below_cliffs_km3": 0,
+  "rock_canyon_km3": 2157
+ },
+ "600,000 km3, flat, falls all": {
+  "ends": "Lees Ferry",
+  "lake_yr": 5.0,
+  "lees_yr": 6.6,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    802,
+    46
+   ],
+   "2": [
+    551,
+    89
+   ],
+   "5": [
+    360,
+    223
+   ]
+  },
+  "landing_end": 354,
+  "rock_below_cliffs_km3": 500,
+  "rock_canyon_km3": 2182
+ },
+ "600,000 km3, flat, falls fast": {
+  "ends": "stalled",
+  "lake_yr": 8.7,
+  "lees_yr": null,
+  "miles_main": 224,
+  "miles_marble": 36,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    900,
+    46
+   ],
+   "2": [
+    900,
+    85
+   ],
+   "5": [
+    900,
+    169
+   ]
+  },
+  "landing_end": 900,
+  "rock_below_cliffs_km3": 149,
+  "rock_canyon_km3": 2157
+ },
+ "600,000 km3, flat, falls none": {
+  "ends": "stalled",
+  "lake_yr": 8.7,
+  "lees_yr": null,
+  "miles_main": 224,
+  "miles_marble": 36,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    900,
+    46
+   ],
+   "2": [
+    900,
+    85
+   ],
+   "5": [
+    900,
+    169
+   ]
+  },
+  "landing_end": 900,
+  "rock_below_cliffs_km3": 0,
+  "rock_canyon_km3": 2157
+ },
+ "600,000 km3, straight, falls all, canyon boulders ignored": {
+  "ends": "Lees Ferry",
+  "lake_yr": 4.2,
+  "lees_yr": 5.5,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    532,
+    55
+   ],
+   "2": [
+    402,
+    110
+   ],
+   "5": [
+    347,
+    259
+   ]
+  },
+  "landing_end": 347,
+  "rock_below_cliffs_km3": 313,
+  "rock_canyon_km3": 2182
+ },
+ "600,000 km3, straight, soft rock": {
+  "ends": "Lees Ferry",
+  "lake_yr": 3.8,
+  "lees_yr": 5.0,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    351,
+    60
+   ],
+   "2": [
+    348,
+    124
+   ]
+  },
+  "landing_end": 348,
+  "rock_below_cliffs_km3": 329,
+  "rock_canyon_km3": 2182
+ },
+ "600,000 km3, land, soft rock": {
+  "ends": "Lees Ferry",
+  "lake_yr": 3.8,
+  "lees_yr": 4.9,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    351,
+    62
+   ],
+   "2": [
+    347,
+    126
+   ]
+  },
+  "landing_end": 347,
+  "rock_below_cliffs_km3": 284,
+  "rock_canyon_km3": 2182
+ },
+ "600,000 km3, straight, soft, canyon boulders ignored": {
+  "ends": "Lees Ferry",
+  "lake_yr": 3.8,
+  "lees_yr": 5.0,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    347,
+    60
+   ],
+   "2": [
+    347,
+    124
+   ]
+  },
+  "landing_end": 347,
+  "rock_below_cliffs_km3": 329,
+  "rock_canyon_km3": 2182
+ },
+ "600,000 km3, straight, water below Laughlin stands at 550 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 6.3,
+  "lees_yr": 9.7,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    886,
+    46
+   ],
+   "2": [
+    783,
+    86
+   ],
+   "5": [
+    687,
+    190
+   ]
+  },
+  "landing_end": 682,
+  "rock_below_cliffs_km3": 120,
+  "rock_canyon_km3": 2182
+ },
+ "600,000 km3, straight, plucking 0.3": {
+  "ends": "stalled",
+  "lake_yr": 16.2,
+  "lees_yr": null,
+  "miles_main": 224,
+  "miles_marble": 3,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    827,
+    28
+   ],
+   "2": [
+    679,
+    54
+   ],
+   "5": [
+    435,
+    116
+   ]
+  },
+  "landing_end": 385,
+  "rock_below_cliffs_km3": 273,
+  "rock_canyon_km3": 2028
+ },
+ "400,000 km3, straight, layered 300 m, falls all": {
+  "ends": "stalled",
+  "lake_yr": 9.1,
+  "lees_yr": null,
+  "miles_main": 224,
+  "miles_marble": 60,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    825,
+    30
+   ],
+   "2": [
+    635,
+    61
+   ],
+   "5": [
+    404,
+    146
+   ]
+  },
+  "landing_end": 387,
+  "rock_below_cliffs_km3": 240,
+  "rock_canyon_km3": 2180
+ },
+ "400,000 km3, straight, layered 300 m, falls fast": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 169,
+  "miles_marble": 0,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    900,
+    30
+   ],
+   "2": [
+    900,
+    57
+   ],
+   "5": [
+    900,
+    114
+   ]
+  },
+  "landing_end": 900,
+  "rock_below_cliffs_km3": 0,
+  "rock_canyon_km3": 1630
+ },
+ "400,000 km3, land, layered 300 m, falls all": {
+  "ends": "Lees Ferry",
+  "lake_yr": 7.5,
+  "lees_yr": 12.2,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    666,
+    38
+   ],
+   "2": [
+    472,
+    74
+   ],
+   "5": [
+    385,
+    167
+   ]
+  },
+  "landing_end": 377,
+  "rock_below_cliffs_km3": 214,
+  "rock_canyon_km3": 2182
+ },
+ "400,000 km3, land, layered 300 m, falls fast": {
+  "ends": "stalled",
+  "lake_yr": 11.2,
+  "lees_yr": null,
+  "miles_main": 224,
+  "miles_marble": 12,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    666,
+    38
+   ],
+   "2": [
+    659,
+    73
+   ],
+   "5": [
+    659,
+    149
+   ]
+  },
+  "landing_end": 659,
+  "rock_below_cliffs_km3": 47,
+  "rock_canyon_km3": 2090
+ },
+ "400,000 km3, straight, layered 60 m, falls all": {
+  "ends": "Lees Ferry",
+  "lake_yr": 7.7,
+  "lees_yr": 12.7,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    607,
+    32
+   ],
+   "2": [
+    462,
+    69
+   ],
+   "5": [
+    379,
+    163
+   ]
+  },
+  "landing_end": 372,
+  "rock_below_cliffs_km3": 255,
+  "rock_canyon_km3": 2182
+ },
+ "400,000 km3, straight, layered 300 m, plucking 0.06": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 55,
+  "miles_marble": 0,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    891,
+    6
+   ],
+   "2": [
+    872,
+    13
+   ],
+   "5": [
+    821,
+    29
+   ]
+  },
+  "landing_end": 749,
+  "rock_below_cliffs_km3": 111,
+  "rock_canyon_km3": 582
+ },
+ "600,000 km3, straight, layered 300 m, falls all": {
+  "ends": "Lees Ferry",
+  "lake_yr": 4.6,
+  "lees_yr": 6.0,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    699,
+    47
+   ],
+   "2": [
+    426,
+    95
+   ],
+   "5": [
+    347,
+    235
+   ]
+  },
+  "landing_end": 347,
+  "rock_below_cliffs_km3": 310,
+  "rock_canyon_km3": 2182
+ },
+ "600,000 km3, straight, layered 300 m, falls fast": {
+  "ends": "stalled",
+  "lake_yr": 8.7,
+  "lees_yr": null,
+  "miles_main": 224,
+  "miles_marble": 36,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    900,
+    46
+   ],
+   "2": [
+    900,
+    85
+   ],
+   "5": [
+    900,
+    169
+   ]
+  },
+  "landing_end": 900,
+  "rock_below_cliffs_km3": 0,
+  "rock_canyon_km3": 2157
+ },
+ "600,000 km3, land, layered 300 m, falls all": {
+  "ends": "Lees Ferry",
+  "lake_yr": 4.2,
+  "lees_yr": 5.4,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    523,
+    57
+   ],
+   "2": [
+    395,
+    112
+   ],
+   "5": [
+    347,
+    263
+   ]
+  },
+  "landing_end": 347,
+  "rock_below_cliffs_km3": 269,
+  "rock_canyon_km3": 2182
+ },
+ "600,000 km3, land, layered 300 m, falls fast": {
+  "ends": "Lees Ferry",
+  "lake_yr": 4.9,
+  "lees_yr": 7.0,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    655,
+    57
+   ],
+   "2": [
+    655,
+    107
+   ],
+   "5": [
+    655,
+    225
+   ]
+  },
+  "landing_end": 655,
+  "rock_below_cliffs_km3": 54,
+  "rock_canyon_km3": 2182
+ },
+ "600,000 km3, straight, layered 60 m, falls all": {
+  "ends": "Lees Ferry",
+  "lake_yr": 4.3,
+  "lees_yr": 5.5,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    509,
+    52
+   ],
+   "2": [
+    388,
+    107
+   ],
+   "5": [
+    347,
+    258
+   ]
+  },
+  "landing_end": 347,
+  "rock_below_cliffs_km3": 315,
+  "rock_canyon_km3": 2182
+ },
+ "600,000 km3, straight, layered 300 m, plucking 0.06": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 72,
+  "miles_marble": 0,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    879,
+    8
+   ],
+   "2": [
+    849,
+    16
+   ],
+   "5": [
+    774,
+    36
+   ]
+  },
+  "landing_end": 643,
+  "rock_below_cliffs_km3": 170,
+  "rock_canyon_km3": 764
+ },
+ "400,000 km3, straight, start 840 m": {
+  "ends": "stalled",
+  "lake_yr": 8.9,
+  "lees_yr": null,
+  "miles_main": 224,
+  "miles_marble": 61,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    786,
+    33
+   ],
+   "2": [
+    611,
+    64
+   ],
+   "5": [
+    418,
+    148
+   ]
+  },
+  "landing_end": 395,
+  "rock_below_cliffs_km3": 206,
+  "rock_canyon_km3": 2180
+ },
+ "400,000 km3, straight, half step": {
+  "ends": "stalled",
+  "lake_yr": 9.4,
+  "lees_yr": null,
+  "miles_main": 224,
+  "miles_marble": 54,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    829,
+    30
+   ],
+   "2": [
+    631,
+    61
+   ],
+   "5": [
+    421,
+    144
+   ]
+  },
+  "landing_end": 396,
+  "rock_below_cliffs_km3": 236,
+  "rock_canyon_km3": 2177
+ },
+ "400,000 km3, straight, drain 15 yr": {
+  "ends": "stalled",
+  "lake_yr": 31.8,
+  "lees_yr": null,
+  "miles_main": 224,
+  "miles_marble": 0,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    899,
+    6
+   ],
+   "2": [
+    894,
+    19
+   ],
+   "5": [
+    705,
+    53
+   ]
+  },
+  "landing_end": 511,
+  "rock_below_cliffs_km3": 115,
+  "rock_canyon_km3": 1992
+ },
+ "600,000 km3, straight, all rock from rim": {
+  "ends": "Lees Ferry",
+  "lake_yr": 5.4,
+  "lees_yr": 7.0,
+  "miles_main": 224,
+  "miles_marble": 67,
+  "landing_m_and_miles_after_yr": {
+   "1": [
+    715,
+    49
+   ],
+   "2": [
+    520,
+    91
+   ],
+   "5": [
+    350,
+    210
+   ]
+  },
+  "landing_end": 347,
+  "rock_below_cliffs_km3": 301,
+  "rock_canyon_km3": 3381
+ },
+ "least_km3_both_canyons": {
+  "no limestone": 350000.0,
+  "straight, falls all": 450000.0,
+  "land, falls all": 450000.0,
+  "flat, falls all": 450000.0,
+  "straight, soft": 400000.0,
+  "straight, falls none": 710000.0,
+  "straight, layered": 450000.0,
+  "straight, water below Laughlin at 550 m": 560000.0,
+  "straight, from rim": 500000.0
+ },
+ "start_level_every_16_miles": {
+  "straight": [
+   900,
+   813,
+   725,
+   638,
+   551,
+   463,
+   376,
+   289,
+   201
+  ],
+  "land": [
+   900,
+   597,
+   597,
+   597,
+   533,
+   484,
+   321,
+   302,
+   302
+  ],
+  "flat": [
+   900,
+   900,
+   900,
+   900,
+   888,
+   725,
+   563,
+   400,
+   237
+  ]
+ }
+}

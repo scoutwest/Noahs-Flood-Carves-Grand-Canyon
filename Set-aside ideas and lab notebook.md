@@ -35,6 +35,7 @@ Companion to [Noah's Flood Carves Grand Canyon](<Noah's Flood Carves Grand Canyo
 | Log jams or a slowly falling sea as the brake on the water | 11Z | Logs would have to slow the water about 250 times and seal every other pass; a slow sea drowns the waterfall | Proof that the plateau then had a high, closed rim with one narrow outlet |
 | Lava dams solved by fast waterfall retreat alone | Main document, 8.6 | The river cannot carry blocks larger than about 0.15 m | Measured block sizes in the dam remnants of 0.15 m or less |
 | A high rim whose outlet cuts its own way down, metering the water | 11AA, 11AB | Solved together with the lake and waterfall, the notch stalls or cuts too fast. 1 of 240 random runs reached the lake, none finished | A reason the notch would cut about 0.2-0.6 m/day while the main waterfall stays fast, plus proof of a closed rim above about 3,100 m, plus something to meter the water after the cut reaches the lake |
+| Waterfall landing at today's river level from the first day; 400,000 km3 example | 11AD | A limestone lake floor stood about 550 m higher at the foot of the cliffs | Proof that the floor was already cut when the flood came |
 | Water squeezed out of fresh Flood sediment | Main document, 8.10 | Even clean coarse sand passes it 50-500 times too slowly | Open conduits hundreds of km long |
 | Original output plan, folder layout and milestones | 8-10 below | Overtaken by events | Resume when animations are wanted |
 
@@ -1653,6 +1654,41 @@ The lake burst is not a conflict: 1.4-2.7 million m3/s, 90 percent drained in 3-
 5. **Bidahochi elevations** from the geologic maps, to confirm item 6 of 8.8.
 6. **Block sizes in the lava-dam remnants**, and what the outburst floods could carry.
 7. Grinding rates for metre-size and cherty limestone are still needed.
+
+## 11AD. Text replaced after the limestone test (2026-12-23), word for word
+
+Replaced by the main document's Section 8.11. What would revive it: proof that the limestone floor below the cliffs was already gone, or already cut, when the flood came.
+
+**From Section 0, items 3 and 4:**
+
+3. **New problem: where the waterfall lands.** Just before the river arrived, a lake floor of limestone stood at about 840-930 m at the foot of the cliffs. The model lets the water fall to 347 m. If the limestone stayed in place, 400,000 km3 no longer finishes either canyon (Section 8.10).
+4. **Cutting everything from the rim needs about 420,000 km3**, not 350,000-400,000. The lower figures assume a valley already existed.
+
+**From Section 0, item 5:**
+
+5. **Still standing, if the water is granted:** 400,000 km3 over 5 years, with a valley already cut and a fall to today's river level, reaches the lake in 5.8 years and Lees Ferry in 8.4. About 1 run in 27 cuts both canyons.
+
+**From Section 8.8, item 10:**
+
+10. **The landing level.** A limestone lake floor, at an elevation of about 840-930 m, lay at the foot of the cliffs just before the river arrived. The model has the water falling to 347 m (Section 8.10).
+
+The lake burst is not a conflict: 1.4-2.7 million m3/s, 90 percent drained in 3-4 weeks. Bonneville was about 1 million.
+
+**From Section 8.9, step 1:**
+
+1. **Settle the landing level.** Let the flood cut down through the limestone and the basin fill below the cliffs, and see how fast the base drops. This can be computed, and it could sink the scenario whatever the water source.
+   **Then the water.** There is no working lead. The cheapest direction left is to **need less of it**: if boulders were 10 percent of the rock instead of 36, the need would drop from 420,000 to 180,000 km3. That takes evidence that the thick limestones broke to sand and mud, not blocks. We have none; the measured joints point to blocks.
+
+**From Section 8.10, end of question 4:**
+
+So the first drop at the cliffs was about 400 m, not 950.
+
+| Water, over 5 yr | Lands at today's river (347 m) | Lands at 600 m | Lands at 900 m |
+|---|---|---|---|
+| 400,000 km3 | both canyons, 8.3 yr | lake only, 9.8 yr | **neither**, 153 miles |
+| 600,000 km3 | both canyons, 4.7 yr | both canyons, 6.6 yr | lake only, 10.6 yr |
+
+This is a rough bound. A great flood would cut into the limestone (over 240 m thick) and lower the landing level as it went. How fast is not modelled. It also assumes the mesa has kept its height since; nearby faults moved the same limestone by about 300 m.
 
 ## 14. Gate Log
 

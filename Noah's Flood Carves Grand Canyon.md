@@ -12,21 +12,21 @@
 
 ---
 
-## 0. Where things stand (2026-12-23, after the notch test)
+## 0. Where things stand (2026-12-23, after the limestone test)
 
-**Start here.** Section 8 is the current model. Everything it replaced is kept, word for word, in [Set-aside ideas and lab notebook](<Set-aside ideas and lab notebook.md>), with a table of what would bring each idea back. Section numbers 11A-11AC and 14 refer to that file.
+**Start here.** Section 8 is the current model. Everything it replaced is kept, word for word, in [Set-aside ideas and lab notebook](<Set-aside ideas and lab notebook.md>), with a table of what would bring each idea back. Section numbers 11A-11AD and 14 refer to that file.
 
 1. **The best lead on the water has failed.** The idea was a high rim whose outlet cuts its own way down and so meters the water. Solved together with the lake and the waterfall, the notch either never starts or cuts too fast (Section 8.10).
 2. **The source of the water is still the main blocker, and we have no working lead for it.**
-3. **New problem: where the waterfall lands.** Just before the river arrived, a lake floor of limestone stood at about 840-930 m at the foot of the cliffs. The model lets the water fall to 347 m. If the limestone stayed in place, 400,000 km3 no longer finishes either canyon (Section 8.10).
-4. **Cutting everything from the rim needs about 420,000 km3**, not 350,000-400,000. The lower figures assume a valley already existed.
-5. **Still standing, if the water is granted:** 400,000 km3 over 5 years, with a valley already cut and a fall to today's river level, reaches the lake in 5.8 years and Lees Ferry in 8.4. About 1 run in 27 cuts both canyons.
-6. **Still unsolved:** the water, the landing level, whether a long flood keeps cutting fast (Section 8.6), the lava dams, the Gulf sediment timing, and a low crossing of the Kaibab.
+3. **The limestone below the cliffs: a price, not a wall, if small falls form in it.** A lake floor stood at about 840-930 m where the model had the water falling to 347 m. The flood can cut it down to about 430 m in five years while the canyon is being carved. That costs about 100,000 km3 more water. If no falls form in the limestone, the cost doubles the water instead (Section 8.11).
+4. **Water needed for both canyons is now about 450,000 km3 with a valley already there, and 500,000 cut entirely from the rim.** It was 350,000 and 420,000 without the limestone.
+5. **The new working example, if the water is granted, is 600,000 km3 over 5 years:** lake in 4.8 years, Lees Ferry in 6.2, limestone included. The old 400,000 km3 example now stops 53 miles up the 67 of Marble Canyon. The "1 run in 27" success rate was worked out without the limestone and is now too high.
+6. **Still unsolved:** the water, whether a long flood keeps cutting fast (Section 8.6), the lava dams, the Gulf sediment timing, and a low crossing of the Kaibab.
 
 | Gate | Status | Why |
 |---|---|---|
 | G1 lake level and route | **Conditional** | Needs a crossing of the Kaibab at or below about 1,715 m. None has been found |
-| G2 water | **Fails for the lake; no source found for Flood water** | No run works below 100,000 km3; both canyons need about 350,000, or 420,000 from the rim |
+| G2 water | **Fails for the lake; no source found for Flood water** | No run works below 100,000 km3; both canyons need about 450,000, or 500,000 from the rim |
 | G3 erosion | **Conditional** | The rock breaks at falls. The speed holds only if a years-long flood keeps up the rate of a few-day flood, and only if the fall is high enough |
 | G4 sediment sink | **Volume passes; timing conflict** | The Gulf deposit matches erosion of the whole plateau, not just the canyon |
 | G5 dam failure | **Not needed** | A brim-full rock sill simply overflows |
@@ -472,13 +472,12 @@ So the dams fit only if the lava broke into pieces of about 0.15 m or less. Lava
 7. **The rapids run past the cliffs** early on, for roughly 100 km. The model assumes a confined channel there at today's river slope.
 8. **The plucking rate may not last.** Ricobayo averaged 9-18 times slower than our law over a season (Section 8.6).
 9. The final bed is set to today's river profile, and Glen Canyon is not included.
-10. **The landing level.** A limestone lake floor, at an elevation of about 840-930 m, lay at the foot of the cliffs just before the river arrived. The model has the water falling to 347 m (Section 8.10).
-
-The lake burst is not a conflict: 1.4-2.7 million m3/s, 90 percent drained in 3-4 weeks. Bonneville was about 1 million.
+10. **The landing level.** The flood must first cut through the lake floor below the cliffs. That adds about 100,000 km3 to the water needed, and more if small falls did not form there (Section 8.11).
+11. **Quiet river beds on the limestone.** Siltstone with early Colorado River gravel lies on top of the limestone without a break. That looks like a modest river arriving, not a flood of millions of m3/s. Not resolved.
 
 ### 8.9 Next steps
-1. **Settle the landing level.** Let the flood cut down through the limestone and the basin fill below the cliffs, and see how fast the base drops. This can be computed, and it could sink the scenario whatever the water source.
-   **Then the water.** There is no working lead. The cheapest direction left is to **need less of it**: if boulders were 10 percent of the rock instead of 36, the need would drop from 420,000 to 180,000 km3. That takes evidence that the thick limestones broke to sand and mud, not blocks. We have none; the measured joints point to blocks.
+1. **Look for signs of falls in the limestone**: dry waterfalls, plunge pools or stepped channels on Grapevine Mesa and at the edges of the trough. Section 8.11 depends on them.
+   **Then the water.** There is no working lead. The cheapest direction left is to **need less of it**: before the limestone was counted, boulders at 10 percent of the rock instead of 36 cut the need from 420,000 to 180,000 km3. That takes evidence that the thick limestones broke to sand and mud, not blocks. We have none; the measured joints point to blocks.
 2. **Look for the boulders** below the Grand Wash Cliffs. 120 km3, mostly starting at 0.3-1 m, is a clear, checkable prediction.
 3. **Look for the crossing** at or below 1,715 m.
 4. **A long flood far above the threshold.** Does retreat stay fast for months, or pause as at Ricobayo? The scenario now depends on this as much as on grinding.
@@ -534,20 +533,63 @@ The earlier result, both canyons in 6.8 years, does not survive. Once the cut re
 
 A review of ancient-elevation studies (Heitmann et al. 2021) puts the plateau's lake beds at **about today's height or lower**: 1.9 km for the Bidahochi, 1.5 km for the Baca Formation in New Mexico, each good to about 0.5 km. That supports using today's basin floor. It gives no support for a rim 1 km higher.
 
-**Question 4: the order of events.** The order itself is possible: the land west of the cliffs dropped, a quiet lake laid down limestone there, and then the river came. **The heights are the problem.** The limestone cap of Grapevine Mesa "essentially marks the floor of a lake that immediately predates arrival of the Colorado River" (Faulds et al.). In our elevation data it stands at about 840-930 m. So the first drop at the cliffs was about 400 m, not 950.
-
-| Water, over 5 yr | Lands at today's river (347 m) | Lands at 600 m | Lands at 900 m |
-|---|---|---|---|
-| 400,000 km3 | both canyons, 8.3 yr | lake only, 9.8 yr | **neither**, 153 miles |
-| 600,000 km3 | both canyons, 4.7 yr | both canyons, 6.6 yr | lake only, 10.6 yr |
-
-This is a rough bound. A great flood would cut into the limestone (over 240 m thick) and lower the landing level as it went. How fast is not modelled. It also assumes the mesa has kept its height since; nearby faults moved the same limestone by about 300 m.
+**Question 4: the order of events.** The order itself is possible: the land west of the cliffs dropped, a quiet lake laid down limestone there, and then the river came. **The heights are the problem.** The limestone cap of Grapevine Mesa "essentially marks the floor of a lake that immediately predates arrival of the Colorado River" (Faulds et al.). In our elevation data it stands at about 840-930 m. So the first drop at the cliffs was about 400 m, not 950. Section 8.11 tests whether the flood could cut that floor down in time.
 
 **Question 5: is there a simpler source?** Not found.
 - **Rain or inflow:** 350,000 km3 in 15 years is about 23,000 km3 a year, or 70 m of rain a year over the plateau.
 - **Water squeezed from fresh sediment:** even a 1 km thickness of clean, coarse sand along 1,000 km of outlets passes about 50-500 km3 a year. That is 50-500 times too slow.
 
 **Limits.** The notch needs at least 15 m of water over it to start. The land between the rim and the cliffs is assumed, not known. Flow width is limited to 5 km (2 and 20 km were also tried). The highest flows are far outside the range the cutting law was calibrated on, and peak flows shift by about 20 percent with finer time steps. Boulders dropped on the flat parts of the route were not charged for, which favours the idea.
+
+### 8.11 Can the flood cut through the limestone? Yes, if falls form in it
+
+Code: `model/limestone.py` (about 1 min; add `least` for the water needed). Results: `data/dem/limestone.json`.
+
+**The test.** The route now runs 135 miles past the cliffs, to Laughlin. The flood has to cut its own way down from 900 m, using the same cutting and boulder rules as the canyon. It also has to carry the canyon's boulders through. A drop at the cliffs takes time to travel up the canyon to the waterfall, and that delay is charged. With no limestone the model repeats the earlier answer, 5.8 and 8.3 years.
+
+**How fast the floor drops** (400,000 km3, small falls everywhere; range over three guesses at the old surface):
+
+| | Start | Year 1 | Year 2 | Year 5 |
+|---|---:|---:|---:|---:|
+| Height of the floor at the cliffs, m | 900 | 665-900 | 565-710 | 405-455 |
+
+**What it does to the canyon** (rock below the old valley floor, 5-year drain):
+
+| Case | 400,000 km3 | 600,000 km3 |
+|---|---|---|
+| No limestone (old assumption) | both canyons, 8.3 yr | both, 4.7 yr |
+| Soft enough to erode without falls (favourable) | both, 9.2 yr | both, 5.0 yr |
+| **300 m of limestone over soft beds, falls everywhere** | **lake only**, 60 of 67 Marble miles | **both, 6.0 yr** |
+| Hard rock all the way, falls everywhere | lake only, 53 miles | both, 6.2 yr |
+| Lake at 550 m still standing at Laughlin | neither | both, 9.7 yr |
+| Plucking 0.3 | neither | lake only |
+| **No falls in the limestone** | **neither** | lake only, 36 miles |
+| Layered, plucking 0.06 (Ricobayo) | neither, 55 miles in all | neither, 72 miles in all |
+
+**Least water for both canyons, km3**
+
+| Case | Water |
+|---|---:|
+| No limestone | 350,000 |
+| Soft rock | 400,000 |
+| **Hard or layered, falls everywhere, any of the three surfaces tried** | **450,000** |
+| Same, all rock from the rim | 500,000 |
+| Lake standing at 550 m at Laughlin | 560,000 |
+| No falls in the limestone | 710,000 |
+
+**What decides it is whether small falls form.** On the bare slope the water's power is about 15 kW/m2. The threshold for hard limestone is hundreds. This is the same weak point as the notch, but here there is a reason for falls: hard limestone lying on soft sandstone and siltstone is the classic setting for a waterfall, as at Niagara. That is a reason, not proof. If falls form only where the water runs fast enough by itself, the result depends on the old surface: the floor stays at 900 m on two of the three, and stops at about 660 m on the third.
+
+**What is known and what is not**
+
+| Input | Label |
+|---|---|
+| Limestone surface 840-930 m at the cliffs (900 used; 840 gives 61 Marble miles instead of 53) | Measured today; assumed not to have moved |
+| Limestone up to 300 m, over 120 m or more of sandstone and siltstone, over 250 m or more of gravelly rock | Reported (Faulds et al.) |
+| Lake level of about 560 m in Mohave Valley when the river arrived | Reported (Pearthree & House 2014, search summary only) |
+| Surface farther downstream; where falls form | **Unknown**, three cases each |
+| Strength of the limestone and of the beds below | **Assumed**: like the canyon's own limestone, and soft |
+
+**Correction.** The earlier rough bound, a floor fixed at 900 m, used a straight-line riverbed. With the real one, 400,000 km3 cuts 169 miles, not 153. The verdict is the same.
 
 ---
 
@@ -573,6 +615,7 @@ This is a rough bound. A great flood would cut into the limestone (over 240 m th
 - Fenton et al. 2004, lava-dam outburst floods, *Journal of Geology*. **Abstract only.**
 - Faulds et al., Colorado Plateau-Basin and Range boundary, field guide (Hualapai Limestone, Grapevine Mesa). **Searched, key passages read.** https://nbmg.unr.edu/staff/faulds/Faulds_et_al-final-i978-0-8137-0011-3-11-0-119.pdf
 - USGS Professional Paper 1111, Hualapai Limestone. **Searched, key passages read.** https://pubs.usgs.gov/pp/1111/report.pdf
+- Pearthree & House 2014, lake levels in Mohave and Cottonwood valleys. **Search summary only.** https://pubs.usgs.gov/publication/70189809
 - Heitmann et al. 2021, plateau elevation review, *Frontiers in Earth Science* 9:648605. **Key passages read.** https://www.frontiersin.org/articles/10.3389/feart.2021.648605/full
 - Rim gravels (Elston & Young 1991). **Abstract only.** https://pubs.usgs.gov/publication/70016531
 - Engelund & Hansen 1967 (sand transport) and Sternberg's law: standard formulas, **used from memory, to verify.**
