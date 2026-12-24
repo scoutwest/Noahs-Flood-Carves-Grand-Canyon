@@ -90,11 +90,27 @@ On a much smaller scale, yes.
 
 The Grand Canyon is far bigger than any of these, and that is the hardest part of the idea.
 
+## Another way it could work: plugging the drains
+
+The story above needs a huge amount of water. This newer version needs less than half as much.
+
+Picture a bathtub with several drains. The Flood ripped up forests, and the currents swept logs, brush and mud toward the lowest gaps around the high country. There they jammed. **Mud and brush sealed the jams, the way a beaver seals its dam.** With the other drains plugged, the water rose until the only way out was over the high ground where the canyon is today.
+
+- **The big reservoir** stood about 8,200 feet above the sea and drained slowly through that one gap.
+- **Thousands of small log-and-mud dams** upstream, as far as Green River, Utah, and Gallup, New Mexico, held back more water. They leaked and broke over the years, feeding the reservoir.
+- **A chain of about twenty lakes** lay along the canyon's path. As the waterfall backed up, they burst one after another, from west to east. Hopi Lake was the last.
+- **Rain** kept topping up the reservoir.
+
+In our model, when the rock breaks into small blocks that grind down quickly, this cuts the whole canyon in about **10 years**, with about 16 feet of rain a year. It takes enough water to fill Lake Superior about 18 times, and it needs no old valley.
+
 ## What could prove it wrong
 
 - **Water:** draining all at once takes at least 110,000 cubic miles, with no known source.
 - **Rain instead:** storms could supply it in 48 years, but need about 85 feet of rain a year.
 - **Old valley:** the storm idea needs a valley already cut through the high ground; none is found.
+- **Plugged drains:** mud plugs up to 2,500 feet tall would have to hold for about 9 years.
+- **Plug remains:** thick mud full of plant bits should lie in the old gaps; none is known.
+- **Kinder rock:** with average rock, the plugged version needs about 250 feet of rain a year.
 - **Boulders:** if they grind down too slowly, they choke the river and the carving stops.
 - **Boulder trail:** about 25 cubic miles of boulders should lie near the canyon; none are reported.
 - **Stone floor:** a limestone lake bed at the western cliffs had to be cut through as well.

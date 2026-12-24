@@ -33,6 +33,9 @@ Companion to [Noah's Flood Carves Grand Canyon](<Noah's Flood Carves Grand Canyo
 | 300,000 km3 as enough water | 11Y | It reaches the lake but stops a third of the way up Marble Canyon | Marble Canyon shown to be older than the rest, or cut some other way |
 | One wide fill radius (8 km) for the old surface at Marble Canyon | `model/marble.py` | It bridges to the Vermilion Cliffs and puts the rim beside Navajo Bridge 560 m too high | None; it is a mapping error |
 | Log jams or a slowly falling sea as the brake on the water | 11Z | Logs would have to slow the water about 250 times and seal every other pass; a slow sea drowns the waterfall | Proof that the plateau then had a high, closed rim with one narrow outlet |
+| Logs without mud as plugs | 11AL | The wood runs out at 2,255-2,510 m, and logs float | Evidence of far more wood, or of log piles braced by rock |
+| 1-4 years with middle rock inputs | 11AL | Needs 515,000-660,000 km3, or 194 m of rain a year or more with water at 2,700 m | A source that size, or measured grinding near 5 percent per km |
+| Thousands of small lakes bursting, as extra power | 11AL; main document, 8.15 | The same total cuts the same amount, burst or steady | Proof that short surges cut more per km3 than steady flow |
 | Lava dams solved by fast waterfall retreat alone | Main document, 8.8 | The river cannot carry blocks larger than about 0.1 m | Measured block sizes in the dam remnants of 0.1 m or less |
 | A high rim whose outlet cuts its own way down, metering the water | 11AA, 11AB | Solved together with the lake and waterfall, the notch stalls or cuts too fast. 1 of 240 random runs reached the lake, none finished | A reason the notch would cut about 0.2-0.6 m/day while the main waterfall stays fast, plus proof of a closed rim above about 3,100 m, plus something to meter the water after the cut reaches the lake |
 | Waterfall landing at today's river level from the first day; 400,000 km3 example | 11AD | A limestone lake floor stood about 550 m higher at the foot of the cliffs | Proof that the floor was already cut when the flood came |
@@ -2512,6 +2515,45 @@ we find that works only if the lava broke into pieces smaller than about 4 inche
 **Overview:**
 
 - **The old valley may not be needed.** No one has found it. But our model can now cut
+
+## 11AL. The plugged reservoir: what failed on the way, and text replaced (2026-12-24)
+
+Ideas from Ray: drain the Flood water in 1-4 years through a funnel of logs; plug the low exits with logs, brush and mud; twenty lakes in line; 10,000 small lakes between Green River, Gallup and the Kaibab. What survives is in the main document, 8.15. Code: `model/log_plugs.py`, `model/plugged.py`.
+
+**1. A steady funnel, 1-4 years, everything from the rim.** Least steady flow that finishes in time:
+
+| Time allowed | Middle rock, million m3/s | Water, km3 | Grinding 5 percent, km3 | All 74 basement miles at 0.05 |
+|---|---:|---:|---:|---|
+| 1 yr | 21 (above Missoula) | 663,000 | 473,000 | Not at up to 27 million m3/s |
+| 2 yr | 9.3 | 589,000 | 367,000 | Not at up to 27 million m3/s |
+| 3 yr | 5.8 | 550,000 | 342,000 | 1,860,000 km3 |
+| 4 yr | 4.1 | 523,000 | 304,000 | 1,770,000 km3 |
+
+With falls never faster than 85 m/day, none finishes. **The cutting works; the water and the funnel do not.** Above the crest, the land from Green River to Gallup (107,000 km2) holds only 73,000 km3 with water at 3,000 m and 180,000 at 4,000. The whole basin needs a level near 3,900 m. The gap would have to be about 40 m wide at first and 100 m at half volume, under some 1,600-1,700 m of water.
+
+**2. Logs alone.** 2.2 km3 of wood plugs the exits only to 2,255 m (base = height), 2,320 (half) or 2,510 (a tenth).
+
+**3. Slowing the water with logs left standing.** Forest at normal density stretches the 450 km trip to about 4-14 days. A 3-year trip means 5 mm/s. Whatever does the slowing, feeding 5.4 million m3/s with a 3-year delay needs about 511,000 km3 standing on the land.
+
+**4. 10,000 small lakes as the main supply.** 530,000 km3 would be 53 km3 each, about 5 km deep over 10.7 km2.
+
+**5. Two mistakes made while testing.** The first rain runs let all the held water flow from day one, though water below the crest cannot leave until the crest is cut; that gave 13 m of rain a year for 4 years. A second version, with a fixed guess for when the crest goes, gave 30 m, and none at all for 10 years. With the crest's time taken from each run, the figures are 45 and 5 m.
+
+**Main document text replaced, word for word:**
+
+## 0. Where things stand (2026-12-24, after the storm-river test)
+
+| **Source of the water** | **Weakened: one lead, not solved** | *Draining pool:* still no source for 470,000 km3 or more (8.12). *Storm river:* the store, the rim and the brake all drop out. What is left is a climate question: 26 m of rain a year with middle inputs, 9 with the most helpful ones, against 8-13 in the wettest region today (8.13) |
+
+| Low valley across the Kaibab | **Depends on the case** | Draining flood: not needed, but high water is. Storm river: **needed**, with its floor below about 1,690-1,705 m. **Tested twice: there is room for one, but neither the land nor the side canyons record one (8.14).** Now carried as a plain assumption |
+
+| G1 lake level and route | **Conditional** | Either the water stands above the 2,300 m crest until the cut is through (draining flood), or a valley already crossed the Kaibab below about 1,690-1,705 m (storm river). Otherwise it leaves by Telegraph Flat, 1,715 m |
+
+| G2 water | **Fails for the lake; no source for a draining flood; conditional for a storm river** | 470,000 km3 from the rim, all at once; or about 456,000 km3 as rain over 48 years (8.13) |
+
+| Log jams or a slowly falling sea as the brake | Logs must slow the water about 280 times for a 5-year drain, 57 for 1 year, 29 for 6 months, with every other exit sealed; the sea drowns the waterfall | 11Z, 8.12 |
+
+| Which water case should lead: the draining flood (working example) or the storm river of 8.13? | Keep both; the draining flood stays the working example |
 
 ## 14. Gate Log
 

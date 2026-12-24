@@ -1,0 +1,66 @@
+{
+ "20 lakes of 2,221 km3": {
+  "ends": "time",
+  "wall_miles": 16,
+  "all_cut_yr": null,
+  "crest_yr": null
+ },
+ "20 lakes of 12,500 km3": {
+  "ends": "time",
+  "wall_miles": 111,
+  "all_cut_yr": null,
+  "crest_yr": null
+ },
+ "20 lakes, size": {
+  "least": 30600.0,
+  "fine": "finished",
+  "all_cut_yr": 2.9,
+  "crest_yr": 2.42,
+  "miles": 290
+ },
+ "steady + 0": {
+  "least": 5810000.0,
+  "fine": "finished",
+  "all_cut_yr": 2.8,
+  "crest_yr": 2.38,
+  "miles": 290
+ },
+ "steady + 20 Hopi-size": {
+  "least": 5070000.0,
+  "fine": "finished",
+  "all_cut_yr": 3.0,
+  "crest_yr": 2.48,
+  "miles": 290
+ },
+ "steady + 20 of 12,500": {
+  "least": 3160000.0,
+  "fine": "finished",
+  "all_cut_yr": 2.9,
+  "crest_yr": 2.44,
+  "miles": 290
+ },
+ "600,000 km3 in 20 bursts": {
+  "ends": "time",
+  "wall_miles": 289,
+  "all_cut_yr": null,
+  "crest_yr": 2.46
+ },
+ "600,000 km3 in 100 bursts": {
+  "ends": "finished",
+  "wall_miles": 290,
+  "all_cut_yr": 2.7,
+  "crest_yr": 2.24
+ },
+ "600,000 km3 in 500 bursts": {
+  "ends": "finished",
+  "wall_miles": 290,
+  "all_cut_yr": 2.6,
+  "crest_yr": 2.15
+ },
+ "600,000 km3 steady": {
+  "ends": "finished",
+  "wall_miles": 290,
+  "all_cut_yr": 2.6,
+  "crest_yr": 2.2
+ }
+}

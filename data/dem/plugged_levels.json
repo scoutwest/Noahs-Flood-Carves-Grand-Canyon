@@ -1,0 +1,142 @@
+{
+ "middle rock, no reservoir, 4 yr": {
+  "least": 349.0,
+  "fine": "finished",
+  "all_cut_yr": 3.9,
+  "crest_yr": 3.31,
+  "miles": 290
+ },
+ "middle rock, no reservoir, 10 yr": {
+  "least": 119.0,
+  "fine": "finished",
+  "all_cut_yr": 9.9,
+  "crest_yr": 8.6,
+  "miles": 290
+ },
+ "middle rock, 2350, 4 yr": {
+  "least": 260.0,
+  "fine": "finished",
+  "all_cut_yr": 4.0,
+  "crest_yr": 3.81,
+  "miles": 290
+ },
+ "middle rock, 2350, 10 yr": {
+  "least": 89.0,
+  "fine": "finished",
+  "all_cut_yr": 10.0,
+  "crest_yr": 9.69,
+  "miles": 290
+ },
+ "middle rock, 2510, 4 yr": {
+  "least": 236.0,
+  "fine": "finished",
+  "all_cut_yr": 3.9,
+  "crest_yr": 3.69,
+  "miles": 290
+ },
+ "middle rock, 2510, 10 yr": {
+  "least": 76.9,
+  "fine": "finished",
+  "all_cut_yr": 10.0,
+  "crest_yr": 9.63,
+  "miles": 290
+ },
+ "middle rock, 2700, 4 yr": {
+  "least": 194.0,
+  "fine": "finished",
+  "all_cut_yr": 3.9,
+  "crest_yr": 3.68,
+  "miles": 290
+ },
+ "middle rock, 2700, 10 yr": {
+  "least": 60.2,
+  "fine": "finished",
+  "all_cut_yr": 10.0,
+  "crest_yr": 9.67,
+  "miles": 290
+ },
+ "middle rock, 3000, 4 yr": {
+  "least": 119.0,
+  "fine": "finished",
+  "all_cut_yr": 4.0,
+  "crest_yr": 3.75,
+  "miles": 290
+ },
+ "middle rock, 3000, 10 yr": {
+  "least": 33.5,
+  "fine": "finished",
+  "all_cut_yr": 9.9,
+  "crest_yr": 9.56,
+  "miles": 290
+ },
+ "helpful rock, no reservoir, 4 yr": {
+  "least": 152.0,
+  "fine": "finished",
+  "all_cut_yr": 3.9,
+  "crest_yr": 3.21,
+  "miles": 290
+ },
+ "helpful rock, no reservoir, 10 yr": {
+  "least": 35.2,
+  "fine": "finished",
+  "all_cut_yr": 9.9,
+  "crest_yr": 8.41,
+  "miles": 290
+ },
+ "helpful rock, 2350, 4 yr": {
+  "least": 76.9,
+  "fine": "finished",
+  "all_cut_yr": 4.0,
+  "crest_yr": 3.8,
+  "miles": 290
+ },
+ "helpful rock, 2350, 10 yr": {
+  "least": 16.1,
+  "fine": "finished",
+  "all_cut_yr": 9.9,
+  "crest_yr": 9.67,
+  "miles": 290
+ },
+ "helpful rock, 2510, 4 yr": {
+  "least": 45.0,
+  "fine": "finished",
+  "all_cut_yr": 4.0,
+  "crest_yr": 3.8,
+  "miles": 290
+ },
+ "helpful rock, 2510, 10 yr": {
+  "least": 4.76,
+  "fine": "finished",
+  "all_cut_yr": 9.6,
+  "crest_yr": 9.04,
+  "miles": 290
+ },
+ "helpful rock, 2700, 4 yr": {
+  "least": 5.25,
+  "fine": "finished",
+  "all_cut_yr": 4.0,
+  "crest_yr": 3.72,
+  "miles": 290
+ },
+ "helpful rock, 2700, 10 yr": {
+  "least": 0.0,
+  "fine": "finished",
+  "all_cut_yr": 7.8,
+  "crest_yr": 7.02,
+  "miles": 290
+ },
+ "helpful rock, 3000, 4 yr": {
+  "least": 0.0,
+  "fine": "finished",
+  "all_cut_yr": 3.2,
+  "crest_yr": 2.8,
+  "miles": 290
+ },
+ "helpful rock, 3000, 10 yr": {
+  "least": 0.0,
+  "fine": "finished",
+  "all_cut_yr": 5.7,
+  "crest_yr": 4.95,
+  "miles": 290
+ }
+}

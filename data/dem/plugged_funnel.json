@@ -1,0 +1,78 @@
+{
+ "base, 1 yr": {
+  "least": 21000000.0,
+  "fine": "finished",
+  "all_cut_yr": 1.0,
+  "crest_yr": 0.8,
+  "miles": 290
+ },
+ "base, 2 yr": {
+  "least": 9330000.0,
+  "fine": "finished",
+  "all_cut_yr": 1.9,
+  "crest_yr": 1.57,
+  "miles": 290
+ },
+ "base, 3 yr": {
+  "least": 5810000.0,
+  "fine": "finished",
+  "all_cut_yr": 2.8,
+  "crest_yr": 2.38,
+  "miles": 290
+ },
+ "base, 4 yr": {
+  "least": 4140000.0,
+  "fine": "finished",
+  "all_cut_yr": 3.8,
+  "crest_yr": 3.24,
+  "miles": 290
+ },
+ "grinding 5%, 1 yr": {
+  "least": 15000000.0,
+  "fine": "finished",
+  "all_cut_yr": 1.0,
+  "crest_yr": 0.76,
+  "miles": 290
+ },
+ "grinding 5%, 2 yr": {
+  "least": 5810000.0,
+  "fine": "finished",
+  "all_cut_yr": 2.0,
+  "crest_yr": 1.59,
+  "miles": 290
+ },
+ "grinding 5%, 3 yr": {
+  "least": 3620000.0,
+  "fine": "finished",
+  "all_cut_yr": 2.9,
+  "crest_yr": 2.33,
+  "miles": 290
+ },
+ "grinding 5%, 4 yr": {
+  "least": 2410000.0,
+  "fine": "finished",
+  "all_cut_yr": 3.9,
+  "crest_yr": 3.18,
+  "miles": 290
+ },
+ "all 74 miles slow, 1 yr": null,
+ "all 74 miles slow, 2 yr": null,
+ "all 74 miles slow, 3 yr": {
+  "least": 19600000.0,
+  "fine": "finished",
+  "all_cut_yr": 3.0,
+  "crest_yr": 0.9,
+  "miles": 290
+ },
+ "all 74 miles slow, 4 yr": {
+  "least": 14000000.0,
+  "fine": "finished",
+  "all_cut_yr": 3.9,
+  "crest_yr": 1.19,
+  "miles": 290
+ },
+ "never faster than 85 m/day, 1 yr": null,
+ "never faster than 85 m/day, 2 yr": null,
+ "never faster than 85 m/day, 3 yr": null,
+ "never faster than 85 m/day, 4 yr": null
+}

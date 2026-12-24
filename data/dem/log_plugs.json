@@ -1,0 +1,233 @@
+{
+ "basin_km2": 359526,
+ "trees_billion": 12.1,
+ "wood_km3": 2.17,
+ "lowest_exit_m": 1751,
+ "levels": {
+  "2000": {
+   "rim_km": 26,
+   "tallest_m": 249,
+   "mean_m": 101,
+   "log_pile_km3": {
+    "1": 0.14,
+    "0.5": 0.07,
+    "0.1": 0.01
+   },
+   "mud_km3": {
+    "1": 0.3,
+    "2": 0.6,
+    "4": 1.1
+   },
+   "mud_as_layer_over_basin_m": 0.0,
+   "seal_thickness_m": 301.5,
+   "leak_m3_s": {
+    "1e-09": 0.00094,
+    "1e-06": 0.94
+   },
+   "water_above_crest_km3": 0,
+   "below_crest_km3": 32726
+  },
+  "2293": {
+   "rim_km": 596,
+   "tallest_m": 542,
+   "mean_m": 121,
+   "log_pile_km3": {
+    "1": 3.46,
+    "0.5": 1.73,
+    "0.1": 0.35
+   },
+   "mud_km3": {
+    "1": 6.9,
+    "2": 13.9,
+    "4": 27.7
+   },
+   "mud_as_layer_over_basin_m": 0.04,
+   "seal_thickness_m": 11.1,
+   "leak_m3_s": {
+    "1e-09": 0.63,
+    "1e-06": 630.0
+   },
+   "water_above_crest_km3": 0,
+   "below_crest_km3": 95406
+  },
+  "2350": {
+   "rim_km": 856,
+   "tallest_m": 599,
+   "mean_m": 134,
+   "log_pile_km3": {
+    "1": 6.08,
+    "0.5": 3.04,
+    "0.1": 0.61
+   },
+   "mud_km3": {
+    "1": 12.2,
+    "2": 24.3,
+    "4": 48.7
+   },
+   "mud_as_layer_over_basin_m": 0.07,
+   "seal_thickness_m": 7.0,
+   "leak_m3_s": {
+    "1e-09": 1.7,
+    "1e-06": 1700.0
+   },
+   "water_above_crest_km3": 15027,
+   "below_crest_km3": 95406
+  },
+  "2510": {
+   "rim_km": 1266,
+   "tallest_m": 759,
+   "mean_m": 229,
+   "log_pile_km3": {
+    "1": 21.82,
+    "0.5": 10.91,
+    "0.1": 2.18
+   },
+   "mud_km3": {
+    "1": 43.6,
+    "2": 87.3,
+    "4": 174.6
+   },
+   "mud_as_layer_over_basin_m": 0.24,
+   "seal_thickness_m": 2.8,
+   "leak_m3_s": {
+    "1e-09": 16.0,
+    "1e-06": 16000.0
+   },
+   "water_above_crest_km3": 60035,
+   "below_crest_km3": 95406
+  },
+  "2700": {
+   "rim_km": 1630,
+   "tallest_m": 949,
+   "mean_m": 348,
+   "log_pile_km3": {
+    "1": 62.04,
+    "0.5": 31.02,
+    "0.1": 6.2
+   },
+   "mud_km3": {
+    "1": 124.1,
+    "2": 248.2,
+    "4": 496.3
+   },
+   "mud_as_layer_over_basin_m": 0.69,
+   "seal_thickness_m": 1.4,
+   "leak_m3_s": {
+    "1e-09": 88.0,
+    "1e-06": 88000.0
+   },
+   "water_above_crest_km3": 117544,
+   "below_crest_km3": 95406
+  },
+  "3000": {
+   "rim_km": 2077,
+   "tallest_m": 1249,
+   "mean_m": 540,
+   "log_pile_km3": {
+    "1": 187.04,
+    "0.5": 93.52,
+    "0.1": 18.7
+   },
+   "mud_km3": {
+    "1": 374.1,
+    "2": 748.2,
+    "4": 1496.4
+   },
+   "mud_as_layer_over_basin_m": 2.08,
+   "seal_thickness_m": 0.7,
+   "leak_m3_s": {
+    "1e-09": 520.0,
+    "1e-06": 520000.0
+   },
+   "water_above_crest_km3": 214484,
+   "below_crest_km3": 95406
+  },
+  "3500": {
+   "rim_km": 2713,
+   "tallest_m": 1749,
+   "mean_m": 854,
+   "log_pile_km3": {
+    "1": 610.48,
+    "0.5": 305.24,
+    "0.1": 61.05
+   },
+   "mud_km3": {
+    "1": 1221.0,
+    "2": 2441.9,
+    "4": 4883.9
+   },
+   "mud_as_layer_over_basin_m": 6.79,
+   "seal_thickness_m": 0.3,
+   "leak_m3_s": {
+    "1e-09": 3500.0,
+    "1e-06": 3500000.0
+   },
+   "water_above_crest_km3": 386495,
+   "below_crest_km3": 95406
+  }
+ },
+ "level_the_wood_reaches_m": {
+  "1": 2255,
+  "0.5": 2320,
+  "0.1": 2510
+ },
+ "least_base_over_height_not_to_slide": {
+  "friction 20 deg": {
+   "sealed_and_drained": 1.2,
+   "water_right_through": 3.9
+  },
+  "friction 30 deg": {
+   "sealed_and_drained": 0.8,
+   "water_right_through": 2.5
+  }
+ },
+ "mini_dams_water_km3": {
+  "slope 0.0003": {
+   "1": 4311,
+   "0.1": 43112
+  },
+  "slope 0.001": {
+   "1": 1293,
+   "0.1": 12934
+  },
+  "slope 0.003": {
+   "1": 431,
+   "0.1": 4311
+  }
+ },
+ "standing_trees_days_over_450_km": {
+  "0.0001": 13.6,
+  "0.001": 4.3
+ },
+ "basin_share_above_crest": 0.28,
+ "mini_lakes": {
+  "dams 5 m high": {
+   "green_river_to_gallup_km3": 268,
+   "basin_land_above_the_reservoir_km3": {
+    "2510": 169,
+    "2700": 119
+   },
+   "mud_layer_m_at_slope_001": 0.1
+  },
+  "dams 30 m high": {
+   "green_river_to_gallup_km3": 1606,
+   "basin_land_above_the_reservoir_km3": {
+    "2510": 1011,
+    "2700": 716
+   },
+   "mud_layer_m_at_slope_001": 0.3
+  },
+  "dams 100 m high": {
+   "green_river_to_gallup_km3": 5353,
+   "basin_land_above_the_reservoir_km3": {
+    "2510": 3370,
+    "2700": 2385
+   },
+   "mud_layer_m_at_slope_001": 1.0
+  }
+ },
+ "rain_worth_of_1000_km3_m_a_year": {
+  "4 yr": 0.68,
+  "10 yr": 0.27
+ }
+}

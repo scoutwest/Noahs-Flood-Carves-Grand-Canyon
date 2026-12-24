@@ -19,6 +19,7 @@ Paces for the ledge, from Ricobayo after its waterfall stalled, as shares of the
   0.004        lip retreat only (about 40 m in about 630 flood days)
   0.04 - 0.08  all rock removed, down and sideways included: (302,561 + 687,857 m3)/630 days against 369,300 m3/166 days in the first season, times that season's 0.06-0.11
   0.06 / 0.11  the first season itself
+Qf(t, time the crest was cut or None): any other flow history, m3/s, with dtm the longest time step in days (model/plugged.py).
 'counter' leaves out the holding-up and never cuts the ledge: the reviewer's counter-test."""
 import functools, json, sys, numpy as np
 import model.coupled_notch as c, model.water_ledger as w, model.phase2_headcut as h, model.limestone as L, model.grind as gr
@@ -45,7 +46,7 @@ def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., grind=None
     steps = [dict(X=min(e[1]*DX+DX, Lc), end=(ends[i+1][1]*DX+DX if i+1 < len(ends) else 0.), live=False, t=None) for i, e in enumerate(ends)]
     area = lambda i, l: float(np.interp(l, c.LEV, R["A"][i])); y = L.start(p["shape"], p["top"], p["end"]); y0 = y.copy(); ny = len(y); F = np.zeros(ny); dec = np.exp(-p["alpha"]*DX/1000); Sg = np.logspace(-6, 0, 240); X = Lc; t = rock = 0.; C, ZL = [0.], [y[0]]; lake = lees = ledge_t = crest_t = tele_t = None; up_ = np.maximum.accumulate(z); ic = x[np.argmax(z > 2200)]; it = x[np.argmax(up_ > 1759)]; why = "time"; Fc = 0.; seen = n; left3 = None; worn = np.zeros(n); tools = np.zeros(n); lead = []; buried = [0., 0.]; ground = 0.; below = True
     while True:
-        Q = p["Qin"]+p["VF"]/p["tau"]*np.exp(-t/p["tau"])*(p["share"] if lake else 1); W = min(p["a"]*np.sqrt(Q), p["Wmax"]); q = Q/W; hc = (q*q/G)**(1/3); on = 9.81*q >= p["Pc"]; onb = 9.81*q >= Pcb; Rp = min(p["M"]*h.K*max(9810*hc-h.b.TAU_C, 0), p["Rcap"]/DAY); lim = float(w.sand(q, R["Sb"], p["d"]))/p["sandy"]*Q
+        Q = p["Qf"](t, crest_t)*(p["share"] if lake else 1) if p.get("Qf") else p["Qin"]+p["VF"]/p["tau"]*np.exp(-t/p["tau"])*(p["share"] if lake else 1); W = min(p["a"]*np.sqrt(Q), p["Wmax"]); q = Q/W; hc = (q*q/G)**(1/3); on = 9.81*q >= p["Pc"]; onb = 9.81*q >= Pcb; Rp = min(p["M"]*h.K*max(9810*hc-h.b.TAU_C, 0), p["Rcap"]/DAY); lim = float(w.sand(q, R["Sb"], p["d"]))/p["sandy"]*Q
         # --- below the cliffs: unchanged from model/limestone.py (small falls everywhere)
         if below and (not on or p["falls"] == "none" or not (y > D["bed"]+.01).any()): below = False; E = np.zeros(ny); rd = 0.       # nothing left to cut there, now or later: skip the sum
         if below:
@@ -72,7 +73,7 @@ def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., grind=None
         else: rock_r = qb0 = 0.
         src = [(X, rock_r)]
         # --- the steps at the ledges
-        dt = min(p["cfl"]*DX/max(Rp, 1e-9), 10*DAY); mv = []
+        dt = min(p["cfl"]*DX/max(Rp, 1e-9), p.get("dtm", 10.)*DAY); mv = []
         for s in steps if mode == "full" else []:
             if not s["live"] and X < s["X"]-DX: s["live"] = True
             v = 0.
