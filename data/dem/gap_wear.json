@@ -1,0 +1,19 @@
+{
+ "gap_m": 1751.0,
+ "next_gap_m": 2036.75,
+ "next_plug_m": 663.25,
+ "plug_plus_rock_m": 949.0,
+ "highest_within_10km_m": 2063.04248046875,
+ "nearest_ground_at_old_height_km": 15.977459769765101,
+ "need_mm_yr": {
+  "rock only": 100.0,
+  "plug and rock": 217.16247139588103,
+  "plug and rock, before the pit house": 281.60237388724033
+ },
+ "worn_m": {
+  "Chinle reservoirs, whole basins": 4.1515,
+  "Badland average": 15.295,
+  "Fastest badland pit": 37.145,
+  "Credit in 8.16": 437.0
+ }
+}

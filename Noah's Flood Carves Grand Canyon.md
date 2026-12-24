@@ -621,7 +621,7 @@ Three times today's flow stays below the largest old flood reported near Lees Fe
 8. **No boulder bed in the first 100 km** below the cliffs (8.7).
 9. **A lake with no beds of its own.** The Bidahochi beds stand at 1,805-2,250 m (He et al. 2026), above our 1,710 m lake. The lake is under 1 percent of the water, so the carving does not depend on it, but the direct evidence for P3 is for a higher, earlier lake (8.14).
 10. The final bed is set to today's river profile.
-11. **Plugs never seen at this size** (8.15): over 1,200 km of rim, up to 760 m tall, holding for about 9 years. The map of the lowest gap, Telegraph Flat, shows no remains (8.16).
+11. **Plugs never seen at this size** (8.15): over 1,200 km of rim, up to 760 m tall, holding for about 9 years. The map of the lowest gap, Telegraph Flat, shows no remains (8.16), and wear since the Flood does not explain that (8.17).
 
 ### 8.10 Next steps
 1. **Test the storm river (8.13).** (a) Valley across the Kaibab: treat as an assumption. The terrain has been searched (8.14); reopen only for new field evidence. (b) Ask whether any climate model with a warm ocean can hold 9-26 m of rain a year over 366,000 km2 for decades. (c) Check whether that rain would have cut up the rest of the plateau more than we see.
@@ -631,7 +631,7 @@ Three times today's flow stays below the largest old flood reported near Lees Fe
 4. **Look for a boulder bed** between the Grand Wash Cliffs and Hoover Dam, and get stone counts from the Bullhead Alluvium.
 5. **Block sizes in the lava-dam remnants.**
 6. Grinding rates for metre-size and cherty limestone.
-7. **Find the plugs (8.15, 8.16).** (0) Test whether Telegraph Flat itself has worn down by hundreds of metres. (a) Check the other 32 low gaps for banks of sand and gravel, with mud and matted plant debris, at Telegraph Flat and the other low exits. (b) Could currents pile sand that high? (c) What meters the outflow at the Kaibab?
+7. **Find the plugs (8.15, 8.16).** (0) Done: wear since the Flood does not explain the missing plug at Telegraph Flat (8.17). (a) Check the other 32 low gaps for banks of sand and gravel, with mud and matted plant debris, at Telegraph Flat and the other low exits. (b) Could currents pile sand that high? (c) What meters the outflow at the Kaibab?
 
 ### 8.11 Tried and closed
 
@@ -975,7 +975,26 @@ About 31 percent of the plugged rim needs plugs that tall.
 
 **Limits.** Of 34 separate low places on the rim, one was checked on the map itself and one from a map legend. The rest are unchecked. Most of the search used summaries, not full papers.
 
-**What might answer it.** Telegraph Flat is cut in soft shale and siltstone. If the ground there has itself worn down since, the gap was once higher, its plug shorter, and its remains gone with the rock beneath. The same 10 cm a year would make it 437 m higher and the plug about 510 m tall. **Not tested.** The land around it would need to show that much recent loss too.
+**Could wear since the Flood explain it?** Tested in 8.17: no.
+
+### 8.17 Has Telegraph Flat worn down since the Flood? Not by enough
+
+**The idea.** If the ground at the lowest gap was once 437 m higher, its plug was shorter, and its remains went with the rock beneath. Rule fixed before measuring (`model/gap_wear.py`); radiometric ages not used.
+
+| Question | Measured | Result |
+|---|---|---|
+| Were there rocks above to lose? | Yes. The Chinle, Moenave, Kayenta and Navajo beds, together over 437 m, still stand to the north | Pass |
+| Does the land show the flat was once higher? | The stream leaving it crosses Buckskin Mountain below ground only about 60 m above the flat. Undated | Partial |
+| Can wear explain the missing plug? | Plug and rock would both have to go: 949 m, twice the credit of 437 m | **Fail** |
+| Can it happen in 4,370 years? | Needs 100 mm a year for the rock alone, 217 with the plug. Measured on similar shale: about 1 mm a year over whole basins on Chinle rock, 3.5 on Mancos badlands, 8.5 at the fastest pit | **Fail**, 12 times too slow at best |
+| Do old human sites sit on today's ground? | A farmstead on nearby Park Wash, at 1,743 m, has a tree-ring date of AD 1022. Little has worn away there in 1,000 years | Shortens the time |
+| Would the tallest plug on the rim drop to 600 m? | No. The next gap, near Show Low (2,037 m), still needs 663 m | **Fail** |
+
+**Verdict: not supported.** At the fastest measured pace the flat loses about 37 m in 4,370 years. All ground within 10 km is now below 2,063 m, so the whole landscape, hard limestone included, would have had to drop, not just the flat.
+
+**Correction.** 8.16 first said wear of 437 m could remove the plug's remains along with the rock. It cannot: a higher gap means a shorter plug but more rock, and the total to remove stays 949 m.
+
+**What it leaves open.** Today's rates come from today's climate. Far heavier rain, or ground still soft just after the Flood, could wear faster, but it would need at least 12 times the fastest rate measured, over the whole district, and nothing found shows that. **The result against a plug at Telegraph Flat stands.**
 
 ---
 
@@ -1060,6 +1079,9 @@ About 31 percent of the plugged rim needs plugs that tall.
 - Thoreau NE geologic map, New Mexico Bureau of Geology OFGM-148. **Legend read.** https://geoinfo.nmt.edu/publications/maps/geologic/ofgm/downloads/148/OFGM-148_ThoreauNE.pdf
 - Mogollon Rim gravels: Potochnik et al. 2012. **Search summary only.** https://gsa.confex.com/gsa/2012RM/webprogram/Paper203744.html
 - Austin, Holroyd, Folks & Loper 2023, Hopi Lake terraces, *Proceedings of the International Conference on Creationism* 9. **Search summary, one page read.** https://publications.cedarville.edu/icc_proceedings/vol_9_2023/359/
+- Godfrey et al. 2008, wear on Mancos Shale badlands, Utah. **Rates read.** https://wpg.forestry.oregonstate.edu/sites/default/files/seminars/2008_Godfreyetal.pdf
+- Sediment in small reservoirs, Little Colorado basin, USGS Water-Supply Paper 1110-D. **Chinle rate read** (over 2 acre-feet per square mile a year, about 1 mm). https://pubs.usgs.gov/wsp/1110d/report.pdf
+- McFadden et al., Road Kill site on Park Wash, BLM Utah Cultural Resource Series 32. **Height and date passages read.**
 - World tree count (5 trillion) and brush (0.2 km3): from the user. Wood per tree (0.18 m3), density and friction of mud: assumed.
 
 **Earlier list, to be verified before use:**

@@ -2567,6 +2567,14 @@ With falls never faster than 85 m/day, none finishes. **The cutting works; the w
 
 7. **Test the plugs (8.15).** (a) Can a mud and brush plug stand, or does it slump and wash out? (b) Look for remains: thick mud with matted plant debris at Telegraph Flat and the other low exits. (c) What meters the outflow at the Kaibab?
 
+### 11AM. Telegraph Flat worn down since the Flood (failed; main document 8.17)
+
+**Idea:** the lowest gap was once 437 m higher, so its plug was shorter and its remains wore away with the rock. **Failed:** plug plus rock is 949 m either way, the fastest measured wear is 12 times too slow for the rock alone, and the gap near Show Low still needs a 663 m plug.
+
+**Mistake:** the credit of 437 m was spent on the rock alone, forgetting that the plug on top had to go too. Text replaced in 8.16, word for word:
+
+> **What might answer it.** Telegraph Flat is cut in soft shale and siltstone. If the ground there has itself worn down since, the gap was once higher, its plug shorter, and its remains gone with the rock beneath. The same 10 cm a year would make it 437 m higher and the plug about 510 m tall. **Not tested.** The land around it would need to show that much recent loss too.
+
 ## 14. Gate Log
 
 > **Corrected in Section 11S:** this log tests only ways to raise the outlets or drop the crest by tectonics. A pre-cut valley at or below 1,798 m needs none of them. See the revised gate table in 11S.
