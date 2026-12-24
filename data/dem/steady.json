@@ -1,0 +1,152 @@
+{
+ "gorges": {
+  "Ricobayo, first season": {
+   "flow_per_m": [
+    1.7,
+    4.4
+   ],
+   "pace_m_day": [
+    1.4
+   ],
+   "law_m_day": [
+    12.8,
+    24.7
+   ],
+   "pace_over_law": [
+    0.06,
+    0.11
+   ]
+  },
+  "Tuttle Creek 1993": {
+   "flow_per_m": [
+    4.3,
+    6.1
+   ],
+   "pace_m_day": [
+    2.7
+   ],
+   "law_m_day": [
+    24.3,
+    30.6
+   ],
+   "pace_over_law": [
+    0.09,
+    0.11
+   ],
+   "energy_J_per_m3_rock": 1900000000.0
+  },
+  "Upper Grand Coulee": {
+   "flow_per_m": [
+    455.9
+   ],
+   "pace_m_day": [
+    745.3,
+    944.0
+   ],
+   "law_m_day": [
+    544.3
+   ],
+   "pace_over_law": [
+    1.37,
+    1.73
+   ],
+   "length_km": 59,
+   "width_km": 6.8,
+   "days_of_flood": [
+    62,
+    79
+   ]
+  },
+  "Canyon Lake (calibration)": {
+   "flow_per_m": [
+    18.7,
+    28.0
+   ]
+  }
+ },
+ "scenario_flow_per_m": {
+  "600,000 km3, year 0": 761,
+  "600,000 km3, year 3": 482,
+  "600,000 km3, year 7": 323
+ },
+ "runs": {
+  "600,000 km3, base": {
+   "ends": "Lees Ferry",
+   "lake_yr": 5.4,
+   "lees_yr": 7.0,
+   "miles_main": 224,
+   "miles_marble": 67
+  },
+  "600,000 km3, basement at 0.11": {
+   "ends": "stalled",
+   "lake_yr": null,
+   "lees_yr": null,
+   "miles_main": 218,
+   "miles_marble": 0
+  },
+  "600,000 km3, basement at 0.06": {
+   "ends": "stalled",
+   "lake_yr": null,
+   "lees_yr": null,
+   "miles_main": 170,
+   "miles_marble": 0
+  },
+  "600,000 km3, whole route at 0.11": {
+   "ends": "stalled",
+   "lake_yr": null,
+   "lees_yr": null,
+   "miles_main": 109,
+   "miles_marble": 0
+  },
+  "600,000 km3, speed ceiling 85 m/day": {
+   "ends": "stalled",
+   "lake_yr": null,
+   "lees_yr": null,
+   "miles_main": 151,
+   "miles_marble": 0
+  },
+  "1,000,000 km3, base": {
+   "ends": "Lees Ferry",
+   "lake_yr": 2.8,
+   "lees_yr": 3.5,
+   "miles_main": 224,
+   "miles_marble": 67
+  },
+  "1,000,000 km3, basement at 0.11": {
+   "ends": "Lees Ferry",
+   "lake_yr": 7.2,
+   "lees_yr": 8.6,
+   "miles_main": 224,
+   "miles_marble": 67
+  },
+  "1,000,000 km3, basement at 0.06": {
+   "ends": "stalled",
+   "lake_yr": 16.3,
+   "lees_yr": null,
+   "miles_main": 224,
+   "miles_marble": 18
+  },
+  "1,000,000 km3, whole route at 0.11": {
+   "ends": "stalled",
+   "lake_yr": null,
+   "lees_yr": null,
+   "miles_main": 168,
+   "miles_marble": 0
+  },
+  "1,000,000 km3, speed ceiling 85 m/day": {
+   "ends": "stalled",
+   "lake_yr": null,
+   "lees_yr": null,
+   "miles_main": 204,
+   "miles_marble": 0
+  }
+ },
+ "least_needed": {
+  "600,000 km3: least long-run pace, share of the law": 0.49,
+  "1,000,000 km3: same": 0.24,
+  "600,000 km3: least pace in basement only": 0.2,
+  "1,000,000 km3: same, basement only": 0.077,
+  "600,000 km3: lowest speed ceiling, m/day": 260.0,
+  "1,000,000 km3: same ceiling": 140.0
+ }
+}

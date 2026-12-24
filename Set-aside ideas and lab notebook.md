@@ -2160,6 +2160,22 @@ Open issues the model will need to resolve or expose:
 - **Sediment fate:** the excavated volume must be placed somewhere. The model should track the deposits explicitly.
 - **Delta (time from the Flood to the breach):** to be chosen by the user, see Section 3.
 
+## 11AF. Main document 8.8, Ricobayo part, before the steady-cutting test (2026-12-24), word for word
+
+Replaced because it called the high-flow case "a guess, not a measurement". Upper Grand Coulee now gives an inferred value at such flows.
+
+#### 8.8 Two tests from other places
+
+**Ricobayo, Spain, 1934-39** (Anton et al. 2015). Dam overflow of about 80-1,500 m3/s cut a gorge 270 m long and 100 m deep in fresh, jointed granite.
+
+| Test | Seen | Our law | Verdict |
+|---|---|---|---|
+| Can a flood break strong jointed rock at a fall? | Yes, at 9-109 kW/m2 | Needs several hundred | **Supports 8.4** |
+| Retreat on two flood days | 75 and 100 m/day | 25 m/day | Law too slow, 3-4 times |
+| **Retreat over the first flood season** | **1.4 m/day** | **13-25 m/day** | **Law too fast, 9-18 times** |
+
+Ricobayo moved in jumps with long pauses. If our flood paused like that, **no amount of water up to 3 million km3 finishes the canyon.** Our flow is about 100 times larger per metre of width, so the pauses may vanish. That is a guess, not a measurement.
+
 ## 14. Gate Log
 
 > **Corrected in Section 11S:** this log tests only ways to raise the outlets or drop the crest by tectonics. A pre-cut valley at or below 1,798 m needs none of them. See the revised gate table in 11S.

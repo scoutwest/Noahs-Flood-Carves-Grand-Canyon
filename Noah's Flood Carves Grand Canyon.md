@@ -12,7 +12,7 @@
 
 ---
 
-## 0. Where things stand (2026-12-24, after the clean-up)
+## 0. Where things stand (2026-12-24, after the steady-cutting test)
 
 **Start here.** Section 8 is the current model. Dead ends and earlier versions are kept, word for word, in [Set-aside ideas and lab notebook](<Set-aside ideas and lab notebook.md>), with what would bring each one back.
 
@@ -21,7 +21,7 @@
 | Blocker | Now | Why |
 |---|---|---|
 | **Source of the water** | **Open. The main blocker, with no lead** | At least 470,000 km3 is needed from the rim |
-| **A long flood that keeps cutting fast** | **Open** | Ricobayo paused and averaged 9-18 times slower than our law (8.8) |
+| **A long flood that keeps cutting fast** | **Weakened** | The scenario needs about half our law's pace. Small floods managed a tenth; Grand Coulee, at flows like ours, beat the law. No years-long flood has been measured (8.8) |
 | Small falls in the limestone | Open | Without them the need rises to about 670,000 km3 (8.6) |
 | Lava dams | Open, evidence split | Our clearing sum got worse; field evidence points to short-lived dams (8.8) |
 | Gulf sediment timing | Open | No progress |
@@ -33,7 +33,7 @@
 |---|---|---|
 | G1 lake level and route | **Conditional** | No low valley is needed, but the water must then stand above the 2,300 m crest until the cut is through, or it leaves by Telegraph Flat. That is part of the water problem |
 | G2 water | **Fails for the lake; no source found for Flood water** | About 450,000 km3 with a valley, 470,000 from the rim |
-| G3 erosion | **Conditional** | The rock breaks at falls. The speed holds only if a years-long flood keeps up the rate of a few-day flood |
+| G3 erosion | **Conditional** | The rock breaks at falls. A years-long flood must keep up at least about half the rate of a few-day flood |
 | G4 sediment sink | **Volume passes; timing conflict** | The Gulf deposit matches erosion of the whole plateau, not just the canyon |
 | G5 dam failure | **Not needed** | A brim-full rock sill simply overflows |
 | G6 source of the lake | **Conditional** | Water left behind by the Flood |
@@ -156,7 +156,7 @@ Data layers:
 | Route and rock volume | Elevation data, canyons filled in from rim to rim | `model/marble.py`, `model/coupled_notch.py` |
 | Below the cliffs | 135 miles to Laughlin, cut down as the flood goes | `model/limestone.py` |
 
-**Mass balance is mandatory:** all rock cut must be carried away or deposited. Gorges used as checks: Canyon Lake (Texas), Box Canyon (Idaho), the Dettifoss area (Iceland) and Ricobayo (Spain).
+**Mass balance is mandatory:** all rock cut must be carried away or deposited. Gorges used as checks: Canyon Lake (Texas), Box Canyon (Idaho), the Dettifoss area (Iceland), Ricobayo (Spain), Tuttle Creek (Kansas) and upper Grand Coulee (Washington).
 
 ---
 
@@ -193,7 +193,7 @@ The model reports these regardless of outcome:
 
 ## 8. The model today
 
-Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/lava_dams.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
+Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/lava_dams.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
 
 ### 8.1 The idea
 
@@ -222,7 +222,9 @@ The leading waterfall is held to heights seen in the check gorges, **9-54 m**. T
 | Iceland (Dettifoss area), extreme flood | 159 m/day | about 48-480 m/day |
 | Bed lowering under the rapids (300,000 km3 run) | 1.1-4.6 m/day, middle 2.8 | Canyon Lake Gorge: 2.4 m/day |
 | Gravel size at Laughlin (8.7) | 0.15 m or less | pebbles and cobbles |
+| Upper Grand Coulee, all its floods | 540 m/day | about 750-940 m/day, inferred (8.8) |
 | **Ricobayo, Spain, a whole flood season** | **13-25 m/day** | **1.4 m/day: fails** (8.8) |
+| **Tuttle Creek, Kansas, 21 days** | **24-31 m/day** | **about 2.7 m/day: fails** (8.8) |
 
 ### 8.3 Results: how much water, how long
 
@@ -332,17 +334,43 @@ Earlier versions said no matching deposit was reported below the canyon. **That 
 
 **Limits.** An ordinary river could leave the same cobbles, so this eases an objection; it does not prove a flood. The far-travelled stones named are quartzite and chert. Chert could come from the canyon's limestones, but limestone itself is not mentioned. **Still missing:** of about 120 km3 of boulders passing the cliffs, some 100 km3 should wear away in the first 100 km, and part of it should have been left there as the flow faded. No boulder bed there has been identified.
 
-### 8.8 Two tests from other places
+### 8.8 Does a long flood keep cutting? And the lava dams
 
-**Ricobayo, Spain, 1934-39** (Anton et al. 2015). Dam overflow of about 80-1,500 m3/s cut a gorge 270 m long and 100 m deep in fresh, jointed granite.
+Code: `model/steady.py` (under 1 min). Results: `data/dem/steady.json`.
 
-| Test | Seen | Our law | Verdict |
-|---|---|---|---|
-| Can a flood break strong jointed rock at a fall? | Yes, at 9-109 kW/m2 | Needs several hundred | **Supports 8.4** |
-| Retreat on two flood days | 75 and 100 m/day | 25 m/day | Law too slow, 3-4 times |
-| **Retreat over the first flood season** | **1.4 m/day** | **13-25 m/day** | **Law too fast, 9-18 times** |
+**The worry.** Our cutting speed comes from one three-day flood in Texas. At Ricobayo, Spain, the waterfall jumped 75-100 m a day, then stalled for years.
 
-Ricobayo moved in jumps with long pauses. If our flood paused like that, **no amount of water up to 3 million km3 finishes the canyon.** Our flow is about 100 times larger per metre of width, so the pauses may vanish. That is a guess, not a measurement.
+**Gorges on one scale.** Pace is averaged over the whole flood, pauses included:
+
+| Site | Rock | Flood lasted | Flow per metre of width, m2/s | Pace, m/day | Share of our law |
+|---|---|---|---:|---:|---:|
+| Ricobayo, 1934 (Anton et al. 2015) | Jointed granite | 166 days | 2-4 | 1.4 | **0.06-0.11** |
+| Tuttle Creek, Kansas, 1993 | Flat limestone and shale | 21 days | 4-6 | 2.7 | **0.09-0.11** |
+| Canyon Lake Gorge, 2002 | Flat limestone | 3 days | 19-28 | (used to set the law) | 1 |
+| **Upper Grand Coulee, Washington** (Lehnigk et al. 2024) | Flat, jointed basalt | about 60-80 days in all | **about 460** | **about 750-940** | **1.4-1.7** |
+| **Our example, year 0 / 3 / 7** | Mostly flat, jointed layers | years | **760 / 480 / 320** | | **needs 0.49** |
+
+**The slow sites are the ones with little water.** At flows like ours, the one large case kept up, pauses included.
+
+**How much slowing can the scenario stand?** Both canyons, from the rim, limestone included:
+
+| | 600,000 km3 | 1,000,000 km3 |
+|---|---:|---:|
+| Least long-run pace, share of our law | **0.49** | **0.24** |
+| Same, if only the basement rock is slow | 0.20 | 0.08 |
+| Lowest ceiling on the falls' speed | 260 m/day | 140 m/day |
+
+**Why Ricobayo stalled.** The authors link it to cracks dipping **against** the flow. The Redwall's joints stand within about 20 degrees of vertical in flat beds (Roller 1987, 1989), the layout that lets a waterfall keep toppling (Lamb & Dietrich 2009). The basement rock is different: its layering stands on end, and it lies at river level for about 74 of the 224 miles. If the main fall slows to Ricobayo's pace only there, 600,000 km3 fails and 1,000,000 km3 works at 0.11 but not at 0.06.
+
+**Limits**
+- **Grand Coulee is one case, and its timing is inferred.** It rests on at most 15-19 floods, of 100 hours each, before the cut was complete. Others think much of it was cut in an earlier ice advance, and the flood count is disputed. There is room for error: the pace would still be enough with about 50 such floods.
+- Those were many short floods, not one long one. **No flood lasting years has ever been measured.**
+- **Evidence against us:** in flume tests, waterfalls did not retreat faster with ten times the flow, because the channel widened instead (Baynes et al. 2018). That was soft, unjointed material worn grain by grain. But if our falls could never beat Canyon Lake's peak pace, 85 m/day, neither amount of water would finish.
+- Tuttle Creek's volume is from a paper's abstract, and its pace is volume divided by width and drop, not a tracked waterfall.
+
+**Verdict: weakened, not solved.** At Ricobayo's pace the canyon still fails. But that pace belongs to flows about 100 times smaller per metre of width.
+
+Ricobayo also **supports 8.4**: strong jointed granite broke at a fall at 9-109 kW/m2, where our threshold asks for several hundred.
 
 **Lava dams: evidence split.** At least 13 dams (Dalrymple & Hamblin 1998), or 17 (Crow et al.), blocked the river after the canyon was deep. About 4,590 years are available.
 
@@ -357,7 +385,7 @@ The last row now uses the real pre-dam daily flows (USGS gauge, 1922-62) in plac
 
 ### 8.9 What still counts against the scenario
 1. **The water supply.** 470,000 km3 is about 1.4 km deep over the plateau, and nothing in the terrain could hold it. A valley 5 km wide would drain most of such a sheet in weeks, but the model needs it to last about 2-15 years. Every brake tried has failed (8.11).
-2. **A long flood may pause**, as at Ricobayo (8.8).
+2. **A long flood may slow down.** Below about half our law's pace, 600,000 km3 does not finish. The basement rock is the likeliest place (8.8).
 3. **Duration is OUT-OF-RANGE.** The peak, about 3.8 million m3/s, is inside the record (Missoula, about 17 million), but those floods lasted days to months.
 4. **Falls in the limestone** are assumed (8.6).
 5. **The Gulf sediment** must also arrive in the short timescale, nearly all of it during the Flood stage.
@@ -369,7 +397,7 @@ The last row now uses the real pre-dam daily flows (USGS gauge, 1922-62) in plac
 
 ### 8.10 Next steps
 1. **Find the water, or need less of it.** Smaller blocks are the cheapest direction left: at 0.3 m, the low end of the measured joints, the rim case needs about 400,000 km3.
-2. **Does a flood far above the threshold pause?** Look for another gorge cut by months of steady high flow.
+2. **Firm up the Grand Coulee timing**, and look for how the basement's cracks lie against the river's direction, gorge by gorge.
 3. **Look for falls in the limestone:** dry waterfalls, plunge pools or stepped channels on Grapevine Mesa.
 4. **Look for a boulder bed** between the Grand Wash Cliffs and Hoover Dam, and get stone counts from the Bullhead Alluvium.
 5. **Block sizes in the lava-dam remnants.**
@@ -424,6 +452,13 @@ Do not reopen these without new evidence. Details are in the notebook sections s
 - House et al. 2008, Mohave and Cottonwood valleys. **Key passages read.** https://wpg.forestry.oregonstate.edu/sites/default/files/seminars/08_Houseetal_GSA_SP.pdf
 - Crow et al., Grand Canyon's Lava Dams (two-page summary). https://gcrg.org/s/Lava-Dams.pdf The full paper (Crow et al. 2015, *Geosphere*, https://doi.org/10.1130/GES01128.1) is **not read**.
 - Pre-dam daily flows, 1922-62: USGS gauge 09402500, Colorado River near Grand Canyon. https://waterdata.usgs.gov/nwis/dv?site_no=09402500
+
+- Lehnigk et al. 2024, Channeled Scabland canyon rates, *GSA Bulletin* 136:4398. **Key passages read.** https://par.nsf.gov/servlets/purl/10635234 The dispute over timing is from **search summaries only**.
+- Baynes et al. 2018, waterfall flume tests, *Scientific Reports* 8. **Key passages read.** https://pmc.ncbi.nlm.nih.gov/articles/PMC5799191
+- Tuttle Creek spillway, 1993: daily flows (Corps of Engineers) and canyon width as printed in CRSQ 31(2), https://www.creationresearch.org/31_2b/ ; duration and peak, https://www.kgs.ku.edu/Publications/OFR/1994/OFR94_23/index.html ; eroded volume, nearly 300,000 m3, **abstract only**, https://www.researchgate.net/publication/269084723
+- Roller 1987, Redwall joints, USGS Open-File Report 87-359. **Key passages read.** https://pubs.usgs.gov/of/1987/0359/report.pdf
+- Lamb & Dietrich 2009, waterfalls in fractured rock. **Abstract only.** https://lamb.caltech.edu/documents/19602/Lamb_Dietrich_GSA_2009.pdf
+- Upright layering of the basement rock: National Park Service page, **search summary only.** https://www.nps.gov/articles/000/grcatime-missing-time.htm
 
 **Earlier list, to be verified before use:**
 
