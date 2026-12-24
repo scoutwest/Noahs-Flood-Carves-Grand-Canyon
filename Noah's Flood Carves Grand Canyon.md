@@ -30,7 +30,7 @@
 | Small falls in the limestone | **Weakened** | Not needed by the storm river: 81 years without them. The draining flood then needs about 670,000 km3 (8.6) |
 | Lava dams | **Weakened** | An error made our sum too harsh: the limit is blocks of 0.15 m, not 0.1. If the river ran 3 times today's flow for some 1,300 years, 0.2 m blocks clear (0.3 m if the channel stays narrow) (8.8) |
 | Gulf sediment timing | Open | No progress |
-| Low valley across the Kaibab | **Depends on the case** | Draining flood: not needed, but high water is. Storm river: **needed**, with its floor below about 1,690-1,705 m. None has been found |
+| Low valley across the Kaibab | **Depends on the case** | Draining flood: not needed, but high water is. Storm river: **needed**, with its floor below about 1,690-1,705 m. **Tested: there is room for one, but no evidence of one (8.14).** Still open |
 | Missing boulders | **Weakened** | A river gravel of the right size and position exists downstream (8.7) |
 | Thick beds, Marble Canyon, rapids past the cliffs | **Solved in the model** | 8.4, 8.5, 8.6 |
 
@@ -617,11 +617,11 @@ Three times today's flow stays below the largest old flood reported near Lees Fe
 6. **Lava dams** (8.8).
 7. **Quiet river beds on the limestone.** Siltstone with early Colorado River gravel lies on it without a break. That looks like a modest river arriving, not a flood of millions of m3/s.
 8. **No boulder bed in the first 100 km** below the cliffs (8.7).
-9. **A lake with no beds of its own.** The Bidahochi beds are reported at about 1,920-2,250 m, above our 1,710 m lake. The lake is under 1 percent of the water, so the carving does not depend on it, but premise P3 loses its direct evidence.
+9. **A lake with no beds of its own.** The Bidahochi beds stand at 1,805-2,250 m (He et al. 2026), above our 1,710 m lake. The lake is under 1 percent of the water, so the carving does not depend on it, but the direct evidence for P3 is for a higher, earlier lake (8.14).
 10. The final bed is set to today's river profile.
 
 ### 8.10 Next steps
-1. **Test the storm river (8.13).** (a) Look for a valley floor below about 1,700 m across the Kaibab. (b) Ask whether any climate model with a warm ocean can hold 9-26 m of rain a year over 366,000 km2 for decades. (c) Check whether that rain would have cut up the rest of the plateau more than we see.
+1. **Test the storm river (8.13).** (a) Valley across the Kaibab: room for it, no evidence yet (8.14). Next, check whether side canyons grade to a floor near 1,700 m. (b) Ask whether any climate model with a warm ocean can hold 9-26 m of rain a year over 366,000 km2 for decades. (c) Check whether that rain would have cut up the rest of the plateau more than we see.
    Smaller blocks and faster grinding still pay best: with 0.3 m and 5 percent per km the rain needed falls from 26 to 9 m a year.
 2. **Get the crack dips at river miles 236-240.** Reclamation's 1943 dam-site reports by J.N. Murdock (National Archives) are the best lead. Also: the USGS Lower Granite Gorge map database (doi 10.5066/P145YKQB) and the University of New Mexico theses by Bailey (2024) and Boryszewski. These three need a person to click through a web check.
 3. **Look for falls in the limestone:** dry waterfalls, plunge pools or stepped channels on Grapevine Mesa.
@@ -778,11 +778,39 @@ So the water and the energy are within nature's reach: about one large storm's w
 **What counts against it**
 - **The climate is not shown.** Creationist modelling of a warm ocean gave 2-4 times more rain at Yosemite (Vardiman & Brewer 2010). This needs roughly 25-75 times what the basin gets today.
 - **The rain must not fade early.** Starting at 300,000 m3/s and fading over 100 years, the cut stops 11 miles short of Lees Ferry. Fading over 50 years, it gets halfway.
-- **The valley comes back.** A rain-fed lake leaves by its lowest exit. Telegraph Flat is at 1,715 m, and this flow stands 11-22 m deep in the outlet, so the valley floor must be below about 1,690-1,705 m. The runs used 1,710. We have no evidence for the valley.
+- **The valley comes back.** A rain-fed lake leaves by its lowest exit. Telegraph Flat is at 1,715 m, and this flow stands 11-22 m deep in the outlet, so the valley floor must be below about 1,690-1,705 m. The runs used 1,710. We have no evidence for the valley (8.14).
 - **Side effects are not modelled.** So much rain would also cut side canyons and strip the plateau. That may suit the Gulf sediment, which matches the whole plateau's erosion, or it may demand more erosion than we see.
 - The missing boulder bed (8.7) is not helped.
 
 **Verdict: the best water lead so far, not a solution.** It trades three needs that nothing meets (a store, a rim, a brake) for one extreme climate and one missing valley. **Either could be looked for.**
+
+### 8.14 Was there a valley across the Kaibab? Room for one, no proof
+
+Code: `model/kaibab_valley.py` (under 1 min per part). Results: `data/dem/kaibab_valley_*.json`.
+
+**Rule, fixed before running.** *Ruled out* if rock standing today leaves less room than the flood's width. *Room only* if it fits but nothing records it. *Supported* only by independent remains: gravel, a terrace, or side valleys graded to about 1,700 m.
+
+**Is there room?** All land above the level counts as rock the valley cannot have removed, buttes included. Widest floor that fits at 1,690 m:
+
+| Reach | Room, km | Needed for its share of 300,000 m3/s, km |
+|---|---:|---:|
+| Across the Kaibab and on to the cliffs | 4.1-4.5 | 1.64 (all of it) |
+| Lees Ferry to the Little Colorado | 1.9 | 1.47 (80 percent) |
+| Cameron to the Little Colorado | 1.5 | 0.73 (20 percent) |
+
+The tightest place across the Kaibab is near 36.03 N, 111.97 W. If all the water came by way of Cameron it would **not** fit. The 80/20 split is the model's usual one. The 5 km valley of earlier versions does not fit anywhere on this list.
+
+**Is there evidence?**
+
+| Evidence | Points to |
+|---|---|
+| No far-travelled gravel found on the Kaibab Plateau in a search of almost 50 sites in the region (Hill et al. 2005) | Neither: a valley at 1,700 m lay where the canyon is now, so its gravel would be gone |
+| An old canyon across the Kaibab with its floor at about 1.5-1.8 km (Karlstrom et al. 2017, as cited by Heizler et al. 2021) | **The right height, but we cannot use it.** It rests on radiometric cooling ages, which P1 and R8 exclude |
+| Lake beds east of the Kaibab at 1,805-2,250 m, flat toward the west, "consistent with" water against the Kaibab (He et al. 2026) | **Against an early valley.** While that lake stood, no valley can have been open below its water |
+
+**Verdict: room only. The blocker stays open.** The valley is not ruled out, and nothing we can use supports it.
+
+**What the lake paper offers.** Its sand matches the Colorado River's, so a river-fed lake stood just east of the Kaibab. That is much better support for P3 than we had. The authors put the sill near 2,300 m, only about 50 m above the highest beds, and favor a spillover. A spill from that lake could have cut the valley. **Two problems:** a lake that high would leave by Telegraph Flat (1,715 m) on today's land, and the spill would have to cut about 600 m down before our flood began. Neither has been tested. Karlstrom disputes the spillover.
 
 ---
 
@@ -804,7 +832,10 @@ So the water and the energy are within nature's reach: about one large storm's w
 - Hill, Eberz & Buecher 2008, *Geomorphology* 95; Hill & Polyak 2014, *Geosphere* 10(4). **Abstracts and summaries only.**
 - Dalrymple & Hamblin 1998, lava-dam heights, *PNAS* 95:9744-9749. https://pmc.ncbi.nlm.nih.gov/articles/PMC21407 The lakes were filled at 18.5 km3/yr, from memory; the USGS gauge gives 15.1, so filling takes nearer 33 years than 27.
 - Flood peaks: Missoula 17 +/- 3 million m3/s and Bonneville about 1 million (O'Connor et al. review, https://pubs.usgs.gov/publication/70217223). **Search summaries only for the Missoula figure.**
-- Bidahochi elevations, 1,920-2,012 m: **secondary source** (https://en.wikipedia.org/wiki/Bidahochi_Formation).
+- He et al. 2026, Colorado River sand in the Bidahochi lake, *Science*, 16 April 2026. **Key passages read.** https://doi.org/10.1126/science.adz6826 Bed elevations, 1,805-2,250 m, are from this paper; they replace a Wikipedia figure of 1,920-2,012 m. Karlstrom's objection: **search summary only,** https://www.scientificamerican.com/article/how-the-grand-canyon-formed-is-a-surprisingly-messy-story-heres-the-latest-clue/
+- Hill, Ranney, Scarborough & Powell 2005, search for an ancestral Colorado River. **Abstract, read.** https://gsa.confex.com/gsa/2005RM/webprogram/Paper86566.html
+- Heizler et al. 2021, *Geosphere* 17(2):438. **Key passages read.** https://doi.org/10.1130/GES02319.1 Karlstrom et al. 2017, *Geosphere* 13(1):49, is **not read**, only cited there.
+- Karlstrom et al. 2014, *Nature Geoscience* 7:239. **Key passages read.** https://doi.org/10.1038/ngeo2065
 - Fenton et al. 2004, lava-dam outburst floods, *Journal of Geology*. **Abstract only.**
 - Faulds et al., Colorado Plateau-Basin and Range boundary, field guide (Hualapai Limestone, Grapevine Mesa). **Searched, key passages read.** https://nbmg.unr.edu/staff/faulds/Faulds_et_al-final-i978-0-8137-0011-3-11-0-119.pdf
 - USGS Professional Paper 1111, Hualapai Limestone. **Searched, key passages read.** https://pubs.usgs.gov/pp/1111/report.pdf
