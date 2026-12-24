@@ -12,7 +12,7 @@
 
 ---
 
-## 0. Where things stand (2026-12-24, after the basement test)
+## 0. Where things stand (2026-12-24, after the basement ledge test)
 
 **Start here.** Section 8 is the current model. Dead ends and earlier versions are kept, word for word, in [Set-aside ideas and lab notebook](<Set-aside ideas and lab notebook.md>), with what would bring each one back.
 
@@ -21,7 +21,7 @@
 | Blocker | Now | Why |
 |---|---|---|
 | **Source of the water** | **Open. The main blocker, with no lead** | At least 470,000 km3 is needed from the rim; about 150,000 even with every input at its most helpful measured value (8.3) |
-| **Basement rock stalling the flood** | **Open. Not shown, not ruled out** | No measured crack set there leans steeply against the flow, but 60 of the 74 miles have no usable crack dips. A true stall over little more than 1 mile stops the 600,000 km3 example (8.8) |
+| **Basement rock left standing as a ledge** | **Open, but smaller than we said** | The basement is only the bottom eighth of the canyon wall. If it stalls, the wall above is still cut to Lees Ferry in about 9 years. The question is the ledge, which holds up the river behind it. At Ricobayo's rate of removing rock, 600,000 km3 clears 12.5 slow miles, only just clears or just misses 60.5, and cannot clear all 74. Crack dips are known for 13.5 miles (8.8) |
 | **A long flood that keeps cutting fast** | **Weakened** | The scenario needs about half our law's pace. Small floods managed a tenth. Grand Coulee probably beat the law, but could be as low as a quarter of it if every recorded flood was needed (8.8) |
 | Small falls in the limestone | Open | Without them the need rises to about 670,000 km3 (8.6) |
 | Lava dams | Open, evidence split | Our clearing sum got worse; field evidence points to short-lived dams (8.8) |
@@ -34,7 +34,7 @@
 |---|---|---|
 | G1 lake level and route | **Conditional** | No low valley is needed, but the water must then stand above the 2,300 m crest until the cut is through, or it leaves by Telegraph Flat. That is part of the water problem |
 | G2 water | **Fails for the lake; no source found for Flood water** | About 450,000 km3 with a valley, 470,000 from the rim |
-| G3 erosion | **Conditional** | The rock breaks at falls. A years-long flood must keep up at least about half the rate of a few-day flood, and must not stall in the basement |
+| G3 erosion | **Conditional** | The rock breaks at falls. A years-long flood must keep up at least about half the rate of a few-day flood, and must also cut through any basement ledge before the water runs out |
 | G4 sediment sink | **Volume passes; timing conflict** | The Gulf deposit matches erosion of the whole plateau, not just the canyon |
 | G5 dam failure | **Not needed** | A brim-full rock sill simply overflows |
 | G6 source of the lake | **Conditional** | Water left behind by the Flood |
@@ -194,7 +194,7 @@ The model reports these regardless of outcome:
 
 ## 8. The model today
 
-Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/least_water.py`, `model/lava_dams.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
+Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 4 min), `model/least_water.py`, `model/lava_dams.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
 
 ### 8.1 The idea
 
@@ -250,7 +250,8 @@ The leading waterfall is held to heights seen in the check gorges, **9-54 m**. T
 | Blocks 0.3 m | 420,000 |
 | Grinding 5 percent per km | 210,000 |
 | Both, and only a quarter of the rock making boulders | 150,000 |
-| Same, basement at 0.11 of the law | 350,000 |
+| Same, whole wall at 0.11 wherever basement is at river level (too harsh, 8.8) | 350,000 |
+| First three pushed, 74 miles of basement ledge at 0.11 / 0.04 (`model/ledge.py`; 200,000 there with no ledge) | 290,000 / 1,100,000 |
 
 So even the best corner needs about 12 times the largest lake in the literature (12,500 km3).
 
@@ -370,12 +371,12 @@ Code: `model/steady.py` (under 1 min). Results: `data/dem/steady.json`.
 | | 600,000 km3 | 1,000,000 km3 |
 |---|---:|---:|
 | Least long-run pace, share of our law | **0.49** | **0.24** |
-| Same, if only the basement rock is slow | 0.20 | 0.08 |
+| Same, if only the basement is slow, cut as a separate ledge (all 74 miles) | 0.14 | 0.053 |
 | Lowest ceiling on the falls' speed | 260 m/day | 140 m/day |
 
 #### Would the basement rock stall it?
 
-Code: `model/basement.py` (about 1.5 min). Results: `data/dem/basement.json`; layering readings in `data/geology/`.
+Code: `model/basement.py` (cracks, about 1.5 min) and `model/ledge.py` (wall and ledge, about 4 min). Results: `data/dem/basement.json`, `data/dem/ledge.json`; layering readings in `data/geology/`.
 
 **Which way is "against the flow"?** Dipping **upstream**. Anton et al. draw the flow and the cracks on their photographs (figures 4d, 4e, 4g). Where cracks leaned upstream, at roughly 45 degrees by eye, the waterfall stopped moving back and cut down and sideways instead.
 
@@ -394,34 +395,65 @@ Code: `model/basement.py` (about 1.5 min). Results: `data/dem/basement.json`; la
 
 **Layering, kept separate.** Of 87 readings within 1 km of the river in the Upper Granite Gorge, 28 percent dip downstream at 20-75 degrees, **22 percent dip upstream**, and the rest are steeper or flat. The worst stretch is miles 98-113 (37 percent upstream). At the two Separation dam sites, miles 239-240, the layering dips upstream at 75-80 degrees; at mile 236 it dips downstream. Layering is not a crack, but rock can split along it.
 
-**What the model does with that**
+**Correction: a stall in the basement does not stall the canyon wall.** The first version of this test slowed the whole wall wherever basement is at river level, and concluded that a stall over about 1 mile stops the flood. That was wrong. The basement is only the bottom eighth of the wall, and nothing shows that the flat layers above it would stall:
 
-| Pace in the reaches named; full pace elsewhere | 600,000 km3 | 1,000,000 km3 |
+| Gorge | Basement ledge, average | Whole wall, average | Ledge volume |
+|---|---:|---:|---:|
+| Upper, miles 79-113 | 182 m | 1,351 m | 5.4 km3 |
+| Lower, miles 223-263 | 141 m | 1,151 m | 3.1 km3 |
+
+At Grand Coulee the falls did strip the layers off the granite. **But the granite was left behind**, as knobs on the floor.
+
+**The new test cuts the two separately.** The main fall cuts the wall and lands on the ledge. The ledge holds up the river behind it, so flat-lying rock below that line is left too, about 60 km3. The step at the ledge's downstream end then works its way up, sharing the river's carrying capacity. If the ledge were simply ignored, both canyons finish in 7.4 years, against 7.0 with no stall.
+
+**How fast would the ledge go?** As a share of our law, from Ricobayo after its waterfall stalled:
+
+| Measure | Share | Use |
+|---|---:|---|
+| Lip retreat only | 0.004 | Too low: rock removal there went on, downward and sideways |
+| **All rock removed**, per flood day (1,570 m3, against 2,225 in the first season) | **0.04-0.08** | **Best match to the question** |
+| First season, for comparison | 0.06-0.11 | |
+
+**Results.** The wall reaches Lees Ferry in every case: 8-9 years with 600,000 km3, about 4 with 1,000,000. The table gives the year the **ledge** is gone too.
+
+| Ledge left in | Pace | 600,000 km3 | 1,000,000 km3 |
+|---|---|---|---|
+| Layering that leans upstream, 12.5 miles | 0.04-0.11 | 9.4-9.8 yr | 4.3-4.5 yr |
+| | 0.004 | **Not finished** | 16.6 yr |
+| All 60.5 unmeasured miles | 0.06-0.11 | 10.3-12.6 yr | 4.6-6.1 yr |
+| | 0.04 | **Not finished**; the ledge goes, but upper Marble Canyon is uncut | 7.7 yr |
+| | 0.004 | **Not finished** | **Not finished** |
+| All 74 miles | 0.06-0.11 | **Not finished** | 8.0-13.8 yr |
+| | 0.04 | **Not finished** | **Not finished** |
+| | 0.004 | **Not finished** | **Not finished** |
+| Miles 238-240 only | 0.04-0.11 | 9.3 yr | 4.3 yr |
+| | 0.004 | **Not finished** | 11.0 yr |
+| Miles 238-242 only | 0.04-0.11 | 9.3 yr | 4.3-4.4 yr |
+| | 0.004 | **Not finished** | **Not finished** |
+
+"Not finished" means a dam. With all 74 miles stalled the bed is left about 360 m too high at the Little Colorado, and the head of Marble Canyon is not cut at all. No such step exists today, so those cases fail.
+
+**Slowest ledge pace that still finishes, and the water it takes**
+
+| Ledge left in | Slowest pace, 600,000 / 1,000,000 km3 | Least water at 0.08 / 0.04, km3 |
 |---|---|---|
-| Best case: nothing stalls | Lees Ferry in 7.0 yr | 3.5 yr |
-| Layering acts as cracks (12.5 miles), at 0.11 / 0.06 | 8.4 / 10.1 yr | 4.1 / 4.8 yr |
-| All 60.5 unmeasured miles at 0.11 | Lake in 14.8 yr, then **stops** 10 miles into Marble Canyon | 7.4 yr |
-| All 60.5 unmeasured miles at 0.06 | **Stops** at 181 of 224 miles | 15.6 yr |
-| All 74 miles at 0.11 / 0.06 | **Stops / stops** | 8.6 yr / **stops** |
-| **Truly stalled (0.004): miles 238-240 only** | **Stops** at 210 miles | 7.8 yr |
-| Truly stalled: miles 238-242 | **Stops** at 93 miles | **Stops** at the lake |
-| Truly stalled: wherever the layering leans upstream | **Stops** at 111 miles | **Stops** at 176 miles |
-| **Worst case: all 60.5 unmeasured miles truly stalled** | **Stops** at 28 miles | **Stops** at 30 miles |
+| 12.5 miles | 0.012 / 0.004 | not run |
+| 60.5 miles | 0.051 / 0.020 | 570,000 / 690,000 |
+| All 74 miles | 0.14 / 0.053 | 840,000 / 1,200,000 |
 
-**The 0.06-0.11 was too kind.** It averages Ricobayo's fast start with its stall. After the stall the lip moved back only about 40 m in roughly 630 flood days (our estimate from their text), or about **0.004** of our law. At that pace the flood can afford:
+**A complete stall is still fatal to finishing.** At 0.004, the longest single stretch that can be cleared is 0.9-2.3 miles with 600,000 km3 and 3.9-4.8 miles with 1,000,000 km3.
 
-| Pace where it is slow | 600,000 km3 | 1,000,000 km3 |
-|---|---:|---:|
-| 0.11 | 40 miles | all 74 |
-| 0.06 | 21 miles | 65 miles |
-| **0.004, a true stall** | **1.2 miles** | **4 miles** |
+**What could change these numbers**
+- **Cutting down along the whole ledge at once.** If all of its top wore down at 0.004 of the law, 600,000 km3 would finish in 10.1 years even with the step stalled. At Ricobayo's measured 0.07 m/day it would not. Neither is supported: before the waterfall formed, larger floods did no significant work in that spillway.
+- **Strongest rock, cracks 3 m apart** (threshold 4,900 kW/m2): with 600,000 km3 the ledge is not cleared at any pace.
+- A flat pool behind the ledge, instead of a river with its normal slope, changes little (0.13 instead of 0.14).
+- **Assumed:** the falls in the upper layers can run ahead, and their boulders can cross the ledge.
 
 **Reasons a Ricobayo stall may not apply.** None is proof.
 - Our flow has 3,200-7,500 kW/m2 at a fall, against a basement threshold of about 540-1,070 for cracks 0.65 m apart, whichever way they lean. Ricobayo had 9-109. But the same index says Ricobayo should not have broken at all, so it is a weak guide. In the worst case (strongest rock, cracks 3 m apart) the threshold is 4,900, and the flood falls below it before year 3.
-- Rock removal at Ricobayo did not stop. It was 369,000 m3 before the stall, then 303,000 and 688,000 in the next two stages. The gorge deepened and widened instead.
 - Concrete was placed on the lip during the stall. The authors doubt it was the cause.
 
-**Answer: not shown either way.** The measured cracks give no sign of a stall, but they cover only 13.5 of the 74 miles. The mapped cracks at miles 236-240 matter most: they cross the river, and their dips are the missing number.
+**Answer: still open, but no longer a flood-stopper by itself.** The wall is cut whatever the basement does. Whether the ledge is cleared in time depends on how many miles are slow. The measured cracks give no sign of a stall, but cover only 13.5 of the 74 miles. The mapped cracks at miles 236-240 matter most: they cross the river, and their dips are the missing number.
 
 **Limits**
 - **Grand Coulee is one case, and its timing is inferred.** Newer work supports a single, late episode: 28 dated rock samples, fresh gravel and flood modelling put the finish within the last ice advance (Lehnigk et al. 2024, *Geology*). **It is still disputed.** Other experts, in a field guide some of the same authors co-wrote, put the cutting before that advance and call the question "unresolved" (Waitt et al. 2021). For us the count of floods matters, not the date (100 hours each, their assumption):
@@ -430,7 +462,7 @@ Code: `model/basement.py` (about 1.5 min). Results: `data/dem/basement.json`; la
 |---|---:|---:|---:|---:|
 | Share of our law | 4.3 | 1.4-1.7 | 0.50 | **0.24** |
 
-- **Grand Coulee says nothing about basement rock.** The falls there stripped basalt off the granite; they did not cut a gorge in the granite.
+- **Grand Coulee gives no pace for basement rock.** The falls there stripped basalt off the granite and left the granite standing.
 - **No better large, long flood was found.** The Bonneville flood (at least 8 weeks) drove waterfalls back by kilometres. Lake Agassiz's north-west outlet ran at least 6-9 months, and the Mediterranean refilling perhaps 2-16 years, but both durations come from erosion models, so using them would be circular. All three from search summaries only.
 - Grand Coulee was cut by many short floods, not one long one. **No flood lasting years has ever been measured.**
 - **Evidence against us:** in flume tests, waterfalls did not retreat faster with ten times the flow, because the channel widened instead (Baynes et al. 2018). That was soft, unjointed material worn grain by grain. But if our falls could never beat Canyon Lake's peak pace, 85 m/day, neither amount of water would finish.
@@ -453,7 +485,7 @@ The last row now uses the real pre-dam daily flows (USGS gauge, 1922-62) in plac
 
 ### 8.9 What still counts against the scenario
 1. **The water supply.** 470,000 km3 is about 1.4 km deep over the plateau, and nothing in the terrain could hold it. A valley 5 km wide would drain most of such a sheet in weeks, but the model needs it to last about 2-15 years. Every brake tried has failed (8.11).
-2. **A long flood may slow down.** Below about half our law's pace, 600,000 km3 does not finish. **The basement rock is the likeliest place: a true stall over about 1 mile of its 74 is enough to stop it, and crack dips are known for only 13.5 miles** (8.8).
+2. **A long flood may slow down.** Below about half our law's pace, 600,000 km3 does not finish. **The basement is the likeliest place. It would not stop the wall above, but could leave a ledge that dams the river.** At Ricobayo's rate of rock removal, 600,000 km3 cannot clear all 74 miles, and is borderline for the 60.5 with no crack dips (8.8).
 3. **Duration is OUT-OF-RANGE.** The peak, about 3.8 million m3/s, is inside the record (Missoula, about 17 million), but those floods lasted days to months.
 4. **Falls in the limestone** are assumed (8.6).
 5. **The Gulf sediment** must also arrive in the short timescale, nearly all of it during the Flood stage.
@@ -562,7 +594,8 @@ Do not reopen these without new evidence. Details are in the notebook sections s
 | Grinding of 2 percent per km for 0.65 m boulders `[D]`, extrapolated from pebbles | 8.3 |
 | Small falls along the rapids and in the limestone `[F]` | 8.4, 8.6 |
 | Limestone and old land surface have not moved since `[F]` | 8.6 |
-| The main fall does not stall in the 60.5 basement miles with no crack dips `[F]` | 8.8 |
+| The basement ledge is cleared before the water runs out, though 60.5 of its miles have no crack dips `[F]` | 8.8 |
+| Falls in the upper layers can run ahead of the basement, and their boulders can cross the ledge `[F]` | 8.8 |
 
 Sources cited in Sections 8.7 and 8.8 give radiometric or exposure ages. Only their positions, sizes and layering are used here (rule R8).
 

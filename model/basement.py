@@ -1,6 +1,7 @@
 """Would the basement rock stall the main fall?  (main document, Section 8.8)  about 1.5 min, 6 processes: python -m model.basement
 
 Cracks and layering in the basement, set against the river's direction, then a pace for each reach through model/limestone.py (its "stall" input).
+NOTE: the runs here slow the WHOLE canyon wall, which is wrong for a stall in basement rock (only the bottom eighth of the wall). Use model/ledge.py for results; the crack and layering tables here stand.
 "Against the flow" = dipping UPSTREAM. Checked on the photographs of Anton et al. 2015, figures 4d, 4e and 4g, where the flow is drawn as an arrow. "Toward" = dipping downstream.
 Along-flow dip of a plane: atan(tan(dip) x cos(dip direction - flow direction)). Plus = downstream, minus = upstream (against).
 Sources of the readings

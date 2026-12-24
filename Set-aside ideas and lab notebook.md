@@ -38,6 +38,7 @@ Companion to [Noah's Flood Carves Grand Canyon](<Noah's Flood Carves Grand Canyo
 | Waterfall landing at today's river level from the first day; 400,000 km3 example | 11AD | A limestone lake floor stood about 550 m higher at the foot of the cliffs | Proof that the floor was already cut when the flood came |
 | Boulders breaking at the falls, to save water | Main document, 8.4 | Real, but the water needed does not change | Proof that blocks shatter at the very first fall |
 | A ready-made low valley across the Kaibab | Main document, 8.3 | Saves only about 5 percent of the water | Old gravels or a bench below 1,715 m |
+| A basement stall stopping the whole canyon wall | Main document, 8.8 | Basement is only the bottom eighth of the wall; only the ledge would stall | Proof that the flat layers above cannot retreat ahead of the basement |
 | Muddy water carrying more boulders, to save water | Main document, 8.11 | The canyon's own rock is too small a share of the flow | A separate, lasting source of thick mud upstream |
 | Water squeezed out of fresh Flood sediment | 11AE, 8.10 | Even clean coarse sand passes it 50-500 times too slowly | Open conduits hundreds of km long |
 | Original output plan, folder layout and milestones | 8-10 below | Overtaken by events | Resume when animations are wanted |
@@ -2240,6 +2241,86 @@ Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (
 2. **A long flood may slow down.** Below about half our law's pace, 600,000 km3 does not finish. The basement rock is the likeliest place (8.8).
 
 Sources cited in Section 8.7 give radiometric ages. Only their positions, sizes and layering are used here (rule R8).
+
+## 11AH. Main document text replaced after the basement ledge test (2026-12-24), word for word
+
+Replaced because the stall was applied to the whole canyon wall, although basement rock is only its bottom eighth. A review caught it. The runs in `data/dem/basement.json` still use the whole wall; `model/ledge.py` replaces them. The overview paragraph is at the end.
+
+**From Section 0:**
+
+## 0. Where things stand (2026-12-24, after the basement test)
+
+**From Section 0:**
+
+| **Basement rock stalling the flood** | **Open. Not shown, not ruled out** | No measured crack set there leans steeply against the flow, but 60 of the 74 miles have no usable crack dips. A true stall over little more than 1 mile stops the 600,000 km3 example (8.8) |
+
+**From Section 0:**
+
+| G3 erosion | **Conditional** | The rock breaks at falls. A years-long flood must keep up at least about half the rate of a few-day flood, and must not stall in the basement |
+
+**From Section 8:**
+
+Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/least_water.py`, `model/lava_dams.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
+
+**From Section 8.3:**
+
+| Same, basement at 0.11 of the law | 350,000 |
+
+**From Section 8.8:**
+
+| Same, if only the basement rock is slow | 0.20 | 0.08 |
+
+**From Section 8.8:**
+
+Code: `model/basement.py` (about 1.5 min). Results: `data/dem/basement.json`; layering readings in `data/geology/`.
+
+**From Section 8.8:**
+
+**What the model does with that**
+
+| Pace in the reaches named; full pace elsewhere | 600,000 km3 | 1,000,000 km3 |
+|---|---|---|
+| Best case: nothing stalls | Lees Ferry in 7.0 yr | 3.5 yr |
+| Layering acts as cracks (12.5 miles), at 0.11 / 0.06 | 8.4 / 10.1 yr | 4.1 / 4.8 yr |
+| All 60.5 unmeasured miles at 0.11 | Lake in 14.8 yr, then **stops** 10 miles into Marble Canyon | 7.4 yr |
+| All 60.5 unmeasured miles at 0.06 | **Stops** at 181 of 224 miles | 15.6 yr |
+| All 74 miles at 0.11 / 0.06 | **Stops / stops** | 8.6 yr / **stops** |
+| **Truly stalled (0.004): miles 238-240 only** | **Stops** at 210 miles | 7.8 yr |
+| Truly stalled: miles 238-242 | **Stops** at 93 miles | **Stops** at the lake |
+| Truly stalled: wherever the layering leans upstream | **Stops** at 111 miles | **Stops** at 176 miles |
+| **Worst case: all 60.5 unmeasured miles truly stalled** | **Stops** at 28 miles | **Stops** at 30 miles |
+
+**The 0.06-0.11 was too kind.** It averages Ricobayo's fast start with its stall. After the stall the lip moved back only about 40 m in roughly 630 flood days (our estimate from their text), or about **0.004** of our law. At that pace the flood can afford:
+
+| Pace where it is slow | 600,000 km3 | 1,000,000 km3 |
+|---|---:|---:|
+| 0.11 | 40 miles | all 74 |
+| 0.06 | 21 miles | 65 miles |
+| **0.004, a true stall** | **1.2 miles** | **4 miles** |
+
+**From Section 8.8:**
+
+- Rock removal at Ricobayo did not stop. It was 369,000 m3 before the stall, then 303,000 and 688,000 in the next two stages. The gorge deepened and widened instead.
+
+**From Section 8.8:**
+
+**Answer: not shown either way.** The measured cracks give no sign of a stall, but they cover only 13.5 of the 74 miles. The mapped cracks at miles 236-240 matter most: they cross the river, and their dips are the missing number.
+
+**From Section 8.8:**
+
+- **Grand Coulee says nothing about basement rock.** The falls there stripped basalt off the granite; they did not cut a gorge in the granite.
+
+**From Section 8.9:**
+
+2. **A long flood may slow down.** Below about half our law's pace, 600,000 km3 does not finish. **The basement rock is the likeliest place: a true stall over about 1 mile of its 74 is enough to stop it, and crack dips are known for only 13.5 miles** (8.8).
+
+**From Section 12:**
+
+| The main fall does not stall in the 60.5 basement miles with no crack dips `[F]` | 8.8 |
+
+**From "Non-scientific overview.md":**
+
+- **The hard rock at the bottom might stop the waterfall.** For about 74 miles, the river runs through very old, hard rock called the basement. In Spain, a waterfall in hard granite raced ahead and then nearly stopped, at a place where the cracks in the rock leaned upstream. If our waterfall stopped like that for even a mile or two, the flood would run out before the canyon was finished. So we looked for old records of the cracks. Where they were measured, none leans steeply upstream, and at one place the main cracks lean downstream, which helps. **But that covers only about 13 of the 74 miles.** For the rest, no one seems to have published which way the cracks lean. This question is still open.
 
 ## 14. Gate Log
 
