@@ -30,6 +30,9 @@ Companion to [Noah's Flood Carves Grand Canyon](<Noah's Flood Carves Grand Canyo
 | Flood water draining within about 1 year as the cheapest case | 11X | With steps charged, 2-15 years is cheapest and 1 year needs about a third more | Proof that rock under the rapids needs no steps |
 | Testing thick beds against the rapids' average slope | 11X | Canyon Lake Gorge fails the same test, yet it was cut | Proof that those beds were cut with no steps or falls |
 | Boulders 1 m across | 11X | Joints in these rocks are mostly 0.3-1 m apart | Boulder counts below the cliffs showing larger blocks |
+| 300,000 km3 as enough water | 11Y | It reaches the lake but stops a third of the way up Marble Canyon | Marble Canyon shown to be older than the rest, or cut some other way |
+| One wide fill radius (8 km) for the old surface at Marble Canyon | `model/marble.py` | It bridges to the Vermilion Cliffs and puts the rim beside Navajo Bridge 560 m too high | None; it is a mapping error |
+| Lava dams solved by fast waterfall retreat alone | Main document, 8.6 | The river cannot carry blocks larger than about 0.15 m | Measured block sizes in the dam remnants of 0.15 m or less |
 | Original output plan, folder layout and milestones | 8-10 below | Overtaken by events | Resume when animations are wanted |
 
 ---
@@ -1298,6 +1301,190 @@ Example inputs: waterfall 54 m, boulders 1 m, grinding 2 percent of mass per km,
 3. **Look for the crossing** at or below 1,715 m.
 4. **Joint spacing** in the Redwall and Muav cliffs (item 3 above).
 5. **Bidahochi elevations** from the geologic maps, to confirm row 7 of 8.4.
+6. Extend to Marble Canyon. Grinding rates for metre-size and cherty limestone are still needed.
+
+## 11Y. One-drop ledger that stops at the lake (2026-12-23), superseded by the version that includes Marble Canyon
+
+Moved here word for word from the main document (its Sections 0 and 8). Code: `model/one_drop.py`, unchanged since commit 39f2754 and still the first stage of the current model.
+
+### 0. Where things stand (2026-12-23, after the fourth review)
+
+**Start here.** Section 8 is the current model. Everything it replaced is kept, word for word, in [Set-aside ideas and lab notebook](<Set-aside ideas and lab notebook.md>), with a table of what would bring each idea back. Section numbers 11A-11X and 14 refer to that file.
+
+1. **Solved: the thick Redwall and Muav beds can be broken.** They are not massive. Joints are mostly 0.3-1 m apart, and at small falls the water has more than enough power (Section 8.4).
+2. **The falls have a price.** They use 17-36 percent of the canyon's drop, which leaves less to carry boulders. That raises the water needed by about a third.
+3. **Example: 300,000 km3 cuts the canyon in about 10 years** (was 6). It now has little margin: 280,000 is the least that works.
+4. **About 1 run in 15 succeeds** (was 1 in 10). The blocker is gone, but the scenario as a whole became harder.
+5. **Still unsolved:** what supplied that much water, the Gulf sediment timing, and a low crossing of the Kaibab.
+
+| Gate | Status | Why |
+|---|---|---|
+| G1 lake level and route | **Conditional** | Needs a crossing of the Kaibab at or below about 1,715 m. None has been found |
+| G2 water | **Fails for the lake; conditional for Flood water** | No run works below 100,000 km3 |
+| G3 erosion | **Passes, if the rock breaks at steps** | Measured joints; power at a fall is above the threshold. Rates still rest on Canyon Lake Gorge |
+| G4 sediment sink | **Volume passes; timing conflict** | The Gulf deposit matches erosion of the whole plateau, not just the canyon |
+| G5 dam failure | **Not needed** | A brim-full rock sill simply overflows |
+| G6 source of the lake | **Conditional** | Water left behind by the Flood |
+
+### 8. The model today: a water ledger that spends the drop once
+
+Code: `model/one_drop.py` (about 1 min) and `model/joints.py`. Results: `data/dem/one_drop.json`, `data/dem/joints.json`. Figure: `model/one_drop_figure.py`. Transport formulas and gorge checks come from `model/water_ledger.py`.
+
+![Worked example, and success against amount of water](outputs/phase2_years/one_drop.png)
+
+*Thick bars: the leading waterfall, 54 m high. Dotted lines: the rapids below it, sketched, not computed point by point. The small falls within the rapids are not drawn.*
+
+#### 8.1 The idea
+
+At Canyon Lake Gorge the authors conclude that "bedrock strength did not limit the rate of erosion." They suggest the limit was the flood's ability to **carry** the plucked blocks (Lamb & Fonstad 2010, who word it cautiously). So:
+
+| Step | Physics | Source |
+|---|---|---|
+| Start | Rock plucks only if stream power passes a threshold | Annandale; strength and joints matter **only here** |
+| Pluck | Falls retreat, calibrated on Canyon Lake Gorge | Same law as 11T |
+| Carry boulders | Boulder transport formula, with depth from slope and flow | The formula Lamb & Fonstad used |
+| Grind | Boulders lose a fixed share of mass per km, shrink, and end as sand and mud | Sternberg's law |
+| Carry sand | Engelund-Hansen | 1967 formula |
+| **Spend the drop once** | **Total drop = leading waterfall + small falls + rapids + the river's own slope** | Geometry, from the elevation data |
+
+The leading waterfall is held to heights seen in the gorges used as checks, **9-54 m**.
+
+**The small falls add no free input.** The whole profile moves upstream at speed R, while each small fall retreats at the faster plucking speed Rp. To keep up, the falls must hold the share R/Rp of the drop. Only the rest carries boulders.
+
+Setup: valley floor at 1,710 m at the lake; 1,979 km3 of rock below that floor and 1,306 km3 above it; lake volume 2,221 km3. "Boulder-forming" rock (Kaibab, Redwall, Muav, basement) is about 36 percent of the rock below the floor.
+
+#### 8.2 Checks against real canyons
+
+| Case | Model | Reported |
+|---|---|---|
+| Canyon Lake Gorge, time to carry the rock | 1.7-2.3 days | about 3 days, observed |
+| Box Canyon, Idaho, time to carry the rock | 35-166 days | 35-160 days (same formula, so this checks our code, not nature) |
+| Box Canyon, waterfall retreat | 32-75 m/day | 17-77 m/day (from those durations) |
+| Iceland (Dettifoss area), extreme flood | 159 m/day | about 48-480 m/day |
+| **Bed lowering under the rapids, example** | **1.1-4.6 m/day, middle 2.8** | **Canyon Lake Gorge: 2.4 m/day** (7.2 m in 3 days) |
+| Step size (1, 1/2, 1/4) | 9.87, 9.81, 9.84 yr | |
+
+The example needs about the average rate measured at Canyon Lake, but for years instead of days.
+
+#### 8.3 Results
+
+| Run | Reaches the lake | Miles cut in 100 yr |
+|---|---|---:|
+| **Example: 300,000 km3 draining over about 5 yr** | **9.9 yr** | 223.5 |
+| 400,000 km3 over 5 yr | 5.8 yr | 223.5 |
+| 600,000 km3 over 5 yr | 3.6 yr | 223.5 |
+| 600,000 km3 over 1 yr | 1.6 yr | 223.5 |
+| 300,000 km3 over 1 yr | no | 195 |
+| 200,000 km3 over 5 yr | no | 158 |
+| 40,000 km3 | no | 20 |
+| Lake alone | no | 0 |
+| Example, boulders 1 m | no (7.3 yr with 400,000 km3) | 201 |
+| Example, highest rock threshold | no, by 1 mile | 222.5 |
+| Example, leading waterfall 288 m | no | 199 |
+| Example, plucking at 0.3 of Canyon Lake's rate | no | 153 |
+
+Example inputs: waterfall 54 m, boulders 0.65 m, threshold 930 kW/m2, grinding 2 percent of mass per km, channel width 3 x (flow)^0.5.
+
+**Water needed to finish within 100 years, changing one input at a time (km3).** These are for the rock below the valley floor.
+
+| Input | Values | Water needed |
+|---|---|---|
+| **Grinding, % per km** | 0.2 / 0.5 / 1 / 2 / 3 / 5 | 1.4 million / 790,000 / 470,000 / 280,000 / 200,000 / 130,000 |
+| **Plucking rate** | 0.1 / 0.3 / 1 | 1.8 million / 470,000 / 280,000 |
+| Boulder size, m | 0.3 / 0.5 / 0.65 / 1 / 2 | 240,000 / 270,000 / 280,000 / 330,000 / 600,000 |
+| Drain time, yr | 0.2 / 0.5 / 1 / 2 / 5 / 15 / 30 | 1.1 million / 500,000 / 380,000 / 300,000 / **280,000** / 300,000 / 350,000 |
+| Boulder-forming share | 0.25 / 0.36 / 0.6 | 210,000 / 280,000 / 420,000 |
+| Leading waterfall, m | 54 / 288 / 500 | 280,000 / 350,000 / 450,000 |
+| Rock threshold, kW/m2 | 270 / 930 / 1,720 | 270,000 / 280,000 / 320,000 |
+
+Cutting the whole canyon from the rim, all 3,285 km3, needs **350,000 km3** over 5 years, or 450,000 over 1 year.
+
+**Is 2 percent per km realistic?** Attal & Lave (2009) measured it in flumes:
+
+| Limestone pebbles | Mass lost per km |
+|---|---|
+| Rolling among other limestone, moderate flow | about 0.5% |
+| Among harder igneous pebbles | 1.15 +/- 0.4% |
+| The authors' own typical value for limestone | **2%** |
+| Extrapolated to very strong flow (10-15 times the force that just moves them) | up to 10%, including breakage |
+
+**About 1-5 percent** is a fair range, or 130,000-470,000 km3 of water. **Limits:** the pebbles were 1-8 cm, not 0.65 m. Large stones break more, but in mixed sizes the largest wear slowest. Limestone hardened by silica resists wear, and the Kaibab and Redwall contain chert.
+
+**Ensemble** (2,000 runs, four seeds): **6-7 percent** succeed, down from 10-11.5. None succeeds below 100,000 km3, 1.5-3 percent at 100,000-300,000, and 22-26 percent at 300,000-1,000,000. Threshold and boulder size are now swept over the measured joint range. These are shares of the swept ranges, **not probabilities**.
+
+#### 8.4 Blocker solved: the thick Redwall and Muav beds
+
+**The problem was.** The rapids deliver 36-100 kW/m2 on their average slope. That does not reach the 1,550 set for "massive" rock, so the thick beds looked uncuttable.
+
+**Wrong turn 1: the rock is not massive.** The joint spacing had been listed as "still needed", but it was in a paper we already held (Bursztyn 2015, Table 1C):
+
+| Rock | Outcrops with joints 1 m apart or less | Threshold from joints and strength, kW/m2 (low / middle / high) |
+|---|---|---|
+| Redwall | 5 of 6 (the other 1-3 m) | 330 / 930 / 1,610 |
+| Muav | 7 of 7 | 260 / 750 / 1,290 |
+| Kaibab-Toroweap | 5 of 6 (one Kaibab site over 3 m) | |
+| Supai, Tapeats, basement | 38 of 39 | |
+
+The U.S. Geological Survey found the same on its own in the Redwall of the western canyon: joint sets average about 0.1-1 m apart, and several meters where poorly developed (Roller 1989).
+
+**Wrong turn 2: the average slope is the wrong test.** Joints alone do not solve it, since 930 is still above 100. But Canyon Lake Gorge **fails the same test and was cut anyway**. Its flood broke rock at falls 7-9 m high, where the power is concentrated:
+
+| | Power on the average slope | Power at a fall | Threshold |
+|---|---:|---:|---:|
+| Canyon Lake Gorge, 2002 | 2-7 | 70-275 | about 160-610 (rock strength is an unverified lead) |
+| **Example, start** | 100 | **4,500** | 930 |
+| **Example, reaching the lake** | 36 | **1,700** | 930 |
+
+At a fall the example passes even the highest value in the table above.
+
+**What it costs.** Each change on its own, for 300,000 km3:
+
+| Change | Years to the lake |
+|---|---:|
+| Last version (recomputed on the new table) | 6.3 |
+| Measured threshold | 6.3 |
+| Drop used by the small falls | **never** (400,000 km3 needed instead) |
+| Boulders 0.65 m, the middle of the 0.3-1 m joint class, instead of an assumed 1 m | 9.9 |
+
+**No falls are left in today's river. Is that a conflict?** No. If each is 54 m high they stand about 11-23 km apart and retreat about 0.3 km a day, so they clear out in about three months. The Flood flow stays above the threshold for about 6 years after the lake is reached.
+
+**Limits**
+- Scores were taken at accessible outcrops, where weathering opens joints. Buried rock may be tighter.
+- One Kaibab site and one Redwall site are more widely jointed and would resist longer.
+- Canyon Lake's power at a fall reaches only the lower part of its own threshold range, so the threshold method is good to a factor of a few.
+- A small fall must stand taller than the water's critical depth, 14-28 m here, or it drowns. The falls at Canyon Lake were about twice that depth, as 54 m is here. That similarity is encouraging, not proof.
+- The retreat speed still comes from one gorge.
+
+#### 8.5 Simple answers, and what would confirm each
+
+| Blocker | Simple answer | Test |
+|---|---|---|
+| Kilometre-high waterfall | A short fall above long rapids | Steps or benches in the canyon's long profile |
+| **Thick beds (solved, 8.4)** | **Jointed rock, broken at small falls** | Joint spacing in fresh rock, from drill cores |
+| Getting across the Kaibab | One low valley, at or below 1,715 m, collects everything | Old gravels or a bench below 1,715 m |
+| Same, with no valley | The canyon **is** the valley, cut in one pass from the rim for 350,000-450,000 km3. But water must then stay above the 2,300 m crest until the cut is through, or it leaves by Telegraph Flat | How long water could stand that high |
+| Same, by cave | Drainage under the arch through the Redwall and Muav limestones (Hill et al. 2008; Hill & Polyak 2014). Lake water only, not the main flow | Read the full papers; size of passages needed |
+| Lava dams | The river fills all 13 lakes in about 27 years, 19 of them behind Prospect Dam | Time to erode each dam |
+| Rapids left behind at the lake | About 42,000 km3 of Flood water is still to come when the cut arrives, and it keeps pushing the rapids upstream | Run the model through Marble Canyon |
+
+#### 8.6 What still counts against the scenario
+1. **The water supply. This is the main blocker.** 300,000 km3 is about 0.9 km deep over the plateau, and nothing in the terrain could hold it. A valley 5 km wide would drain such a sheet to a depth of a few metres in about a year, but the model now works best when the water takes 2-15 years. **This got worse in this review.**
+2. **Sustained flow.** The example's peak, 1.9 million m3/s, is well inside the record (Missoula, about 17 million). Its **duration** is still **OUT-OF-RANGE**: those floods lasted days to months.
+3. **The Gulf sediment** must also arrive in the short timescale, nearly all of it during the Flood stage. No progress.
+4. **The missing boulders.** At 2 percent per km, about **120 km3 of boulders passes the Grand Wash Cliffs**, 44 km3 of it gets 50 km farther, and 16 km3 gets 100 km. No such deposit is reported.
+5. **Lava dams, the rest of the story.** The 27 years covers filling only. Building the dams, cooling them and cutting them away are not included. Three dam heights are unknown and set to 300 m. At least five dams failed catastrophically (Fenton et al. 2004); the others are not shown to have.
+6. **A lake with no beds of its own.** The Bidahochi beds are reported at about 1,920-2,250 m, above our 1,710 m lake, so they belong to other, higher water. Then no deposit is known for our lake, and P3 loses its direct evidence. The 1,920-2,012 m range is from a secondary source; only the 2,250 m shoreline is from a paper we hold.
+7. **The rapids run past the cliffs** early on, for roughly 100 km. The model assumes a confined channel there at today's river slope.
+8. Marble Canyon is not included, and the final bed is set to today's river profile.
+
+The lake burst is not a conflict: 1.4-2.7 million m3/s, 90 percent drained in 3-4 weeks. Bonneville was about 1 million.
+
+#### 8.7 Next steps
+1. **Find the water.** One untested lead: water squeezed out of kilometres of fresh, wet Flood sediment. The amount could be the right size, but mud passes water very slowly, so the rate looks far too low.
+2. **Look for the boulders** below the Grand Wash Cliffs. 120 km3, mostly starting at 0.3-1 m, is a clear, checkable prediction.
+3. **Look for the crossing** at or below 1,715 m.
+4. **A second gorge with a known retreat rate.** The plucking rate is now the input that matters most after grinding.
+5. **Bidahochi elevations** from the geologic maps, to confirm item 6 of 8.6.
 6. Extend to Marble Canyon. Grinding rates for metre-size and cherty limestone are still needed.
 
 ## 14. Gate Log

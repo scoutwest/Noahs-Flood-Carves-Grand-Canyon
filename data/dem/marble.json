@@ -1,0 +1,334 @@
+{
+ "miles": 66.6,
+ "river_slope": 0.00123,
+ "from_lees_ferry_every_8km": {
+  "rim_m": [
+   1131,
+   1134,
+   1273,
+   1393,
+   1461,
+   1563,
+   1626,
+   1681,
+   1739,
+   1771,
+   1837,
+   1858,
+   1867,
+   1908
+  ],
+  "bed_m": [
+   949,
+   936,
+   925,
+   915,
+   904,
+   894,
+   882,
+   872,
+   863,
+   863,
+   856,
+   845,
+   833,
+   823
+  ]
+ },
+ "rock_km3": {
+  "valley": 158.0,
+  "rim": 199.4
+ },
+ "rock_from_rim_km3_by_method": {
+  "fill radius x0.7, within 6 km": 188.4,
+  "fill radius x1.5, within 6 km": 218.5,
+  "fill radius x1.0, within 4 km": 168.3,
+  "fill radius x1.0, within 9 km": 227.7
+ },
+ "runs": {
+  "example": {
+   "arrive_yr": 9.87,
+   "water_left_km3": 33323,
+   "valley": {
+    "extra_yr": null,
+    "miles": 26.0,
+    "flow_at_end": null,
+    "power_on_fall": null
+   },
+   "rim": {
+    "extra_yr": null,
+    "miles": 22.4,
+    "flow_at_end": null,
+    "power_on_fall": null
+   }
+  },
+  "example, half the step": {
+   "arrive_yr": 9.87,
+   "water_left_km3": 33323,
+   "valley": {
+    "extra_yr": null,
+    "miles": 26.2,
+    "flow_at_end": null,
+    "power_on_fall": null
+   },
+   "rim": {
+    "extra_yr": null,
+    "miles": 22.6,
+    "flow_at_end": null,
+    "power_on_fall": null
+   }
+  },
+  "example, water share 0.5": {
+   "arrive_yr": 9.87,
+   "water_left_km3": 20842,
+   "valley": {
+    "extra_yr": null,
+    "miles": 5.5,
+    "flow_at_end": null,
+    "power_on_fall": null
+   },
+   "rim": {
+    "extra_yr": null,
+    "miles": 5.0,
+    "flow_at_end": null,
+    "power_on_fall": null
+   }
+  },
+  "example, water share 0.2": {
+   "arrive_yr": 9.87,
+   "water_left_km3": 8337,
+   "valley": {
+    "extra_yr": null,
+    "miles": 0.0,
+    "flow_at_end": null,
+    "power_on_fall": null
+   },
+   "rim": {
+    "extra_yr": null,
+    "miles": 0.0,
+    "flow_at_end": null,
+    "power_on_fall": null
+   }
+  },
+  "example, no Flood water left": {
+   "arrive_yr": 9.87,
+   "water_left_km3": 0,
+   "valley": {
+    "extra_yr": null,
+    "miles": 0.0,
+    "flow_at_end": null,
+    "power_on_fall": null
+   },
+   "rim": {
+    "extra_yr": null,
+    "miles": 0.0,
+    "flow_at_end": null,
+    "power_on_fall": null
+   }
+  },
+  "280,000 km3": {
+   "arrive_yr": 12.41,
+   "water_left_km3": 18706,
+   "valley": {
+    "extra_yr": null,
+    "miles": 3.7,
+    "flow_at_end": null,
+    "power_on_fall": null
+   },
+   "rim": {
+    "extra_yr": null,
+    "miles": 3.4,
+    "flow_at_end": null,
+    "power_on_fall": null
+   }
+  },
+  "400,000 km3": {
+   "arrive_yr": 5.77,
+   "water_left_km3": 100833,
+   "valley": {
+    "extra_yr": 2.38,
+    "miles": 66.6,
+    "flow_at_end": 400000.0,
+    "power_on_fall": 2060
+   },
+   "rim": {
+    "extra_yr": 2.62,
+    "miles": 66.6,
+    "flow_at_end": 380000.0,
+    "power_on_fall": 2012
+   }
+  },
+  "600,000 km3 over 1 yr": {
+   "arrive_yr": 1.58,
+   "water_left_km3": 98340,
+   "valley": {
+    "extra_yr": 0.78,
+    "miles": 66.6,
+    "flow_at_end": 1400000.0,
+    "power_on_fall": 3916
+   },
+   "rim": {
+    "extra_yr": 0.81,
+    "miles": 66.6,
+    "flow_at_end": 1400000.0,
+    "power_on_fall": 3846
+   }
+  },
+  "threshold 1,610, 400,000 km3": {
+   "arrive_yr": 5.77,
+   "water_left_km3": 100833,
+   "valley": {
+    "extra_yr": 2.38,
+    "miles": 66.6,
+    "flow_at_end": 400000.0,
+    "power_on_fall": 2060
+   },
+   "rim": {
+    "extra_yr": 2.62,
+    "miles": 66.6,
+    "flow_at_end": 380000.0,
+    "power_on_fall": 2012
+   }
+  },
+  "plucking 0.3, 600,000 km3": {
+   "arrive_yr": 10.13,
+   "water_left_km3": 63291,
+   "valley": {
+    "extra_yr": null,
+    "miles": 55.7,
+    "flow_at_end": null,
+    "power_on_fall": null
+   },
+   "rim": {
+    "extra_yr": null,
+    "miles": 54.2,
+    "flow_at_end": null,
+    "power_on_fall": null
+   }
+  },
+  "grinding 1%, 600,000 km3": {
+   "arrive_yr": 7.05,
+   "water_left_km3": 117153,
+   "valley": {
+    "extra_yr": 4.15,
+    "miles": 66.6,
+    "flow_at_end": 320000.0,
+    "power_on_fall": 1862
+   },
+   "rim": {
+    "extra_yr": 4.8,
+    "miles": 66.6,
+    "flow_at_end": 280000.0,
+    "power_on_fall": 1743
+   }
+  },
+  "boulders 1 m, 400,000 km3": {
+   "arrive_yr": 7.29,
+   "water_left_km3": 74451,
+   "valley": {
+    "extra_yr": null,
+    "miles": 51.5,
+    "flow_at_end": null,
+    "power_on_fall": null
+   },
+   "rim": {
+    "extra_yr": null,
+    "miles": 50.8,
+    "flow_at_end": null,
+    "power_on_fall": null
+   }
+  }
+ },
+ "least_total_water_km3_[lake, lake + Marble]": {
+  "example": [
+   280000.0,
+   350000.0
+  ],
+  "drain 1 yr": [
+   380000.0,
+   500000.0
+  ],
+  "drain 2 yr": [
+   300000.0,
+   400000.0
+  ],
+  "drain 15 yr": [
+   300000.0,
+   400000.0
+  ],
+  "grinding 1%/km": [
+   470000.0,
+   600000.0
+  ],
+  "grinding 5%/km": [
+   130000.0,
+   180000.0
+  ],
+  "plucking 0.3": [
+   470000.0,
+   670000.0
+  ],
+  "plucking 0.06 (Ricobayo season)": [
+   null,
+   null
+  ],
+  "plucking 3 (Ricobayo floods)": [
+   240000.0,
+   300000.0
+  ],
+  "boulders 1 m": [
+   330000.0,
+   500000.0
+  ]
+ },
+ "ensemble": [
+  {
+   "seed": 11,
+   "plucking": "0.1-1",
+   "reach_lake": 0.0715,
+   "also_marble_rim": 0.0415
+  },
+  {
+   "seed": 1,
+   "plucking": "0.1-1",
+   "reach_lake": 0.0725,
+   "also_marble_rim": 0.043
+  },
+  {
+   "seed": 2,
+   "plucking": "0.1-1",
+   "reach_lake": 0.0645,
+   "also_marble_rim": 0.034
+  },
+  {
+   "seed": 3,
+   "plucking": "0.1-1",
+   "reach_lake": 0.0615,
+   "also_marble_rim": 0.032
+  },
+  {
+   "seed": 11,
+   "plucking": "0.015-4 (Ricobayo)",
+   "reach_lake": 0.0745,
+   "also_marble_rim": 0.049
+  },
+  {
+   "seed": 1,
+   "plucking": "0.015-4 (Ricobayo)",
+   "reach_lake": 0.07,
+   "also_marble_rim": 0.0475
+  },
+  {
+   "seed": 2,
+   "plucking": "0.015-4 (Ricobayo)",
+   "reach_lake": 0.061,
+   "also_marble_rim": 0.0435
+  },
+  {
+   "seed": 3,
+   "plucking": "0.015-4 (Ricobayo)",
+   "reach_lake": 0.06,
+   "also_marble_rim": 0.04
+  }
+ ]
+}

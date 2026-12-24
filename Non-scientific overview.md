@@ -77,7 +77,7 @@ The Flood dates come from Genesis 7 and 8. The dates after the Flood come from o
 | **The years that follow** | The flow shrinks to an ordinary river, the Colorado. Rocks fall, walls crumble and side canyons grow. | The Little Colorado River crosses the old lake bed. |
 | **Today** | The river is still at work, but very slowly. | The land is high desert. |
 
-*Our model covers the 223 miles from the lake to the cliffs. The upper part of the canyon, called Marble Canyon, is not in it yet.*
+*This table covers the 223 miles from the cliffs to the lake. The upper part of the canyon, called Marble Canyon, runs another 67 miles to Lees Ferry. The amount of water in this table is not enough to finish it: the cutting stops about a third of the way up. With a third more water, the waterfall reaches the lake in just under 6 years and Lees Ferry in about 8½. So the whole job needs enough water to fill Lake Superior about 33 times.*
 
 ## Has anything like this ever happened?
 
@@ -93,12 +93,12 @@ The Grand Canyon is far bigger than any of these, and that is the hardest part o
 ## What could prove it wrong
 
 - **It takes a huge amount of water.** With too little water, the waterfall stops partway. In our example it keeps draining for years, and the idea works best that way. If it all drained in one year, we would need about a third more. The Bible says the land was dry about a year after the Flood began. We take that to mean the land around Mount Ararat, where Noah was, while other places kept draining. We do not yet know where so much water was held.
-- **The boulders may not grind down fast enough.** Laboratory tests on limestone pebbles support the speed we used, but our boulders are far bigger than pebbles. If boulders wear down slowly, they choke the river and the carving stops. In our 2,000 test runs, only about 1 in 15 worked.
+- **The boulders may not grind down fast enough.** Laboratory tests on limestone pebbles support the speed we used, but our boulders are far bigger than pebbles. If boulders wear down slowly, they choke the river and the carving stops. In our 2,000 test runs, only about 1 in 15 reached the lake, and only about 1 in 27 cut Marble Canyon too.
 - **The boulders should have left a trail.** By our count, about 30 cubic miles of them went past the cliffs at the west end, and some should still be there. No one has reported a pile like that.
-- **The rock may break more slowly than we think.** Our speed comes from one gorge in Texas. If the canyon's rock broke at a third of that speed, our example would stop partway.
+- **The rock may break more slowly than we think.** Our speed comes from one gorge in Texas, cut by one short flood. In the 1930s, water spilling around a dam in Spain cut a gorge through hard, cracked granite. On its best days it cut faster than our model says. But it kept stopping and starting, and over the whole season it was about ten times slower or worse. If our flood paused like that, the canyon would not get finished.
 - **No one has found the old valley.** We assume it was there. Old river gravel high on the canyon's shoulders would help show it.
 - **There is a lot of mud to explain.** The mud and sand the Colorado River has left near the Gulf of California would fill the canyon more than 50 times. It matches the rock missing from the whole region, not just the canyon, so the amount makes sense. The short time is the problem.
-- **Lava once flowed into the canyon.** It dammed the river at least 13 times, so the canyon was already deep by then. The river could have filled all 13 lakes in about 27 years. But the dams also had to form, cool and wash away, and we have not worked out how long that took.
+- **Lava once flowed into the canyon.** It dammed the river at least 13 times, so the canyon was already deep by then. The river could have filled all 13 lakes in about 27 years. But the river also had to clear away the hard lava. We tested that, and it works only if the lava broke into pieces smaller than about 6 inches. Otherwise the river could not carry it off in time.
 - **The lake left no known mud of its own.** The old lake beds in the area sit hundreds of feet higher than our lake. They may belong to an earlier, higher lake.
 
 ## In one sentence

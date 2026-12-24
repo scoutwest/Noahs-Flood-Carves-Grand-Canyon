@@ -1,0 +1,211 @@
+{
+ "ricobayo": {
+  "event_m_day": {
+   "22 Mar 1934": {
+    "seen": 75,
+    "law": 25
+   },
+   "23 Mar 1934": {
+    "seen": 100,
+    "law": 25
+   }
+  },
+  "first_season_m_day": 1.39,
+  "all_overflow_days_m_day": 0.36,
+  "calendar_m_yr": 45,
+  "law_m_day_at_150_400": [
+   12.8,
+   24.7
+  ],
+  "M_event": [
+   3.0,
+   4.0
+  ],
+  "M_first_season": [
+   0.056,
+   0.108
+  ],
+  "M_all": [
+   0.015,
+   0.028
+  ],
+  "power_kW_m2": {
+   "80": 9,
+   "400": 44,
+   "1000": 109
+  }
+ },
+ "dams": {
+  "Prospect": {
+   "height": 699,
+   "volume": 4.0,
+   "length_km": 16.7,
+   "fill_yr": 18.56,
+   "cool_yr_if_dry": 1873,
+   "retreat_yr_calendar": 372,
+   "retreat_yr_overflow_days": 127,
+   "retreat_yr_first_season": 33
+  },
+  "Lava_Butte": {
+   "height": 560,
+   "volume": 1.55,
+   "length_km": 9.8,
+   "fill_yr": 4.48,
+   "cool_yr_if_dry": 1,
+   "retreat_yr_calendar": 219,
+   "retreat_yr_overflow_days": 75,
+   "retreat_yr_first_season": 19
+  },
+  "Toroweap": {
+   "height": 424,
+   "volume": 3.7,
+   "length_km": 35.4,
+   "fill_yr": 1.62,
+   "cool_yr_if_dry": 415,
+   "retreat_yr_calendar": 787,
+   "retreat_yr_overflow_days": 269,
+   "retreat_yr_first_season": 70
+  },
+  "Ponderosa": {
+   "height": 300,
+   "volume": 2.5,
+   "length_km": 42.3,
+   "fill_yr": 0.49,
+   "cool_yr_if_dry": 1035,
+   "retreat_yr_calendar": 940,
+   "retreat_yr_overflow_days": 322,
+   "retreat_yr_first_season": 83
+  },
+  "Esplanade": {
+   "height": 300,
+   "volume": 1.8,
+   "length_km": 31.8,
+   "fill_yr": 0.49,
+   "cool_yr_if_dry": 201,
+   "retreat_yr_calendar": 706,
+   "retreat_yr_overflow_days": 242,
+   "retreat_yr_first_season": 63
+  },
+  "Buried_Canyon": {
+   "height": 300,
+   "volume": 1.7,
+   "length_km": 30.2,
+   "fill_yr": 0.49,
+   "cool_yr_if_dry": 133,
+   "retreat_yr_calendar": 672,
+   "retreat_yr_overflow_days": 230,
+   "retreat_yr_first_season": 60
+  },
+  "Whitmore": {
+   "height": 300,
+   "volume": 1.55,
+   "length_km": 27.9,
+   "fill_yr": 0.49,
+   "cool_yr_if_dry": 1,
+   "retreat_yr_calendar": 620,
+   "retreat_yr_overflow_days": 212,
+   "retreat_yr_first_season": 55
+  },
+  "D_Dam": {
+   "height": 191,
+   "volume": 1.1,
+   "length_km": 39.3,
+   "fill_yr": 0.1,
+   "cool_yr_if_dry": 0,
+   "retreat_yr_calendar": 874,
+   "retreat_yr_overflow_days": 299,
+   "retreat_yr_first_season": 77
+  },
+  "Lava_Falls": {
+   "height": 191,
+   "volume": 1.2,
+   "length_km": 42.6,
+   "fill_yr": 0.1,
+   "cool_yr_if_dry": 420,
+   "retreat_yr_calendar": 946,
+   "retreat_yr_overflow_days": 324,
+   "retreat_yr_first_season": 84
+  },
+  "Black_Ledge": {
+   "height": 111,
+   "volume": 2.1,
+   "length_km": 135.0,
+   "fill_yr": 0.0,
+   "cool_yr_if_dry": 142,
+   "retreat_yr_calendar": 3000,
+   "retreat_yr_overflow_days": 1027,
+   "retreat_yr_first_season": 266
+  },
+  "Layered_Diabase": {
+   "height": 89,
+   "volume": 0.3,
+   "length_km": 35.1,
+   "fill_yr": 0.0,
+   "cool_yr_if_dry": 0,
+   "retreat_yr_calendar": 780,
+   "retreat_yr_overflow_days": 267,
+   "retreat_yr_first_season": 69
+  },
+  "Massive_Diabase": {
+   "height": 68,
+   "volume": 0.2,
+   "length_km": 34.9,
+   "fill_yr": 0.0,
+   "cool_yr_if_dry": 53,
+   "retreat_yr_calendar": 774,
+   "retreat_yr_overflow_days": 265,
+   "retreat_yr_first_season": 69
+  },
+  "Gray_Ledge": {
+   "height": 61,
+   "volume": 0.3,
+   "length_km": 59.6,
+   "fill_yr": 0.0,
+   "cool_yr_if_dry": 43,
+   "retreat_yr_calendar": 1325,
+   "retreat_yr_overflow_days": 453,
+   "retreat_yr_first_season": 117
+  }
+ },
+ "sum": {
+  "volume": 22,
+  "length_km": 541,
+  "fill_yr": 27,
+  "cool_yr_if_dry": 4317,
+  "retreat_yr_calendar": 12015,
+  "retreat_yr_overflow_days": 4112,
+  "retreat_yr_first_season": 1065
+ },
+ "carry_yr_by_block_and_grinding": {
+  "0.05 m": {
+   "0.5%/km": 2700.0,
+   "1%/km": 1700.0,
+   "2%/km": 980.0,
+   "5%/km": 440.0
+  },
+  "0.1 m": {
+   "0.5%/km": 4100.0,
+   "1%/km": 2600.0,
+   "2%/km": 1500.0,
+   "5%/km": 620.0
+  },
+  "0.15 m": {
+   "0.5%/km": 7100.0,
+   "1%/km": 3900.0,
+   "2%/km": 2000.0,
+   "5%/km": 810.0
+  },
+  "0.2 m": {
+   "0.5%/km": 26000.0,
+   "1%/km": 8200.0,
+   "2%/km": 3300.0,
+   "5%/km": 1100.0
+  },
+  "0.3 m": {
+   "0.5%/km": "never",
+   "1%/km": "never",
+   "2%/km": "never",
+   "5%/km": 4200.0
+  }
+ }
+}
