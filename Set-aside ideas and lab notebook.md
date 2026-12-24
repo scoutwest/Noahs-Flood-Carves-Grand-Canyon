@@ -39,6 +39,7 @@ Companion to [Noah's Flood Carves Grand Canyon](<Noah's Flood Carves Grand Canyo
 | Boulders breaking at the falls, to save water | Main document, 8.4 | Real, but the water needed does not change | Proof that blocks shatter at the very first fall |
 | A ready-made low valley across the Kaibab | Main document, 8.3 | Saves only about 5 percent of the water | Old gravels or a bench below 1,715 m |
 | Rubble grinding the basement ledge away | Main document, 8.8; 11Q | Centimetres to a few metres of wear where 141-182 m is needed; the bed is also buried much of the time | Measured wear of hard rock at least 100 times faster than in the Pfaffensprung tunnel |
+| A bigger catchment behind the same outlet | Main document, 8.12 | Water leaves by other exits; if sealed, the flow jumps to 8 times Missoula's or more once the outlet cuts down | Evidence that about 5,000 km of rim, from the Rockies' far side round the Plains, stood over 1 km higher |
 | Ocean water spilling into a dry basin; the plateau rising out of the sea | Main document, 8.12 | The basin fills and drowns the fall; the rising plateau sheds too little | Evidence of a deep dry basin of over 2 million km2 to the west |
 | A basement stall stopping the whole canyon wall | Main document, 8.8 | Basement is only the bottom eighth of the wall; only the ledge would stall | Proof that the flat layers above cannot retreat ahead of the basement |
 | Muddy water carrying more boulders, to save water | Main document, 8.11 | The canyon's own rock is too small a share of the flow | A separate, lasting source of thick mud upstream |
@@ -1523,6 +1524,8 @@ Ideas from Ray: Flood runoff from the surrounding states, jams of fallen trees, 
 - Logs on their own cannot do either. The basin's share is about 11 billion trees, or 2 km3 of wood. Rooted trees resting on the bed are swept away at about 1-4 m/s; the valley would run at 27 m/s when 300 m deep.
 - No published share of upright logs was found. Coffin's 1987 sonar estimate of 19,500 upright stumps (search summary only), over about a million logs (from memory), is about 2 percent.
 
+> **Update 2026-12-24:** the 250 times was for a 5-year drain. Rerun for 1 year it is 53-62, for 6 months 26-31, with every other exit sealed (main document, 8.12).
+
 **Correction.** The main document said the water would drain to a few metres deep in about a year. Most of it leaves much sooner: 63 percent in about a week.
 
 **Limits.** Level pool; today's land; the modelled basin is 266,000 km2, about a quarter less than the real drainage area. Tree numbers are rough and from memory. Marble Canyon is not included in the miles cut.
@@ -2379,6 +2382,62 @@ Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (
 - **The hard rock at the bottom might be left behind.** For about 74 miles, the river runs through very old, hard rock called the basement. In Spain, a waterfall in hard granite raced ahead and then nearly stopped, at a place where the cracks in the rock leaned upstream. We first said that a stall like that over a mile or so would stop the whole flood. **That was a mistake.** The hard rock is only the bottom eighth of the canyon wall. The flood could still cut the softer layers above it, all the way to Lees Ferry, in about nine years. But it could leave a ledge of hard rock across the river, like a dam. If the hard rock came away as slowly as it did in Spain, our flood could clear about 12 slow miles. For 60 miles it would be a very close call, and it could not clear all 74. With two-thirds more water, it could do it in most cases. Old records of the cracks show none leaning steeply upstream, **but they cover only about 13 of the 74 miles.** This question is still open.
 
 - **It takes a huge amount of water.** With too little water, the waterfall stops partway. In our example it keeps draining for years, and the idea works best that way. If it all drained in one year, we would need about a third more. The Bible says the land was dry about a year after the Flood began. We take that to mean the land around Mount Ararat, where Noah was, while other places kept draining. We do not know where so much water was held. We have tested several ideas for holding it back, and none has worked. We also asked whether far less water could do it. Even if every guess is pushed in our favor, it still takes about 12 times the biggest version of the lake anyone has suggested. This is the biggest hole in the story.
+
+## 11AJ. Main document text replaced after the drain-time test (2026-12-24), word for word
+
+Replaced because the 5-year hold in 8.12 came from the working example, not the canyon. Code: `model/fast_drain.py`, `model/catchment.py`. Results: `data/dem/fast_drain_*.json`, `catchment*.json`, `brake.json`.
+
+**From Section 0:**
+
+## 0. Where things stand (2026-12-24, after the grinding test)
+
+**From Section 0:**
+
+**Working example:** 600,000 km3 of Flood water draining over about 5 years, cutting everything from the rim, limestone included. It reaches the lake in 5.4 years and Lees Ferry in 7.0. No valley cut beforehand is needed. **The water itself is granted, not explained.**
+
+**From Section 0:**
+
+| **Source of the water** | **Open. The main blocker, with no lead.** What a source must do is now listed in 8.12; no idea meets it | At least 470,000 km3 is needed from the rim; about 150,000 even with every input at its most helpful measured value (8.3) |
+
+**From Section 8:**
+
+Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 6 min), `model/grind.py` (grinding, rubble and Ricobayo's pace), `model/least_water.py`, `model/lava_dams.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
+
+**From Section 8.3:**
+
+**Could it need much less?** Not inside the measured ranges (`model/least_water.py`, 10 percent steps, all rock from the rim):
+
+**From Section 8.9:**
+
+1. **The water supply.** 470,000 km3 is about 1.4 km deep over the plateau, and nothing in the terrain could hold it. A valley 5 km wide would drain most of such a sheet in weeks, but the model needs it to last about 2-15 years. Every brake tried has failed (8.11).
+
+**From Section 8.9:**
+
+3. **Duration is OUT-OF-RANGE.** The peak, about 3.8 million m3/s, is inside the record (Missoula, about 17 million), but those floods lasted days to months.
+
+**From Section 8.11:**
+
+| Log jams or a slowly falling sea as the brake | Logs must slow the water about 250 times; the sea drowns the waterfall | 11Z |
+
+**From Section 8.12:**
+
+| **How long** | Spread over about 2-15 years. All in one year takes about a third more | 8.3 |
+
+**From Section 8.12:**
+
+| **Flow** | Starts near 3.8 million m3/s. Below about 80,000 m3/s the falls stop breaking rock | 8.3 |
+
+**From Section 8.12:**
+
+| **Height** | Above the 2,300 m crest until the cut is through it, about 5 years. Over 60 percent of the water must pass in that time | 8.3 |
+
+**From Section 8.12:**
+
+**The hardest pair is height and time.** Anything that holds water above 2,300 m for years needs a closed rim, and today's land has none. Anything without a rim drains in days to weeks.
+
+**From "Non-scientific overview.md":**
+
+- **It takes a huge amount of water.** With too little water, the waterfall stops partway. In our example it keeps draining for years, and the idea works best that way. If it all drained in one year, we would need about a third more. The Bible says the land was dry about a year after the Flood began. We take that to mean the land around Mount Ararat, where Noah was, while other places kept draining. We do not know where so much water was held. We have tested several ideas for holding it back, and none has worked. We also asked whether far less water could do it. Even if every guess is pushed in our favor, it still takes about 12 times the biggest version of the lake anyone has suggested. This is the biggest hole in the story. We have now written down what any source must do. It must hold at least 110,000 cubic miles of water, stand higher than the high ground for about five years, let the water out slowly over years, and leave the land below the western cliffs dry. **We know of nothing that does all of that.**
 
 ## 14. Gate Log
 

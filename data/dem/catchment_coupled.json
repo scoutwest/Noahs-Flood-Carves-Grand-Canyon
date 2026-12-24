@@ -1,0 +1,905 @@
+{
+ "Upper Colorado and Little Colorado | 540,000 km3 above the outlet | route falls all": {
+  "water_through_canyon_km3": 632229,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 3930,
+  "above_outlet_km3": 540000,
+  "yr_63": 0.04,
+  "start_flow_Mm3s": 562.8,
+  "peak_flow_Mm3s": 562.8,
+  "crest_cut_yr": 0.0,
+  "flow_before_and_after_crest_Mm3s": [
+   501.9,
+   514.2
+  ],
+  "rim_km_to_seal": 3289,
+  "mean_wall_m": 1100,
+  "miles": [
+   102.1,
+   0.0
+  ]
+ },
+ "Upper Colorado and Little Colorado | 540,000 km3 above the outlet | route falls none": {
+  "water_through_canyon_km3": 619099,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 3930,
+  "above_outlet_km3": 540000,
+  "yr_63": 0.04,
+  "start_flow_Mm3s": 562.8,
+  "peak_flow_Mm3s": 562.8,
+  "crest_cut_yr": 0.0,
+  "flow_before_and_after_crest_Mm3s": [
+   501.9,
+   514.3
+  ],
+  "rim_km_to_seal": 3289,
+  "mean_wall_m": 1100,
+  "miles": [
+   99.3,
+   0.0
+  ]
+ },
+ "Upper Colorado and Little Colorado | 800,000 km3 above the outlet | route falls all": {
+  "water_through_canyon_km3": 901967,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 4653,
+  "above_outlet_km3": 800000,
+  "yr_63": 0.03,
+  "start_flow_Mm3s": 974.4,
+  "peak_flow_Mm3s": 974.41,
+  "crest_cut_yr": 0.0,
+  "flow_before_and_after_crest_Mm3s": [
+   875.1,
+   883.2
+  ],
+  "rim_km_to_seal": 3304,
+  "mean_wall_m": 1818,
+  "miles": [
+   93.9,
+   0.0
+  ]
+ },
+ "Upper Colorado and Little Colorado | 800,000 km3 above the outlet | route falls none": {
+  "water_through_canyon_km3": 894603,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 4653,
+  "above_outlet_km3": 800000,
+  "yr_63": 0.03,
+  "start_flow_Mm3s": 974.4,
+  "peak_flow_Mm3s": 974.41,
+  "crest_cut_yr": 0.0,
+  "flow_before_and_after_crest_Mm3s": [
+   875.1,
+   883.2
+  ],
+  "rim_km_to_seal": 3304,
+  "mean_wall_m": 1818,
+  "miles": [
+   96.1,
+   0.0
+  ]
+ },
+ "Upper Colorado and Little Colorado | start 159 m over the outlet (Missoula's flow) | route falls all": {
+  "water_through_canyon_km3": 87049,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 2452,
+  "above_outlet_km3": 43303,
+  "yr_63": 0.12,
+  "start_flow_Mm3s": 17.0,
+  "peak_flow_Mm3s": 18.24,
+  "crest_cut_yr": 0.07,
+  "flow_before_and_after_crest_Mm3s": [
+   16.2,
+   18.2
+  ],
+  "rim_km_to_seal": 1159,
+  "mean_wall_m": 189,
+  "miles": [
+   52.5,
+   0.0
+  ]
+ },
+ "Upper Colorado and Little Colorado | start 159 m over the outlet (Missoula's flow) | route falls none": {
+  "water_through_canyon_km3": 39561,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 2452,
+  "above_outlet_km3": 43303,
+  "yr_63": 0.09,
+  "start_flow_Mm3s": 17.0,
+  "peak_flow_Mm3s": 17.04,
+  "crest_cut_yr": null,
+  "flow_before_and_after_crest_Mm3s": null,
+  "rim_km_to_seal": 1159,
+  "mean_wall_m": 189,
+  "miles": [
+   24.5,
+   0.0
+  ]
+ },
+ "+ Rio Grande | 540,000 km3 above the outlet | route falls all": {
+  "water_through_canyon_km3": 667213,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 3549,
+  "above_outlet_km3": 540000,
+  "yr_63": 0.06,
+  "start_flow_Mm3s": 378.3,
+  "peak_flow_Mm3s": 378.27,
+  "crest_cut_yr": 0.01,
+  "flow_before_and_after_crest_Mm3s": [
+   355.5,
+   374.3
+  ],
+  "rim_km_to_seal": 3501,
+  "mean_wall_m": 1015,
+  "miles": [
+   132.3,
+   0.0
+  ]
+ },
+ "+ Rio Grande | 540,000 km3 above the outlet | route falls none": {
+  "water_through_canyon_km3": 636966,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 3549,
+  "above_outlet_km3": 540000,
+  "yr_63": 0.05,
+  "start_flow_Mm3s": 378.3,
+  "peak_flow_Mm3s": 378.27,
+  "crest_cut_yr": 0.01,
+  "flow_before_and_after_crest_Mm3s": [
+   355.5,
+   373.9
+  ],
+  "rim_km_to_seal": 3501,
+  "mean_wall_m": 1015,
+  "miles": [
+   126.6,
+   0.0
+  ]
+ },
+ "+ Rio Grande | 800,000 km3 above the outlet | route falls all": {
+  "water_through_canyon_km3": 940623,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 4091,
+  "above_outlet_km3": 800000,
+  "yr_63": 0.05,
+  "start_flow_Mm3s": 648.0,
+  "peak_flow_Mm3s": 648.02,
+  "crest_cut_yr": 0.0,
+  "flow_before_and_after_crest_Mm3s": [
+   607.5,
+   628.7
+  ],
+  "rim_km_to_seal": 4002,
+  "mean_wall_m": 1409,
+  "miles": [
+   124.3,
+   0.0
+  ]
+ },
+ "+ Rio Grande | 800,000 km3 above the outlet | route falls none": {
+  "water_through_canyon_km3": 925585,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 4091,
+  "above_outlet_km3": 800000,
+  "yr_63": 0.05,
+  "start_flow_Mm3s": 648.0,
+  "peak_flow_Mm3s": 648.02,
+  "crest_cut_yr": 0.0,
+  "flow_before_and_after_crest_Mm3s": [
+   607.5,
+   628.6
+  ],
+  "rim_km_to_seal": 4002,
+  "mean_wall_m": 1409,
+  "miles": [
+   125.6,
+   0.0
+  ]
+ },
+ "+ Rio Grande | start 159 m over the outlet (Missoula's flow) | route falls all": {
+  "water_through_canyon_km3": 118055,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 2452,
+  "above_outlet_km3": 57599,
+  "yr_63": 0.13,
+  "start_flow_Mm3s": 17.0,
+  "peak_flow_Mm3s": 23.57,
+  "crest_cut_yr": 0.06,
+  "flow_before_and_after_crest_Mm3s": [
+   19.8,
+   23.6
+  ],
+  "rim_km_to_seal": 1604,
+  "mean_wall_m": 401,
+  "miles": [
+   67.6,
+   0.0
+  ]
+ },
+ "+ Rio Grande | start 159 m over the outlet (Missoula's flow) | route falls none": {
+  "water_through_canyon_km3": 52688,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 2452,
+  "above_outlet_km3": 57599,
+  "yr_63": 0.12,
+  "start_flow_Mm3s": 17.0,
+  "peak_flow_Mm3s": 17.04,
+  "crest_cut_yr": null,
+  "flow_before_and_after_crest_Mm3s": null,
+  "rim_km_to_seal": 1604,
+  "mean_wall_m": 401,
+  "miles": [
+   33.4,
+   0.0
+  ]
+ },
+ "+ Great Basin | 540,000 km3 above the outlet | route falls all": {
+  "water_through_canyon_km3": 812889,
+  "ends": "stalled",
+  "lake_yr": 0.66,
+  "lees_yr": null,
+  "start_level_m": 3087,
+  "above_outlet_km3": 540000,
+  "yr_63": 0.11,
+  "start_flow_Mm3s": 190.2,
+  "peak_flow_Mm3s": 214.92,
+  "crest_cut_yr": 0.01,
+  "flow_before_and_after_crest_Mm3s": [
+   196.0,
+   214.9
+  ],
+  "rim_km_to_seal": 6113,
+  "mean_wall_m": 903,
+  "miles": [
+   223.5,
+   0.6
+  ]
+ },
+ "+ Great Basin | 540,000 km3 above the outlet | route falls none": {
+  "water_through_canyon_km3": 633732,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 3087,
+  "above_outlet_km3": 540000,
+  "yr_63": 0.1,
+  "start_flow_Mm3s": 190.2,
+  "peak_flow_Mm3s": 208.57,
+  "crest_cut_yr": 0.01,
+  "flow_before_and_after_crest_Mm3s": [
+   195.8,
+   208.6
+  ],
+  "rim_km_to_seal": 6113,
+  "mean_wall_m": 903,
+  "miles": [
+   182.9,
+   0.0
+  ]
+ },
+ "+ Great Basin | 800,000 km3 above the outlet | route falls all": {
+  "water_through_canyon_km3": 1097655,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 3442,
+  "above_outlet_km3": 800000,
+  "yr_63": 0.09,
+  "start_flow_Mm3s": 331.1,
+  "peak_flow_Mm3s": 358.3,
+  "crest_cut_yr": 0.01,
+  "flow_before_and_after_crest_Mm3s": [
+   332.5,
+   358.3
+  ],
+  "rim_km_to_seal": 6557,
+  "mean_wall_m": 1184,
+  "miles": [
+   219.3,
+   0.0
+  ]
+ },
+ "+ Great Basin | 800,000 km3 above the outlet | route falls none": {
+  "water_through_canyon_km3": 1016145,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 3442,
+  "above_outlet_km3": 800000,
+  "yr_63": 0.08,
+  "start_flow_Mm3s": 331.1,
+  "peak_flow_Mm3s": 355.94,
+  "crest_cut_yr": 0.01,
+  "flow_before_and_after_crest_Mm3s": [
+   332.4,
+   355.9
+  ],
+  "rim_km_to_seal": 6557,
+  "mean_wall_m": 1184,
+  "miles": [
+   208.6,
+   0.0
+  ]
+ },
+ "+ Great Basin | start 159 m over the outlet (Missoula's flow) | route falls all": {
+  "water_through_canyon_km3": 241840,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 2452,
+  "above_outlet_km3": 99695,
+  "yr_63": 0.22,
+  "start_flow_Mm3s": 17.0,
+  "peak_flow_Mm3s": 33.22,
+  "crest_cut_yr": 0.06,
+  "flow_before_and_after_crest_Mm3s": [
+   25.2,
+   33.2
+  ],
+  "rim_km_to_seal": 4706,
+  "mean_wall_m": 423,
+  "miles": [
+   132.9,
+   0.0
+  ]
+ },
+ "+ Great Basin | start 159 m over the outlet (Missoula's flow) | route falls none": {
+  "water_through_canyon_km3": 90931,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 2452,
+  "above_outlet_km3": 99695,
+  "yr_63": 0.2,
+  "start_flow_Mm3s": 17.0,
+  "peak_flow_Mm3s": 17.04,
+  "crest_cut_yr": null,
+  "flow_before_and_after_crest_Mm3s": null,
+  "rim_km_to_seal": 4706,
+  "mean_wall_m": 423,
+  "miles": [
+   59.0,
+   0.0
+  ]
+ },
+ "+ Rio Grande, Pecos, Great Basin | 540,000 km3 above the outlet | route falls all": {
+  "water_through_canyon_km3": 931370,
+  "ends": "Lees Ferry",
+  "lake_yr": 0.33,
+  "lees_yr": 0.49,
+  "start_level_m": 2905,
+  "above_outlet_km3": 540000,
+  "yr_63": 0.17,
+  "start_flow_Mm3s": 128.8,
+  "peak_flow_Mm3s": 158.3,
+  "crest_cut_yr": 0.01,
+  "flow_before_and_after_crest_Mm3s": [
+   141.3,
+   158.3
+  ],
+  "rim_km_to_seal": 7547,
+  "mean_wall_m": 938,
+  "miles": [
+   223.5,
+   66.6
+  ]
+ },
+ "+ Rio Grande, Pecos, Great Basin | 540,000 km3 above the outlet | route falls none": {
+  "water_through_canyon_km3": 611674,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 2905,
+  "above_outlet_km3": 540000,
+  "yr_63": 0.15,
+  "start_flow_Mm3s": 128.8,
+  "peak_flow_Mm3s": 143.51,
+  "crest_cut_yr": 0.01,
+  "flow_before_and_after_crest_Mm3s": [
+   141.4,
+   143.5
+  ],
+  "rim_km_to_seal": 7547,
+  "mean_wall_m": 938,
+  "miles": [
+   206.9,
+   0.0
+  ]
+ },
+ "+ Rio Grande, Pecos, Great Basin | 800,000 km3 above the outlet | route falls all": {
+  "water_through_canyon_km3": 1218174,
+  "ends": "Lees Ferry",
+  "lake_yr": 0.26,
+  "lees_yr": 0.44,
+  "start_level_m": 3180,
+  "above_outlet_km3": 800000,
+  "yr_63": 0.12,
+  "start_flow_Mm3s": 224.6,
+  "peak_flow_Mm3s": 260.07,
+  "crest_cut_yr": 0.01,
+  "flow_before_and_after_crest_Mm3s": [
+   236.4,
+   260.1
+  ],
+  "rim_km_to_seal": 8004,
+  "mean_wall_m": 1152,
+  "miles": [
+   223.5,
+   66.6
+  ]
+ },
+ "+ Rio Grande, Pecos, Great Basin | 800,000 km3 above the outlet | route falls none": {
+  "water_through_canyon_km3": 1126262,
+  "ends": "Lees Ferry",
+  "lake_yr": 0.46,
+  "lees_yr": 0.63,
+  "start_level_m": 3180,
+  "above_outlet_km3": 800000,
+  "yr_63": 0.13,
+  "start_flow_Mm3s": 224.6,
+  "peak_flow_Mm3s": 255.35,
+  "crest_cut_yr": 0.01,
+  "flow_before_and_after_crest_Mm3s": [
+   236.3,
+   255.3
+  ],
+  "rim_km_to_seal": 8004,
+  "mean_wall_m": 1152,
+  "miles": [
+   223.5,
+   66.6
+  ]
+ },
+ "+ Rio Grande, Pecos, Great Basin | start 159 m over the outlet (Missoula's flow) | route falls all": {
+  "water_through_canyon_km3": 403725,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 2452,
+  "above_outlet_km3": 131638,
+  "yr_63": 0.37,
+  "start_flow_Mm3s": 17.0,
+  "peak_flow_Mm3s": 37.89,
+  "crest_cut_yr": 0.05,
+  "flow_before_and_after_crest_Mm3s": [
+   26.9,
+   37.9
+  ],
+  "rim_km_to_seal": 6316,
+  "mean_wall_m": 619,
+  "miles": [
+   219.9,
+   0.0
+  ]
+ },
+ "+ Rio Grande, Pecos, Great Basin | start 159 m over the outlet (Missoula's flow) | route falls none": {
+  "water_through_canyon_km3": 120065,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 2452,
+  "above_outlet_km3": 131638,
+  "yr_63": 0.26,
+  "start_flow_Mm3s": 17.0,
+  "peak_flow_Mm3s": 17.04,
+  "crest_cut_yr": null,
+  "flow_before_and_after_crest_Mm3s": null,
+  "rim_km_to_seal": 6316,
+  "mean_wall_m": 619,
+  "miles": [
+   75.2,
+   0.0
+  ]
+ },
+ "+ Platte, Kansas, Arkansas (Plains) | 540,000 km3 above the outlet | route falls all": {
+  "water_through_canyon_km3": 975127,
+  "ends": "Lees Ferry",
+  "lake_yr": 0.32,
+  "lees_yr": 0.41,
+  "start_level_m": 2847,
+  "above_outlet_km3": 540000,
+  "yr_63": 0.19,
+  "start_flow_Mm3s": 110.9,
+  "peak_flow_Mm3s": 141.92,
+  "crest_cut_yr": 0.01,
+  "flow_before_and_after_crest_Mm3s": [
+   125.4,
+   141.9
+  ],
+  "rim_km_to_seal": 5658,
+  "mean_wall_m": 1560,
+  "miles": [
+   223.5,
+   66.6
+  ]
+ },
+ "+ Platte, Kansas, Arkansas (Plains) | 540,000 km3 above the outlet | route falls none": {
+  "water_through_canyon_km3": 608540,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 2847,
+  "above_outlet_km3": 540000,
+  "yr_63": 0.17,
+  "start_flow_Mm3s": 110.9,
+  "peak_flow_Mm3s": 119.86,
+  "crest_cut_yr": null,
+  "flow_before_and_after_crest_Mm3s": null,
+  "rim_km_to_seal": 5658,
+  "mean_wall_m": 1560,
+  "miles": [
+   222.3,
+   0.0
+  ]
+ },
+ "+ Platte, Kansas, Arkansas (Plains) | 800,000 km3 above the outlet | route falls all": {
+  "water_through_canyon_km3": 1272805,
+  "ends": "Lees Ferry",
+  "lake_yr": 0.25,
+  "lees_yr": 0.33,
+  "start_level_m": 3100,
+  "above_outlet_km3": 800000,
+  "yr_63": 0.14,
+  "start_flow_Mm3s": 194.9,
+  "peak_flow_Mm3s": 231.21,
+  "crest_cut_yr": 0.01,
+  "flow_before_and_after_crest_Mm3s": [
+   208.8,
+   231.2
+  ],
+  "rim_km_to_seal": 6034,
+  "mean_wall_m": 1708,
+  "miles": [
+   223.5,
+   66.6
+  ]
+ },
+ "+ Platte, Kansas, Arkansas (Plains) | 800,000 km3 above the outlet | route falls none": {
+  "water_through_canyon_km3": 1105682,
+  "ends": "Lees Ferry",
+  "lake_yr": 0.44,
+  "lees_yr": 0.52,
+  "start_level_m": 3100,
+  "above_outlet_km3": 800000,
+  "yr_63": 0.16,
+  "start_flow_Mm3s": 194.9,
+  "peak_flow_Mm3s": 224.16,
+  "crest_cut_yr": 0.01,
+  "flow_before_and_after_crest_Mm3s": [
+   208.6,
+   224.2
+  ],
+  "rim_km_to_seal": 6034,
+  "mean_wall_m": 1708,
+  "miles": [
+   223.5,
+   66.6
+  ]
+ },
+ "+ Platte, Kansas, Arkansas (Plains) | start 159 m over the outlet (Missoula's flow) | route falls all": {
+  "water_through_canyon_km3": 558447,
+  "ends": "Lees Ferry",
+  "lake_yr": 0.69,
+  "lees_yr": 0.89,
+  "start_level_m": 2452,
+  "above_outlet_km3": 149332,
+  "yr_63": 0.47,
+  "start_flow_Mm3s": 17.0,
+  "peak_flow_Mm3s": 154.23,
+  "crest_cut_yr": 0.05,
+  "flow_before_and_after_crest_Mm3s": [
+   27.6,
+   154.2
+  ],
+  "rim_km_to_seal": 4998,
+  "mean_wall_m": 1344,
+  "miles": [
+   223.5,
+   66.6
+  ]
+ },
+ "+ Platte, Kansas, Arkansas (Plains) | start 159 m over the outlet (Missoula's flow) | route falls none": {
+  "water_through_canyon_km3": 135939,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 2452,
+  "above_outlet_km3": 149332,
+  "yr_63": 0.3,
+  "start_flow_Mm3s": 17.0,
+  "peak_flow_Mm3s": 17.04,
+  "crest_cut_yr": null,
+  "flow_before_and_after_crest_Mm3s": null,
+  "rim_km_to_seal": 4998,
+  "mean_wall_m": 1344,
+  "miles": [
+   82.5,
+   0.0
+  ]
+ },
+ "+ all of these and Snake | 540,000 km3 above the outlet | route falls all": {
+  "water_through_canyon_km3": 1003965,
+  "ends": "Lees Ferry",
+  "lake_yr": 0.33,
+  "lees_yr": 0.39,
+  "start_level_m": 2610,
+  "above_outlet_km3": 540000,
+  "yr_63": 0.26,
+  "start_flow_Mm3s": 47.9,
+  "peak_flow_Mm3s": 229.33,
+  "crest_cut_yr": 0.03,
+  "flow_before_and_after_crest_Mm3s": [
+   64.3,
+   229.3
+  ],
+  "rim_km_to_seal": 9459,
+  "mean_wall_m": 1177,
+  "miles": [
+   223.5,
+   66.6
+  ]
+ },
+ "+ all of these and Snake | 540,000 km3 above the outlet | route falls none": {
+  "water_through_canyon_km3": 678433,
+  "ends": "Lees Ferry",
+  "lake_yr": 1.12,
+  "lees_yr": 1.18,
+  "start_level_m": 2610,
+  "above_outlet_km3": 540000,
+  "yr_63": 0.83,
+  "start_flow_Mm3s": 47.9,
+  "peak_flow_Mm3s": 317.33,
+  "crest_cut_yr": 1.12,
+  "flow_before_and_after_crest_Mm3s": [
+   2.8,
+   317.3
+  ],
+  "rim_km_to_seal": 9459,
+  "mean_wall_m": 1177,
+  "miles": [
+   223.5,
+   66.6
+  ]
+ },
+ "+ all of these and Snake | 800,000 km3 above the outlet | route falls all": {
+  "water_through_canyon_km3": 1246579,
+  "ends": "Lees Ferry",
+  "lake_yr": 0.28,
+  "lees_yr": 0.33,
+  "start_level_m": 2756,
+  "above_outlet_km3": 800000,
+  "yr_63": 0.21,
+  "start_flow_Mm3s": 84.6,
+  "peak_flow_Mm3s": 233.27,
+  "crest_cut_yr": 0.02,
+  "flow_before_and_after_crest_Mm3s": [
+   103.9,
+   233.3
+  ],
+  "rim_km_to_seal": 9910,
+  "mean_wall_m": 1266,
+  "miles": [
+   223.5,
+   66.6
+  ]
+ },
+ "+ all of these and Snake | 800,000 km3 above the outlet | route falls none": {
+  "water_through_canyon_km3": 849283,
+  "ends": "Lees Ferry",
+  "lake_yr": 0.57,
+  "lees_yr": 0.62,
+  "start_level_m": 2756,
+  "above_outlet_km3": 800000,
+  "yr_63": 0.41,
+  "start_flow_Mm3s": 84.6,
+  "peak_flow_Mm3s": 340.76,
+  "crest_cut_yr": 0.57,
+  "flow_before_and_after_crest_Mm3s": [
+   11.6,
+   340.8
+  ],
+  "rim_km_to_seal": 9910,
+  "mean_wall_m": 1266,
+  "miles": [
+   223.5,
+   66.6
+  ]
+ },
+ "+ all of these and Snake | start 159 m over the outlet (Missoula's flow) | route falls all": {
+  "water_through_canyon_km3": 745301,
+  "ends": "Lees Ferry",
+  "lake_yr": 0.44,
+  "lees_yr": 0.51,
+  "start_level_m": 2452,
+  "above_outlet_km3": 266211,
+  "yr_63": 0.36,
+  "start_flow_Mm3s": 17.0,
+  "peak_flow_Mm3s": 226.0,
+  "crest_cut_yr": 0.05,
+  "flow_before_and_after_crest_Mm3s": [
+   30.2,
+   226.0
+  ],
+  "rim_km_to_seal": 8860,
+  "mean_wall_m": 1093,
+  "miles": [
+   223.5,
+   66.6
+  ]
+ },
+ "+ all of these and Snake | start 159 m over the outlet (Missoula's flow) | route falls none": {
+  "water_through_canyon_km3": 242426,
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "start_level_m": 2452,
+  "above_outlet_km3": 266211,
+  "yr_63": 0.53,
+  "start_flow_Mm3s": 17.0,
+  "peak_flow_Mm3s": 17.04,
+  "crest_cut_yr": null,
+  "flow_before_and_after_crest_Mm3s": null,
+  "rim_km_to_seal": 8860,
+  "mean_wall_m": 1093,
+  "miles": [
+   145.6,
+   0.0
+  ]
+ },
+ "+ upper Missouri, Red, Texas: nearly all of the West and Plains | 540,000 km3 above the outlet | route falls all": {
+  "water_through_canyon_km3": 988854,
+  "ends": "Lees Ferry",
+  "lake_yr": 0.36,
+  "lees_yr": 0.42,
+  "start_level_m": 2497,
+  "above_outlet_km3": 540000,
+  "yr_63": 0.31,
+  "start_flow_Mm3s": 24.7,
+  "peak_flow_Mm3s": 283.81,
+  "crest_cut_yr": 0.04,
+  "flow_before_and_after_crest_Mm3s": [
+   40.5,
+   283.8
+  ],
+  "rim_km_to_seal": 13206,
+  "mean_wall_m": 1342,
+  "miles": [
+   223.5,
+   66.6
+  ]
+ },
+ "+ upper Missouri, Red, Texas: nearly all of the West and Plains | 540,000 km3 above the outlet | route falls none": {
+  "water_through_canyon_km3": 637322,
+  "ends": "Lees Ferry",
+  "lake_yr": 1.45,
+  "lees_yr": 1.51,
+  "start_level_m": 2497,
+  "above_outlet_km3": 540000,
+  "yr_63": 1.34,
+  "start_flow_Mm3s": 24.7,
+  "peak_flow_Mm3s": 342.17,
+  "crest_cut_yr": 1.45,
+  "flow_before_and_after_crest_Mm3s": [
+   2.9,
+   342.2
+  ],
+  "rim_km_to_seal": 13206,
+  "mean_wall_m": 1342,
+  "miles": [
+   223.5,
+   66.6
+  ]
+ },
+ "+ upper Missouri, Red, Texas: nearly all of the West and Plains | 800,000 km3 above the outlet | route falls all": {
+  "water_through_canyon_km3": 1178029,
+  "ends": "Lees Ferry",
+  "lake_yr": 0.31,
+  "lees_yr": 0.36,
+  "start_level_m": 2592,
+  "above_outlet_km3": 800000,
+  "yr_63": 0.26,
+  "start_flow_Mm3s": 44.0,
+  "peak_flow_Mm3s": 295.06,
+  "crest_cut_yr": 0.03,
+  "flow_before_and_after_crest_Mm3s": [
+   62.1,
+   295.1
+  ],
+  "rim_km_to_seal": 13541,
+  "mean_wall_m": 1403,
+  "miles": [
+   223.5,
+   66.6
+  ]
+ },
+ "+ upper Missouri, Red, Texas: nearly all of the West and Plains | 800,000 km3 above the outlet | route falls none": {
+  "water_through_canyon_km3": 735732,
+  "ends": "Lees Ferry",
+  "lake_yr": 0.69,
+  "lees_yr": 0.74,
+  "start_level_m": 2592,
+  "above_outlet_km3": 800000,
+  "yr_63": 0.62,
+  "start_flow_Mm3s": 44.0,
+  "peak_flow_Mm3s": 369.56,
+  "crest_cut_yr": 0.69,
+  "flow_before_and_after_crest_Mm3s": [
+   10.8,
+   369.6
+  ],
+  "rim_km_to_seal": 13541,
+  "mean_wall_m": 1403,
+  "miles": [
+   223.5,
+   66.6
+  ]
+ },
+ "+ upper Missouri, Red, Texas: nearly all of the West and Plains | start 159 m over the outlet (Missoula's flow) | route falls all": {
+  "water_through_canyon_km3": 902947,
+  "ends": "Lees Ferry",
+  "lake_yr": 0.4,
+  "lees_yr": 0.45,
+  "start_level_m": 2452,
+  "above_outlet_km3": 420107,
+  "yr_63": 0.34,
+  "start_flow_Mm3s": 17.0,
+  "peak_flow_Mm3s": 278.29,
+  "crest_cut_yr": 0.05,
+  "flow_before_and_after_crest_Mm3s": [
+   31.5,
+   278.3
+  ],
+  "rim_km_to_seal": 13055,
+  "mean_wall_m": 1313,
+  "miles": [
+   223.5,
+   66.6
+  ]
+ },
+ "+ upper Missouri, Red, Texas: nearly all of the West and Plains | start 159 m over the outlet (Missoula's flow) | route falls none": {
+  "water_through_canyon_km3": 585211,
+  "ends": "Lees Ferry",
+  "lake_yr": 4.73,
+  "lees_yr": 4.79,
+  "start_level_m": 2452,
+  "above_outlet_km3": 420107,
+  "yr_63": 4.73,
+  "start_flow_Mm3s": 17.0,
+  "peak_flow_Mm3s": 330.92,
+  "crest_cut_yr": 4.73,
+  "flow_before_and_after_crest_Mm3s": [
+   0.2,
+   330.9
+  ],
+  "rim_km_to_seal": 13055,
+  "mean_wall_m": 1313,
+  "miles": [
+   223.5,
+   66.6
+  ]
+ }
+}

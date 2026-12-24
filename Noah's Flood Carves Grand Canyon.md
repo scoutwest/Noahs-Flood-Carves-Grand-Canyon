@@ -12,15 +12,17 @@
 
 ---
 
-## 0. Where things stand (2026-12-24, after the grinding test)
+## 0. Where things stand (2026-12-24, after the drain-time test)
 
 **Start here.** Section 8 is the current model. Dead ends and earlier versions are kept, word for word, in [Set-aside ideas and lab notebook](<Set-aside ideas and lab notebook.md>), with what would bring each one back.
 
 **Working example:** 600,000 km3 of Flood water draining over about 5 years, cutting everything from the rim, limestone included. It reaches the lake in 5.4 years and Lees Ferry in 7.0. No valley cut beforehand is needed. **The water itself is granted, not explained.**
 
+**Recommended replacement, not yet adopted:** 800,000 km3 over about 2 years. It reaches Lees Ferry in 2.2 years and survives more of the bad cases, for a third more water (8.3).
+
 | Blocker | Now | Why |
 |---|---|---|
-| **Source of the water** | **Open. The main blocker, with no lead.** What a source must do is now listed in 8.12; no idea meets it | At least 470,000 km3 is needed from the rim; about 150,000 even with every input at its most helpful measured value (8.3) |
+| **Source of the water** | **Open. The main blocker, with no lead.** What a source must do is listed in 8.12; no idea meets it | At least 470,000 km3 is needed from the rim; about 150,000 even with every input at its most helpful measured value. **It need not last 5 years:** 1 to 2 will do, for 540,000 km3 or less (8.3). That cuts the brake needed from about 280 times to 57-114. It does not supply a source, and a bigger catchment does not help (8.12) |
 | **Basement rock left standing as a ledge** | **Open, but smaller than we said** | The basement is only the bottom eighth of the canyon wall. If it stalls, the wall above is still cut to Lees Ferry in about 9 years. The question is the ledge, which holds up the river behind it. At Ricobayo's rate of removing rock, 600,000 km3 clears 12.5 slow miles, only just clears or just misses 60.5, and cannot clear all 74. **Grinding by passing rubble does not help: it is about 100 times too slow or worse** in most cases. Crack dips are known for 13.5 miles (8.8) |
 | **A long flood that keeps cutting fast** | **Weakened** | The scenario needs about half our law's pace. Small floods managed a tenth. Grand Coulee probably beat the law, but could be as low as a quarter of it if every recorded flood was needed (8.8) |
 | Small falls in the limestone | Open | Without them the need rises to about 670,000 km3 (8.6) |
@@ -194,7 +196,7 @@ The model reports these regardless of outcome:
 
 ## 8. The model today
 
-Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 6 min), `model/grind.py` (grinding, rubble and Ricobayo's pace), `model/least_water.py`, `model/lava_dams.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
+Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 6 min), `model/grind.py` (grinding, rubble and Ricobayo's pace), `model/fast_drain.py` (drain time, bad cases combined), `model/catchment.py` (bigger catchments, brake; terrain from `model/fetch_dem_continent.py`), `model/least_water.py`, `model/lava_dams.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
 
 ### 8.1 The idea
 
@@ -241,6 +243,54 @@ The leading waterfall is held to heights seen in the check gorges, **9-54 m**. T
 | Same, plucking at 0.3 of Canyon Lake's rate | 840,000 |
 
 **So a ready-made valley saves only about 5 percent of the water.** The scenario no longer has to find one. What it must explain instead is how the water stood above the 2,300 m crest until the cut was through.
+
+**How fast could it drain?** (`model/fast_drain.py`, 15 percent steps, all rock from the rim.) Drain time is the time for 63 percent to leave. **Beyond** marks a starting flow above Missoula's, about 17 million m3/s, the largest flood known.
+
+| Drain time | Least water, km3 | Lees Ferry reached | Starting flow, million m3/s | |
+|---|---:|---:|---:|---|
+| 5 years | 470,000 | 12.8 yr | 3.0 | |
+| 3 years | 470,000 | 9.0 yr | 5.0 | |
+| 2 years | 470,000, only just; 540,000 to be safe | 8.1 yr; about 4 | 7.4; 8.6 | |
+| 1.5 years | 540,000 | 3.7 yr | 11 | |
+| 1 year | 540,000 | 3.0 yr | 17 | Equals Missoula |
+| 6 months | 620,000 | 1.7 yr | 39 | **Beyond** |
+| 3 months | 710,000-950,000 | 0.9 yr | 91-120 | **Beyond** |
+
+So the 5 years came from our example, not from the canyon. **One year is about the limit inside known floods.** (The 3-month range: the boulder table stops at about 30 million m3/s. Holding it there gives 950,000; extending it gives 710,000.)
+
+**Faster floods lean harder on our law.** In Baynes et al.'s flume, ten times the flow did not move falls faster; the channel widened. Least water, km3:
+
+| Case | 5 yr | 2 yr | 1 yr |
+|---|---:|---:|---:|
+| As above | 470,000 | 470,000 | 540,000 |
+| Channel free to widen past 5 km | 470,000 | 540,000 | 710,000, **beyond** |
+| Falls never faster than 760 m/day (our example's start) | 470,000 | 540,000 | 710,000, **beyond** |
+| Half our cutting pace | 620,000 | 710,000 | 820,000, **beyond** |
+| Falls never faster than 85 m/day (Canyon Lake's peak) | 2,500,000 | **Fails at 2,500,000** | **Fails at 2,500,000** |
+
+So if the flume result holds for jointed rock, the 1-year flood is lost. If falls cannot beat Canyon Lake's peak, everything is.
+
+**Which working example?** Four bad cases: half pace (H), 760 m/day limit (S), no falls in the limestone (N), 60.5 slow basement miles at 0.05 (B). All 15 combinations were run.
+
+| | 600,000 over 5 yr (now) | **800,000 over 2 yr** | 800,000 over 5 yr | 1,000,000 over 2 yr |
+|---|---|---|---|---|
+| Starting flow, million m3/s | 3.8 | 12.7 | 5.1 | 15.8 |
+| Lees Ferry reached | 7.0 yr | 2.2 yr | 4.6 yr | 1.7 yr |
+| One bad case at a time | H, S pass; **N, B fail** | **All 4 pass** | All 4 pass | All 4 pass |
+| Pairs that pass, of 6 | HS | HS, SN | HS, HN, SN, SB | HS, HN, SN, SB, NB |
+| Threes that pass, of 4 | none | none | HSN | HSN, SNB |
+| All four together | Fails | Fails | Fails | Fails |
+| **Combinations passed, of 15** | **3** | **6** | **9** | **11** |
+| All 74 basement miles at 0.05 / 0.11 | Fails / fails | Fails / fails | Fails / **passes** | Fails / **passes** |
+| Limit of 85 m/day | Fails | Fails | Fails | Fails |
+| 120 random draws of the other inputs, both canyons cut | 9 | 18 | 20 | not run |
+| Crest cut through | 5.4 yr | 1.7 yr | 3.7 yr | 1.3 yr |
+
+(The 760 limit is the 5-year example's own starting speed, so it passes that test for free. 600,000 km3 over 2 years passes only S. 800,000 over 1 year passes 3, all **beyond** Missoula.)
+
+- **The extra water makes it sturdier, not the speed.** At the same 800,000 km3, 5 years beats 2.
+- **Recommended: 800,000 km3 over 2 years.** *Gain:* it survives every one of the four alone, needs high water for 1.7 years instead of 5.4, and needs under half the brake. *Price:* a third more water with no source, a starting flow three times higher, and more trust in our law at flows no one has measured. It still fails if all 74 basement miles are slow.
+- If only the cutting mattered, 800,000 over 5 years would be the choice. The water is the bigger problem, so the shorter hold wins.
 
 **Could it need much less?** Not inside the measured ranges (`model/least_water.py`, 10 percent steps, all rock from the rim):
 
@@ -546,9 +596,9 @@ Ricobayo also **supports 8.4**: strong jointed granite broke at a fall at 9-109 
 The last row now uses the real pre-dam daily flows (USGS gauge, 1922-62) in place of a flow quoted from memory. **That made it worse:** the limit was 0.15 m before. Columns of lava are usually wider than that, and outburst deposits hold boulders over 10 m across. Cooling time is extra.
 
 ### 8.9 What still counts against the scenario
-1. **The water supply.** 470,000 km3 is about 1.4 km deep over the plateau, and nothing in the terrain could hold it. A valley 5 km wide would drain most of such a sheet in weeks, but the model needs it to last about 2-15 years. Every brake tried has failed (8.11).
+1. **The water supply.** 470,000 km3 is about 1.4 km deep over the plateau, and nothing in the terrain could hold it. A valley 5 km wide would drain most of such a sheet in weeks, but the model needs it to last at least about 1 year (8.3). Every brake tried has failed (8.11).
 2. **A long flood may slow down.** Below about half our law's pace, 600,000 km3 does not finish. **The basement is the likeliest place. It would not stop the wall above, but could leave a ledge that dams the river.** At Ricobayo's rate of rock removal, 600,000 km3 cannot clear all 74 miles, and is borderline for the 60.5 with no crack dips. Grinding does not rescue it (8.8).
-3. **Duration is OUT-OF-RANGE.** The peak, about 3.8 million m3/s, is inside the record (Missoula, about 17 million), but those floods lasted days to months.
+3. **Duration is OUT-OF-RANGE.** The peak, 3.8 million m3/s (12.7 in the recommended example), is inside the record (Missoula, about 17 million), but those floods lasted days to months. Even a 1-year drain cuts for 3 years.
 4. **Falls in the limestone** are assumed (8.6).
 5. **The Gulf sediment** must also arrive in the short timescale, nearly all of it during the Flood stage.
 6. **Lava dams** (8.8).
@@ -572,7 +622,8 @@ Do not reopen these without new evidence. Details are in the notebook sections s
 | Idea | Result | Notebook |
 |---|---|---|
 | High rim with a self-cutting notch, to meter the water | Stalls or cuts too fast; 1 of 240 runs reached the lake, none finished | 11AB, 11AE |
-| Log jams or a slowly falling sea as the brake | Logs must slow the water about 250 times; the sea drowns the waterfall | 11Z |
+| Log jams or a slowly falling sea as the brake | Logs must slow the water about 280 times for a 5-year drain, 57 for 1 year, 29 for 6 months, with every other exit sealed; the sea drowns the waterfall | 11Z, 8.12 |
+| A bigger catchment behind the same outlet | Water leaves by other exits in minutes to hours. With 5,000 km or more of rim sealed, about 1 km high or more, it works only at 8 times Missoula's flow or more | 8.12 |
 | Water squeezed from fresh sediment | 50-500 times too slow | 11AE |
 | Rain or river inflow | Needs 70 m of rain a year over the plateau | 11AE |
 | Ice Age meltwater | Hundreds of times too small | 11G |
@@ -589,9 +640,9 @@ Do not reopen these without new evidence. Details are in the notebook sections s
 | Need | Amount | From |
 |---|---|---|
 | **Volume** | At least 470,000 km3; 570,000-1,200,000 if 60-74 miles of basement are slow | 8.3, 8.8 |
-| **How long** | Spread over about 2-15 years. All in one year takes about a third more | 8.3 |
-| **Flow** | Starts near 3.8 million m3/s. Below about 80,000 m3/s the falls stop breaking rock | 8.3 |
-| **Height** | Above the 2,300 m crest until the cut is through it, about 5 years. Over 60 percent of the water must pass in that time | 8.3 |
+| **How long** | Spread over **about 1-15 years**. One year takes about 540,000 km3 and starts at Missoula's flow; faster is beyond any known flood | 8.3 |
+| **Flow** | Starts at 3-17 million m3/s, set by the drain time. Below about 80,000 m3/s the falls stop breaking rock | 8.3 |
+| **Height** | Starts 50-160 m over the 2,293 m crest. The outlet stays above the next way out (1,759 m) until most of the water has passed: about **1.5-2.3 years for a 1-year drain**, 4.5-10 for a 5-year drain. Table below | below |
 | **Held in** | Every other way out blocked or higher: Telegraph Flat is at 1,715 m, the west side 1,759, the south 2,002, the east 2,063 | 8.1, 11AA |
 | **When** | After the layers were hard, the cliffs stood and the limestone lake had come and gone. Before the lava dams | 8.6, 8.8 |
 | **Below the cliffs** | Dry enough for a fall. Standing water at 550 m at Laughlin already raises the need to about 560,000 km3. **The sea must be gone before the flood starts** | 8.6 |
@@ -605,7 +656,48 @@ Do not reopen these without new evidence. Details are in the notebook sections s
 | Ocean water spills west into a deep dry basin, as may have refilled the Mediterranean. The only natural case we know of with enough water | **Fails on "below the cliffs" and "where it ends".** 470,000 km3 would fill a hole the size of Nevada 1.6 km deep. To rise under 200 m, the hole must cover 2.3 million km2. The whole region must then rise over 2 km. No evidence for any of it |
 | Open channels deep in the rock (what would reopen "squeezed water") | **Fails on volume.** Even draining a fifth of the rock's bulk takes a layer 7 km thick under the whole plateau. No such channels are mapped |
 
-**The hardest pair is height and time.** Anything that holds water above 2,300 m for years needs a closed rim, and today's land has none. Anything without a rim drains in days to weeks.
+**How long must the water stand high?** Correction: "about 5 years" was our example's figure. Two cases:
+
+| Drain time and water | Crest cut through, main fall only | Water gone by then | Outlet below 1,759 m | Water gone by then |
+|---|---:|---:|---:|---:|
+| 5 yr, 470,000 km3 | 8.2 yr | 81% | 9.9 yr | 86% |
+| 5 yr, 600,000 km3 (now) | 5.4 yr | 66% | 6.2 yr | 71% |
+| 2 yr, 470,000 km3 | 4.1 yr | 87% | 5.2 yr | 92% |
+| **2 yr, 800,000 km3** | **1.7 yr** | **57%** | **1.9 yr** | **62%** |
+| 1 yr, 540,000 km3 | 1.9 yr | 85% | 2.3 yr | 90% |
+| 6 months, 620,000 km3 (**beyond**) | 0.95 yr | 85% | 1.2 yr | 91% |
+| 3 months, 950,000 km3 (**beyond**) | 0.5 yr | 88% | 0.6 yr | 92% |
+
+- **If small falls also work on the route above the main fall**, the crest itself goes in 1-12 weeks. That helps less than it sounds: ground farther upstream still holds the outlet above 1,759 m for nearly as long (1.5 years instead of 1.6 for 800,000 over 2; limestone left out of both).
+- **With the least water, a shorter drain means more of it must pass while the outlet is high, not less.** Extra water is what lowers that share.
+
+**The brake, rerun** (`model/drain_logs.py`: 5 km valley, floor 1,710 m, level pool). With nothing slowing it, 63 percent leaves in 6-7 days even with every other exit sealed.
+
+| Times the outflow must be slowed, other exits sealed | 5 yr | 2 yr | 1 yr | 6 months |
+|---|---:|---:|---:|---:|
+| 228,000 km3 (11Z's 3,000 m) | 263 | 105 | 53 | 26 |
+| 540,000 km3 (4,210 m) | 284 | 114 | **57** | **29** |
+| 800,000 km3 (5,190 m, above every peak) | 303 | **124** | 62 | 31 |
+
+If the other exits are open, only 3-9 percent ever uses our valley, however much all are slowed. Slowing ours alone makes it 2 percent or less.
+
+**A bigger catchment** (`model/catchment.py`; public terrain tiles, about 2 km cells). Real drainage areas, one 5 km outlet at 2,293 m, 540,000 km3 above it. The Upper Colorado area comes out right (360,000 km2).
+
+| Behind the outlet | Area, thousand km2 | Sealed: 63% gone in | Starting flow, million m3/s | Real rim: share using our outlet | Rim to seal, km | Average wall |
+|---|---:|---:|---:|---:|---:|---:|
+| Upper and Little Colorado | 360 | 14 days | 563 | 0.3% | 3,290 | 1,100 m |
+| + Rio Grande | 481 | 20 days | 378 | 0.1% | 3,500 | 1,020 m |
+| + Rio Grande, Pecos, Great Basin | 984 | 2 months | 129 | 0.02% | 7,550 | 940 m |
+| + Platte, Kansas, Arkansas instead | 1,067 | 2 months | 111 | 0.01% | 5,660 | 1,560 m |
+| Nearly all the West and Plains | 2,893 | 11 months | 25 | 0.001% | 13,210 | 1,340 m |
+
+- **Do they meet? Not inside known floods.** Even the largest falls just short of 1 year, and starts beyond Missoula.
+- **It is worse once the outlet cuts down.** With the falls, outlet and pool solved together, every case that cuts both canyons peaks at **140-370 million m3/s**, 8 to 22 times Missoula. Starting at Missoula's flow, nothing smaller than the Plains case finishes, and that peaks at 154. These runs also spend water stored below the outlet: 560,000-1,270,000 km3 passes in all.
+- **The least wall that works** is the Plains case: about 5,000 km of rim, 1,340 m higher than today on average.
+- **What the open exits take.** With water 159 m over our outlet, the exits near Telegraph Flat carry about 50 times our flow. Sealing only those still leaves us 0.3 percent. On the Plains side, 3,400 km of rim averages 650 m high; it would carry about 26,000 times our flow.
+- **Limits:** level pool; real friction would slow water crossing the Plains, but not by a factor of thousands. Our 5 km outlet width is assumed, as in 11Z.
+
+**The hardest pair is still height and time.** A shorter drain makes the hold shorter and the brake 2.5-5 times weaker. **It does not give the water a source.** Anything that holds water above 2,300 m for a year or more needs a closed rim, and today's land has none.
 
 ---
 
@@ -668,6 +760,7 @@ Do not reopen these without new evidence. Details are in the notebook sections s
 - Lamb & Dietrich 2009 (above): **the toppling section has now been read.**
 - Cook et al. 2013 and later abstracts, Da'an River gorge. **Search summary only.** https://doi.org/10.1002/esp.3313
 - Area of Nevada, 286,000 km2: from memory.
+- Terrain Tiles, public elevation data on AWS (USGS 3DEP and others), used for the bigger catchments. https://registry.opendata.aws/terrain-tiles/
 
 **Earlier list, to be verified before use:**
 

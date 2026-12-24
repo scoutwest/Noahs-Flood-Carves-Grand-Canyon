@@ -1,0 +1,304 @@
+{
+ "areas": {
+  "colorado": 360,
+  "riogrande": 122,
+  "pecos": 113,
+  "greatbasin": 389,
+  "snake": 197,
+  "uppermissouri": 796,
+  "platte": 164,
+  "kansas": 151,
+  "arkansas": 392,
+  "red": 103,
+  "texas": 105
+ },
+ "runs": {
+  "Upper Colorado and Little Colorado": {
+   "area_thousand_km2": 360,
+   "rim_km": 3304,
+   "water_below_sill_km3": 106997,
+   "540000": {
+    "level_m": 3930,
+    "sealed": {
+     "above_sill_km3": 540000,
+     "by_outlet_km3": 540000,
+     "yr_63": 0.037,
+     "start_flow_Mm3s": 562.8
+    },
+    "open": {
+     "above_sill_km3": 540000,
+     "by_outlet_km3": 1586,
+     "yr_63": 0.00011,
+     "start_flow_Mm3s": 562.8
+    },
+    "rim_km_too_low": 3289,
+    "mean_wall_m": 1100,
+    "highest_wall_m": 2179
+   },
+   "800000": {
+    "level_m": 4653,
+    "sealed": {
+     "above_sill_km3": 800000,
+     "by_outlet_km3": 800000,
+     "yr_63": 0.032,
+     "start_flow_Mm3s": 974.4
+    },
+    "open": {
+     "above_sill_km3": 800000,
+     "by_outlet_km3": 2186,
+     "yr_63": 9.8e-05,
+     "start_flow_Mm3s": 974.4
+    },
+    "rim_km_too_low": 3304,
+    "mean_wall_m": 1818,
+    "highest_wall_m": 2902
+   }
+  },
+  "+ Rio Grande": {
+   "area_thousand_km2": 481,
+   "rim_km": 4005,
+   "water_below_sill_km3": 149979,
+   "540000": {
+    "level_m": 3549,
+    "sealed": {
+     "above_sill_km3": 540000,
+     "by_outlet_km3": 540000,
+     "yr_63": 0.054,
+     "start_flow_Mm3s": 378.3
+    },
+    "open": {
+     "above_sill_km3": 540000,
+     "by_outlet_km3": 767,
+     "yr_63": 6.5e-05,
+     "start_flow_Mm3s": 378.3
+    },
+    "rim_km_too_low": 3501,
+    "mean_wall_m": 1015,
+    "highest_wall_m": 2422
+   },
+   "800000": {
+    "level_m": 4091,
+    "sealed": {
+     "above_sill_km3": 800000,
+     "by_outlet_km3": 800000,
+     "yr_63": 0.047,
+     "start_flow_Mm3s": 648.0
+    },
+    "open": {
+     "above_sill_km3": 800000,
+     "by_outlet_km3": 1212,
+     "yr_63": 6.4e-05,
+     "start_flow_Mm3s": 648.0
+    },
+    "rim_km_too_low": 4002,
+    "mean_wall_m": 1409,
+    "highest_wall_m": 2964
+   }
+  },
+  "+ Great Basin": {
+   "area_thousand_km2": 749,
+   "rim_km": 7407,
+   "water_below_sill_km3": 322500,
+   "540000": {
+    "level_m": 3087,
+    "sealed": {
+     "above_sill_km3": 540000,
+     "by_outlet_km3": 540000,
+     "yr_63": 0.11,
+     "start_flow_Mm3s": 190.2
+    },
+    "open": {
+     "above_sill_km3": 540000,
+     "by_outlet_km3": 223,
+     "yr_63": 3.5e-05,
+     "start_flow_Mm3s": 190.2
+    },
+    "rim_km_too_low": 6113,
+    "mean_wall_m": 903,
+    "highest_wall_m": 3193
+   },
+   "800000": {
+    "level_m": 3442,
+    "sealed": {
+     "above_sill_km3": 800000,
+     "by_outlet_km3": 800000,
+     "yr_63": 0.095,
+     "start_flow_Mm3s": 331.1
+    },
+    "open": {
+     "above_sill_km3": 800000,
+     "by_outlet_km3": 396,
+     "yr_63": 3.7e-05,
+     "start_flow_Mm3s": 331.1
+    },
+    "rim_km_too_low": 6557,
+    "mean_wall_m": 1184,
+    "highest_wall_m": 3548
+   }
+  },
+  "+ Rio Grande, Pecos, Great Basin": {
+   "area_thousand_km2": 984,
+   "rim_km": 9139,
+   "water_below_sill_km3": 473222,
+   "540000": {
+    "level_m": 2905,
+    "sealed": {
+     "above_sill_km3": 540000,
+     "by_outlet_km3": 540000,
+     "yr_63": 0.17,
+     "start_flow_Mm3s": 128.8
+    },
+    "open": {
+     "above_sill_km3": 540000,
+     "by_outlet_km3": 94,
+     "yr_63": 2.1e-05,
+     "start_flow_Mm3s": 128.8
+    },
+    "rim_km_too_low": 7547,
+    "mean_wall_m": 938,
+    "highest_wall_m": 3011
+   },
+   "800000": {
+    "level_m": 3180,
+    "sealed": {
+     "above_sill_km3": 800000,
+     "by_outlet_km3": 800000,
+     "yr_63": 0.14,
+     "start_flow_Mm3s": 224.6
+    },
+    "open": {
+     "above_sill_km3": 800000,
+     "by_outlet_km3": 187,
+     "yr_63": 2.4e-05,
+     "start_flow_Mm3s": 224.6
+    },
+    "rim_km_too_low": 8004,
+    "mean_wall_m": 1152,
+    "highest_wall_m": 3286
+   }
+  },
+  "+ Platte, Kansas, Arkansas (Plains)": {
+   "area_thousand_km2": 1067,
+   "rim_km": 6977,
+   "water_below_sill_km3": 978894,
+   "540000": {
+    "level_m": 2847,
+    "sealed": {
+     "above_sill_km3": 540000,
+     "by_outlet_km3": 540000,
+     "yr_63": 0.19,
+     "start_flow_Mm3s": 110.9
+    },
+    "open": {
+     "above_sill_km3": 540000,
+     "by_outlet_km3": 42,
+     "yr_63": 1e-05,
+     "start_flow_Mm3s": 110.9
+    },
+    "rim_km_too_low": 5658,
+    "mean_wall_m": 1560,
+    "highest_wall_m": 2699
+   },
+   "800000": {
+    "level_m": 3100,
+    "sealed": {
+     "above_sill_km3": 800000,
+     "by_outlet_km3": 800000,
+     "yr_63": 0.16,
+     "start_flow_Mm3s": 194.9
+    },
+    "open": {
+     "above_sill_km3": 800000,
+     "by_outlet_km3": 95,
+     "yr_63": 1.3e-05,
+     "start_flow_Mm3s": 194.9
+    },
+    "rim_km_too_low": 6034,
+    "mean_wall_m": 1708,
+    "highest_wall_m": 2952
+   }
+  },
+  "+ all of these and Snake": {
+   "area_thousand_km2": 1888,
+   "rim_km": 11088,
+   "water_below_sill_km3": 1478328,
+   "540000": {
+    "level_m": 2610,
+    "sealed": {
+     "above_sill_km3": 540000,
+     "by_outlet_km3": 540000,
+     "yr_63": 0.45,
+     "start_flow_Mm3s": 47.9
+    },
+    "open": {
+     "above_sill_km3": 540000,
+     "by_outlet_km3": 16,
+     "yr_63": 8.7e-06,
+     "start_flow_Mm3s": 47.9
+    },
+    "rim_km_too_low": 9459,
+    "mean_wall_m": 1177,
+    "highest_wall_m": 2715
+   },
+   "800000": {
+    "level_m": 2756,
+    "sealed": {
+     "above_sill_km3": 800000,
+     "by_outlet_km3": 800000,
+     "yr_63": 0.38,
+     "start_flow_Mm3s": 84.6
+    },
+    "open": {
+     "above_sill_km3": 800000,
+     "by_outlet_km3": 37,
+     "yr_63": 1.2e-05,
+     "start_flow_Mm3s": 84.6
+    },
+    "rim_km_too_low": 9910,
+    "mean_wall_m": 1266,
+    "highest_wall_m": 2861
+   }
+  },
+  "+ upper Missouri, Red, Texas: nearly all of the West and Plains": {
+   "area_thousand_km2": 2893,
+   "rim_km": 14954,
+   "water_below_sill_km3": 2810477,
+   "540000": {
+    "level_m": 2497,
+    "sealed": {
+     "above_sill_km3": 540000,
+     "by_outlet_km3": 540000,
+     "yr_63": 0.89,
+     "start_flow_Mm3s": 24.7
+    },
+    "open": {
+     "above_sill_km3": 540000,
+     "by_outlet_km3": 5,
+     "yr_63": 5e-06,
+     "start_flow_Mm3s": 24.7
+    },
+    "rim_km_too_low": 13206,
+    "mean_wall_m": 1342,
+    "highest_wall_m": 2602
+   },
+   "800000": {
+    "level_m": 2592,
+    "sealed": {
+     "above_sill_km3": 800000,
+     "by_outlet_km3": 800000,
+     "yr_63": 0.74,
+     "start_flow_Mm3s": 44.0
+    },
+    "open": {
+     "above_sill_km3": 800000,
+     "by_outlet_km3": 12,
+     "yr_63": 7e-06,
+     "start_flow_Mm3s": 44.0
+    },
+    "rim_km_too_low": 13541,
+    "mean_wall_m": 1403,
+    "highest_wall_m": 2698
+   }
+  }
+ }
+}

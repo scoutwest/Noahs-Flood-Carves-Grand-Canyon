@@ -33,7 +33,7 @@ def basin(f=3, R=3.):
 def weir(h): return 1.7*np.maximum(h, 0)**1.5
 def valley(h, W=5000., S=6e-4, n=.04): h = np.maximum(h, 0); return W*np.minimum(weir(h), h**(5/3)*np.sqrt(S)/n)
 def drain(B, L0, kv=1., ko=1., W=5000.):
-    z, ar, P = B; g = np.arange(FL, 4400, 5.); o = np.argsort(z); zc, ac, az = z[o], np.cumsum(ar[o]), np.cumsum((ar*z)[o]); i = np.searchsorted(zc, g); i0 = np.maximum(i-1, 0); V = np.where(i > 0, g*ac[i0]-az[i0], 0); V -= V[0]
+    z, ar, P = B; g = np.arange(FL, max(4400, L0+10), 5.); o = np.argsort(z); zc, ac, az = z[o], np.cumsum(ar[o]), np.cumsum((ar*z)[o]); i = np.searchsorted(zc, g); i0 = np.maximum(i-1, 0); V = np.where(i > 0, g*ac[i0]-az[i0], 0); V -= V[0]
     Qv = valley(g-FL, W)/kv; Qo = np.array([(weir(v-P[:, 0])*P[:, 1]).sum() for v in g])/ko; k = (g[1:] <= L0) & (g[1:] > FL+10); dV = np.diff(V)[k]; q, u = ((Qv[1:]+Qv[:-1])/2)[k], ((Qo[1:]+Qo[:-1])/2)[k]
     dt = dV/(q+u); out = (q*dt)[::-1]; t = np.cumsum(dt[::-1]); c = np.cumsum(out); T = c[-1]
     return dict(water_km3=round(dV.sum()/1e9), by_valley_km3=round(T/1e9), share=round(T/dV.sum(), 3), yr_to_63pct=float(f"{np.interp(.632*T, c, t)/YR:.2g}"), yr_to_90pct=float(f"{np.interp(.9*T, c, t)/YR:.2g}"))

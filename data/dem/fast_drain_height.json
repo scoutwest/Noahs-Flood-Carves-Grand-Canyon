@@ -1,0 +1,130 @@
+{
+ "470,000 / 5 yr, route falls all": {
+  "ends": "Lees Ferry",
+  "lees_yr": 7.39,
+  "crest_yr": 0.23,
+  "crest_share_gone": 0.046,
+  "below_1759_yr": 6.38,
+  "below_1759_share_gone": 0.721
+ },
+ "470,000 / 5 yr, route falls none": {
+  "ends": "Lees Ferry",
+  "lees_yr": 7.76,
+  "crest_yr": 5.73,
+  "crest_share_gone": 0.682,
+  "below_1759_yr": 6.68,
+  "below_1759_share_gone": 0.737
+ },
+ "600,000 / 5 yr, route falls all": {
+  "ends": "Lees Ferry",
+  "lees_yr": 5.17,
+  "crest_yr": 0.18,
+  "crest_share_gone": 0.036,
+  "below_1759_yr": 4.55,
+  "below_1759_share_gone": 0.597
+ },
+ "600,000 / 5 yr, route falls none": {
+  "ends": "Lees Ferry",
+  "lees_yr": 5.4,
+  "crest_yr": 4.18,
+  "crest_share_gone": 0.567,
+  "below_1759_yr": 4.75,
+  "below_1759_share_gone": 0.614
+ },
+ "540,000 / 2 yr, route falls all": {
+  "ends": "Lees Ferry",
+  "lees_yr": 3.02,
+  "crest_yr": 0.09,
+  "crest_share_gone": 0.046,
+  "below_1759_yr": 2.54,
+  "below_1759_share_gone": 0.719
+ },
+ "540,000 / 2 yr, route falls none": {
+  "ends": "Lees Ferry",
+  "lees_yr": 3.27,
+  "crest_yr": 2.35,
+  "crest_share_gone": 0.69,
+  "below_1759_yr": 2.75,
+  "below_1759_share_gone": 0.747
+ },
+ "800,000 / 2 yr, route falls all": {
+  "ends": "Lees Ferry",
+  "lees_yr": 1.74,
+  "crest_yr": 0.07,
+  "crest_share_gone": 0.034,
+  "below_1759_yr": 1.49,
+  "below_1759_share_gone": 0.525
+ },
+ "800,000 / 2 yr, route falls none": {
+  "ends": "Lees Ferry",
+  "lees_yr": 1.87,
+  "crest_yr": 1.41,
+  "crest_share_gone": 0.505,
+  "below_1759_yr": 1.6,
+  "below_1759_share_gone": 0.552
+ },
+ "540,000 / 1 yr, route falls all": {
+  "ends": "Lees Ferry",
+  "lees_yr": 1.92,
+  "crest_yr": 0.06,
+  "crest_share_gone": 0.054,
+  "below_1759_yr": 1.53,
+  "below_1759_share_gone": 0.784
+ },
+ "540,000 / 1 yr, route falls none": {
+  "ends": "Lees Ferry",
+  "lees_yr": 2.16,
+  "crest_yr": 1.41,
+  "crest_share_gone": 0.756,
+  "below_1759_yr": 1.72,
+  "below_1759_share_gone": 0.82
+ },
+ "800,000 / 1 yr, route falls all": {
+  "ends": "Lees Ferry",
+  "lees_yr": 1.05,
+  "crest_yr": 0.04,
+  "crest_share_gone": 0.041,
+  "below_1759_yr": 0.88,
+  "below_1759_share_gone": 0.586
+ },
+ "800,000 / 1 yr, route falls none": {
+  "ends": "Lees Ferry",
+  "lees_yr": 1.14,
+  "crest_yr": 0.83,
+  "crest_share_gone": 0.566,
+  "below_1759_yr": 0.96,
+  "below_1759_share_gone": 0.617
+ },
+ "620,000 / 0.5 yr, route falls all": {
+  "ends": "Lees Ferry",
+  "lees_yr": 1.02,
+  "crest_yr": 0.03,
+  "crest_share_gone": 0.059,
+  "below_1759_yr": 0.79,
+  "below_1759_share_gone": 0.795
+ },
+ "620,000 / 0.5 yr, route falls none": {
+  "ends": "Lees Ferry",
+  "lees_yr": 1.18,
+  "crest_yr": 0.74,
+  "crest_share_gone": 0.773,
+  "below_1759_yr": 0.9,
+  "below_1759_share_gone": 0.836
+ },
+ "940,000 / 0.25 yr, route falls all": {
+  "ends": "Lees Ferry",
+  "lees_yr": 0.54,
+  "crest_yr": 0.01,
+  "crest_share_gone": 0.05,
+  "below_1759_yr": 0.28,
+  "below_1759_share_gone": 0.667
+ },
+ "940,000 / 0.25 yr, route falls none": {
+  "ends": "Lees Ferry",
+  "lees_yr": 0.7,
+  "crest_yr": 0.45,
+  "crest_share_gone": 0.835,
+  "below_1759_yr": 0.54,
+  "below_1759_share_gone": 0.884
+ }
+}

@@ -1,0 +1,131 @@
+{
+ "228,113 km3": {
+  "level_m": 2998,
+  "no_brake_others_sealed": {
+   "water_km3": 226910,
+   "by_valley_km3": 226910,
+   "share": 1.0,
+   "yr_to_63pct": 0.019,
+   "yr_to_90pct": 0.045
+  },
+  "no_brake_open": {
+   "water_km3": 226910,
+   "by_valley_km3": 19855,
+   "share": 0.088,
+   "yr_to_63pct": 0.01,
+   "yr_to_90pct": 0.053
+  },
+  "slowing_needed": {
+   "5 yr": {
+    "times": 263,
+    "check": 5.0,
+    "share_if_all_exits_slowed_alike": 0.088,
+    "share_if_only_ours_slowed": 0.012
+   },
+   "2 yr": {
+    "times": 105,
+    "check": 2.0,
+    "share_if_all_exits_slowed_alike": 0.088,
+    "share_if_only_ours_slowed": 0.013
+   },
+   "1 yr": {
+    "times": 53,
+    "check": 1.0,
+    "share_if_all_exits_slowed_alike": 0.088,
+    "share_if_only_ours_slowed": 0.015
+   },
+   "0.5 yr": {
+    "times": 26,
+    "check": 0.5,
+    "share_if_all_exits_slowed_alike": 0.088,
+    "share_if_only_ours_slowed": 0.018
+   }
+  }
+ },
+ "540,000 km3": {
+  "level_m": 4210,
+  "no_brake_others_sealed": {
+   "water_km3": 539408,
+   "by_valley_km3": 539407,
+   "share": 1.0,
+   "yr_to_63pct": 0.017,
+   "yr_to_90pct": 0.043
+  },
+  "no_brake_open": {
+   "water_km3": 539408,
+   "by_valley_km3": 21203,
+   "share": 0.039,
+   "yr_to_63pct": 0.0093,
+   "yr_to_90pct": 0.05
+  },
+  "slowing_needed": {
+   "5 yr": {
+    "times": 284,
+    "check": 5.0,
+    "share_if_all_exits_slowed_alike": 0.039,
+    "share_if_only_ours_slowed": 0.005
+   },
+   "2 yr": {
+    "times": 114,
+    "check": 2.0,
+    "share_if_all_exits_slowed_alike": 0.039,
+    "share_if_only_ours_slowed": 0.006
+   },
+   "1 yr": {
+    "times": 57,
+    "check": 1.0,
+    "share_if_all_exits_slowed_alike": 0.039,
+    "share_if_only_ours_slowed": 0.006
+   },
+   "0.5 yr": {
+    "times": 29,
+    "check": 0.5,
+    "share_if_all_exits_slowed_alike": 0.039,
+    "share_if_only_ours_slowed": 0.007
+   }
+  }
+ },
+ "800,000 km3": {
+  "level_m": 5189,
+  "no_brake_others_sealed": {
+   "water_km3": 798368,
+   "by_valley_km3": 798368,
+   "share": 1.0,
+   "yr_to_63pct": 0.016,
+   "yr_to_90pct": 0.041
+  },
+  "no_brake_open": {
+   "water_km3": 798368,
+   "by_valley_km3": 21862,
+   "share": 0.027,
+   "yr_to_63pct": 0.0088,
+   "yr_to_90pct": 0.049
+  },
+  "slowing_needed": {
+   "5 yr": {
+    "times": 303,
+    "check": 5.0,
+    "share_if_all_exits_slowed_alike": 0.027,
+    "share_if_only_ours_slowed": 0.003
+   },
+   "2 yr": {
+    "times": 124,
+    "check": 2.0,
+    "share_if_all_exits_slowed_alike": 0.027,
+    "share_if_only_ours_slowed": 0.004
+   },
+   "1 yr": {
+    "times": 62,
+    "check": 1.0,
+    "share_if_all_exits_slowed_alike": 0.027,
+    "share_if_only_ours_slowed": 0.004
+   },
+   "0.5 yr": {
+    "times": 31,
+    "check": 0.5,
+    "share_if_all_exits_slowed_alike": 0.027,
+    "share_if_only_ours_slowed": 0.005
+   }
+  }
+ }
+}

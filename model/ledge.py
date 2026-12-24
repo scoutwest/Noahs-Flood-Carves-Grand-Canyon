@@ -41,13 +41,13 @@ def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., grind=None
     lev = np.where(own, TOP, bed); own &= lev > bed+1; held = lev.copy()      # lev: rock standing now. held: what the main fall left, never cleared, so a step's height is not blended with rock it has already cut
     edge = np.flatnonzero(np.diff(np.r_[0, own.astype(int), 0])); ends = [(int(a), int(b)-1) for a, b in zip(edge[::2], edge[1::2])]; ends.sort(key=lambda e: -e[1])       # (upstream node, downstream node) of each ledge
     steps = [dict(X=min(e[1]*DX+DX, Lc), end=(ends[i+1][1]*DX+DX if i+1 < len(ends) else 0.), live=False, t=None) for i, e in enumerate(ends)]
-    area = lambda i, l: float(np.interp(l, c.LEV, R["A"][i])); y = L.start(p["shape"], p["top"], p["end"]); y0 = y.copy(); ny = len(y); F = np.zeros(ny); dec = np.exp(-p["alpha"]*DX/1000); Sg = np.logspace(-6, 0, 240); X = Lc; t = rock = 0.; C, ZL = [0.], [y[0]]; lake = lees = ledge_t = None; why = "time"; Fc = 0.; seen = n; left3 = None; worn = np.zeros(n); tools = np.zeros(n); lead = []; buried = [0., 0.]; ground = 0.
+    area = lambda i, l: float(np.interp(l, c.LEV, R["A"][i])); y = L.start(p["shape"], p["top"], p["end"]); y0 = y.copy(); ny = len(y); F = np.zeros(ny); dec = np.exp(-p["alpha"]*DX/1000); Sg = np.logspace(-6, 0, 240); X = Lc; t = rock = 0.; C, ZL = [0.], [y[0]]; lake = lees = ledge_t = crest_t = tele_t = None; up_ = np.maximum.accumulate(z); ic = x[np.argmax(z > 2200)]; it = x[np.argmax(up_ > 1759)]; why = "time"; Fc = 0.; seen = n; left3 = None; worn = np.zeros(n); tools = np.zeros(n); lead = []; buried = [0., 0.]; ground = 0.
     while True:
         Q = p["Qin"]+p["VF"]/p["tau"]*np.exp(-t/p["tau"])*(p["share"] if lake else 1); W = min(p["a"]*np.sqrt(Q), p["Wmax"]); q = Q/W; hc = (q*q/G)**(1/3); on = 9.81*q >= p["Pc"]; onb = 9.81*q >= Pcb; Rp = min(p["M"]*h.K*max(9810*hc-h.b.TAU_C, 0), p["Rcap"]/DAY); lim = float(w.sand(q, R["Sb"], p["d"]))/p["sandy"]*Q
         # --- below the cliffs: unchanged from model/limestone.py (small falls everywhere)
         S = np.zeros(ny); S[:-1] = np.maximum((y[:-1]-y[1:])/DX, 0); qc = np.maximum.accumulate(w.boulders(q, Sg, p["D"]))*W; cy = lambda s: np.interp(s, Sg, qc); B = W+2*(y0-y)/TAN; Fin = np.r_[Fc*p["burden"], F[:-1]]*dec; mk = p["Dcoarse"]*B*DX; lo, hi = np.zeros(ny), np.ones(ny)
         for _ in range(9): m = (lo+hi)/2; g = cy((1-m)*S) > Fin+m*S*Rp*mk; lo = np.where(g, m, lo); hi = np.where(g, hi, m)
-        E = np.where((S > 0) & (y > D["bed"]+.01) & on, lo*S*Rp, 0); rd = float((E*B).sum()*DX)
+        E = np.where((S > 0) & (y > D["bed"]+.01) & on & (p["falls"] != "none"), lo*S*Rp, 0); rd = float((E*B).sum()*DX)
         if rd > lim: E *= lim/rd; rd = lim
         F = np.minimum(Fin+E*mk, cy(S)); sand = max(lim-rd, 0); Fc = 0.
         def front(X, top, low, extra, v, bcap):
@@ -101,6 +101,8 @@ def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., grind=None
             new = max(s["X"]-v*dt_, stop) if s["X"] > stop else s["X"]; j = np.arange(int(np.ceil(new/DX)), min(int(np.ceil(s["X"]/DX))+1, n)); lev[j[(x[j] >= new)]] = bed[j[(x[j] >= new)]]; s["X"] = new
             if s["t"] is None and s["live"] and s["X"] <= s["end"]+1: s["t"] = t
         if track is not None: track.append((t/YR, X/MI, q, Rp*DAY, [(s["X"]/MI, v*DAY) for s, v, _ in mv]))
+        if crest_t is None and X <= ic: crest_t = t                # through the 2,293 m high ground; tele_t: no land left on the route above the lowest other way out (1,759 m on the rim map)
+        if tele_t is None and X <= it: tele_t = t
         if lake is None and X <= x[c.NM-1]: lake = t
         if lees is None and X <= 0: lees = t; left3 = p["VF"]*np.exp(-t/p["tau"])/1e9
         done = mode == "counter" or all(s["t"] is not None for s in steps)
@@ -111,6 +113,7 @@ def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., grind=None
     f = lambda v: round(float(v/YR), 1) if v is not None else None; km3 = sum(area(i, lev[i])-area(i, bed[i]) for i in range(n) if x[i] >= X)*DX/1e9
     o = dict(ends=why, wall_at_lake_yr=f(lake), wall_at_lees_yr=f(lees), all_cut_yr=f(ledge_t), wall_miles=round(float((Lc-X)/MI)), wall_rock_km3=round(rock/1e9), water_left_when_wall_done_km3=round(left3) if left3 else None, left_standing_km3=round(float(km3), 1),
         ledge_miles_left=round(float((own & (lev > bed+1)).sum()*DX/MI), 1), dam_at_little_colorado_m=round(float(lev[c.NM-1]-bed[c.NM-1])) if X <= x[c.NM-1] else None, dam_at_lees_ferry_m=round(float(lev[0]-bed[0])) if X <= 0 else None)
+    for nm, v in (("crest", crest_t), ("below_1759", tele_t)): o[nm+"_yr"] = round(float(v/YR), 2) if v else None; o[nm+"_share_gone"] = round(float(1-np.exp(-v/p["tau"])), 3) if v else None
     o["buried_share"] = round(buried[0]/buried[1], 2) if buried[1] else None
     if grind: o["ground_off_km3"] = round(ground/1e9, 2)
     return (o, lev, worn, tools) if keep else o
