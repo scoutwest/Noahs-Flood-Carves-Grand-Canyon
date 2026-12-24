@@ -2579,6 +2579,36 @@ With falls never faster than 85 m/day, none finishes. **The cutting works; the w
 
 > | Do old human sites sit on today's ground? | A farmstead on nearby Park Wash, at 1,743 m, has a tree-ring date of AD 1022. Little has worn away there in 1,000 years | Shortens the time |
 
+## 11AN. Main document text replaced after the plug-breaking test (2026-12-24), word for word
+
+What failed on the way: gravel plugs are not flushed (7-28 percent); rain alone does not remove dry plugs in 100 years (3-58 m of wear); an earlier break of any plug at Telegraph Flat stops the cut; rain after the plugs barely helps the missing boulder bed. Revive gravel plugs only with a steeper or deeper break-out flood.
+
+**A first search found no remains of the plugs, and the map of the lowest gap counts against one there (8.16).**
+
+and 5 m of rain a year; the plugs are the open question (8.15) |
+
+| **Basement rock left standing as a ledge** | **Weakened: cleared in the storm-river case** | A steady river has time to clear it: all 74 miles at Ricobayo's rate in 73-78 years.
+
+Plugged reservoir: not needed while the plugs hold |
+
+| Missing boulders | **Weakened** | A river gravel of the right size and position exists downstream (8.7) |
+
+The map of the lowest gap, Telegraph Flat, shows no remains (8.16), and wear since the Flood does not explain that (8.17).
+
+7. **Find the plugs (8.15, 8.16).** (0) Done: wear since the Flood does not explain the missing plug at Telegraph Flat (8.17). (a) Check the other 32 low gaps for banks of sand and gravel, with mud and matted plant debris, at Telegraph Flat and the other low exits. (b) Could currents pile sand that high? (c) What meters the outflow at the Kaibab?
+
+- **One break ends it.** The water would leave by that exit instead.
+
+| All 74 basement miles at 0.05 | 349 |
+
+**Verdict: no support for the plugs, and one result against them, at the gap that matters most.**
+
+The USGS map (Sable & Hereford 2004, 1:100,000) shows bedrock at the surface with thin, local stream deposits.
+
+Of 34 separate low places on the rim, one was checked on the map itself and one from a map legend. The rest are unchecked.
+
+**The result against a plug at Telegraph Flat stands.**
+
 ## 14. Gate Log
 
 > **Corrected in Section 11S:** this log tests only ways to raise the outlets or drop the crest by tectonics. A pre-cut valley at or below 1,798 m needs none of them. See the revised gate table in 11S.

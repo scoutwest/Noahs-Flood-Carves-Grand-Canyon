@@ -10,14 +10,9 @@
 **Formerly:** `Outline.md`, "Hopi Lake Breach Model" (renamed 2026-12-23)
 **Project folder:** `Global Flood Models\Grand Canyon`
 
-> **Open task for a new Claude session: check the "missing plugs" findings.** The plugged-reservoir scenario needs giant plugs in the low gaps of the rim, and a first search found no trace of them (8.16, 8.17). Unless Ray asks for something else, start here:
-> 1. Read [Check-missing-plugs](Check-missing-plugs.md): the claims, how to check each, the known weak spots and the fixed rules.
-> 2. Run `python -m model.check_plugs`, then `python -m model.check_plugs map`.
-> 3. Try to overturn each claim, and report it as confirmed, corrected or overturned.
-
 ---
 
-## 0. Where things stand (2026-12-24, after the plugged-reservoir test)
+## 0. Where things stand (2026-12-24, after the plug-breaking test)
 
 **Start here.** Section 8 is the current model. Dead ends and earlier versions are kept, word for word, in [Set-aside ideas and lab notebook](<Set-aside ideas and lab notebook.md>), with what would bring each one back.
 
@@ -27,18 +22,21 @@
 
 **New lead: a river that rain keeps refilling, not a pool that empties (8.13).** A steady 300,000 m3/s cuts both canyons in 48 years, inside premise P7 (years to decades). The sea supplies the water again and again, so no huge store, high rim or brake is needed. It also passes most of the slow-rock cases that stop the draining flood. **The price:** about 26 m of rain a year over the whole basin for decades, seen only at one spot on Earth for one year, and a valley already cut across the Kaibab.
 
-**Newest scenario: a plugged reservoir with rain (8.15).** Logs, brush and mud plug the low exits, the water stands above the Kaibab crest, lakes along the canyon burst from west to east, and rain tops it all up. With every rock input at its helpful end it cuts both canyons in **10 years on about 5 m of rain a year**, or in 4 years on 45. **No Kaibab valley is needed, and about 217,000 km3 is enough.** **The price:** plugs up to 760 m tall that hold for 9 years (mud alone fails; sand and gravel sealed with brush and mud could stand), something to meter the outflow, and favourable rock. With middle rock inputs it needs 77 m of rain a year, and only 1 of 120 random draws succeeds. The plain-language overview now tells a 4-year version of it, with higher water; the draining flood stays the working example here. **A first search found no remains of the plugs, and the map of the lowest gap counts against one there (8.16).**
+**Newest scenario: a plugged reservoir with rain (8.15).** Logs, brush and mud plug the low exits, the water stands above the Kaibab crest, lakes along the canyon burst from west to east, and rain tops it all up. With every rock input at its helpful end it cuts both canyons in **10 years on about 5 m of rain a year**, or in 4 years on 45. **No Kaibab valley is needed, and about 217,000 km3 is enough.** **The price:** plugs up to 760 m tall that hold for 9 years (mud alone fails; sand and gravel sealed with brush and mud could stand), something to meter the outflow, and favourable rock. With middle rock inputs it needs 77 m of rain a year, and only 1 of 120 random draws succeeds. The plain-language overview now tells a 4-year version of it, with higher water; the draining flood stays the working example here. **The missing plugs are now weakened as an objection (8.18):** if the plugs broke just after the crest was cut, late in year 4, the escaping water could carry off all the sand in the tall ones within about 10 weeks. That works for sand, not gravel, and such floods should have scarred the gaps.
+
+**Plugs first, rain after (8.19).** If the rain goes on for decades after the plugs break, the hard basement ledge is cleared too, all 74 miles, and no old Kaibab valley is needed. With helpful rock: 15 m of rain a year with 4-year plugs, or about 10 with plugs that hold 7 years.
 
 | Blocker | Now | Why |
 |---|---|---|
-| **Source of the water** | **Weakened: one lead, not solved** | *Draining pool:* still no source for 470,000 km3 or more (8.12). *Storm river:* the store, the rim and the brake all drop out. What is left is a climate question: 26 m of rain a year with middle inputs, 9 with the most helpful ones, against 8-13 in the wettest region today (8.13). *Plugged reservoir:* with helpful rock, 155,000 km3 held behind plugs, 44,000 in lakes and 5 m of rain a year; the plugs are the open question (8.15) |
-| **Basement rock left standing as a ledge** | **Weakened: cleared in the storm-river case** | A steady river has time to clear it: all 74 miles at Ricobayo's rate in 73-78 years. A total stall (0.004) still fails. For the draining flood it stays open: 600,000 km3 clears 12.5 slow miles, not 74 (8.8) |
+| **Source of the water** | **Weakened: one lead, not solved** | *Draining pool:* still no source for 470,000 km3 or more (8.12). *Storm river:* the store, the rim and the brake all drop out. What is left is a climate question: 26 m of rain a year with middle inputs, 9 with the most helpful ones, against 8-13 in the wettest region today (8.13). *Plugged reservoir:* with helpful rock, 155,000 km3 held behind plugs, 44,000 in lakes and 5 m of rain a year; whether the plugs could form and hold is the open question (8.15) |
+| **Basement rock left standing as a ledge** | **Weakened further: cleared in the storm-river case and now in the plugged case** | Rain has time to clear it: all 74 miles at Ricobayo's rate in 73-78 years (storm river), or 31-44 if plugs cut the crest first (8.19). A total stall (0.004) still fails. For the draining flood it stays open: 600,000 km3 clears 12.5 slow miles, not 74 (8.8) |
 | **A long flood that keeps cutting fast** | **Weakened further** | At a tenth of our law's pace the storm river still finishes, in 96 years. At 0.06, the slowest reading of Ricobayo, it takes 130, past our 100-year limit, unless the flow is larger. Capped at Canyon Lake's peak speed it takes 62. The draining flood needs about half our pace (8.8) |
 | Small falls in the limestone | **Weakened** | Not needed by the storm river: 81 years without them. The draining flood then needs about 670,000 km3 (8.6) |
 | Lava dams | **Weakened** | An error made our sum too harsh: the limit is blocks of 0.15 m, not 0.1. If the river ran 3 times today's flow for some 1,300 years, 0.2 m blocks clear (0.3 m if the channel stays narrow) (8.8) |
 | Gulf sediment timing | Open | No progress |
-| Low valley across the Kaibab | **Depends on the case** | Draining flood: not needed, but high water is. Storm river: **needed**, with its floor below about 1,690-1,705 m. **Tested twice: there is room for one, but neither the land nor the side canyons record one (8.14).** Now carried as a plain assumption. Plugged reservoir: not needed while the plugs hold |
-| Missing boulders | **Weakened** | A river gravel of the right size and position exists downstream (8.7) |
+| Low valley across the Kaibab | **Depends on the case** | Draining flood: not needed, but high water is. Storm river: **needed**, with its floor below about 1,690-1,705 m. **Tested twice: there is room for one, but neither the land nor the side canyons record one (8.14).** Now carried as a plain assumption. Plugged reservoir: not needed, **even when decades of rain follow**, if the plugs hold until the crest is cut (8.19) |
+| Missing boulders | **Weakened** | A river gravel of the right size and position exists downstream (8.7). Decades of rain help little with the missing bed near the cliffs (8.19) |
+| **Missing plugs** | **Weakened, not solved** | Late breaks can flush the sand (8.18). Still open: gravel would stay, no scar is mapped at Telegraph Flat, and no hill is shown to be plug material |
 | Thick beds, Marble Canyon, rapids past the cliffs | **Solved in the model** | 8.4, 8.5, 8.6 |
 
 | Gate | Status | Why |
@@ -205,7 +203,7 @@ The model reports these regardless of outcome:
 
 ## 8. The model today
 
-Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 6 min), `model/grind.py` (grinding, rubble and Ricobayo's pace), `model/fast_drain.py` (drain time, bad cases combined), `model/catchment.py` (bigger catchments, brake; terrain from `model/fetch_dem_continent.py`), `model/storm_river.py` (steady rain-fed river; run its parts side by side, about 10 min in all), `model/log_plugs.py` and `model/plugged.py` (plugged reservoir; its parts run side by side, 1-3.5 min each), `model/least_water.py`, `model/lava_dams.py`, `model/lava_wet.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
+Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 6 min), `model/grind.py` (grinding, rubble and Ricobayo's pace), `model/fast_drain.py` (drain time, bad cases combined), `model/catchment.py` (bigger catchments, brake; terrain from `model/fetch_dem_continent.py`), `model/storm_river.py` (steady rain-fed river; run its parts side by side, about 10 min in all), `model/log_plugs.py` and `model/plugged.py` (plugged reservoir; its parts run side by side, 1-3.5 min each), `model/plug_break.py` (plugs breaking and washing out), `model/gap_maps.py` (published maps at all 34 gaps, about 6 min), `model/plug_then_rain.py` (rain after the plugs; 4 parts), `model/plug_checks.py` (stress tests), `model/least_water.py`, `model/lava_dams.py`, `model/lava_wet.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
 
 ### 8.1 The idea
 
@@ -626,7 +624,7 @@ Three times today's flow stays below the largest old flood reported near Lees Fe
 8. **No boulder bed in the first 100 km** below the cliffs (8.7).
 9. **A lake with no beds of its own.** The Bidahochi beds stand at 1,805-2,250 m (He et al. 2026), above our 1,710 m lake. The lake is under 1 percent of the water, so the carving does not depend on it, but the direct evidence for P3 is for a higher, earlier lake (8.14).
 10. The final bed is set to today's river profile.
-11. **Plugs never seen at this size** (8.15): over 1,200 km of rim, up to 760 m tall, holding for about 9 years. The map of the lowest gap, Telegraph Flat, shows no remains (8.16), and wear since the Flood does not explain that (8.17).
+11. **Plugs never seen at this size** (8.15): over 1,200 km of rim, up to 760 m tall, holding for about 9 years. The map of the lowest gap, Telegraph Flat, shows no remains (8.16). Slow wear does not explain that (8.17); a late break can, for sand (8.18), but the break-out flood should have left a scar and none is mapped.
 
 ### 8.10 Next steps
 1. **Test the storm river (8.13).** (a) Valley across the Kaibab: treat as an assumption. The terrain has been searched (8.14); reopen only for new field evidence. (b) Ask whether any climate model with a warm ocean can hold 9-26 m of rain a year over 366,000 km2 for decades. (c) Check whether that rain would have cut up the rest of the plateau more than we see.
@@ -636,7 +634,7 @@ Three times today's flow stays below the largest old flood reported near Lees Fe
 4. **Look for a boulder bed** between the Grand Wash Cliffs and Hoover Dam, and get stone counts from the Bullhead Alluvium.
 5. **Block sizes in the lava-dam remnants.**
 6. Grinding rates for metre-size and cherty limestone.
-7. **Find the plugs (8.15, 8.16).** (0) Done: wear since the Flood does not explain the missing plug at Telegraph Flat (8.17). (a) Check the other 32 low gaps for banks of sand and gravel, with mud and matted plant debris, at Telegraph Flat and the other low exits. (b) Could currents pile sand that high? (c) What meters the outflow at the Kaibab?
+7. **Settle the plugs (8.18).** (a) Look for a flood scar or sand fan just outside the low gaps, Telegraph Flat and Show Low first: this is now the deciding test. (b) Ask of any scattered hill of loose gravel near a gap: do its stones come from inside the basin? (c) Could currents pile sand that high? (d) Why would the plugs wait until the crest was cut? (e) What meters the outflow at the Kaibab?
 
 ### 8.11 Tried and closed
 
@@ -940,7 +938,7 @@ Shorter means higher water and taller plugs. It does not mean more carving per k
 | No falls in the limestone | about 14 |
 | Half our cutting pace | 28 |
 | Grinding 2 percent per km | 39 |
-| All 74 basement miles at 0.05 | 349 |
+| All 74 basement miles at 0.05 | 349 (about 10 if the rain goes on for 36 years, 8.19) |
 | Falls never faster than 85 m/day | **Fails** |
 
 **It depends heavily on the helpful rock.** In the usual 120 random draws, with 13 m of rain a year, only **1 cut both canyons in 10 years, and 1 in 20**. The storm river managed 27 (in 100 years, on 26 m, with the valley granted). These are shares of the swept ranges, not probabilities.
@@ -948,7 +946,7 @@ Shorter means higher water and taller plugs. It does not mean more carving per k
 **What counts against it**
 - **Size, OUT-OF-RANGE.** The tallest natural dam known, Usoi in Tajikistan, is about 570-600 m, and is a rockslide, not mud. The tallest earth dam is 300 m. Beaver dams reach about 4-5 m. This needs up to 760 m, along 1,266 km of rim, with no failure for about 9 years.
 - **Natural dams rarely last.** Of 73 landslide dams that failed, 27 percent went within a day and about half within 10 days, mostly by water going over the top.
-- **One break ends it.** The water would leave by that exit instead.
+- **One early break ends it.** The water would leave by that exit instead. In the 4-year version a break even at 3.55 years stops the cut; after the crest is cut, at 3.58, it does no harm (8.18).
 - **The sand and gravel must arrive.** Currents do drop sand where a log jam slows them, but nothing shows piles this high.
 - **The funnel is assumed.** The release is taken as even. At 2,510 m the gap must be only about 50 m wide at first, with water leaving at some 38 m/s, and must not widen too fast. The one test of a gap that cuts itself failed (8.11).
 - **Standing water:** the reservoir stays high for about 9 of the 10 years.
@@ -967,7 +965,7 @@ About 31 percent of the plugged rim needs plugs that tall.
 
 | Imprint | Found | Verdict |
 |---|---|---|
-| Sand banks at **Telegraph Flat** (lowest gap, plug 949 m) | The USGS map (Sable & Hereford 2004, 1:100,000) shows bedrock at the surface with thin, local stream deposits. No thick bank of sand or gravel | **Against** |
+| Sand banks at **Telegraph Flat** (lowest gap, plug 949 m) | The USGS map (Sable & Hereford 2004, 1:100,000) shows bedrock at the surface with local stream deposits. A second map (Doelling 2008) calls them mostly sand, up to 36 m thick, in stream beds and low slopes. No thick bank of sand or gravel | **Against** |
 | Foreign gravel near Telegraph Flat | Quartzite cobbles at Kitchen Corral Wash, Wire Pass and Johnson Canyon; none on the Kaibab Plateau. The authors trace them to rocks just north, carried by streams (Hill et al. 2005) | Neutral |
 | Gravel along the Mogollon Rim, where the southern gaps are | Over 100 km of it on the divide, but its stones came from the south and west, not from inside the basin | Neutral |
 | Quartzite cobbles on Grand Mesa, Colorado | Real and foreign, but on a mesa top at about 3,000 m, above the reservoir. The author suggests an old river | Neutral |
@@ -976,9 +974,9 @@ About 31 percent of the plugged rim needs plugs that tall.
 | Shorelines lower down | Terraces with lime crusts at Wagon Box Draw, claimed as Hopi Lake shores (Austin et al. 2023), disputed by Oard | **Lead**, for Hopi Lake |
 | Lake mud | Bidahochi beds at 1,805-2,250 m (8.14) | **Lead**, for a lake there; nothing ties it to a level of 2,700 m |
 
-**Verdict: no support for the plugs, and one result against them, at the gap that matters most.** The two leads fit a lake in the Hopi basin, not a reservoir 400 m higher.
+**Verdict under this rule: no support for the plugs, and one result against them, at the gap that matters most.** The rule counted only slow wear. 8.18 adds a break-out flood, which weakens this result. The two leads fit a lake in the Hopi basin, not a reservoir 400 m higher.
 
-**Limits.** Of 34 separate low places on the rim, one was checked on the map itself and one from a map legend. The rest are unchecked. Most of the search used summaries, not full papers.
+**Limits.** Of 34 separate low places on the rim, one was checked on the map itself and one from a map legend. All 34 have since been sampled through a map database (8.18). Most of the search used summaries, not full papers.
 
 **Could wear since the Flood explain it?** Tested in 8.17: no.
 
@@ -1001,7 +999,87 @@ About 31 percent of the plugged rim needs plugs that tall.
 
 **Correction.** 8.16 first said wear of 437 m could remove the plug's remains along with the rock. It cannot: a higher gap means a shorter plug but more rock, and the total to remove stays 949 m.
 
-**What it leaves open.** Today's rates come from today's climate. Far heavier rain, or ground still soft just after the Flood, could wear faster, but it would need at least 12 times the fastest rate measured, over the whole district, and nothing found shows that. **The result against a plug at Telegraph Flat stands.**
+**What it leaves open.** Today's rates come from today's climate. Far heavier rain, or ground still soft just after the Flood, could wear faster, but it would need at least 12 times the fastest rate measured, over the whole district, and nothing found shows that. **So slow wear cannot remove a plug at Telegraph Flat.** These rates are for bedrock; a flood through loose sand is a different case, tested in 8.18.
+
+### 8.18 Could the plugs have broken and washed away? For sand, yes
+
+Ray's idea: many plugs broke within the four years and washed away within 100, leaving only scattered, disconnected hills. Code: `model/plug_break.py`, `model/gap_maps.py`, `model/plug_checks.py`. Results: files of the same names in `data/dem/`.
+
+**Rule, fixed before running.** It adds a break-out flood, which 8.16 left out; 8.16's own rule is unchanged.
+- *A, earliest break:* the 4-year run must still finish.
+- *B, flush:* plugs over 437 m, the ones 8.16 counts against us, must lose 90 percent of their material to water that is really there. Pass needs both 1 mm sand and 3 cm gravel; sand alone is "partly".
+- *C, 100 years:* what is left dry must wear away at rates measured on fresh loose deposits, fading as those did.
+
+**The key fact:** every plug over 437 m stands on ground below 2,263 m, lower than the 2,293 m crest. So the tall plugs are needed only until the crest is cut. After that, 92,000 km3 of water still stands between the crest and the lowest gap.
+
+| Test | Result | Verdict |
+|---|---|---|
+| **A.** Telegraph Flat breaks at 1 / 2 / 3 / 3.55 years | The cut stops at mile 58 / 115 / 186 / 222 of 290 | **Must hold 3.58 years** |
+| **A.** All break after the crest is cut (3.58 years) | Finishes at 4.0 years if 50,000 km3 still uses the canyon, 4.2 with 25,000; not finished with 12,000 | **Pass** |
+| **B.** Sand in the tall plugs (309 km3 in all) | 99-100 percent gone in 7-16 weeks, if each breaks with 20-100 m of water over its foot. 50,000 km3 is left for the canyon at 50 m, 78,000 at 20 m | **Pass** |
+| **B.** Gravel, 5 mm to 3 cm | Only 7-28 percent gone | **Fail** |
+| **C.** Rain alone on dry plugs, 100 years | 3-58 m worn, with a start of 1-4 m a year (Pinatubo) halving every 2-10 years. The tall plugs average 218 m thick or more | **Fail**, unless the rain never lets up |
+
+**Verdict: partly.** The missing plug at Telegraph Flat no longer counts firmly against the scenario, **if** the plug was mostly sand and broke after the crest was cut. So the four years fits; the 100 years is not needed for the tall plugs, and rain alone would not have done it.
+
+- **It holds up.** With 50 m or more of water, 98-100 percent of the sand still goes with a quarter of the slope, 2 mm sand, or the flow limited to 5 percent sand. With 20 m it drops to 65-95 percent.
+- **Why loose deposits differ from 8.17's rock:** at Pinatubo about 30 percent of the fresh deposits on the east side moved in one rainy season. At Mount St. Helens only about 12 percent of the avalanche had gone by the mid-1980s, half of that within hours.
+
+**Do scattered hills remain?** Rule, fixed before running: 169 map points round each of the 34 gaps; a candidate is loose or gravelly ground standing 30 m or more above its surroundings.
+
+| Found | Where | What the authors say | Verdict |
+|---|---|---|---|
+| Gravelly hills and ridge crests 30-115 m high, at 1,980-2,325 m | Near Show Low and west along the Mogollon Rim: 42 points at 2 gaps | **The right shape and place.** But the stones came from the south and southwest, and the old flow ran northeast, into the basin | Neutral |
+| Gravelly hills 34-76 m high | Western New Mexico (Fence Lake Formation) | Stones from volcanoes to the south | Neutral |
+| Young gravel, sand or dunes on hills | 3 of the 13 gaps with tall plugs, 11 of the 21 with shorter ones | Dunes, stream terraces, fans | Neutral. Flushed tall plugs and unflushed short ones would give this pattern, but so would high gaps lying near mountains. Noticed afterward, so not counted |
+| At Telegraph Flat | Two points, a landslide and wind-blown sand | Local | Neutral |
+
+**No hill is shown to be plug material.** The test for one is simple: its stones must come from inside the basin.
+
+**What counts against it**
+- **No scar.** At Telegraph Flat 50 m of water gives about 65 kW/m2 on the slope, and thousands at any fall, for weeks, over soft shale. That should have cut a channel or left a sand fan. The two maps show neither. This is now the main objection.
+- **Gravel hills in the way.** Near Show Low some stand at 1,980-2,170 m, close to the gap floor, where the flood would have run. They would have had to survive it.
+- **Timing is assumed.** Nothing yet explains why the plugs held at full depth and then broke as the water fell. Slopes do slump when water drops quickly, but that acts on the wet side only.
+- The sand must have gone somewhere below each gap. Two Wyoming gaps open into a basin with no outlet, where it should still lie.
+- The map database is coarse in places. At two or three Wyoming gaps it gave only buried rock, so those remain unchecked.
+
+**The six earlier claims, rechecked**
+
+| Claim | Now |
+|---|---|
+| 1. Telegraph Flat is the lowest gap, 1,714 m | **Confirmed** |
+| 2. No thick sand or gravel there | **Confirmed, detail corrected:** stream sand up to 36 m thick |
+| 3. Foreign gravels have ordinary sources | **Confirmed**, from more summaries |
+| 4. No shoreline near 2,700 m reported | **Confirmed** by one more search |
+| 5. Wear cannot explain the missing plug | **Corrected:** true for slow wear, not for a break-out flood through sand |
+| 6. Show Low needs a plug of about 690 m | **Confirmed**; its sand could be flushed too |
+
+### 8.19 Plugs first, rain after: the ledge is cleared and no old valley is needed
+
+Code: `model/plug_then_rain.py`. Results: `data/dem/plug_then_rain_*.json`. This joins 8.15 to 8.13: the plugged reservoir (2,700 m, helpful rock) cuts the Kaibab crest, the plugs break, and rain goes on alone.
+
+| Case | Plugs hold, years | Rain, m a year | All cut, years | Before |
+|---|---:|---:|---:|---|
+| No bad case | 3.6 | 9.5 | 4.4 | |
+| **All 74 basement miles at 0.05 / 0.04** | **3.8** | **15** | **31 / 39** | **Failed** in 4 years |
+| **Same** | **6.6** | **9.5** | **36 / 44** | 349 m in 10 years |
+| Same at 0.05, and blocks 0.65 m | 7.4 | 9.5 | 48 | |
+| Same at 0.05, and 36 percent boulders | 8.3 | 9.5 | 38 | |
+| Same at 0.05, rain halving every 20 years | 3.5-5.5 | 29 to start | 30 | |
+| Same, rain halving every 5 years | | **Fails**, 4-5 miles left | | |
+| Half our cutting pace | 9.0 | 9.5 | 12 | 28 m |
+| No falls in the limestone | 8.0 | 4.9 | 9 | 30 m in 4 years |
+| Never faster than 85 m/day | 14.7 | 46 | 19 | **Failed** |
+| Middle rock | 8.7 | 71 | 9.5 | |
+| All 74 miles at 0.004 (total stall) | | **Fails** | | **Failed** |
+
+(Least rain in 25 percent steps. Half-size time steps give the same years.)
+
+- **Gain.** The hard ledge no longer stops the plugged version, and the storm river no longer needs an older valley across the Kaibab. The canyon is there in 4 years; the ledge at its bottom goes in the next 30-40.
+- **Price.** Rain of 9.5-15 m a year for 30-40 years, against 8-13 in the wettest region today; the plugs; helpful rock.
+- **Not solved:** grinding of 2 percent a km. The cut finishes, but the plugs would have to hold 19-25 years.
+- **Missing boulder bed (8.7): little help.** At 10 m of rain a year the river needs about 150-400 years to move 100 km3 of 0.1-0.3 m stones on today's slope, and cannot move 0.65 m blocks.
+- **Not modelled:** the climate, and what so much rain does to the rest of the plateau.
 
 ---
 
@@ -1089,6 +1167,11 @@ About 31 percent of the plugged rim needs plugs that tall.
 - Godfrey et al. 2008, wear on Mancos Shale badlands, Utah. **Rates read.** https://wpg.forestry.oregonstate.edu/sites/default/files/seminars/2008_Godfreyetal.pdf
 - Sediment in small reservoirs, Little Colorado basin, USGS Water-Supply Paper 1110-D. **Chinle rate read** (over 2 acre-feet per square mile a year, about 1 mm). https://pubs.usgs.gov/wsp/1110d/report.pdf
 - McFadden et al., Road Kill site, BLM Utah Cultural Resource Series 32; page 26 gives the AD 1022 date for site 42KA6293 near Kanab (Nash 2013). **Those passages read.**
+- Doelling 2008, geologic map of the Kanab quadrangle, Utah Geological Survey MP 08-2DM. **Only the unit at Telegraph Flat read, through Macrostrat.** https://macrostrat.org Macrostrat's map database (CC-BY 4.0) was also used for all 34 gaps.
+- Pierson et al. and Janda et al., in *Fire and Mud* (Pinatubo). **Key passages read.** https://pubs.usgs.gov/pinatubo/pierson/ and https://pubs.usgs.gov/pinatubo/janda/ The peak of 4 million m3 per km2 a year is from a **search summary only.**
+- Major et al. 2000, sediment yield at Mount St. Helens, *Geology*. **Search summary only.**
+- Forney 2023 (thesis), source and flow direction of the Rim gravels. **Search summary only.** https://openknowledge.nau.edu/id/eprint/6290/
+- Fence Lake Formation, New Mexico (McLellan et al. 1982; NMGS Guidebook 45). **Search summary only.** https://nmgs.nmt.edu/publications/guidebooks/downloads/45/45_p0047_p0077.pdf
 - World tree count (5 trillion) and brush (0.2 km3): from the user. Wood per tree (0.18 m3), density and friction of mud: assumed.
 
 **Earlier list, to be verified before use:**
@@ -1110,6 +1193,7 @@ About 31 percent of the plugged rim needs plugs that tall.
 | Amount and drain time of the Flood water `[F]` | Everything |
 | Storm river: steady rain for decades, OUT-OF-RANGE in area and duration; a valley across the Kaibab below about 1,700 m `[F]`, looked for and not found | 8.13, 8.14 |
 | Plugged reservoir: sand and gravel plugs, sealed with brush and mud, up to 760 m tall holding about 9 years, OUT-OF-RANGE; an evenly metered outflow; 20 lakes of Hopi Lake's size along the canyon; three rock inputs at their helpful ends together `[F]` | 8.15 |
+| Plugs mostly of sand, all holding until the crest is cut and breaking soon after; heavy rain going on for 30-40 years `[F]` | 8.18, 8.19 |
 | Plucking rate from one short flood, held for years `[D]`, OUT-OF-RANGE in duration | 8.8 |
 | Grinding of 2 percent per km for 0.65 m boulders `[D]`, extrapolated from pebbles | 8.3 |
 | Small falls along the rapids and in the limestone `[F]` | 8.4, 8.6 |

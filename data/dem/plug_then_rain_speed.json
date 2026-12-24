@@ -1,0 +1,44 @@
+{
+ "never faster than 85 m/day, plugs 4.0 yr": {
+  "least_rain": null,
+  "at_rain": 139,
+  "ends": "finished",
+  "crest_yr": 12.87,
+  "all_cut_yr": 16.7,
+  "wall_miles": 290,
+  "ledge_miles_left": 0.0
+ },
+ "never faster than 85 m/day, plugs 10.0 yr": {
+  "least_rain": null,
+  "at_rain": 139,
+  "ends": "finished",
+  "crest_yr": 12.77,
+  "all_cut_yr": 16.6,
+  "wall_miles": 290,
+  "ledge_miles_left": 0.0
+ },
+ "never faster than 85 m/day, plugs 15.0 yr": {
+  "least_rain": 45.5,
+  "crest_yr": 14.7,
+  "all_cut_yr": 18.8
+ },
+ "pace 0.5, plugs 4.0 yr": {
+  "least_rain": 138.8,
+  "crest_yr": 3.92,
+  "all_cut_yr": 5.0
+ },
+ "pace 0.5, plugs 10.0 yr": {
+  "least_rain": 9.5,
+  "crest_yr": 9.01,
+  "all_cut_yr": 11.7
+ },
+ "pace 0.1, plugs 10.0 yr": {
+  "least_rain": null,
+  "at_rain": 139,
+  "ends": "finished",
+  "crest_yr": 19.38,
+  "all_cut_yr": 25.6,
+  "wall_miles": 290,
+  "ledge_miles_left": 0.0
+ }
+}

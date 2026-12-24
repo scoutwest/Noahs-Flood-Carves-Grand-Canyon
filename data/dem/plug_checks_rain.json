@@ -1,0 +1,86 @@
+{
+ "half step: 74 miles at 0.05, plugs 4.0, rain 14.9": {
+  "ends": "finished",
+  "crest_yr": 3.83,
+  "all_cut_yr": 31.3,
+  "wall_miles": 290,
+  "ledge_miles_left": 0.0
+ },
+ "half step: 74 miles at 0.04, plugs 4.0, rain 14.9": {
+  "ends": "finished",
+  "crest_yr": 3.83,
+  "all_cut_yr": 38.5,
+  "wall_miles": 290,
+  "ledge_miles_left": 0.0
+ },
+ "blocks 0.65 m too, plugs 4.0, rain 14.9, 74 miles at 0.05": {
+  "ends": "finished",
+  "crest_yr": 4.77,
+  "all_cut_yr": 36.7,
+  "wall_miles": 290,
+  "ledge_miles_left": 0.0
+ },
+ "grinding 2% too, plugs 4.0, rain 14.9, 74 miles at 0.05": {
+  "ends": "finished",
+  "crest_yr": 19.26,
+  "all_cut_yr": 38.9,
+  "wall_miles": 290,
+  "ledge_miles_left": 0.0
+ },
+ "36% boulders too, plugs 4.0, rain 14.9, 74 miles at 0.05": {
+  "ends": "finished",
+  "crest_yr": 7.74,
+  "all_cut_yr": 32.4,
+  "wall_miles": 290,
+  "ledge_miles_left": 0.0
+ },
+ "half pace too, plugs 4.0, rain 14.9, 74 miles at 0.05": {
+  "ends": "finished",
+  "crest_yr": 11.82,
+  "all_cut_yr": 63.5,
+  "wall_miles": 290,
+  "ledge_miles_left": 0.0
+ },
+ "half step: 74 miles at 0.05, plugs 10.0, rain 9.5": {
+  "ends": "finished",
+  "crest_yr": 6.59,
+  "all_cut_yr": 35.9,
+  "wall_miles": 290,
+  "ledge_miles_left": 0.0
+ },
+ "half step: 74 miles at 0.04, plugs 10.0, rain 9.5": {
+  "ends": "finished",
+  "crest_yr": 6.59,
+  "all_cut_yr": 44.3,
+  "wall_miles": 290,
+  "ledge_miles_left": 0.0
+ },
+ "blocks 0.65 m too, plugs 10.0, rain 9.5, 74 miles at 0.05": {
+  "ends": "finished",
+  "crest_yr": 7.4,
+  "all_cut_yr": 47.5,
+  "wall_miles": 290,
+  "ledge_miles_left": 0.0
+ },
+ "grinding 2% too, plugs 10.0, rain 9.5, 74 miles at 0.05": {
+  "ends": "finished",
+  "crest_yr": 25.46,
+  "all_cut_yr": 48.5,
+  "wall_miles": 290,
+  "ledge_miles_left": 0.0
+ },
+ "36% boulders too, plugs 10.0, rain 9.5, 74 miles at 0.05": {
+  "ends": "finished",
+  "crest_yr": 8.27,
+  "all_cut_yr": 38.3,
+  "wall_miles": 290,
+  "ledge_miles_left": 0.0
+ },
+ "half pace too, plugs 10.0, rain 9.5, 74 miles at 0.05": {
+  "ends": "finished",
+  "crest_yr": 10.37,
+  "all_cut_yr": 74.1,
+  "wall_miles": 290,
+  "ledge_miles_left": 0.0
+ }
+}

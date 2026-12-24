@@ -1,0 +1,3265 @@
+[
+ {
+  "gap_m": 1751,
+  "plug_m": 949,
+  "lat": 37.081475648860525,
+  "lon": -112.18139648437501,
+  "points": 169,
+  "loose": 56,
+  "top_units": [
+   [
+    "Alluvium",
+    36
+   ],
+   [
+    "Moenkopi Formation, Timpoweap Member",
+    27
+   ],
+   [
+    "Harrisburg Member",
+    16
+   ],
+   [
+    "Lamb Point Tounge, Navajo Sandstone",
+    11
+   ],
+   [
+    "Navajo Sandstone",
+    11
+   ],
+   [
+    "Moenkopi Formation, Shnabkaib Member",
+    9
+   ]
+  ],
+  "loose_hills": {
+   "Slumps, landslides, and colluvial deposits |  | Holocene/Late Pleistocene": [
+    [
+     37.171,
+     -112.136,
+     1754,
+     38
+    ]
+   ],
+   "Mixed eolian and alluvial deposits |  | Holocene/Late Pleistocene": [
+    [
+     37.189,
+     -112.181,
+     1961,
+     58
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2037,
+  "plug_m": 663,
+  "lat": 34.24359472969738,
+  "lon": -110.15991210937501,
+  "points": 169,
+  "loose": 39,
+  "top_units": [
+   [
+    "Cretaceous sedimentary rocks",
+    61
+   ],
+   [
+    "Permian sedimentary rocks",
+    43
+   ],
+   [
+    "Holocene to middle Pliocene basaltic rocks",
+    21
+   ],
+   [
+    "Pliocene to middle Miocene deposits",
+    20
+   ],
+   [
+    "Oligocene to Paleocene[?] sedimentary rocks",
+    19
+   ],
+   [
+    "Permian to Pennsylvanian sedimentary rocks",
+    4
+   ]
+  ],
+  "loose_hills": {
+   "Oligocene to Paleocene[?] sedimentary rocks | Major:{conglomerate,sandstone} | Rupelian/Danian": [
+    [
+     34.172,
+     -110.272,
+     2057,
+     62
+    ],
+    [
+     34.172,
+     -110.25,
+     2061,
+     87
+    ],
+    [
+     34.19,
+     -110.272,
+     2115,
+     73
+    ],
+    [
+     34.208,
+     -110.115,
+     2102,
+     108
+    ],
+    [
+     34.226,
+     -110.272,
+     2126,
+     53
+    ],
+    [
+     34.262,
+     -110.205,
+     2087,
+     75
+    ]
+   ],
+   "Oligocene to Paleocene[?] sedimentary rocks | sedimentary, conglomerate, sandstone | Oligocene/Paleocene": [
+    [
+     34.244,
+     -110.227,
+     2076,
+     33
+    ],
+    [
+     34.244,
+     -110.205,
+     2084,
+     68
+    ],
+    [
+     34.28,
+     -110.295,
+     2166,
+     94
+    ],
+    [
+     34.28,
+     -110.272,
+     2096,
+     40
+    ]
+   ],
+   "Pliocene to middle Miocene deposits | Major:{conglomerate,sandstone}, Minor:{mudstone,siltstone,limestone,gypsum} | Gelasian/Burdigalian": [
+    [
+     34.298,
+     -110.182,
+     1987,
+     34
+    ],
+    [
+     34.316,
+     -110.295,
+     2073,
+     67
+    ],
+    [
+     34.316,
+     -110.272,
+     2042,
+     52
+    ],
+    [
+     34.334,
+     -110.25,
+     1984,
+     32
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2043,
+  "plug_m": 657,
+  "lat": 35.93354064249312,
+  "lon": -107.43530273437501,
+  "points": 169,
+  "loose": 34,
+  "top_units": [
+   [
+    "Kirtland and Fruitland Formations",
+    49
+   ],
+   [
+    "Nacimiento Formation",
+    47
+   ],
+   [
+    "Lewis Shale",
+    45
+   ],
+   [
+    "Ojo Alamo Formation",
+    10
+   ],
+   [
+    "Cliff House Sandstone",
+    7
+   ],
+   [
+    "Pictured Cliffs Sandstone",
+    6
+   ]
+  ],
+  "loose_hills": {
+   "Ojo Alamo Formation | Major:{conglomerate sandstone,shale} | Paleocene/Paleocene": [
+    [
+     35.934,
+     -107.39,
+     2084,
+     32
+    ]
+   ],
+   "Nacimiento Formation | Major:{sandstone,shale,conglomerate} | Paleocene/Paleocene": [
+    [
+     35.97,
+     -107.48,
+     2086,
+     44
+    ],
+    [
+     36.024,
+     -107.57,
+     2088,
+     45
+    ]
+   ],
+   "San Jose Formation | Major:{claystone,sandstone}, Incidental:{conglomerate} | Eocene/Eocene": [
+    [
+     36.024,
+     -107.345,
+     2220,
+     79
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2082,
+  "plug_m": 618,
+  "lat": 41.63186741069748,
+  "lon": -107.96264648437501,
+  "points": 169,
+  "loose": 43,
+  "top_units": [
+   [
+    "Main body of Wasatch Formation",
+    78
+   ],
+   [
+    "Main Body",
+    24
+   ],
+   [
+    "Wasatch Formation - Cathedral Bluffs Tongue",
+    16
+   ],
+   [
+    "Tipton Shale Member or Tongue",
+    10
+   ],
+   [
+    "Cathedral Bluffs Tongue",
+    8
+   ],
+   [
+    "Tipton Shale Member",
+    8
+   ]
+  ],
+  "loose_hills": {
+   "Wasatch Formation - Cathedral Bluffs Tongue | Major:{claystone,sandstone}, Minor:{conglomerate} | Eocene/Eocene": [
+    [
+     41.56,
+     -108.098,
+     2175,
+     38
+    ]
+   ],
+   "Main Body | claystone, conglomerate, sandstone, siltstone | Eocene/Paleocene": [
+    [
+     41.632,
+     -108.008,
+     2117,
+     64
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2088,
+  "plug_m": 612,
+  "lat": 41.66470503009205,
+  "lon": -108.44604492187501,
+  "points": 169,
+  "loose": 2,
+  "top_units": [
+   [
+    "Unidentified granitic rocks",
+    163
+   ],
+   [
+    "Alluvium and colluvium",
+    2
+   ],
+   [
+    "Luman Tongue",
+    2
+   ],
+   [
+    "Niland Tongue",
+    2
+   ]
+  ],
+  "loose_hills": {}
+ },
+ {
+  "gap_m": 2135,
+  "plug_m": 565,
+  "lat": 35.146862906756304,
+  "lon": -111.67602539062501,
+  "points": 169,
+  "loose": 2,
+  "top_units": [
+   [
+    "Permian sedimentary rocks",
+    56
+   ],
+   [
+    "Pliocene to late Miocene basaltic rocks",
+    44
+   ],
+   [
+    "Holocene to middle Pliocene basaltic rocks",
+    36
+   ],
+   [
+    "Basalt flow and cinder cones",
+    28
+   ],
+   [
+    "Holocene to middle Pliocene volcanic rocks",
+    2
+   ],
+   [
+    "Quaternary surficial deposits, undivided",
+    2
+   ]
+  ],
+  "loose_hills": {}
+ },
+ {
+  "gap_m": 2136,
+  "plug_m": 564,
+  "lat": 34.67839374011646,
+  "lon": -111.32446289062503,
+  "points": 169,
+  "loose": 3,
+  "top_units": [
+   [
+    "Pliocene to late Miocene basaltic rocks",
+    116
+   ],
+   [
+    "Permian sedimentary rocks",
+    38
+   ],
+   [
+    "Late to middle Miocene basaltic rocks",
+    7
+   ],
+   [
+    "Moenkopi Formation",
+    5
+   ],
+   [
+    "Oligocene to Paleocene[?] sedimentary rocks",
+    3
+   ]
+  ],
+  "loose_hills": {
+   "Oligocene to Paleocene[?] sedimentary rocks | Major:{conglomerate,sandstone} | Rupelian/Danian": [
+    [
+     34.57,
+     -111.212,
+     2249,
+     107
+    ],
+    [
+     34.588,
+     -111.257,
+     2198,
+     38
+    ],
+    [
+     34.588,
+     -111.234,
+     2220,
+     63
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2149,
+  "plug_m": 551,
+  "lat": 35.64836915737426,
+  "lon": -107.83081054687501,
+  "points": 169,
+  "loose": 16,
+  "top_units": [
+   [
+    "Menefee Formation",
+    86
+   ],
+   [
+    "Satan Tongue of Mancos Shale",
+    29
+   ],
+   [
+    "Point Lookout Sandstone",
+    23
+   ],
+   [
+    "Alluvium",
+    16
+   ],
+   [
+    "Crevasse Canyon Formation",
+    8
+   ],
+   [
+    "Hosta Tongue of Point Lookout Sandstone",
+    5
+   ]
+  ],
+  "loose_hills": {}
+ },
+ {
+  "gap_m": 2150,
+  "plug_m": 550,
+  "lat": 41.828642001860544,
+  "lon": -108.84155273437501,
+  "points": 169,
+  "loose": 52,
+  "top_units": [
+   [
+    "Unidentified granitic rocks",
+    66
+   ],
+   [
+    "Wasatch Formation - Main Body",
+    38
+   ],
+   [
+    "Fort Union Formation",
+    17
+   ],
+   [
+    "Dune sand and loess",
+    13
+   ],
+   [
+    "Mesaverde Group - Rock Springs Formation",
+    8
+   ],
+   [
+    "Fox Hills Sandstone and Lewis Shale",
+    6
+   ]
+  ],
+  "loose_hills": {}
+ },
+ {
+  "gap_m": 2197,
+  "plug_m": 503,
+  "lat": 34.298068350990825,
+  "lon": -110.59936523437503,
+  "points": 169,
+  "loose": 47,
+  "top_units": [
+   [
+    "Permian sedimentary rocks",
+    70
+   ],
+   [
+    "Oligocene to Paleocene[?] sedimentary rocks",
+    35
+   ],
+   [
+    "Permian to Pennsylvanian sedimentary rocks",
+    26
+   ],
+   [
+    "Cretaceous sedimentary rocks",
+    24
+   ],
+   [
+    "Pliocene to middle Miocene deposits",
+    12
+   ],
+   [
+    "Middle Proterozoic diabase",
+    2
+   ]
+  ],
+  "loose_hills": {
+   "Oligocene to Paleocene[?] sedimentary rocks | sedimentary, conglomerate, sandstone | Oligocene/Paleocene": [
+    [
+     34.19,
+     -110.667,
+     2205,
+     88
+    ],
+    [
+     34.208,
+     -110.667,
+     2269,
+     115
+    ],
+    [
+     34.226,
+     -110.667,
+     2228,
+     53
+    ],
+    [
+     34.262,
+     -110.509,
+     2111,
+     51
+    ],
+    [
+     34.298,
+     -110.734,
+     2300,
+     62
+    ],
+    [
+     34.298,
+     -110.712,
+     2325,
+     97
+    ],
+    [
+     34.298,
+     -110.689,
+     2307,
+     94
+    ],
+    [
+     34.298,
+     -110.667,
+     2316,
+     112
+    ],
+    [
+     34.298,
+     -110.644,
+     2285,
+     93
+    ],
+    [
+     34.298,
+     -110.487,
+     2141,
+     38
+    ],
+    [
+     34.298,
+     -110.464,
+     2165,
+     75
+    ],
+    [
+     34.316,
+     -110.464,
+     2132,
+     43
+    ]
+   ],
+   "Oligocene to Paleocene[?] sedimentary rocks | Major:{conglomerate,sandstone} | Rupelian/Danian": [
+    [
+     34.244,
+     -110.667,
+     2239,
+     40
+    ],
+    [
+     34.28,
+     -110.689,
+     2280,
+     65
+    ],
+    [
+     34.28,
+     -110.667,
+     2272,
+     64
+    ],
+    [
+     34.28,
+     -110.644,
+     2287,
+     82
+    ],
+    [
+     34.28,
+     -110.622,
+     2266,
+     85
+    ],
+    [
+     34.28,
+     -110.577,
+     2187,
+     56
+    ],
+    [
+     34.28,
+     -110.554,
+     2178,
+     57
+    ],
+    [
+     34.28,
+     -110.532,
+     2148,
+     34
+    ],
+    [
+     34.298,
+     -110.622,
+     2248,
+     81
+    ],
+    [
+     34.298,
+     -110.599,
+     2227,
+     82
+    ],
+    [
+     34.298,
+     -110.577,
+     2186,
+     59
+    ],
+    [
+     34.298,
+     -110.554,
+     2183,
+     63
+    ],
+    [
+     34.298,
+     -110.532,
+     2153,
+     37
+    ],
+    [
+     34.298,
+     -110.509,
+     2154,
+     45
+    ],
+    [
+     34.316,
+     -110.622,
+     2177,
+     31
+    ],
+    [
+     34.316,
+     -110.509,
+     2199,
+     95
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2232,
+  "plug_m": 468,
+  "lat": 41.812267143599804,
+  "lon": -110.62133789062503,
+  "points": 169,
+  "loose": 36,
+  "top_units": [
+   [
+    "Hilliard Shale",
+    25
+   ],
+   [
+    "Main body, Wasatch Formation",
+    24
+   ],
+   [
+    "Angelo Member",
+    21
+   ],
+   [
+    "Alluvium",
+    9
+   ],
+   [
+    "Chalk Creek Member of Hale (1960)",
+    9
+   ],
+   [
+    "Secondary-stream alluvium",
+    9
+   ]
+  ],
+  "loose_hills": {
+   "Secondary-stream alluvium |  | Holocene/Late Pleistocene": [
+    [
+     41.722,
+     -110.666,
+     2229,
+     31
+    ]
+   ],
+   "Hams Fork Conglomerate Member |  | Late Cretaceous/Late Cretaceous": [
+    [
+     41.722,
+     -110.644,
+     2240,
+     56
+    ],
+    [
+     41.758,
+     -110.644,
+     2221,
+     59
+    ],
+    [
+     41.83,
+     -110.621,
+     2261,
+     70
+    ]
+   ],
+   "High-level terrace gravel | gravel | Pleistocene/Pliocene": [
+    [
+     41.812,
+     -110.554,
+     2213,
+     57
+    ],
+    [
+     41.866,
+     -110.554,
+     2223,
+     42
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2256,
+  "plug_m": 444,
+  "lat": 35.43381992014202,
+  "lon": -108.29223632812503,
+  "points": 169,
+  "loose": 26,
+  "top_units": [
+   [
+    "Chinle Group",
+    68
+   ],
+   [
+    "Intertongued Mancos Shale and Dakota Sandstone of west-central New Mexico",
+    32
+   ],
+   [
+    "Alluvium",
+    26
+   ],
+   [
+    "San Rafael Group",
+    11
+   ],
+   [
+    "Glorieta Sandstone",
+    8
+   ],
+   [
+    "San Andres Formation",
+    8
+   ]
+  ],
+  "loose_hills": {}
+ },
+ {
+  "gap_m": 2257,
+  "plug_m": 443,
+  "lat": 41.549700145132725,
+  "lon": -107.52319335937501,
+  "points": 169,
+  "loose": 16,
+  "top_units": [
+   [
+    "Fort Union Formation",
+    35
+   ],
+   [
+    "Mesaverde Group undivided",
+    26
+   ],
+   [
+    "Lewis Shale",
+    21
+   ],
+   [
+    "Steele Shale",
+    17
+   ],
+   [
+    "Lance Formation",
+    14
+   ],
+   [
+    "Fox Hills Sandstone and upper part of the Lewis Shale, and Dad Sandstone Member of the Lewis Shale, undivided",
+    7
+   ]
+  ],
+  "loose_hills": {
+   "Sand dunes |  | Quaternary/Quaternary": [
+    [
+     41.442,
+     -107.546,
+     2249,
+     51
+    ],
+    [
+     41.46,
+     -107.546,
+     2237,
+     38
+    ],
+    [
+     41.46,
+     -107.523,
+     2307,
+     59
+    ]
+   ],
+   "Landslide deposits |  | Quaternary/Quaternary": [
+    [
+     41.46,
+     -107.636,
+     2208,
+     81
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2265,
+  "plug_m": 435,
+  "lat": 34.66032236481892,
+  "lon": -108.40209960937501,
+  "points": 169,
+  "loose": 51,
+  "top_units": [
+   [
+    "Basaltic to andesitic lava flows",
+    97
+   ],
+   [
+    "Alluvium",
+    35
+   ],
+   [
+    "Moreno Hill Formation and Atarque Sandstone",
+    21
+   ],
+   [
+    "Paleogene sedimentary units",
+    8
+   ],
+   [
+    "Fence Lake Formation",
+    7
+   ],
+   [
+    "Middle Tertiary volcaniclastic sedimentary units",
+    1
+   ]
+  ],
+  "loose_hills": {
+   "Paleogene sedimentary units | Major:{conglomerate,sandstone,shale}, Minor:{limestone} | Paleogene/Paleogene": [
+    [
+     34.552,
+     -108.402,
+     2282,
+     59
+    ],
+    [
+     34.552,
+     -108.335,
+     2302,
+     31
+    ],
+    [
+     34.57,
+     -108.335,
+     2319,
+     57
+    ],
+    [
+     34.57,
+     -108.29,
+     2278,
+     35
+    ],
+    [
+     34.588,
+     -108.402,
+     2372,
+     106
+    ]
+   ],
+   "Alluvium | Major:{unconsolidated alluvium} | Holocene/Late Pleistocene": [
+    [
+     34.57,
+     -108.402,
+     2305,
+     48
+    ],
+    [
+     34.624,
+     -108.425,
+     2292,
+     37
+    ],
+    [
+     34.624,
+     -108.402,
+     2295,
+     40
+    ]
+   ],
+   "Middle Tertiary volcaniclastic sedimentary units | Major:{unconsolidated siliciclastic}, Minor:{mafic volcanic,felsic volcanic} | Oligocene/Late Eocene": [
+    [
+     34.57,
+     -108.312,
+     2492,
+     234
+    ]
+   ],
+   "Fence Lake Formation | Major:{conglomerate sandstone,coarse alluvium}, Minor:{fine alluvium}, Incidenta | Miocene/Miocene": [
+    [
+     34.588,
+     -108.425,
+     2303,
+     38
+    ],
+    [
+     34.606,
+     -108.447,
+     2312,
+     73
+    ],
+    [
+     34.606,
+     -108.425,
+     2335,
+     76
+    ],
+    [
+     34.624,
+     -108.515,
+     2251,
+     36
+    ]
+   ],
+   "Fence Lake Formation | conglomerate, sandstone | Miocene/Miocene": [
+    [
+     34.624,
+     -108.537,
+     2241,
+     41
+    ],
+    [
+     34.642,
+     -108.537,
+     2267,
+     55
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2266,
+  "plug_m": 434,
+  "lat": 36.12900165569652,
+  "lon": -107.06176757812501,
+  "points": 169,
+  "loose": 106,
+  "top_units": [
+   [
+    "San Jose Formation",
+    155
+   ],
+   [
+    "Nacimiento Formation",
+    6
+   ],
+   [
+    "Kirtland and Fruitland Formations",
+    3
+   ],
+   [
+    "Ojo Alamo Formation",
+    2
+   ],
+   [
+    "Piedmont alluvial deposits",
+    2
+   ],
+   [
+    "Lewis Shale",
+    1
+   ]
+  ],
+  "loose_hills": {
+   "San Jose Formation | Major:{claystone,sandstone}, Incidental:{conglomerate} | Eocene/Eocene": [
+    [
+     36.039,
+     -107.017,
+     2239,
+     44
+    ],
+    [
+     36.039,
+     -106.994,
+     2221,
+     42
+    ],
+    [
+     36.057,
+     -107.197,
+     2252,
+     67
+    ],
+    [
+     36.057,
+     -107.017,
+     2242,
+     36
+    ],
+    [
+     36.075,
+     -107.197,
+     2243,
+     57
+    ],
+    [
+     36.093,
+     -107.062,
+     2263,
+     37
+    ],
+    [
+     36.093,
+     -107.039,
+     2264,
+     41
+    ],
+    [
+     36.111,
+     -107.062,
+     2283,
+     49
+    ],
+    [
+     36.111,
+     -107.039,
+     2265,
+     32
+    ],
+    [
+     36.129,
+     -106.927,
+     2394,
+     40
+    ],
+    [
+     36.183,
+     -107.197,
+     2221,
+     37
+    ],
+    [
+     36.183,
+     -107.174,
+     2237,
+     34
+    ],
+    [
+     36.201,
+     -107.129,
+     2258,
+     31
+    ],
+    [
+     36.201,
+     -106.949,
+     2316,
+     32
+    ],
+    [
+     36.219,
+     -107.107,
+     2257,
+     36
+    ],
+    [
+     36.219,
+     -106.949,
+     2345,
+     68
+    ],
+    [
+     36.237,
+     -107.174,
+     2259,
+     39
+    ]
+   ],
+   "Piedmont alluvial deposits | Major:{unconsolidated alluvium} | Holocene/Gelasian": [
+    [
+     36.093,
+     -106.927,
+     2343,
+     34
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2282,
+  "plug_m": 418,
+  "lat": 41.28606238749825,
+  "lon": -110.81909179687501,
+  "points": 169,
+  "loose": 22,
+  "top_units": [
+   [
+    "Main body of the Wasatch Formation",
+    86
+   ],
+   [
+    "Upper part of the Wasatch Formation",
+    12
+   ],
+   [
+    "Secondary-stream alluvium",
+    10
+   ],
+   [
+    "Upper unit",
+    8
+   ],
+   [
+    "Hilliard Shale",
+    7
+   ],
+   [
+    "Smiths Formation",
+    5
+   ]
+  ],
+  "loose_hills": {}
+ },
+ {
+  "gap_m": 2288,
+  "plug_m": 412,
+  "lat": 42.36666166373274,
+  "lon": -108.88549804687501,
+  "points": 169,
+  "loose": 82,
+  "top_units": [
+   [
+    "Upper Miocene Rocks",
+    33
+   ],
+   [
+    "Unidentified gneiss",
+    27
+   ],
+   [
+    "Metasedimentary and metavolcanic rocks",
+    23
+   ],
+   [
+    "Wasatch Formation - Main Body",
+    21
+   ],
+   [
+    "Metasedimentary rocks",
+    15
+   ],
+   [
+    "Miocene Rocks",
+    14
+   ]
+  ],
+  "loose_hills": {
+   "Landslide deposits |  | Holocene/Pleistocene": [
+    [
+     42.259,
+     -108.863,
+     2454,
+     122
+    ]
+   ],
+   "Bridger Formation | Major:{sandstone,claystone}, Minor:{marlstone,conglomerate}, Incidental:{volcani | Eocene/Eocene": [
+    [
+     42.277,
+     -108.863,
+     2424,
+     88
+    ],
+    [
+     42.295,
+     -108.863,
+     2390,
+     73
+    ]
+   ],
+   "Wasatch Formation - Main Body | Major:{claystone,siltstone}, Minor:{conglomerate} | Eocene/Paleocene": [
+    [
+     42.277,
+     -108.773,
+     2338,
+     48
+    ],
+    [
+     42.295,
+     -108.84,
+     2381,
+     45
+    ],
+    [
+     42.295,
+     -108.818,
+     2386,
+     52
+    ],
+    [
+     42.295,
+     -108.795,
+     2376,
+     74
+    ],
+    [
+     42.313,
+     -108.93,
+     2259,
+     51
+    ],
+    [
+     42.313,
+     -108.908,
+     2312,
+     61
+    ],
+    [
+     42.313,
+     -108.885,
+     2310,
+     36
+    ],
+    [
+     42.313,
+     -108.863,
+     2326,
+     31
+    ],
+    [
+     42.313,
+     -108.84,
+     2400,
+     84
+    ]
+   ],
+   "Main Body | claystone, conglomerate, sandstone, siltstone | Eocene/Paleocene": [
+    [
+     42.349,
+     -108.998,
+     2248,
+     40
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2318,
+  "plug_m": 382,
+  "lat": 34.37064492478658,
+  "lon": -108.13842773437501,
+  "points": 169,
+  "loose": 135,
+  "top_units": [
+   [
+    "Paleogene sedimentary units",
+    58
+   ],
+   [
+    "Fence Lake Formation",
+    35
+   ],
+   [
+    "Middle Tertiary volcaniclastic sedimentary units",
+    23
+   ],
+   [
+    "Alluvium",
+    17
+   ],
+   [
+    "Crevasse Canyon Formation",
+    17
+   ],
+   [
+    "Moreno Hill Formation and Atarque Sandstone",
+    7
+   ]
+  ],
+  "loose_hills": {
+   "Middle Tertiary volcaniclastic sedimentary units | Major:{unconsolidated siliciclastic}, Minor:{mafic volcanic,felsic volcanic} | Oligocene/Late Eocene": [
+    [
+     34.263,
+     -108.116,
+     2386,
+     44
+    ],
+    [
+     34.389,
+     -108.161,
+     2385,
+     80
+    ],
+    [
+     34.407,
+     -108.161,
+     2343,
+     41
+    ],
+    [
+     34.443,
+     -108.183,
+     2320,
+     49
+    ]
+   ],
+   "Paleogene sedimentary units | Major:{conglomerate,sandstone,shale}, Minor:{limestone} | Paleogene/Paleogene": [
+    [
+     34.299,
+     -108.138,
+     2362,
+     36
+    ],
+    [
+     34.317,
+     -108.071,
+     2415,
+     34
+    ],
+    [
+     34.317,
+     -108.048,
+     2486,
+     85
+    ],
+    [
+     34.317,
+     -108.026,
+     2502,
+     74
+    ],
+    [
+     34.317,
+     -108.003,
+     2559,
+     114
+    ],
+    [
+     34.335,
+     -108.048,
+     2453,
+     59
+    ],
+    [
+     34.335,
+     -108.003,
+     2449,
+     31
+    ]
+   ],
+   "Fence Lake Formation | Major:{conglomerate sandstone,coarse alluvium}, Minor:{fine alluvium}, Incidenta | Miocene/Miocene": [
+    [
+     34.407,
+     -108.183,
+     2333,
+     34
+    ],
+    [
+     34.425,
+     -108.183,
+     2334,
+     44
+    ],
+    [
+     34.443,
+     -108.273,
+     2325,
+     50
+    ]
+   ],
+   "Fence Lake Formation | conglomerate, sandstone | Miocene/Miocene": [
+    [
+     34.425,
+     -108.273,
+     2332,
+     59
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2320,
+  "plug_m": 380,
+  "lat": 36.62434536776987,
+  "lon": -106.95190429687501,
+  "points": 169,
+  "loose": 61,
+  "top_units": [
+   [
+    "San Jose Formation",
+    100
+   ],
+   [
+    "Lewis Shale",
+    24
+   ],
+   [
+    "Mesaverde Group",
+    19
+   ],
+   [
+    "Animas Formation",
+    17
+   ],
+   [
+    "Mancos Shale",
+    9
+   ]
+  ],
+  "loose_hills": {
+   "San Jose Formation | Major:{claystone,sandstone}, Incidental:{conglomerate} | Eocene/Eocene": [
+    [
+     36.516,
+     -106.952,
+     2451,
+     74
+    ],
+    [
+     36.516,
+     -106.929,
+     2471,
+     84
+    ],
+    [
+     36.534,
+     -106.929,
+     2429,
+     72
+    ],
+    [
+     36.624,
+     -107.019,
+     2263,
+     33
+    ],
+    [
+     36.678,
+     -107.042,
+     2254,
+     40
+    ]
+   ],
+   "Animas Formation | Major:{andesite,conglomerate sandstone} | Paleocene/Late Cretaceous": [
+    [
+     36.678,
+     -106.929,
+     2376,
+     58
+    ],
+    [
+     36.678,
+     -106.907,
+     2318,
+     41
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2352,
+  "plug_m": 348,
+  "lat": 37.74465712069939,
+  "lon": -112.09350585937501,
+  "points": 169,
+  "loose": 111,
+  "top_units": [
+   [
+    "Claron Formation, pink member",
+    17
+   ],
+   [
+    "Pediment alluvium",
+    15
+   ],
+   [
+    "Alluvium and colluvium",
+    14
+   ],
+   [
+    "Alluvium, colluvium, and fan alluvium",
+    13
+   ],
+   [
+    "Young stream alluvium",
+    13
+   ],
+   [
+    "Young and middle fan alluvium, undivided",
+    10
+   ]
+  ],
+  "loose_hills": {
+   "Older alluvial deposits | Major:{coarse alluvium}, Minor:{fine alluvium} | Quaternary/Quaternary": [
+    [
+     37.637,
+     -111.981,
+     2088,
+     40
+    ]
+   ],
+   "Claron Formation, pink member | calcareous mudstone, siltstone, FG sandstone, micritic limestone, pebble conglom | Eocene/Paleocene": [
+    [
+     37.655,
+     -112.206,
+     2429,
+     43
+    ],
+    [
+     37.745,
+     -112.049,
+     2439,
+     124
+    ]
+   ],
+   "Colluvium over the pink member of the Claron Formation | clay to boulder sized clasts over sandstone, siltone, mudstone | Holocene/Pleistocene": [
+    [
+     37.655,
+     -112.161,
+     2372,
+     36
+    ]
+   ],
+   "Colluvium | clay to boulder sized clasts | Holocene/Late Pleistocene": [
+    [
+     37.655,
+     -112.004,
+     2101,
+     42
+    ],
+    [
+     37.727,
+     -112.026,
+     2402,
+     64
+    ]
+   ],
+   "Older fan alluvium | poorly sorted clay to boulder sized clasts | Pleistocene/Middle Pleistocene": [
+    [
+     37.709,
+     -112.094,
+     2332,
+     36
+    ],
+    [
+     37.727,
+     -112.071,
+     2429,
+     129
+    ],
+    [
+     37.835,
+     -112.116,
+     2409,
+     42
+    ]
+   ],
+   "Alluvium and colluvium | clay to boulder sized clasts | Holocene/Late Pleistocene": [
+    [
+     37.727,
+     -112.004,
+     2420,
+     39
+    ],
+    [
+     37.745,
+     -112.026,
+     2402,
+     44
+    ]
+   ],
+   "Alluvium and colluvium | Major:{unconsolidated alluvium,colluvium} | Quaternary/Quaternary": [
+    [
+     37.727,
+     -111.981,
+     2473,
+     42
+    ],
+    [
+     37.727,
+     -111.959,
+     2564,
+     71
+    ]
+   ],
+   "Flake Mountain megabreccia, Mount Dutton Formation, alluvial facies component | volcanic mudflow breccia | Miocene/Miocene": [
+    [
+     37.763,
+     -112.116,
+     2447,
+     123
+    ],
+    [
+     37.763,
+     -112.094,
+     2347,
+     41
+    ]
+   ],
+   "Pediment alluvium | clay to boulder sized clasts | Holocene/Late Pleistocene": [
+    [
+     37.799,
+     -112.229,
+     2555,
+     39
+    ]
+   ],
+   "Older alluvium and colluvium | clay to boulder sized clasts | Late Pleistocene/Late Pleistocene": [
+    [
+     37.817,
+     -112.161,
+     2575,
+     112
+    ]
+   ],
+   "Talus and colluvium | angular boulders, minor fine-grained interstitial sediment | Holocene/Late Pleistocene": [
+    [
+     37.835,
+     -112.206,
+     2667,
+     43
+    ]
+   ],
+   "Brian Head Formation, middle volcaniclastic unit, undivided | volcaniclastic sandstone, siltstone, mudstone, conglomerate | Oligocene/Priabonian": [
+    [
+     37.853,
+     -112.116,
+     2443,
+     36
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2367,
+  "plug_m": 333,
+  "lat": 34.96699890670367,
+  "lon": -108.13842773437501,
+  "points": 169,
+  "loose": 2,
+  "top_units": [
+   [
+    "Basaltic to andesitic lava flows",
+    110
+   ],
+   [
+    "San Andres Formation",
+    11
+   ],
+   [
+    "Paleoproterozoic granitic plutonic rocks",
+    11
+   ],
+   [
+    "Yeso Formation",
+    8
+   ],
+   [
+    "Glorieta Sandstone",
+    8
+   ],
+   [
+    "Abo Formation",
+    4
+   ]
+  ],
+  "loose_hills": {}
+ },
+ {
+  "gap_m": 2369,
+  "plug_m": 331,
+  "lat": 43.06086137134326,
+  "lon": -110.26977539062501,
+  "points": 169,
+  "loose": 126,
+  "top_units": [
+   [
+    "Pass Peak Formation and Equivalents",
+    73
+   ],
+   [
+    "Alluvium and Colluvium",
+    32
+   ],
+   [
+    "Unidentified gneiss",
+    31
+   ],
+   [
+    "Unidentified granitic rocks",
+    12
+   ],
+   [
+    "Gravel, pediment, and fan deposits",
+    9
+   ],
+   [
+    "Wasatch Formation - La Barge and Chappo Members",
+    8
+   ]
+  ],
+  "loose_hills": {
+   "Gravel, pediment, and fan deposits | Major:{gravel} | Holocene/Pleistocene": [
+    [
+     42.971,
+     -110.405,
+     2562,
+     85
+    ],
+    [
+     42.971,
+     -110.315,
+     2429,
+     50
+    ],
+    [
+     42.971,
+     -110.292,
+     2397,
+     40
+    ],
+    [
+     42.989,
+     -110.292,
+     2410,
+     44
+    ]
+   ],
+   "Wasatch Formation - La Barge and Chappo Members | Major:{mudstone,conglomerate,sandstone} | Eocene/Paleocene": [
+    [
+     42.989,
+     -110.225,
+     2350,
+     43
+    ],
+    [
+     42.989,
+     -110.18,
+     2335,
+     46
+    ]
+   ],
+   "Alluvium and Colluvium | Major:{clay,silt,sand}, Minor:{gravel} | Holocene/Pleistocene": [
+    [
+     42.989,
+     -110.202,
+     2379,
+     83
+    ]
+   ],
+   "Pass Peak Formation and Equivalents | claystone, conglomerate, quartzite, sandstone | Eocene/Eocene": [
+    [
+     43.043,
+     -110.405,
+     2492,
+     52
+    ],
+    [
+     43.043,
+     -110.36,
+     2464,
+     52
+    ],
+    [
+     43.061,
+     -110.36,
+     2422,
+     33
+    ],
+    [
+     43.061,
+     -110.337,
+     2418,
+     40
+    ],
+    [
+     43.079,
+     -110.337,
+     2348,
+     61
+    ],
+    [
+     43.079,
+     -110.27,
+     2453,
+     95
+    ],
+    [
+     43.079,
+     -110.247,
+     2405,
+     38
+    ],
+    [
+     43.079,
+     -110.225,
+     2415,
+     36
+    ],
+    [
+     43.079,
+     -110.202,
+     2408,
+     33
+    ],
+    [
+     43.097,
+     -110.405,
+     2288,
+     54
+    ],
+    [
+     43.097,
+     -110.27,
+     2461,
+     150
+    ],
+    [
+     43.097,
+     -110.247,
+     2472,
+     103
+    ],
+    [
+     43.097,
+     -110.225,
+     2451,
+     61
+    ],
+    [
+     43.097,
+     -110.202,
+     2424,
+     33
+    ],
+    [
+     43.115,
+     -110.202,
+     2458,
+     53
+    ],
+    [
+     43.133,
+     -110.315,
+     2241,
+     34
+    ],
+    [
+     43.151,
+     -110.202,
+     2480,
+     57
+    ],
+    [
+     43.151,
+     -110.18,
+     2502,
+     39
+    ],
+    [
+     43.169,
+     -110.315,
+     2249,
+     63
+    ],
+    [
+     43.169,
+     -110.202,
+     2614,
+     137
+    ],
+    [
+     43.169,
+     -110.18,
+     2600,
+     65
+    ]
+   ],
+   "Wasatch Formation | claystone, mudstone, sandstone, siltstone, minor arkose, minor coal, minor congl | Eocene/Eocene": [
+    [
+     43.061,
+     -110.135,
+     2485,
+     138
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2376,
+  "plug_m": 324,
+  "lat": 34.4069096565206,
+  "lon": -111.03881835937503,
+  "points": 169,
+  "loose": 0,
+  "top_units": [
+   [
+    "Permian sedimentary rocks",
+    124
+   ],
+   [
+    "Permian to Pennsylvanian sedimentary rocks",
+    24
+   ],
+   [
+    "Mississippian, Devonian, and Cambrian sedimentary rocks",
+    15
+   ],
+   [
+    "Early Proterozoic granitic rocks",
+    3
+   ],
+   [
+    "Middle Proterozoic sedimentary rocks",
+    2
+   ],
+   [
+    "Early Proterozoic quartzite",
+    1
+   ]
+  ],
+  "loose_hills": {}
+ },
+ {
+  "gap_m": 2423,
+  "plug_m": 277,
+  "lat": 39.93501296038254,
+  "lon": -111.10473632812503,
+  "points": 169,
+  "loose": 6,
+  "top_units": [
+   [
+    "Flagstaff Limestone and North Horn Formation, undivided",
+    37
+   ],
+   [
+    "Middle member of Green River Formation",
+    31
+   ],
+   [
+    "Green River Formation, middle member",
+    23
+   ],
+   [
+    "Colton Formation",
+    13
+   ],
+   [
+    "Middle member of the Green River Formation",
+    13
+   ],
+   [
+    "North Horn Formation",
+    8
+   ]
+  ],
+  "loose_hills": {
+   "Landslide deposits |  | Quaternary/Quaternary": [
+    [
+     39.899,
+     -110.97,
+     2698,
+     115
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2428,
+  "plug_m": 272,
+  "lat": 34.043556504127444,
+  "lon": -108.75366210937501,
+  "points": 169,
+  "loose": 73,
+  "top_units": [
+   [
+    "Middle Tertiary volcaniclastic sedimentary units",
+    38
+   ],
+   [
+    "Alluvium",
+    29
+   ],
+   [
+    "Basaltic to andesitic lava flows",
+    24
+   ],
+   [
+    "Older piedmont alluvial deposits and shallow basin fill",
+    20
+   ],
+   [
+    "Lower middle Tertiary andesitic to dacitic lavas and pyroclastic flow breccias",
+    12
+   ],
+   [
+    "Upper Pueblo Creek Formation",
+    10
+   ]
+  ],
+  "loose_hills": {
+   "Middle Tertiary volcaniclastic sedimentary units | Major:{unconsolidated siliciclastic}, Minor:{mafic volcanic,felsic volcanic} | Oligocene/Late Eocene": [
+    [
+     34.008,
+     -108.799,
+     2527,
+     122
+    ],
+    [
+     34.026,
+     -108.799,
+     2469,
+     54
+    ]
+   ],
+   "Lower middle Tertiary andesitic to dacitic lavas and pyroclastic flow breccias | Major:{andesite,latite}, Minor:{limestone,conglomerate} | Rupelian/Lutetian": [
+    [
+     34.044,
+     -108.709,
+     2568,
+     135
+    ],
+    [
+     34.062,
+     -108.709,
+     2684,
+     220
+    ],
+    [
+     34.062,
+     -108.686,
+     2674,
+     137
+    ],
+    [
+     34.062,
+     -108.664,
+     2616,
+     86
+    ],
+    [
+     34.08,
+     -108.709,
+     2797,
+     332
+    ],
+    [
+     34.08,
+     -108.686,
+     2609,
+     75
+    ],
+    [
+     34.08,
+     -108.664,
+     2645,
+     118
+    ],
+    [
+     34.098,
+     -108.686,
+     2625,
+     161
+    ],
+    [
+     34.098,
+     -108.641,
+     2513,
+     60
+    ]
+   ],
+   "Older piedmont alluvial deposits and shallow basin fill |  | Chibanian/Piacenzian": [
+    [
+     34.116,
+     -108.731,
+     2397,
+     87
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2463,
+  "plug_m": 237,
+  "lat": 42.1552594657786,
+  "lon": -110.79711914062501,
+  "points": 169,
+  "loose": 75,
+  "top_units": [
+   [
+    "Wasatch Formation",
+    52
+   ],
+   [
+    "Ankareh Formation, Thaynes Limestone, Woodside Shale, and Dinwoody Formation",
+    16
+   ],
+   [
+    "Stump Formation, Preuss Sandstone or Redbeds, and Twin Creek Limestone",
+    14
+   ],
+   [
+    "Sage Junction, Quealy, Cokeville, Thomas Fork, and Smiths Formations",
+    13
+   ],
+   [
+    "Terrace gravel",
+    10
+   ],
+   [
+    "Gannett Group",
+    10
+   ]
+  ],
+  "loose_hills": {
+   "Wasatch Formation | Major:{mudstone,sandstone}, Minor:{conglomerate,claystone,siltstone,shale,coal,  | Eocene/Eocene": [
+    [
+     42.047,
+     -110.775,
+     2432,
+     62
+    ],
+    [
+     42.065,
+     -110.775,
+     2505,
+     135
+    ],
+    [
+     42.065,
+     -110.707,
+     2311,
+     30
+    ],
+    [
+     42.101,
+     -110.775,
+     2418,
+     32
+    ],
+    [
+     42.101,
+     -110.707,
+     2347,
+     33
+    ],
+    [
+     42.155,
+     -110.775,
+     2466,
+     49
+    ],
+    [
+     42.155,
+     -110.662,
+     2550,
+     43
+    ],
+    [
+     42.173,
+     -110.752,
+     2455,
+     34
+    ],
+    [
+     42.173,
+     -110.662,
+     2595,
+     35
+    ],
+    [
+     42.191,
+     -110.775,
+     2524,
+     62
+    ],
+    [
+     42.191,
+     -110.685,
+     2603,
+     44
+    ],
+    [
+     42.191,
+     -110.662,
+     2826,
+     212
+    ],
+    [
+     42.209,
+     -110.775,
+     2509,
+     31
+    ],
+    [
+     42.227,
+     -110.752,
+     2535,
+     39
+    ],
+    [
+     42.245,
+     -110.752,
+     2574,
+     62
+    ],
+    [
+     42.263,
+     -110.752,
+     2591,
+     51
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2475,
+  "plug_m": 225,
+  "lat": 38.77978137804918,
+  "lon": -111.50024414062501,
+  "points": 169,
+  "loose": 83,
+  "top_units": [
+   [
+    "Alluvium and colluvium",
+    27
+   ],
+   [
+    "Alluvial pediment-mantle and colluvial deposits with volcanic clasts",
+    26
+   ],
+   [
+    "Star Point Sandstone, Blackhawk Formation, Castlegate Sandstone, and Price River Formation",
+    16
+   ],
+   [
+    "Blackhawk Formation",
+    14
+   ],
+   [
+    "Price River Formation",
+    14
+   ],
+   [
+    "Volcanic rocks, undivided",
+    9
+   ]
+  ],
+  "loose_hills": {
+   "Alluvium and colluvium |  | Quaternary/Quaternary": [
+    [
+     38.672,
+     -111.635,
+     3333,
+     336
+    ],
+    [
+     38.726,
+     -111.568,
+     2998,
+     49
+    ]
+   ],
+   "Miocene volcanic rocks, undivided | Major:{felsic volcanic}, Incidental:{conglomerate, mafic volcanic} | Middle Miocene/Chattian": [
+    [
+     38.672,
+     -111.523,
+     3103,
+     159
+    ],
+    [
+     38.744,
+     -111.613,
+     3144,
+     110
+    ]
+   ],
+   "Alluvial pediment-mantle and colluvial deposits with volcanic clasts | clay, mud, silt, sand, gravel and boulders | Holocene/Middle Pleistocene": [
+    [
+     38.672,
+     -111.478,
+     2784,
+     69
+    ],
+    [
+     38.69,
+     -111.478,
+     2797,
+     114
+    ],
+    [
+     38.69,
+     -111.433,
+     2554,
+     55
+    ],
+    [
+     38.69,
+     -111.41,
+     2463,
+     63
+    ],
+    [
+     38.69,
+     -111.365,
+     2364,
+     152
+    ],
+    [
+     38.708,
+     -111.455,
+     2678,
+     120
+    ],
+    [
+     38.708,
+     -111.433,
+     2679,
+     214
+    ],
+    [
+     38.708,
+     -111.388,
+     2339,
+     41
+    ],
+    [
+     38.726,
+     -111.5,
+     2722,
+     38
+    ],
+    [
+     38.726,
+     -111.433,
+     2599,
+     180
+    ],
+    [
+     38.726,
+     -111.388,
+     2281,
+     34
+    ],
+    [
+     38.744,
+     -111.365,
+     2199,
+     109
+    ]
+   ],
+   "Mixed eolian sand and alluvium | eolian sand and silt, and fluvial sand, silt, and gravel | Holocene/Middle Pleistocene": [
+    [
+     38.69,
+     -111.388,
+     2387,
+     69
+    ]
+   ],
+   "North Horn Formation | variegated shale, sandstone, and limestone with local conglomerate | Paleocene/Late Cretaceous": [
+    [
+     38.708,
+     -111.5,
+     2800,
+     65
+    ]
+   ],
+   "Alluvium and colluvium | Major:{unconsolidated alluvium,colluvium} | Quaternary/Quaternary": [
+    [
+     38.744,
+     -111.59,
+     3102,
+     138
+    ],
+    [
+     38.744,
+     -111.568,
+     3027,
+     133
+    ],
+    [
+     38.744,
+     -111.545,
+     2867,
+     48
+    ],
+    [
+     38.762,
+     -111.545,
+     2924,
+     226
+    ]
+   ],
+   "North Horn and Canaan Peak Formations | Major:{siltstone mudstone}, Minor:{conglomerate,sandstone} | Paleocene/Late Cretaceous": [
+    [
+     38.762,
+     -111.568,
+     2895,
+     68
+    ],
+    [
+     38.87,
+     -111.613,
+     2562,
+     280
+    ]
+   ],
+   "Alluvial pediment-mantle and colluvial deposits | clay, mud, silt, sand, gravel and boulders | Holocene/Middle Pleistocene": [
+    [
+     38.852,
+     -111.388,
+     2230,
+     78
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2517,
+  "plug_m": 183,
+  "lat": 41.335575973123895,
+  "lon": -107.17163085937501,
+  "points": 169,
+  "loose": 2,
+  "top_units": [
+   [
+    "Browns Park Formation",
+    117
+   ],
+   [
+    "Quaternary and/or Tertiary deposits, undifferentiated",
+    21
+   ],
+   [
+    "Spring Lake Granodiorite, 2710 \u00b1 10 Ma",
+    10
+   ],
+   [
+    "Vulcan Mountain Metavolcanics, Sierra Madre",
+    3
+   ],
+   [
+    "mafic intrusive rocks ~1700-2300 Ma: diabasic rocks",
+    3
+   ],
+   [
+    "Silver Lake Metavolcanics 2,680 \u00b1 18 Ma",
+    3
+   ]
+  ],
+  "loose_hills": {}
+ },
+ {
+  "gap_m": 2535,
+  "plug_m": 165,
+  "lat": 40.32141999593436,
+  "lon": -111.25854492187501,
+  "points": 169,
+  "loose": 100,
+  "top_units": [
+   [
+    "Uinta Formation, conglomerate",
+    38
+   ],
+   [
+    "Uinta Formation, boulder conglomerate",
+    24
+   ],
+   [
+    "Oquirrh Formation, Wallsburg Ridge Member",
+    20
+   ],
+   [
+    "Oquirrh Formation, Granger Mountain Member",
+    10
+   ],
+   [
+    "Stream and floodplain alluvium",
+    7
+   ],
+   [
+    "Slides and slumps",
+    7
+   ]
+  ],
+  "loose_hills": {
+   "Uinta Formation, conglomerate | conglomerate | Middle Eocene/Middle Eocene": [
+    [
+     40.213,
+     -111.326,
+     2371,
+     52
+    ],
+    [
+     40.213,
+     -111.259,
+     2742,
+     205
+    ],
+    [
+     40.231,
+     -111.371,
+     2295,
+     75
+    ],
+    [
+     40.231,
+     -111.259,
+     2749,
+     170
+    ],
+    [
+     40.249,
+     -111.371,
+     2362,
+     86
+    ],
+    [
+     40.249,
+     -111.349,
+     2398,
+     41
+    ],
+    [
+     40.249,
+     -111.124,
+     2526,
+     62
+    ],
+    [
+     40.285,
+     -111.371,
+     2552,
+     188
+    ],
+    [
+     40.285,
+     -111.349,
+     2519,
+     48
+    ],
+    [
+     40.285,
+     -111.146,
+     2701,
+     41
+    ],
+    [
+     40.303,
+     -111.394,
+     2364,
+     70
+    ],
+    [
+     40.303,
+     -111.281,
+     2668,
+     80
+    ],
+    [
+     40.321,
+     -111.281,
+     2619,
+     69
+    ],
+    [
+     40.339,
+     -111.326,
+     2620,
+     101
+    ],
+    [
+     40.357,
+     -111.326,
+     2610,
+     162
+    ],
+    [
+     40.375,
+     -111.326,
+     2592,
+     196
+    ],
+    [
+     40.393,
+     -111.326,
+     2418,
+     101
+    ]
+   ],
+   "Uinta Formation, boulder conglomerate | conglomerate | Bartonian/Bartonian": [
+    [
+     40.249,
+     -111.281,
+     2721,
+     107
+    ],
+    [
+     40.249,
+     -111.259,
+     2717,
+     143
+    ],
+    [
+     40.267,
+     -111.304,
+     2732,
+     110
+    ],
+    [
+     40.267,
+     -111.281,
+     2757,
+     131
+    ],
+    [
+     40.267,
+     -111.124,
+     2837,
+     178
+    ],
+    [
+     40.285,
+     -111.326,
+     2813,
+     234
+    ],
+    [
+     40.285,
+     -111.304,
+     2827,
+     201
+    ],
+    [
+     40.285,
+     -111.281,
+     2717,
+     92
+    ],
+    [
+     40.285,
+     -111.124,
+     3043,
+     294
+    ],
+    [
+     40.303,
+     -111.304,
+     2831,
+     218
+    ],
+    [
+     40.303,
+     -111.124,
+     3083,
+     317
+    ],
+    [
+     40.321,
+     -111.304,
+     2776,
+     206
+    ],
+    [
+     40.339,
+     -111.304,
+     2694,
+     168
+    ],
+    [
+     40.357,
+     -111.169,
+     2992,
+     187
+    ],
+    [
+     40.375,
+     -111.146,
+     2888,
+     43
+    ],
+    [
+     40.393,
+     -111.146,
+     2991,
+     114
+    ],
+    [
+     40.393,
+     -111.124,
+     2929,
+     125
+    ],
+    [
+     40.411,
+     -111.236,
+     2872,
+     126
+    ],
+    [
+     40.411,
+     -111.214,
+     2919,
+     90
+    ],
+    [
+     40.411,
+     -111.169,
+     2953,
+     58
+    ]
+   ],
+   "Mass-movement and colluvial deposits, undivided |  | Quaternary/Quaternary": [
+    [
+     40.303,
+     -111.146,
+     2817,
+     93
+    ],
+    [
+     40.321,
+     -111.146,
+     2830,
+     82
+    ],
+    [
+     40.375,
+     -111.236,
+     2773,
+     105
+    ],
+    [
+     40.375,
+     -111.191,
+     2885,
+     50
+    ]
+   ],
+   "High-level alluvium | gravel | Early Pleistocene/Pliocene": [
+    [
+     40.321,
+     -111.394,
+     2285,
+     31
+    ]
+   ],
+   "Residuum and Colluvium |  | Quaternary/Quaternary": [
+    [
+     40.375,
+     -111.349,
+     2534,
+     210
+    ]
+   ],
+   "Mass-movement and glacial deposits, undivided |  | Holocene/Late Pleistocene": [
+    [
+     40.375,
+     -111.169,
+     3059,
+     202
+    ],
+    [
+     40.393,
+     -111.191,
+     2984,
+     108
+    ],
+    [
+     40.411,
+     -111.191,
+     2953,
+     69
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2545,
+  "plug_m": 155,
+  "lat": 38.41916639395372,
+  "lon": -111.82983398437503,
+  "points": 169,
+  "loose": 74,
+  "top_units": [
+   [
+    "Volcanic rocks, undivided",
+    54
+   ],
+   [
+    "Older alluvial deposits",
+    27
+   ],
+   [
+    "Needles Range Formation, Isom Formation, Bullion Canyon Volcanics",
+    26
+   ],
+   [
+    "Isom Fm, Needles Range Fm, and Bullion Canyon Volcanics",
+    22
+   ],
+   [
+    "Basalts",
+    9
+   ],
+   [
+    "Alluvial materials, Axtell and Harkers Formations",
+    9
+   ]
+  ],
+  "loose_hills": {
+   "Isom Fm, Needles Range Fm, and Bullion Canyon Volcanics | Major:{felsic volcanic,andesite}, Minor:{conglomerate} | Oligocene/Late Eocene": [
+    [
+     38.311,
+     -111.897,
+     2886,
+     159
+    ],
+    [
+     38.311,
+     -111.785,
+     2624,
+     32
+    ],
+    [
+     38.329,
+     -111.897,
+     2646,
+     97
+    ],
+    [
+     38.329,
+     -111.785,
+     2615,
+     41
+    ],
+    [
+     38.347,
+     -111.92,
+     2277,
+     88
+    ],
+    [
+     38.347,
+     -111.875,
+     2821,
+     171
+    ]
+   ],
+   "Alluvial deposits |  | Quaternary/Pliocene": [
+    [
+     38.365,
+     -111.875,
+     2710,
+     117
+    ]
+   ],
+   "Alluvial materials, Axtell and Harkers Formations | Major:{unconsolidated alluvium} | Pleistocene/Pliocene": [
+    [
+     38.401,
+     -111.852,
+     2582,
+     42
+    ],
+    [
+     38.419,
+     -111.852,
+     2574,
+     53
+    ]
+   ],
+   "Miocene volcanic rocks, undivided | Major:{felsic volcanic}, Incidental:{conglomerate, mafic volcanic} | Middle Miocene/Chattian": [
+    [
+     38.473,
+     -111.965,
+     2575,
+     88
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2568,
+  "plug_m": 132,
+  "lat": 36.97622678464096,
+  "lon": -106.77612304687501,
+  "points": 169,
+  "loose": 18,
+  "top_units": [
+   [
+    "Mancos Shale",
+    58
+   ],
+   [
+    "Mesaverde Group",
+    30
+   ],
+   [
+    "Uncompahgre Formation",
+    22
+   ],
+   [
+    "Lewis Shale",
+    17
+   ],
+   [
+    "Pictured Cliffs Sandstone and Lewis Shale",
+    12
+   ],
+   [
+    "San Juan Volcanic Field",
+    9
+   ]
+  ],
+  "loose_hills": {
+   "Landslide deposits |  | Quaternary/Quaternary": [
+    [
+     37.012,
+     -106.641,
+     2835,
+     51
+    ],
+    [
+     37.03,
+     -106.664,
+     2906,
+     166
+    ],
+    [
+     37.048,
+     -106.664,
+     2849,
+     34
+    ]
+   ],
+   "Modern alluvium | Major:{unconsolidated alluvium} | Quaternary/Quaternary": [
+    [
+     37.03,
+     -106.866,
+     2486,
+     146
+    ]
+   ],
+   "Pre-ash-flow andesitic lavas, breccias, tuffs, and conglomerates (general age 30-35 m.y.) |  | Neogene/Paleogene": [
+    [
+     37.03,
+     -106.641,
+     3109,
+     185
+    ],
+    [
+     37.048,
+     -106.641,
+     3233,
+     205
+    ],
+    [
+     37.066,
+     -106.664,
+     2972,
+     135
+    ],
+    [
+     37.066,
+     -106.641,
+     3365,
+     272
+    ],
+    [
+     37.084,
+     -106.641,
+     3294,
+     166
+    ]
+   ],
+   "Landslide deposits | Major:{unconsolidated colluvium} | Quaternary/Quaternary": [
+    [
+     37.084,
+     -106.844,
+     2504,
+     77
+    ],
+    [
+     37.084,
+     -106.709,
+     2783,
+     120
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2570,
+  "plug_m": 130,
+  "lat": 37.413800350662875,
+  "lon": -112.33520507812503,
+  "points": 169,
+  "loose": 62,
+  "top_units": [
+   [
+    "Alluvium",
+    24
+   ],
+   [
+    "Claron Formation, pink member",
+    24
+   ],
+   [
+    "Straight Cliffs Formation, upper part (Drip Tank and John Henry Mbrs)",
+    17
+   ],
+   [
+    "Alluvial gravel",
+    16
+   ],
+   [
+    "Tropic Shale",
+    12
+   ],
+   [
+    "Dakota and Cedar Mountain Formations, undivided",
+    11
+   ]
+  ],
+  "loose_hills": {
+   "Alluvial gravel | alluvium,gravel | Holocene/Late Pleistocene": [
+    [
+     37.36,
+     -112.29,
+     2163,
+     58
+    ],
+    [
+     37.36,
+     -112.245,
+     2085,
+     42
+    ],
+    [
+     37.378,
+     -112.223,
+     2094,
+     38
+    ]
+   ],
+   "Slumps, landslides, and colluvial deposits |  | Holocene/Late Pleistocene": [
+    [
+     37.414,
+     -112.403,
+     2630,
+     227
+    ]
+   ],
+   "Alluvium |  | Holocene/Late Pleistocene": [
+    [
+     37.486,
+     -112.47,
+     2403,
+     98
+    ]
+   ],
+   "Oldest fan alluvium | poorly sorted clay to boulder sized clasts | Pleistocene/Pleistocene": [
+    [
+     37.504,
+     -112.47,
+     2357,
+     51
+    ],
+    [
+     37.504,
+     -112.448,
+     2409,
+     47
+    ]
+   ],
+   "Claron Formation, pink member | calcareous mudstone, siltstone, FG sandstone, micritic limestone, pebble conglom | Eocene/Paleocene": [
+    [
+     37.504,
+     -112.38,
+     2715,
+     82
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2590,
+  "plug_m": 110,
+  "lat": 34.134541681937364,
+  "lon": -109.72045898437503,
+  "points": 169,
+  "loose": 10,
+  "top_units": [
+   [
+    "Holocene to middle Pliocene basaltic rocks",
+    159
+   ],
+   [
+    "Oligocene to Paleocene[?] sedimentary rocks",
+    7
+   ],
+   [
+    "Holocene surficial deposits",
+    3
+   ]
+  ],
+  "loose_hills": {
+   "Oligocene to Paleocene[?] sedimentary rocks | Major:{conglomerate,sandstone} | Rupelian/Danian": [
+    [
+     34.027,
+     -109.788,
+     2453,
+     102
+    ]
+   ],
+   "Holocene surficial deposits | Major:{silt,clay}, Minor:{gravel,sand} | Holocene/Holocene": [
+    [
+     34.081,
+     -109.585,
+     2887,
+     72
+    ],
+    [
+     34.099,
+     -109.585,
+     2889,
+     75
+    ]
+   ]
+  }
+ },
+ {
+  "gap_m": 2691,
+  "plug_m": 9,
+  "lat": 33.897777013859475,
+  "lon": -109.28100585937503,
+  "points": 169,
+  "loose": 46,
+  "top_units": [
+   [
+    "Middle Miocene to Oligocene volcanic rocks",
+    77
+   ],
+   [
+    "Oligocene to Paleocene[?] sedimentary rocks",
+    46
+   ],
+   [
+    "Holocene to middle Pliocene basaltic rocks",
+    46
+   ]
+  ],
+  "loose_hills": {
+   "Oligocene to Paleocene[?] sedimentary rocks | sedimentary, conglomerate, sandstone | Oligocene/Paleocene": [
+    [
+     33.808,
+     -109.169,
+     2701,
+     94
+    ],
+    [
+     33.808,
+     -109.146,
+     2633,
+     81
+    ],
+    [
+     33.916,
+     -109.191,
+     2812,
+     203
+    ],
+    [
+     33.952,
+     -109.146,
+     2750,
+     77
+    ],
+    [
+     33.97,
+     -109.259,
+     2595,
+     42
+    ],
+    [
+     33.97,
+     -109.236,
+     2512,
+     58
+    ],
+    [
+     33.97,
+     -109.146,
+     2688,
+     49
+    ],
+    [
+     33.988,
+     -109.259,
+     2606,
+     110
+    ]
+   ]
+  }
+ }
+]

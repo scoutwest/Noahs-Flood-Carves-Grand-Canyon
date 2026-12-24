@@ -1,0 +1,90 @@
+{
+ "as run, 20 m": {
+  "sand_gone": 0.99,
+  "by_canyon_km3": 78430
+ },
+ "as run, 50 m": {
+  "sand_gone": 1.0,
+  "by_canyon_km3": 50036
+ },
+ "as run, 100 m": {
+  "sand_gone": 1.0,
+  "by_canyon_km3": 33864
+ },
+ "sand capped at 10%, 20 m": {
+  "sand_gone": 0.98,
+  "by_canyon_km3": 78430
+ },
+ "sand capped at 10%, 50 m": {
+  "sand_gone": 1.0,
+  "by_canyon_km3": 50036
+ },
+ "sand capped at 10%, 100 m": {
+  "sand_gone": 1.0,
+  "by_canyon_km3": 33864
+ },
+ "sand capped at 5%, 20 m": {
+  "sand_gone": 0.95,
+  "by_canyon_km3": 78430
+ },
+ "sand capped at 5%, 50 m": {
+  "sand_gone": 1.0,
+  "by_canyon_km3": 50036
+ },
+ "sand capped at 5%, 100 m": {
+  "sand_gone": 1.0,
+  "by_canyon_km3": 33864
+ },
+ "half the slope, 20 m": {
+  "sand_gone": 0.9,
+  "by_canyon_km3": 78430
+ },
+ "half the slope, 50 m": {
+  "sand_gone": 1.0,
+  "by_canyon_km3": 50036
+ },
+ "half the slope, 100 m": {
+  "sand_gone": 1.0,
+  "by_canyon_km3": 33864
+ },
+ "a quarter of the slope, 20 m": {
+  "sand_gone": 0.65,
+  "by_canyon_km3": 78430
+ },
+ "a quarter of the slope, 50 m": {
+  "sand_gone": 0.99,
+  "by_canyon_km3": 50036
+ },
+ "a quarter of the slope, 100 m": {
+  "sand_gone": 0.98,
+  "by_canyon_km3": 33864
+ },
+ "coarse sand 2 mm, 20 m": {
+  "sand_gone": 0.95,
+  "by_canyon_km3": 78430
+ },
+ "coarse sand 2 mm, 50 m": {
+  "sand_gone": 1.0,
+  "by_canyon_km3": 50036
+ },
+ "coarse sand 2 mm, 100 m": {
+  "sand_gone": 1.0,
+  "by_canyon_km3": 33864
+ },
+ "half slope, cap 5%, 2 mm, 20 m": {
+  "sand_gone": 0.76,
+  "by_canyon_km3": 78430
+ },
+ "half slope, cap 5%, 2 mm, 50 m": {
+  "sand_gone": 1.0,
+  "by_canyon_km3": 50036
+ },
+ "half slope, cap 5%, 2 mm, 100 m": {
+  "sand_gone": 0.99,
+  "by_canyon_km3": 33864
+ },
+ "gravel 5 mm, 50 m": 0.18,
+ "gravel 10 mm, 50 m": 0.19,
+ "gravel 20 mm, 50 m": 0.21,
+ "gravel 30 mm, 50 m": 0.22
+}

@@ -1,0 +1,30 @@
+{
+ "74 miles at 0.05, plugs 4.0 yr, rain halves every 5.0 yr": {
+  "least_rain": null,
+  "at_rain": 139,
+  "ends": "ledge left",
+  "crest_yr": 2.61,
+  "all_cut_yr": null,
+  "wall_miles": 290,
+  "ledge_miles_left": 5.0
+ },
+ "74 miles at 0.05, plugs 4.0 yr, rain halves every 20.0 yr": {
+  "least_rain": 29.1,
+  "crest_yr": 3.51,
+  "all_cut_yr": 30.4
+ },
+ "74 miles at 0.05, plugs 10.0 yr, rain halves every 5.0 yr": {
+  "least_rain": null,
+  "at_rain": 139,
+  "ends": "ledge left",
+  "crest_yr": 3.32,
+  "all_cut_yr": null,
+  "wall_miles": 290,
+  "ledge_miles_left": 3.5
+ },
+ "74 miles at 0.05, plugs 10.0 yr, rain halves every 20.0 yr": {
+  "least_rain": 29.1,
+  "crest_yr": 5.5,
+  "all_cut_yr": 29.8
+ }
+}

@@ -63,7 +63,7 @@ What about the thickest layers of rock, the ones that make the canyon's tallest 
 
 As the waterfall backed up, it reached the first lake in the chain. The dam gave way, and the lake poured down the new canyon. Then the waterfall reached the next lake, and the next, from west to east. A lake burst about every ten weeks.
 
-At last the waterfall cut through the high ground and reached the big reservoir itself. The water level fell fast. **Hopi Lake**, in the low bowl of northeastern Arizona, was the last of the lakes to drain.
+At last the waterfall cut through the high ground and reached the big reservoir itself. The water level fell fast. The plugs in the low gaps were no longer needed, and they broke. In a few weeks the escaping water swept their sand away, leaving at most a few scattered hills. **Hopi Lake**, in the low bowl of northeastern Arizona, was the last of the lakes to drain.
 
 ![The waterfall backs up toward the lakes](images/overview_2_waterfall_backs_up.svg)
 
@@ -89,9 +89,9 @@ The Flood dates come from Genesis 7 and 8. The dates after the Flood come from o
 | **Year 1** | About 55 miles long. | Still far above the high ground. The plugs must hold. |
 | **Year 2** | About 111 miles long, halfway to the reservoir. About ten lakes have burst. | Still above the high ground. |
 | **Year 3** | About 183 miles long. | Close to the level of the high ground. |
-| **Year 3½** | About 223 miles long. The waterfall cuts through the high ground. | The reservoir breaks out, and its level drops fast. |
+| **Year 3½** | About 223 miles long. The waterfall cuts through the high ground. | The reservoir breaks out, and its level drops fast. The plugs break too, and the rushing water carries their sand away. |
 | **Just before Year 4** | The cut runs on up Marble Canyon to Lees Ferry, 290 miles in all. **The carving is done.** | Hopi Lake, the last low pool, drains away. |
-| **The years that follow** | The flow shrinks to an ordinary river, the Colorado. Rocks fall, walls crumble and side canyons grow. | The plugs wash out or wear down. The Little Colorado River crosses the old lake bed. |
+| **The years that follow** | The flow shrinks to an ordinary river, the Colorado. Rocks fall, walls crumble and side canyons grow. | Only scattered hills are left of the plugs. The Little Colorado River crosses the old lake bed. |
 | **Today** | The river is still at work, but very slowly. | The land is high desert. |
 
 ## Has anything like this ever happened?
@@ -117,14 +117,14 @@ This story grew out of two earlier ones. Both are still in the full model.
 
 - **Plug height:** some plugs were 3,100 feet tall; the tallest natural dam known is about 2,000.
 - **Plug life:** nearly 1,000 miles of plugged rim had to hold for about 3½ years without one break.
-- **Plug remains:** wood rots, but sand banks should remain; the lowest gap's map shows none.
+- **Plug remains:** the bursting plugs should have left flood scars; none is mapped at the lowest gap.
 - **The open gap:** it had to let the water out slowly, not wash wide open all at once.
 - **Kinder rock:** with average rock, this version needs over 600 feet of rain a year.
 - **Rain:** 33 feet a year had to fall over the whole high country, not just in one spot.
 - **Boulder trail:** many cubic miles of boulders should lie near the canyon; none are reported.
 - **Stone floor:** a limestone lake bed at the western cliffs had to be cut through as well.
 - **Cutting speed:** small floods in Spain and Kansas cut about ten times slower than our model.
-- **Hard bottom rock:** 74 miles of it could be left behind as a ledge that dams the river.
+- **Hard bottom rock:** a 74-mile ledge could be left; clearing it takes 30 more years of heavy rain.
 - **Mud:** the mud near the Gulf of California had to arrive in a very short time.
 - **Lava dams:** the river could clear 13 of them only if the lava broke into 6-inch pieces.
 

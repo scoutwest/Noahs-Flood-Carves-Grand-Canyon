@@ -9,7 +9,7 @@ Terrain, water, rock and sediment are checked against measured data, and failure
 - **[Non-scientific overview](<Non-scientific overview.md>)** tells the whole story in plain language.
 - **[Noah's Flood Carves Grand Canyon](<Noah's Flood Carves Grand Canyon.md>)** is the current model. Start at **Section 0**, then **Section 8**.
 - **[Set-aside ideas and lab notebook](<Set-aside ideas and lab notebook.md>)** keeps every earlier path, with what would bring each one back.
-- **[Check-missing-plugs](Check-missing-plugs.md)**: open task, a ready-to-run check of the latest findings against the plugged reservoir.
+- **[Check-missing-plugs](Check-missing-plugs.md)**: a finished check of the missing plugs; results are in Section 8.18.
 - `Gate-G1-Fail.md`, `Gate-G1-Fail2.md`: short briefs on the lake-level problem.
 - `model/`: Python code (numpy, scipy, rasterio). Run from this folder, for example `python -m model.one_drop`.
 - `data/dem/`: USGS elevation data and derived results. `outputs/`: figures.

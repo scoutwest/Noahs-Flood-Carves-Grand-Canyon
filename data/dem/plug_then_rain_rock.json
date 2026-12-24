@@ -1,0 +1,36 @@
+{
+ "none": {
+  "least_rain": 9.5,
+  "crest_yr": 3.59,
+  "all_cut_yr": 4.4
+ },
+ "no falls in limestone": {
+  "least_rain": 29.1,
+  "crest_yr": 3.77,
+  "all_cut_yr": 5.0
+ },
+ "no falls in limestone, plugs 10 yr": {
+  "least_rain": 4.9,
+  "crest_yr": 8.04,
+  "all_cut_yr": 9.0
+ },
+ "middle rock, plugs 4 yr": {
+  "least_rain": null,
+  "at_rain": 139,
+  "ends": "finished",
+  "crest_yr": 4.88,
+  "all_cut_yr": 5.5,
+  "wall_miles": 290,
+  "ledge_miles_left": 0.0
+ },
+ "middle rock, plugs 10 yr": {
+  "least_rain": 71.1,
+  "crest_yr": 8.68,
+  "all_cut_yr": 9.5
+ },
+ "2,510 m, plugs 10 yr": {
+  "least_rain": 7.6,
+  "crest_yr": 8.52,
+  "all_cut_yr": 9.1
+ }
+}

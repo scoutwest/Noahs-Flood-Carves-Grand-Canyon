@@ -1,0 +1,40 @@
+{
+ "74 miles at 0.05, plugs 4.0 yr": {
+  "least_rain": 14.9,
+  "crest_yr": 3.84,
+  "all_cut_yr": 31.3
+ },
+ "74 miles at 0.05, plugs 10.0 yr": {
+  "least_rain": 9.5,
+  "crest_yr": 6.61,
+  "all_cut_yr": 35.9
+ },
+ "74 miles at 0.04, plugs 4.0 yr": {
+  "least_rain": 14.9,
+  "crest_yr": 3.84,
+  "all_cut_yr": 38.5
+ },
+ "74 miles at 0.04, plugs 10.0 yr": {
+  "least_rain": 9.5,
+  "crest_yr": 6.61,
+  "all_cut_yr": 44.3
+ },
+ "74 miles at 0.004, plugs 4.0 yr": {
+  "least_rain": null,
+  "at_rain": 139,
+  "ends": "time",
+  "crest_yr": 2.46,
+  "all_cut_yr": null,
+  "wall_miles": 290,
+  "ledge_miles_left": 30.8
+ },
+ "74 miles at 0.004, plugs 10.0 yr": {
+  "least_rain": null,
+  "at_rain": 139,
+  "ends": "time",
+  "crest_yr": 3.01,
+  "all_cut_yr": null,
+  "wall_miles": 290,
+  "ledge_miles_left": 30.8
+ }
+}

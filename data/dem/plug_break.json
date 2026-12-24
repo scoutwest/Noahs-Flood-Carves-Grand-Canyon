@@ -1,0 +1,218 @@
+{
+ "flush": {
+  "plugs_all_km3": 496,
+  "plugs_over_437_km3": 309,
+  "rim_km_over_437": 502,
+  "highest_ground_under_a_tall_plug_m": 2262,
+  "water_between_crest_and_lowest_gap_km3": 92322,
+  "median_outward_slope_tall": 0.0087,
+  "runs": {
+   "all break when the crest is cut": {
+    "days": 17.9,
+    "by_canyon_km3": 12399,
+    "by_gaps_km3": 79842,
+    "end_level_m": 1752,
+    "peak_Mm3s": 1629,
+    "tall_sand_share_gone": 0.973,
+    "tall_gravel_share_gone": 0.206,
+    "telegraph_sand_share_gone": 1.0,
+    "telegraph_gravel_share_gone": 0.823,
+    "dry_left_km3": 245.5
+   },
+   "each breaks with 100 m of water over its foot": {
+    "days": 49.0,
+    "by_canyon_km3": 33864,
+    "by_gaps_km3": 58377,
+    "end_level_m": 1752,
+    "peak_Mm3s": 202,
+    "tall_sand_share_gone": 1.0,
+    "tall_gravel_share_gone": 0.278,
+    "telegraph_sand_share_gone": 1.0,
+    "telegraph_gravel_share_gone": 0.688,
+    "dry_left_km3": 223.4
+   },
+   "each breaks with 50 m of water over its foot": {
+    "days": 72.4,
+    "by_canyon_km3": 50036,
+    "by_gaps_km3": 42205,
+    "end_level_m": 1752,
+    "peak_Mm3s": 38,
+    "tall_sand_share_gone": 1.0,
+    "tall_gravel_share_gone": 0.223,
+    "telegraph_sand_share_gone": 1.0,
+    "telegraph_gravel_share_gone": 0.327,
+    "dry_left_km3": 240.2
+   },
+   "each breaks with 20 m of water over its foot": {
+    "days": 113.5,
+    "by_canyon_km3": 78430,
+    "by_gaps_km3": 13812,
+    "end_level_m": 1752,
+    "peak_Mm3s": 5,
+    "tall_sand_share_gone": 0.99,
+    "tall_gravel_share_gone": 0.073,
+    "telegraph_sand_share_gone": 1.0,
+    "telegraph_gravel_share_gone": 0.062,
+    "dry_left_km3": 286.5
+   },
+   "each breaks with 10 m of water over its foot": {
+    "days": 128.8,
+    "by_canyon_km3": 89005,
+    "by_gaps_km3": 3236,
+    "end_level_m": 1752,
+    "peak_Mm3s": 1,
+    "tall_sand_share_gone": 0.66,
+    "tall_gravel_share_gone": 0.017,
+    "telegraph_sand_share_gone": 0.639,
+    "telegraph_gravel_share_gone": 0.013,
+    "dry_left_km3": 304.0
+   },
+   "each breaks with 5 m of water over its foot": {
+    "days": 132.6,
+    "by_canyon_km3": 91628,
+    "by_gaps_km3": 614,
+    "end_level_m": 1752,
+    "peak_Mm3s": 0,
+    "tall_sand_share_gone": 0.097,
+    "tall_gravel_share_gone": 0.003,
+    "telegraph_sand_share_gone": 0.09,
+    "telegraph_gravel_share_gone": 0.002,
+    "dry_left_km3": 308.2
+   },
+   "only Telegraph Flat breaks": {
+    "days": 18.8,
+    "by_canyon_km3": 12995,
+    "by_gaps_km3": 79247,
+    "end_level_m": 1752,
+    "peak_Mm3s": 447,
+    "tall_sand_share_gone": 0.156,
+    "tall_gravel_share_gone": 0.145,
+    "telegraph_sand_share_gone": 1.0,
+    "telegraph_gravel_share_gone": 0.926,
+    "dry_left_km3": 264.4
+   }
+  }
+ },
+ "wear_100yr_m": {
+  "100 m tall, mean thickness 50 m": {
+   "start 1 m/yr, half-life 2": 3,
+   "start 1 m/yr, half-life 10": 14,
+   "start 1 m/yr, half-life none": 100,
+   "start 4 m/yr, half-life 2": 12,
+   "start 4 m/yr, half-life 10": 58,
+   "start 4 m/yr, half-life none": 400
+  },
+  "200 m tall, mean thickness 100 m": {
+   "start 1 m/yr, half-life 2": 3,
+   "start 1 m/yr, half-life 10": 14,
+   "start 1 m/yr, half-life none": 100,
+   "start 4 m/yr, half-life 2": 12,
+   "start 4 m/yr, half-life 10": 58,
+   "start 4 m/yr, half-life none": 400
+  },
+  "437 m tall, mean thickness 218 m": {
+   "start 1 m/yr, half-life 2": 3,
+   "start 1 m/yr, half-life 10": 14,
+   "start 1 m/yr, half-life none": 100,
+   "start 4 m/yr, half-life 2": 12,
+   "start 4 m/yr, half-life 10": 58,
+   "start 4 m/yr, half-life none": 400
+  },
+  "700 m tall, mean thickness 350 m": {
+   "start 1 m/yr, half-life 2": 3,
+   "start 1 m/yr, half-life 10": 14,
+   "start 1 m/yr, half-life none": 100,
+   "start 4 m/yr, half-life 2": 12,
+   "start 4 m/yr, half-life 10": 58,
+   "start 4 m/yr, half-life none": 400
+  },
+  "986 m tall, mean thickness 493 m": {
+   "start 1 m/yr, half-life 2": 3,
+   "start 1 m/yr, half-life 10": 14,
+   "start 1 m/yr, half-life none": 100,
+   "start 4 m/yr, half-life 2": 12,
+   "start 4 m/yr, half-life 10": 58,
+   "start 4 m/yr, half-life none": 400
+  }
+ },
+ "earliest_break": {
+  "Telegraph Flat breaks at 1.0 yr": {
+   "ends": "wall stalled",
+   "wall_miles": 58,
+   "all_cut_yr": null,
+   "crest_yr": null
+  },
+  "Telegraph Flat breaks at 2.0 yr": {
+   "ends": "wall stalled",
+   "wall_miles": 115,
+   "all_cut_yr": null,
+   "crest_yr": null
+  },
+  "Telegraph Flat breaks at 3.0 yr": {
+   "ends": "wall stalled",
+   "wall_miles": 186,
+   "all_cut_yr": null,
+   "crest_yr": null
+  },
+  "Telegraph Flat breaks at 3.4 yr": {
+   "ends": "wall stalled",
+   "wall_miles": 214,
+   "all_cut_yr": null,
+   "crest_yr": null
+  },
+  "Telegraph Flat breaks at 3.5 yr": {
+   "ends": "wall stalled",
+   "wall_miles": 218,
+   "all_cut_yr": null,
+   "crest_yr": null
+  },
+  "Telegraph Flat breaks at 3.55 yr": {
+   "ends": "wall stalled",
+   "wall_miles": 222,
+   "all_cut_yr": null,
+   "crest_yr": null
+  },
+  "Telegraph Flat breaks at 9.0 yr": {
+   "ends": "finished",
+   "wall_miles": 290,
+   "all_cut_yr": 3.9,
+   "crest_yr": 3.58
+  },
+  "breaks after the crest is cut; 107,000 km3 of the water below the crest still uses the canyon": {
+   "ends": "finished",
+   "wall_miles": 290,
+   "all_cut_yr": 3.9,
+   "crest_yr": 3.58
+  },
+  "breaks after the crest is cut; 50,000 km3 of the water below the crest still uses the canyon": {
+   "ends": "finished",
+   "wall_miles": 290,
+   "all_cut_yr": 4.0,
+   "crest_yr": 3.58
+  },
+  "breaks after the crest is cut; 25,000 km3 of the water below the crest still uses the canyon": {
+   "ends": "finished",
+   "wall_miles": 290,
+   "all_cut_yr": 4.2,
+   "crest_yr": 3.58
+  },
+  "breaks after the crest is cut; 12,000 km3 of the water below the crest still uses the canyon": {
+   "ends": "time",
+   "wall_miles": 280,
+   "all_cut_yr": null,
+   "crest_yr": 3.58
+  },
+  "breaks after the crest is cut; 5,000 km3 of the water below the crest still uses the canyon": {
+   "ends": "time",
+   "wall_miles": 263,
+   "all_cut_yr": null,
+   "crest_yr": 3.58
+  },
+  "breaks after the crest is cut; 0 km3 of the water below the crest still uses the canyon": {
+   "ends": "time",
+   "wall_miles": 241,
+   "all_cut_yr": null,
+   "crest_yr": 3.58
+  }
+ }
+}
