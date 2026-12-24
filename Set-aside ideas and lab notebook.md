@@ -1516,6 +1516,42 @@ Ideas from Ray: Flood runoff from the surrounding states, jams of fallen trees, 
 
 **Limits.** Level pool; today's land; the modelled basin is 266,000 km2, about a quarter less than the real drainage area. Tree numbers are rough and from memory. Marble Canyon is not included in the miles cut.
 
+## 11AA. Lead: a high rim and a notch that cuts its own way down (2026-12-23)
+
+**Not a set-aside idea. This is the best lead so far on the water source**, kept here until its open points are tested. Code: `model/rim_sectors.py`, `model/cutting_notch.py`; results in `data/dem/` under the same names.
+
+**The idea.** Water fills a high-rimmed basin. The outlet starts level with the water and has to cut down through the rim. The water can leave only as fast as the notch deepens, so no logs or other brake are needed.
+
+| Start level 3,650 m, rim closed, notch deepens at | 63% of the water out in | Peak flow, million m3/s | Reaches the lake | Reaches Lees Ferry |
+|---|---:|---:|---:|---:|
+| 0.3 m/day | 9.2 yr | 0.9 | 9.9 yr | 14.7 yr |
+| **1.0 m/day** | **2.8 yr** | **3.0** | **4.3 yr** | **6.8 yr** |
+| 2.4 m/day (Canyon Lake Gorge average) | 1.2 yr | 7.1 | 3.1 yr | no |
+| 4.6 m/day | 0.7 yr | 13.4 | no | no |
+
+From 3,000 m (228,000 km3) no case reaches the lake. With the rim as it is today, no water leaves by the notch at all.
+
+**Was the rim ever higher?** Sources are abstracts and search summaries, not full papers. Their ages are not used (P1); the order of events is.
+
+| Side | Lowest pass today | Evidence | Verdict |
+|---|---:|---|---|
+| South | 2,002 m | "Rim gravels" on the Mogollon Rim were washed in from highlands to the south and west, by rivers flowing northeast. That land is now lower | **Good evidence it was higher** |
+| West | 1,759 m | Rocks across the Grand Wash fault are offset 3,000-5,000 m, down to the west | **Good evidence the land beyond dropped.** The High Plateaus side is not checked |
+| North | 2,577 m | Green River and Piceance lakes had no outlet for a time | **Some evidence of closed basins** |
+| East | 2,063 m | Rio Grande rift basins are 3-5 km deep | Dropped beside the plateau; no evidence found that the rim itself was higher |
+| Northeast | 2,533 m | Not searched | Open |
+
+**What it could weaken:** the water source; and the Kaibab crossing, because the notch would make its own crossing instead of needing an old low valley.
+
+**Open points, any of which could sink it**
+1. **Height.** The rim must have stood at about 3,650 m against a basin floor like today's. About 3,400 km of rim is below that now. The evidence says "higher", not "that much higher".
+2. **Order.** West of the cliffs had to drop first, so that there was a waterfall, while the south and east stayed high.
+3. **Can the notch cut?** It sits 223 miles above the cliffs. Average power there is about 20 kW/m2, below the rock threshold; it needs small falls along the whole route from the start. The model assumes the rate and does not derive it.
+4. **Quiet lake beds.** The Hualapai Limestone, a calm-water deposit, lies in the Grand Wash trough and predates the river there. The flood must come after it, so the water must wait behind the rim while it formed.
+5. The sums use the rock below the 1,710 m valley floor for the main canyon. Cutting it all from the rim needs about a quarter more water.
+
+Sources: https://earthquake.usgs.gov/static/lfs/nshm/qfaults/Reports/1005.pdf (Grand Wash fault); https://pubs.usgs.gov/publication/70016531 and https://www.usgs.gov/publications/cretaceous-eocene-laramide-landscape-development-and-oligocene-pliocene-drainage (Rim gravels); https://pubs.usgs.gov/pp/1111/report.pdf (Hualapai Limestone); https://www.usgs.gov/publications/new-perspectives-geometry-albuquerque-basin-rio-grande-rift-new-mexico-insights (rift basins).
+
 ## 14. Gate Log
 
 > **Corrected in Section 11S:** this log tests only ways to raise the outlets or drop the crest by tectonics. A pre-cut valley at or below 1,798 m needs none of them. See the revised gate table in 11S.

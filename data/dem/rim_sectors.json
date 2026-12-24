@@ -1,0 +1,182 @@
+{
+ "sectors": {
+  "west (Grand Wash to High Plateaus)": {
+   "rim_km": 1148,
+   "lowest_m": 1759,
+   "at": [
+    37.08,
+    -112.18
+   ],
+   "km_below": {
+    "2000": 55,
+    "2200": 161,
+    "2500": 311,
+    "3000": 932,
+    "3650": 1148
+   },
+   "mean_rise_to_3000_m": 446
+  },
+  "south (Mogollon Rim)": {
+   "rim_km": 651,
+   "lowest_m": 2002,
+   "at": [
+    35.67,
+    -111.88
+   ],
+   "km_below": {
+    "2000": 0,
+    "2200": 207,
+    "2500": 470,
+    "3000": 617,
+    "3650": 651
+   },
+   "mean_rise_to_3000_m": 641
+  },
+  "east (New Mexico, Rio Grande side)": {
+   "rim_km": 921,
+   "lowest_m": 2063,
+   "at": [
+    35.92,
+    -107.42
+   ],
+   "km_below": {
+    "2000": 0,
+    "2200": 81,
+    "2500": 481,
+    "3000": 779,
+    "3650": 905
+   },
+   "mean_rise_to_3000_m": 541
+  },
+  "northeast (Colorado Rockies)": {
+   "rim_km": 1285,
+   "lowest_m": 2533,
+   "at": [
+    39.53,
+    -108.16
+   ],
+   "km_below": {
+    "2000": 0,
+    "2200": 0,
+    "2500": 0,
+    "3000": 230,
+    "3650": 641
+   },
+   "mean_rise_to_3000_m": 245
+  },
+  "north (Uinta, Wyoming)": {
+   "rim_km": 20,
+   "lowest_m": 2577,
+   "at": [
+    39.9,
+    -111.08
+   ],
+   "km_below": {
+    "2000": 0,
+    "2200": 0,
+    "2500": 0,
+    "3000": 20,
+    "3650": 20
+   },
+   "mean_rise_to_3000_m": 322
+  }
+ },
+ "runs": {
+  "none sealed, valley 1x": {
+   "start_km3": 228692,
+   "through_valley_km3": 16824,
+   "useful_km3": 3437,
+   "useful_yr_63pct": 0.043,
+   "at_cliffs_km3": 1162,
+   "at_cliffs_yr_63pct": 0.05
+  },
+  "none sealed, valley 50x": {
+   "start_km3": 228692,
+   "through_valley_km3": 3322,
+   "useful_km3": 2989,
+   "useful_yr_63pct": 2.3,
+   "at_cliffs_km3": 2879,
+   "at_cliffs_yr_63pct": 2.4
+  },
+  "only west (Grand Wash to High Plateaus) left open, valley 50x": {
+   "start_km3": 228692,
+   "through_valley_km3": 3428,
+   "useful_km3": 2989,
+   "useful_yr_63pct": 2.3,
+   "at_cliffs_km3": 2879,
+   "at_cliffs_yr_63pct": 2.4
+  },
+  "only south (Mogollon Rim) left open, valley 50x": {
+   "start_km3": 228692,
+   "through_valley_km3": 29144,
+   "useful_km3": 27267,
+   "useful_yr_63pct": 1.2,
+   "at_cliffs_km3": 26079,
+   "at_cliffs_yr_63pct": 1.2
+  },
+  "only east (New Mexico, Rio Grande side) left open, valley 50x": {
+   "start_km3": 228692,
+   "through_valley_km3": 39759,
+   "useful_km3": 36537,
+   "useful_yr_63pct": 1.1,
+   "at_cliffs_km3": 34869,
+   "at_cliffs_yr_63pct": 1.2
+  },
+  "only northeast (Colorado Rockies) left open, valley 50x": {
+   "start_km3": 228692,
+   "through_valley_km3": 130135,
+   "useful_km3": 110366,
+   "useful_yr_63pct": 0.98,
+   "at_cliffs_km3": 105011,
+   "at_cliffs_yr_63pct": 0.98
+  },
+  "only north (Uinta, Wyoming) left open, valley 50x": {
+   "start_km3": 228692,
+   "through_valley_km3": 144094,
+   "useful_km3": 118942,
+   "useful_yr_63pct": 0.98,
+   "at_cliffs_km3": 113154,
+   "at_cliffs_yr_63pct": 0.98
+  },
+  "west+south sealed, valley 50x": {
+   "start_km3": 228692,
+   "through_valley_km3": 39756,
+   "useful_km3": 36537,
+   "useful_yr_63pct": 1.1,
+   "at_cliffs_km3": 34869,
+   "at_cliffs_yr_63pct": 1.2
+  },
+  "west+south+east sealed, valley 50x": {
+   "start_km3": 228692,
+   "through_valley_km3": 129929,
+   "useful_km3": 110293,
+   "useful_yr_63pct": 0.98,
+   "at_cliffs_km3": 104942,
+   "at_cliffs_yr_63pct": 0.98
+  },
+  "all sealed, valley 50x": {
+   "start_km3": 228692,
+   "through_valley_km3": 228237,
+   "useful_km3": 179961,
+   "useful_yr_63pct": 0.96,
+   "at_cliffs_km3": 171001,
+   "at_cliffs_yr_63pct": 0.97
+  },
+  "west+south+east sealed, start 2200 m, valley 50x": {
+   "start_km3": 57222,
+   "through_valley_km3": 57109,
+   "useful_km3": 50541,
+   "useful_yr_63pct": 1.1,
+   "at_cliffs_km3": 47174,
+   "at_cliffs_yr_63pct": 1.1
+  },
+  "west+south+east sealed, start 2500 m, valley 50x": {
+   "start_km3": 115108,
+   "through_valley_km3": 114879,
+   "useful_km3": 96688,
+   "useful_yr_63pct": 0.99,
+   "at_cliffs_km3": 91008,
+   "at_cliffs_yr_63pct": 1.0
+  }
+ }
+}

@@ -14,7 +14,7 @@
 
 ## 0. Where things stand (2026-12-23, after the fifth review)
 
-**Start here.** Section 8 is the current model. Everything it replaced is kept, word for word, in [Set-aside ideas and lab notebook](<Set-aside ideas and lab notebook.md>), with a table of what would bring each idea back. Section numbers 11A-11Z and 14 refer to that file.
+**Start here.** Section 8 is the current model. Everything it replaced is kept, word for word, in [Set-aside ideas and lab notebook](<Set-aside ideas and lab notebook.md>), with a table of what would bring each idea back. Section numbers 11A-11AA and 14 refer to that file.
 
 1. **Solved, at a price: Marble Canyon.** The model used to stop at the lake. The same physics, with nothing retuned, now carries on 67 miles to Lees Ferry (Section 8.5).
 2. **The price is water.** The old 300,000 km3 example stops a third of the way up Marble Canyon. **The new example is 400,000 km3: lake reached in 5.8 years, Lees Ferry in 8.4.** The least that works is 350,000.
@@ -476,7 +476,7 @@ So the dams fit only if the lava broke into pieces of about 0.15 m or less. Lava
 The lake burst is not a conflict: 1.4-2.7 million m3/s, 90 percent drained in 3-4 weeks. Bonneville was about 1 million.
 
 ### 8.9 Next steps
-1. **Find the water.** One untested lead: water squeezed out of kilometres of fresh, wet Flood sediment. The amount could be the right size, but mud passes water very slowly, so the rate looks far too low.
+1. **Find the water.** Best lead: a high-rimmed basin whose outlet cuts its own way down, which meters the water by itself (set-aside file, 11AA; not yet proven). Older, untested lead: water squeezed out of kilometres of fresh, wet Flood sediment. The amount could be the right size, but mud passes water very slowly, so the rate looks far too low.
 2. **Look for the boulders** below the Grand Wash Cliffs. 120 km3, mostly starting at 0.3-1 m, is a clear, checkable prediction.
 3. **Look for the crossing** at or below 1,715 m.
 4. **A long flood far above the threshold.** Does retreat stay fast for months, or pause as at Ricobayo? The scenario now depends on this as much as on grinding.
