@@ -12,7 +12,7 @@
 
 ---
 
-## 0. Where things stand (2026-12-24, after the steady-cutting test)
+## 0. Where things stand (2026-12-24, after the basement test)
 
 **Start here.** Section 8 is the current model. Dead ends and earlier versions are kept, word for word, in [Set-aside ideas and lab notebook](<Set-aside ideas and lab notebook.md>), with what would bring each one back.
 
@@ -20,8 +20,9 @@
 
 | Blocker | Now | Why |
 |---|---|---|
-| **Source of the water** | **Open. The main blocker, with no lead** | At least 470,000 km3 is needed from the rim |
-| **A long flood that keeps cutting fast** | **Weakened** | The scenario needs about half our law's pace. Small floods managed a tenth; Grand Coulee, at flows like ours, beat the law. No years-long flood has been measured (8.8) |
+| **Source of the water** | **Open. The main blocker, with no lead** | At least 470,000 km3 is needed from the rim; about 150,000 even with every input at its most helpful measured value (8.3) |
+| **Basement rock stalling the flood** | **Open. Not shown, not ruled out** | No measured crack set there leans steeply against the flow, but 60 of the 74 miles have no usable crack dips. A true stall over little more than 1 mile stops the 600,000 km3 example (8.8) |
+| **A long flood that keeps cutting fast** | **Weakened** | The scenario needs about half our law's pace. Small floods managed a tenth. Grand Coulee probably beat the law, but could be as low as a quarter of it if every recorded flood was needed (8.8) |
 | Small falls in the limestone | Open | Without them the need rises to about 670,000 km3 (8.6) |
 | Lava dams | Open, evidence split | Our clearing sum got worse; field evidence points to short-lived dams (8.8) |
 | Gulf sediment timing | Open | No progress |
@@ -33,7 +34,7 @@
 |---|---|---|
 | G1 lake level and route | **Conditional** | No low valley is needed, but the water must then stand above the 2,300 m crest until the cut is through, or it leaves by Telegraph Flat. That is part of the water problem |
 | G2 water | **Fails for the lake; no source found for Flood water** | About 450,000 km3 with a valley, 470,000 from the rim |
-| G3 erosion | **Conditional** | The rock breaks at falls. A years-long flood must keep up at least about half the rate of a few-day flood |
+| G3 erosion | **Conditional** | The rock breaks at falls. A years-long flood must keep up at least about half the rate of a few-day flood, and must not stall in the basement |
 | G4 sediment sink | **Volume passes; timing conflict** | The Gulf deposit matches erosion of the whole plateau, not just the canyon |
 | G5 dam failure | **Not needed** | A brim-full rock sill simply overflows |
 | G6 source of the lake | **Conditional** | Water left behind by the Flood |
@@ -193,7 +194,7 @@ The model reports these regardless of outcome:
 
 ## 8. The model today
 
-Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/lava_dams.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
+Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/least_water.py`, `model/lava_dams.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
 
 ### 8.1 The idea
 
@@ -240,6 +241,18 @@ The leading waterfall is held to heights seen in the check gorges, **9-54 m**. T
 | Same, plucking at 0.3 of Canyon Lake's rate | 840,000 |
 
 **So a ready-made valley saves only about 5 percent of the water.** The scenario no longer has to find one. What it must explain instead is how the water stood above the 2,300 m crest until the cut was through.
+
+**Could it need much less?** Not inside the measured ranges (`model/least_water.py`, 10 percent steps, all rock from the rim):
+
+| Inputs pushed to their helpful end | Water, km3 |
+|---|---:|
+| None (same case as above, coarser steps) | 510,000 |
+| Blocks 0.3 m | 420,000 |
+| Grinding 5 percent per km | 210,000 |
+| Both, and only a quarter of the rock making boulders | 150,000 |
+| Same, basement at 0.11 of the law | 350,000 |
+
+So even the best corner needs about 12 times the largest lake in the literature (12,500 km3).
 
 **Success rate.** In 120 random runs with 300,000-1,000,000 km3, all rock from the rim and the limestone counted, **15 reached the lake and 11 cut both canyons (9 percent)**. These assume falls everywhere in the limestone. They are shares of the swept ranges, **not probabilities**.
 
@@ -360,15 +373,70 @@ Code: `model/steady.py` (under 1 min). Results: `data/dem/steady.json`.
 | Same, if only the basement rock is slow | 0.20 | 0.08 |
 | Lowest ceiling on the falls' speed | 260 m/day | 140 m/day |
 
-**Why Ricobayo stalled.** The authors link it to cracks dipping **against** the flow. The Redwall's joints stand within about 20 degrees of vertical in flat beds (Roller 1987, 1989), the layout that lets a waterfall keep toppling (Lamb & Dietrich 2009). The basement rock is different: its layering stands on end, and it lies at river level for about 74 of the 224 miles. If the main fall slows to Ricobayo's pace only there, 600,000 km3 fails and 1,000,000 km3 works at 0.11 but not at 0.06.
+#### Would the basement rock stall it?
+
+Code: `model/basement.py` (about 1.5 min). Results: `data/dem/basement.json`; layering readings in `data/geology/`.
+
+**Which way is "against the flow"?** Dipping **upstream**. Anton et al. draw the flow and the cracks on their photographs (figures 4d, 4e, 4g). Where cracks leaned upstream, at roughly 45 degrees by eye, the waterfall stopped moving back and cut down and sideways instead.
+
+**Cracks measured in the basement.** The USGS dataset has 40 joints and three USGS digital maps have 522. **None is in the basement**; all are in the flat layers above. Older reports do cover it:
+
+| River mile | Cracks | Against the flow? | Source |
+|---|---|---|---|
+| 77.8, just upstream | Irregular, near vertical | Not known | Moore 1925 |
+| 85 | Main set dips steeply **across** the river | No | Moore 1925 |
+| 87-88 | Near vertical; 59 percent within 30 degrees of the river's line, 25 percent square across it | No | Hodgson 1961 |
+| 104-107 | Flat sheets dipping 20-30 degrees; along the river, 13 downstream to 18 upstream | Only gently | Noble & Hunter 1916 |
+| 111, 226, 229 | Irregular; dips not given | Not known | Moore 1925 |
+| 236-240, four dam sites | 17 mapped, 10 of them square across the river; **dips not given** | **Not known** | Reclamation maps, 1942-43 |
+| 246 | Main sets flat, near vertical, and about 45 degrees **downstream** | No, the reverse | Moore 1925 |
+| 255 | Few cracks | Not known | Moore 1925 |
+
+**Layering, kept separate.** Of 87 readings within 1 km of the river in the Upper Granite Gorge, 28 percent dip downstream at 20-75 degrees, **22 percent dip upstream**, and the rest are steeper or flat. The worst stretch is miles 98-113 (37 percent upstream). At the two Separation dam sites, miles 239-240, the layering dips upstream at 75-80 degrees; at mile 236 it dips downstream. Layering is not a crack, but rock can split along it.
+
+**What the model does with that**
+
+| Pace in the reaches named; full pace elsewhere | 600,000 km3 | 1,000,000 km3 |
+|---|---|---|
+| Best case: nothing stalls | Lees Ferry in 7.0 yr | 3.5 yr |
+| Layering acts as cracks (12.5 miles), at 0.11 / 0.06 | 8.4 / 10.1 yr | 4.1 / 4.8 yr |
+| All 60.5 unmeasured miles at 0.11 | Lake in 14.8 yr, then **stops** 10 miles into Marble Canyon | 7.4 yr |
+| All 60.5 unmeasured miles at 0.06 | **Stops** at 181 of 224 miles | 15.6 yr |
+| All 74 miles at 0.11 / 0.06 | **Stops / stops** | 8.6 yr / **stops** |
+| **Truly stalled (0.004): miles 238-240 only** | **Stops** at 210 miles | 7.8 yr |
+| Truly stalled: miles 238-242 | **Stops** at 93 miles | **Stops** at the lake |
+| Truly stalled: wherever the layering leans upstream | **Stops** at 111 miles | **Stops** at 176 miles |
+| **Worst case: all 60.5 unmeasured miles truly stalled** | **Stops** at 28 miles | **Stops** at 30 miles |
+
+**The 0.06-0.11 was too kind.** It averages Ricobayo's fast start with its stall. After the stall the lip moved back only about 40 m in roughly 630 flood days (our estimate from their text), or about **0.004** of our law. At that pace the flood can afford:
+
+| Pace where it is slow | 600,000 km3 | 1,000,000 km3 |
+|---|---:|---:|
+| 0.11 | 40 miles | all 74 |
+| 0.06 | 21 miles | 65 miles |
+| **0.004, a true stall** | **1.2 miles** | **4 miles** |
+
+**Reasons a Ricobayo stall may not apply.** None is proof.
+- Our flow has 3,200-7,500 kW/m2 at a fall, against a basement threshold of about 540-1,070 for cracks 0.65 m apart, whichever way they lean. Ricobayo had 9-109. But the same index says Ricobayo should not have broken at all, so it is a weak guide. In the worst case (strongest rock, cracks 3 m apart) the threshold is 4,900, and the flood falls below it before year 3.
+- Rock removal at Ricobayo did not stop. It was 369,000 m3 before the stall, then 303,000 and 688,000 in the next two stages. The gorge deepened and widened instead.
+- Concrete was placed on the lip during the stall. The authors doubt it was the cause.
+
+**Answer: not shown either way.** The measured cracks give no sign of a stall, but they cover only 13.5 of the 74 miles. The mapped cracks at miles 236-240 matter most: they cross the river, and their dips are the missing number.
 
 **Limits**
-- **Grand Coulee is one case, and its timing is inferred.** It rests on at most 15-19 floods, of 100 hours each, before the cut was complete. Others think much of it was cut in an earlier ice advance, and the flood count is disputed. There is room for error: the pace would still be enough with about 50 such floods.
-- Those were many short floods, not one long one. **No flood lasting years has ever been measured.**
+- **Grand Coulee is one case, and its timing is inferred.** Newer work supports a single, late episode: 28 dated rock samples, fresh gravel and flood modelling put the finish within the last ice advance (Lehnigk et al. 2024, *Geology*). **It is still disputed.** Other experts, in a field guide some of the same authors co-wrote, put the cutting before that advance and call the question "unresolved" (Waitt et al. 2021). For us the count of floods matters, not the date (100 hours each, their assumption):
+
+| Floods needed to cut it | 6 (their sediment estimate) | 15-19 (their upper limit) | 52 | all 108 on record |
+|---|---:|---:|---:|---:|
+| Share of our law | 4.3 | 1.4-1.7 | 0.50 | **0.24** |
+
+- **Grand Coulee says nothing about basement rock.** The falls there stripped basalt off the granite; they did not cut a gorge in the granite.
+- **No better large, long flood was found.** The Bonneville flood (at least 8 weeks) drove waterfalls back by kilometres. Lake Agassiz's north-west outlet ran at least 6-9 months, and the Mediterranean refilling perhaps 2-16 years, but both durations come from erosion models, so using them would be circular. All three from search summaries only.
+- Grand Coulee was cut by many short floods, not one long one. **No flood lasting years has ever been measured.**
 - **Evidence against us:** in flume tests, waterfalls did not retreat faster with ten times the flow, because the channel widened instead (Baynes et al. 2018). That was soft, unjointed material worn grain by grain. But if our falls could never beat Canyon Lake's peak pace, 85 m/day, neither amount of water would finish.
 - Tuttle Creek's volume is from a paper's abstract, and its pace is volume divided by width and drop, not a tracked waterfall.
 
-**Verdict: weakened, not solved.** At Ricobayo's pace the canyon still fails. But that pace belongs to flows about 100 times smaller per metre of width.
+**Verdict on long floods: weakened, not solved.** At Ricobayo's pace the canyon still fails. But that pace belongs to flows about 100 times smaller per metre of width.
 
 Ricobayo also **supports 8.4**: strong jointed granite broke at a fall at 9-109 kW/m2, where our threshold asks for several hundred.
 
@@ -385,7 +453,7 @@ The last row now uses the real pre-dam daily flows (USGS gauge, 1922-62) in plac
 
 ### 8.9 What still counts against the scenario
 1. **The water supply.** 470,000 km3 is about 1.4 km deep over the plateau, and nothing in the terrain could hold it. A valley 5 km wide would drain most of such a sheet in weeks, but the model needs it to last about 2-15 years. Every brake tried has failed (8.11).
-2. **A long flood may slow down.** Below about half our law's pace, 600,000 km3 does not finish. The basement rock is the likeliest place (8.8).
+2. **A long flood may slow down.** Below about half our law's pace, 600,000 km3 does not finish. **The basement rock is the likeliest place: a true stall over about 1 mile of its 74 is enough to stop it, and crack dips are known for only 13.5 miles** (8.8).
 3. **Duration is OUT-OF-RANGE.** The peak, about 3.8 million m3/s, is inside the record (Missoula, about 17 million), but those floods lasted days to months.
 4. **Falls in the limestone** are assumed (8.6).
 5. **The Gulf sediment** must also arrive in the short timescale, nearly all of it during the Flood stage.
@@ -397,7 +465,7 @@ The last row now uses the real pre-dam daily flows (USGS gauge, 1922-62) in plac
 
 ### 8.10 Next steps
 1. **Find the water, or need less of it.** Smaller blocks are the cheapest direction left: at 0.3 m, the low end of the measured joints, the rim case needs about 400,000 km3.
-2. **Firm up the Grand Coulee timing**, and look for how the basement's cracks lie against the river's direction, gorge by gorge.
+2. **Get the crack dips at river miles 236-240.** Reclamation's 1943 dam-site reports by J.N. Murdock (National Archives) are the best lead. Also: the USGS Lower Granite Gorge map database (doi 10.5066/P145YKQB) and the University of New Mexico theses by Bailey (2024) and Boryszewski. These three need a person to click through a web check.
 3. **Look for falls in the limestone:** dry waterfalls, plunge pools or stepped channels on Grapevine Mesa.
 4. **Look for a boulder bed** between the Grand Wash Cliffs and Hoover Dam, and get stone counts from the Bullhead Alluvium.
 5. **Block sizes in the lava-dam remnants.**
@@ -417,6 +485,7 @@ Do not reopen these without new evidence. Details are in the notebook sections s
 | The lake as the main carver | Under 1 percent of the water needed | 11T |
 | Soft rock, tilting, giant dams | Not needed | 11D, 14 |
 | Boulders breaking at the falls, to save water | Real, but saves none | 8.4 above |
+| Muddy water carrying more boulders | Real but small: the canyon's own rock is only 0.6 percent of the flow, which adds 2 percent (10 percent at 150,000 km3). Thick mud for years is closed in 11E | `model/least_water.py` |
 
 ---
 
@@ -460,6 +529,18 @@ Do not reopen these without new evidence. Details are in the notebook sections s
 - Lamb & Dietrich 2009, waterfalls in fractured rock. **Abstract only.** https://lamb.caltech.edu/documents/19602/Lamb_Dietrich_GSA_2009.pdf
 - Upright layering of the basement rock: National Park Service page, **search summary only.** https://www.nps.gov/articles/000/grcatime-missing-time.htm
 
+- Anton et al. 2015 (above): **now read in full**, apart from the supplement.
+- USGS 2025, Structural measurements in the Grand Canyon region. **Whole dataset used.** https://doi.org/10.5066/P1OXUWOP
+- USGS digital maps, structure points: I-2688 https://pubs.usgs.gov/imap/i-2688/ ; I-2766 https://pubs.usgs.gov/imap/i2766/ ; SIM 2900 https://pubs.usgs.gov/sim/2006/2900/
+- Moore 1925, geology of the inner gorge dam sites, in USGS Water-Supply Paper 556. **All the granite-gorge passages read** (scanned text). https://pubs.usgs.gov/wsp/0556/report.pdf
+- Noble & Hunter 1916, USGS Professional Paper 98-I. **Searched, key passages read.** https://pubs.usgs.gov/pp/0098i/report.pdf
+- Hodgson 1961, joints near Bright Angel. **Not read; its figure and a summary, as reprinted in a 1969 NASA report.** Shares measured off the printed diagram. https://ntrs.nasa.gov/citations/19690023421
+- Murdock 1942-43 dam-site maps, in USGS Professional Paper 1909, figure 10. **Maps read by eye; the reports themselves not seen.** https://pubs.usgs.gov/publication/pp1909
+- Crack-lean table for the rock-strength index: US Bureau of Reclamation, Best Practices D-1, Table D-1-5.
+- Lehnigk et al. 2024, timing of Grand Coulee, *Geology* 52:875. **Read in full**, apart from the supplement. https://par.nsf.gov/servlets/purl/10635229
+- Waitt et al. 2021, Upper Grand Coulee field guide. **Key passages read.** https://par.nsf.gov/servlets/purl/10635924
+- Bonneville flood; Norris et al. 2021 (Lake Agassiz, https://doi.org/10.1029/2021GL093919); Mediterranean refilling. **Search summaries only.**
+
 **Earlier list, to be verified before use:**
 
 - Austin, S.A. (ed.), *Grand Canyon: Monument to Catastrophe*, Institute for Creation Research, 1994.
@@ -481,8 +562,9 @@ Do not reopen these without new evidence. Details are in the notebook sections s
 | Grinding of 2 percent per km for 0.65 m boulders `[D]`, extrapolated from pebbles | 8.3 |
 | Small falls along the rapids and in the limestone `[F]` | 8.4, 8.6 |
 | Limestone and old land surface have not moved since `[F]` | 8.6 |
+| The main fall does not stall in the 60.5 basement miles with no crack dips `[F]` | 8.8 |
 
-Sources cited in Section 8.7 give radiometric ages. Only their positions, sizes and layering are used here (rule R8).
+Sources cited in Sections 8.7 and 8.8 give radiometric or exposure ages. Only their positions, sizes and layering are used here (rule R8).
 
 ---
 

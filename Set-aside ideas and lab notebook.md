@@ -38,6 +38,7 @@ Companion to [Noah's Flood Carves Grand Canyon](<Noah's Flood Carves Grand Canyo
 | Waterfall landing at today's river level from the first day; 400,000 km3 example | 11AD | A limestone lake floor stood about 550 m higher at the foot of the cliffs | Proof that the floor was already cut when the flood came |
 | Boulders breaking at the falls, to save water | Main document, 8.4 | Real, but the water needed does not change | Proof that blocks shatter at the very first fall |
 | A ready-made low valley across the Kaibab | Main document, 8.3 | Saves only about 5 percent of the water | Old gravels or a bench below 1,715 m |
+| Muddy water carrying more boulders, to save water | Main document, 8.11 | The canyon's own rock is too small a share of the flow | A separate, lasting source of thick mud upstream |
 | Water squeezed out of fresh Flood sediment | 11AE, 8.10 | Even clean coarse sand passes it 50-500 times too slowly | Open conduits hundreds of km long |
 | Original output plan, folder layout and milestones | 8-10 below | Overtaken by events | Resume when animations are wanted |
 
@@ -2175,6 +2176,70 @@ Replaced because it called the high-flow case "a guess, not a measurement". Uppe
 | **Retreat over the first flood season** | **1.4 m/day** | **13-25 m/day** | **Law too fast, 9-18 times** |
 
 Ricobayo moved in jumps with long pauses. If our flood paused like that, **no amount of water up to 3 million km3 finishes the canyon.** Our flow is about 100 times larger per metre of width, so the pauses may vanish. That is a guess, not a measurement.
+
+## 11AG. Main document text replaced after the basement test (2026-12-24), word for word
+
+Replaced because crack directions in the basement were looked up reach by reach, the pace after Ricobayo's stall was worked out separately, and the Grand Coulee timing was checked.
+
+**From Section 0:**
+
+## 0. Where things stand (2026-12-24, after the steady-cutting test)
+
+**From Section 0:**
+
+| **A long flood that keeps cutting fast** | **Weakened** | The scenario needs about half our law's pace. Small floods managed a tenth; Grand Coulee, at flows like ours, beat the law. No years-long flood has been measured (8.8) |
+
+**From Section 0:**
+
+At least 470,000 km3 is needed from the rim |
+
+**From Section 0:**
+
+A years-long flood must keep up at least about half the rate of a few-day flood |
+
+**From Section 8:**
+
+`model/steady.py` (long floods), `model/lava_dams.py`.
+
+**From Section 8.8:**
+
+**Why Ricobayo stalled.** The authors link it to cracks dipping **against** the flow. The Redwall's joints stand within about 20 degrees of vertical in flat beds (Roller 1987, 1989), the layout that lets a waterfall keep toppling (Lamb & Dietrich 2009). The basement rock is different: its layering stands on end, and it lies at river level for about 74 of the 224 miles. If the main fall slows to Ricobayo's pace only there, 600,000 km3 fails and 1,000,000 km3 works at 0.11 but not at 0.06.
+
+**From Section 8.8:**
+
+- **Grand Coulee is one case, and its timing is inferred.** It rests on at most 15-19 floods, of 100 hours each, before the cut was complete. Others think much of it was cut in an earlier ice advance, and the flood count is disputed. There is room for error: the pace would still be enough with about 50 such floods.
+
+**From Section 8.8:**
+
+**Verdict: weakened, not solved.** At Ricobayo's pace the canyon still fails.
+
+**From Section 8.9:**
+
+The basement rock is the likeliest place (8.8).
+
+**From Section 8.10:**
+
+2. **Firm up the Grand Coulee timing**, and look for how the basement's cracks lie against the river's direction, gorge by gorge.
+
+**From Section 12:**
+
+Sources cited in Section 8.7 give radiometric ages.
+
+**Other changed lines, whole:**
+
+| **Source of the water** | **Open. The main blocker, with no lead** | At least 470,000 km3 is needed from the rim |
+
+| G3 erosion | **Conditional** | The rock breaks at falls. A years-long flood must keep up at least about half the rate of a few-day flood |
+
+Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/lava_dams.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
+
+- Those were many short floods, not one long one. **No flood lasting years has ever been measured.**
+
+**Verdict: weakened, not solved.** At Ricobayo's pace the canyon still fails. But that pace belongs to flows about 100 times smaller per metre of width.
+
+2. **A long flood may slow down.** Below about half our law's pace, 600,000 km3 does not finish. The basement rock is the likeliest place (8.8).
+
+Sources cited in Section 8.7 give radiometric ages. Only their positions, sizes and layering are used here (rule R8).
 
 ## 14. Gate Log
 

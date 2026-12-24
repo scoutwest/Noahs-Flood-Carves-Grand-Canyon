@@ -1,0 +1,1502 @@
+[
+{
+"type": "metamorphic_foliation",
+"mile": 73.0,
+"km": 0.03,
+"strike": 208,
+"dip": 53,
+"flow": 296,
+"angle": 88,
+"along": 53
+},
+{
+"type": "metamorphic_foliation",
+"mile": 73.0,
+"km": 0.13,
+"strike": 244,
+"dip": 36,
+"flow": 296,
+"angle": 52,
+"along": 30
+},
+{
+"type": "metamorphic_foliation",
+"mile": 72.5,
+"km": 0.23,
+"strike": 251,
+"dip": 75,
+"flow": 299,
+"angle": 48,
+"along": 70
+},
+{
+"type": "metamorphic_foliation",
+"mile": 73.5,
+"km": 0.5,
+"strike": 276,
+"dip": 66,
+"flow": 293,
+"angle": 17,
+"along": 34
+},
+{
+"type": "metamorphic_foliation",
+"mile": 67.0,
+"km": 0.14,
+"strike": 301,
+"dip": 85,
+"flow": 41,
+"angle": 80,
+"along": 85
+},
+{
+"type": "metamorphic_foliation",
+"mile": 66.5,
+"km": 0.2,
+"strike": 280,
+"dip": 60,
+"flow": 46,
+"angle": 54,
+"along": 55
+},
+{
+"type": "metamorphic_foliation",
+"mile": 66.0,
+"km": 0.29,
+"strike": 236,
+"dip": 68,
+"flow": 49,
+"angle": 7,
+"along": 17
+},
+{
+"type": "metamorphic_foliation",
+"mile": 66.0,
+"km": 0.17,
+"strike": 236,
+"dip": 65,
+"flow": 49,
+"angle": 7,
+"along": 15
+},
+{
+"type": "metamorphic_foliation",
+"mile": 65.0,
+"km": 0.25,
+"strike": 224,
+"dip": 54,
+"flow": 40,
+"angle": 4,
+"along": 6
+},
+{
+"type": "metamorphic_foliation",
+"mile": 65.5,
+"km": 0.66,
+"strike": 253,
+"dip": 62,
+"flow": 47,
+"angle": 26,
+"along": 39
+},
+{
+"type": "metamorphic_foliation",
+"mile": 64.5,
+"km": 0.27,
+"strike": 269,
+"dip": 66,
+"flow": 29,
+"angle": 60,
+"along": 63
+},
+{
+"type": "metamorphic_foliation",
+"mile": 64.0,
+"km": 0.06,
+"strike": 244,
+"dip": 64,
+"flow": 24,
+"angle": 40,
+"along": 53
+},
+{
+"type": "metamorphic_foliation",
+"mile": 63.5,
+"km": 0.38,
+"strike": 272,
+"dip": 44,
+"flow": 31,
+"angle": 61,
+"along": 40
+},
+{
+"type": "metamorphic_foliation",
+"mile": 76.0,
+"km": 0.27,
+"strike": 260,
+"dip": 29,
+"flow": 276,
+"angle": 16,
+"along": 9
+},
+{
+"type": "metamorphic_vertical_foliation",
+"mile": 46.5,
+"km": 0.09,
+"strike": 203,
+"dip": 90,
+"flow": 275,
+"angle": 72,
+"along": 90
+},
+{
+"type": "metamorphic_foliation",
+"mile": 47.5,
+"km": 0.04,
+"strike": 286,
+"dip": 78,
+"flow": 257,
+"angle": 29,
+"along": -66
+},
+{
+"type": "metamorphic_foliation",
+"mile": 56.5,
+"km": 0.37,
+"strike": 68,
+"dip": 84,
+"flow": 293,
+"angle": 45,
+"along": -82
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 47.0,
+"km": 0.11,
+"strike": 223,
+"dip": 82,
+"flow": 269,
+"angle": 46,
+"along": 79
+},
+{
+"type": "metamorphic_foliation",
+"mile": 47.5,
+"km": 0.21,
+"strike": 89,
+"dip": 37,
+"flow": 257,
+"angle": 12,
+"along": 9
+},
+{
+"type": "incipient_crenulation_clvg",
+"mile": 46.0,
+"km": 0.11,
+"strike": 282,
+"dip": 21,
+"flow": 281,
+"angle": 1,
+"along": 0
+},
+{
+"type": "metamorphic_foliation",
+"mile": 46.5,
+"km": 0.38,
+"strike": 255,
+"dip": 29,
+"flow": 275,
+"angle": 20,
+"along": 11
+},
+{
+"type": "metamorphic_foliation",
+"mile": 48.0,
+"km": 0.29,
+"strike": 327,
+"dip": 64,
+"flow": 246,
+"angle": 81,
+"along": -64
+},
+{
+"type": "metamorphic_foliation",
+"mile": 48.0,
+"km": 0.36,
+"strike": 321,
+"dip": 52,
+"flow": 246,
+"angle": 75,
+"along": -51
+},
+{
+"type": "metamorphic_foliation",
+"mile": 46.0,
+"km": 0.27,
+"strike": 250,
+"dip": 40,
+"flow": 281,
+"angle": 31,
+"along": 24
+},
+{
+"type": "metamorphic_foliation",
+"mile": 45.5,
+"km": 0.35,
+"strike": 295,
+"dip": 81,
+"flow": 287,
+"angle": 8,
+"along": -40
+},
+{
+"type": "metamorphic_foliation",
+"mile": 45.0,
+"km": 0.25,
+"strike": 53,
+"dip": 75,
+"flow": 293,
+"angle": 60,
+"along": -73
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 46.0,
+"km": 0.55,
+"strike": 219,
+"dip": 79,
+"flow": 281,
+"angle": 62,
+"along": 78
+},
+{
+"type": "metamorphic_foliation",
+"mile": 48.5,
+"km": 0.33,
+"strike": 277,
+"dip": 50,
+"flow": 236,
+"angle": 41,
+"along": -38
+},
+{
+"type": "metamorphic_foliation",
+"mile": 48.5,
+"km": 0.17,
+"strike": 328,
+"dip": 56,
+"flow": 236,
+"angle": 88,
+"along": -56
+},
+{
+"type": "metamorphic_foliation",
+"mile": 48.5,
+"km": 0.07,
+"strike": 331,
+"dip": 30,
+"flow": 236,
+"angle": 85,
+"along": -30
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 44.5,
+"km": 0.25,
+"strike": 213,
+"dip": 63,
+"flow": 306,
+"angle": 87,
+"along": 63
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 45.0,
+"km": 0.16,
+"strike": 204,
+"dip": 75,
+"flow": 293,
+"angle": 89,
+"along": 75
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 48.0,
+"km": 0.63,
+"strike": 226,
+"dip": 71,
+"flow": 246,
+"angle": 20,
+"along": 45
+},
+{
+"type": "metamorphic_foliation",
+"mile": 45.0,
+"km": 0.28,
+"strike": 92,
+"dip": 52,
+"flow": 293,
+"angle": 21,
+"along": -25
+},
+{
+"type": "metamorphic_foliation",
+"mile": 48.0,
+"km": 0.84,
+"strike": 211,
+"dip": 78,
+"flow": 246,
+"angle": 35,
+"along": 70
+},
+{
+"type": "metamorphic_foliation",
+"mile": 55.5,
+"km": 0.25,
+"strike": 233,
+"dip": 65,
+"flow": 330,
+"angle": 83,
+"along": 65
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 44.0,
+"km": 0.28,
+"strike": 83,
+"dip": 70,
+"flow": 323,
+"angle": 60,
+"along": -67
+},
+{
+"type": "metamorphic_foliation",
+"mile": 49.0,
+"km": 0.34,
+"strike": 312,
+"dip": 46,
+"flow": 224,
+"angle": 88,
+"along": -46
+},
+{
+"type": "metamorphic_foliation",
+"mile": 49.5,
+"km": 0.35,
+"strike": 300,
+"dip": 13,
+"flow": 208,
+"angle": 88,
+"along": -13
+},
+{
+"type": "metamorphic_foliation",
+"mile": 50.0,
+"km": 0.39,
+"strike": 44,
+"dip": 50,
+"flow": 194,
+"angle": 30,
+"along": 31
+},
+{
+"type": "metamorphic_foliation",
+"mile": 50.5,
+"km": 0.08,
+"strike": 213,
+"dip": 75,
+"flow": 191,
+"angle": 22,
+"along": -54
+},
+{
+"type": "metamorphic_foliation",
+"mile": 51.0,
+"km": 0.13,
+"strike": 41,
+"dip": 87,
+"flow": 204,
+"angle": 17,
+"along": 80
+},
+{
+"type": "metamorphic_foliation",
+"mile": 53.5,
+"km": 0.37,
+"strike": 121,
+"dip": 44,
+"flow": 342,
+"angle": 41,
+"along": -33
+},
+{
+"type": "metamorphic_vertical_foliation",
+"mile": 51.5,
+"km": 0.16,
+"strike": 209,
+"dip": 90,
+"flow": 226,
+"angle": 17,
+"along": 90
+},
+{
+"type": "metamorphic_foliation",
+"mile": 52.5,
+"km": 0.31,
+"strike": 7,
+"dip": 24,
+"flow": 268,
+"angle": 81,
+"along": -24
+},
+{
+"type": "metamorphic_foliation",
+"mile": 53.0,
+"km": 0.18,
+"strike": 145,
+"dip": 25,
+"flow": 304,
+"angle": 21,
+"along": 9
+},
+{
+"type": "metamorphic_foliation",
+"mile": 39.0,
+"km": 0.31,
+"strike": 261,
+"dip": 77,
+"flow": 353,
+"angle": 88,
+"along": 77
+},
+{
+"type": "metamorphic_foliation",
+"mile": 35.0,
+"km": 2.69,
+"strike": 218,
+"dip": 78,
+"flow": 283,
+"angle": 65,
+"along": 77
+},
+{
+"type": "metamorphic_foliation",
+"mile": 38.5,
+"km": 0.27,
+"strike": 174,
+"dip": 33,
+"flow": 349,
+"angle": 5,
+"along": 3
+},
+{
+"type": "metamorphic_foliation",
+"mile": 35.0,
+"km": 1.83,
+"strike": 181,
+"dip": 78,
+"flow": 283,
+"angle": 78,
+"along": 78
+},
+{
+"type": "metamorphic_foliation",
+"mile": 33.5,
+"km": 3.37,
+"strike": 106,
+"dip": 53,
+"flow": 316,
+"angle": 30,
+"along": -34
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 33.5,
+"km": 3.71,
+"strike": 233,
+"dip": 82,
+"flow": 316,
+"angle": 83,
+"along": 82
+},
+{
+"type": "metamorphic_foliation",
+"mile": 33.5,
+"km": 3.23,
+"strike": 131,
+"dip": 44,
+"flow": 316,
+"angle": 5,
+"along": -5
+},
+{
+"type": "metamorphic_foliation",
+"mile": 34.5,
+"km": 0.95,
+"strike": 137,
+"dip": 68,
+"flow": 298,
+"angle": 19,
+"along": 40
+},
+{
+"type": "metamorphic_foliation",
+"mile": 33.5,
+"km": 2.21,
+"strike": 46,
+"dip": 69,
+"flow": 316,
+"angle": 90,
+"along": -69
+},
+{
+"type": "metamorphic_foliation",
+"mile": 36.5,
+"km": 0.25,
+"strike": 292,
+"dip": 21,
+"flow": 285,
+"angle": 7,
+"along": -3
+},
+{
+"type": "metamorphic_foliation",
+"mile": 34.5,
+"km": 0.33,
+"strike": 98,
+"dip": 59,
+"flow": 298,
+"angle": 20,
+"along": -29
+},
+{
+"type": "metamorphic_foliation",
+"mile": 34.5,
+"km": 0.15,
+"strike": 219,
+"dip": 73,
+"flow": 298,
+"angle": 79,
+"along": 73
+},
+{
+"type": "metamorphic_foliation",
+"mile": 33.5,
+"km": 0.95,
+"strike": 49,
+"dip": 63,
+"flow": 316,
+"angle": 87,
+"along": -63
+},
+{
+"type": "metamorphic_foliation",
+"mile": 36.0,
+"km": 0.43,
+"strike": 111,
+"dip": 11,
+"flow": 277,
+"angle": 14,
+"along": 3
+},
+{
+"type": "metamorphic_foliation",
+"mile": 34.0,
+"km": 0.41,
+"strike": 54,
+"dip": 82,
+"flow": 308,
+"angle": 74,
+"along": -82
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 34.0,
+"km": 0.8,
+"strike": 53,
+"dip": 84,
+"flow": 308,
+"angle": 75,
+"along": -84
+},
+{
+"type": "metamorphic_foliation",
+"mile": 33.0,
+"km": 0.27,
+"strike": 150,
+"dip": 83,
+"flow": 328,
+"angle": 2,
+"along": 15
+},
+{
+"type": "metamorphic_foliation",
+"mile": 27.0,
+"km": 2.76,
+"strike": 199,
+"dip": 73,
+"flow": 255,
+"angle": 56,
+"along": 70
+},
+{
+"type": "metamorphic_foliation",
+"mile": 33.0,
+"km": 0.18,
+"strike": 166,
+"dip": 54,
+"flow": 328,
+"angle": 18,
+"along": 23
+},
+{
+"type": "metamorphic_foliation",
+"mile": 27.0,
+"km": 2.42,
+"strike": 51,
+"dip": 87,
+"flow": 255,
+"angle": 24,
+"along": -83
+},
+{
+"type": "metamorphic_foliation",
+"mile": 23.5,
+"km": 2.85,
+"strike": 120,
+"dip": 84,
+"flow": 268,
+"angle": 32,
+"along": 79
+},
+{
+"type": "metamorphic_foliation",
+"mile": 32.5,
+"km": 0.16,
+"strike": 262,
+"dip": 73,
+"flow": 338,
+"angle": 76,
+"along": 73
+},
+{
+"type": "metamorphic_foliation",
+"mile": 32.0,
+"km": 0.38,
+"strike": 230,
+"dip": 84,
+"flow": 337,
+"angle": 73,
+"along": 84
+},
+{
+"type": "metamorphic_foliation",
+"mile": 22.5,
+"km": 2.21,
+"strike": 238,
+"dip": 76,
+"flow": 270,
+"angle": 32,
+"along": 65
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 22.0,
+"km": 2.14,
+"strike": 31,
+"dip": 82,
+"flow": 279,
+"angle": 68,
+"along": -81
+},
+{
+"type": "metamorphic_foliation",
+"mile": 29.5,
+"km": 2.25,
+"strike": 269,
+"dip": 83,
+"flow": 277,
+"angle": 8,
+"along": 50
+},
+{
+"type": "metamorphic_foliation",
+"mile": 26.5,
+"km": 1.09,
+"strike": 34,
+"dip": 69,
+"flow": 273,
+"angle": 59,
+"along": -66
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 32.0,
+"km": 0.37,
+"strike": 242,
+"dip": 63,
+"flow": 337,
+"angle": 85,
+"along": 63
+},
+{
+"type": "metamorphic_vertical_foliation",
+"mile": 32.0,
+"km": 0.3,
+"strike": 272,
+"dip": 90,
+"flow": 337,
+"angle": 65,
+"along": 90
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 31.5,
+"km": 0.83,
+"strike": 29,
+"dip": 88,
+"flow": 327,
+"angle": 62,
+"along": -88
+},
+{
+"type": "incipient_crenulation_clvg",
+"mile": 32.0,
+"km": 0.67,
+"strike": 277,
+"dip": 12,
+"flow": 337,
+"angle": 60,
+"along": 10
+},
+{
+"type": "metamorphic_foliation",
+"mile": 32.0,
+"km": 1.03,
+"strike": 99,
+"dip": 29,
+"flow": 337,
+"angle": 58,
+"along": -25
+},
+{
+"type": "metamorphic_vertical_foliation",
+"mile": 31.0,
+"km": 0.7,
+"strike": 221,
+"dip": 90,
+"flow": 313,
+"angle": 88,
+"along": 90
+},
+{
+"type": "metamorphic_foliation",
+"mile": 31.5,
+"km": 0.29,
+"strike": 241,
+"dip": 74,
+"flow": 327,
+"angle": 86,
+"along": 74
+},
+{
+"type": "metamorphic_foliation",
+"mile": 26.5,
+"km": 0.55,
+"strike": 29,
+"dip": 82,
+"flow": 273,
+"angle": 64,
+"along": -81
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 29.5,
+"km": 1.27,
+"strike": 222,
+"dip": 81,
+"flow": 277,
+"angle": 55,
+"along": 79
+},
+{
+"type": "metamorphic_foliation",
+"mile": 26.5,
+"km": 0.41,
+"strike": 40,
+"dip": 5,
+"flow": 273,
+"angle": 53,
+"along": -4
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 26.0,
+"km": 0.42,
+"strike": 194,
+"dip": 83,
+"flow": 291,
+"angle": 83,
+"along": 83
+},
+{
+"type": "metamorphic_foliation",
+"mile": 28.5,
+"km": 1.06,
+"strike": 54,
+"dip": 83,
+"flow": 264,
+"angle": 30,
+"along": -76
+},
+{
+"type": "metamorphic_foliation",
+"mile": 31.5,
+"km": 1.34,
+"strike": 99,
+"dip": 72,
+"flow": 327,
+"angle": 48,
+"along": -66
+},
+{
+"type": "metamorphic_foliation",
+"mile": 26.5,
+"km": 0.12,
+"strike": 24,
+"dip": 82,
+"flow": 273,
+"angle": 69,
+"along": -81
+},
+{
+"type": "metamorphic_foliation",
+"mile": 18.5,
+"km": 3.44,
+"strike": 264,
+"dip": 82,
+"flow": 309,
+"angle": 45,
+"along": 79
+},
+{
+"type": "metamorphic_foliation",
+"mile": 31.0,
+"km": 0.27,
+"strike": 217,
+"dip": 84,
+"flow": 313,
+"angle": 84,
+"along": 84
+},
+{
+"type": "metamorphic_foliation",
+"mile": 26.5,
+"km": 0.36,
+"strike": 112,
+"dip": 76,
+"flow": 273,
+"angle": 19,
+"along": 53
+},
+{
+"type": "metamorphic_foliation",
+"mile": 27.0,
+"km": 0.16,
+"strike": 248,
+"dip": 79,
+"flow": 255,
+"angle": 7,
+"along": 33
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 26.0,
+"km": 0.18,
+"strike": 13,
+"dip": 83,
+"flow": 291,
+"angle": 82,
+"along": -83
+},
+{
+"type": "metamorphic_foliation",
+"mile": 18.5,
+"km": 2.78,
+"strike": 225,
+"dip": 87,
+"flow": 309,
+"angle": 84,
+"along": 87
+},
+{
+"type": "metamorphic_foliation",
+"mile": 18.5,
+"km": 2.77,
+"strike": 224,
+"dip": 87,
+"flow": 309,
+"angle": 85,
+"along": 87
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 31.0,
+"km": 0.37,
+"strike": 224,
+"dip": 81,
+"flow": 313,
+"angle": 89,
+"along": 81
+},
+{
+"type": "metamorphic_foliation",
+"mile": 22.0,
+"km": 0.2,
+"strike": 216,
+"dip": 71,
+"flow": 279,
+"angle": 63,
+"along": 69
+},
+{
+"type": "metamorphic_foliation",
+"mile": 27.5,
+"km": 0.24,
+"strike": 68,
+"dip": 81,
+"flow": 249,
+"angle": 1,
+"along": -8
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 29.5,
+"km": 0.22,
+"strike": 223,
+"dip": 71,
+"flow": 277,
+"angle": 54,
+"along": 67
+},
+{
+"type": "metamorphic_foliation",
+"mile": 27.5,
+"km": 0.26,
+"strike": 214,
+"dip": 1,
+"flow": 249,
+"angle": 35,
+"along": 1
+},
+{
+"type": "metamorphic_vertical_foliation",
+"mile": 24.0,
+"km": 0.06,
+"strike": 312,
+"dip": 90,
+"flow": 264,
+"angle": 48,
+"along": -90
+},
+{
+"type": "metamorphic_foliation",
+"mile": 18.5,
+"km": 2.34,
+"strike": 220,
+"dip": 88,
+"flow": 309,
+"angle": 89,
+"along": 88
+},
+{
+"type": "metamorphic_foliation",
+"mile": 22.0,
+"km": 0.26,
+"strike": 176,
+"dip": 80,
+"flow": 279,
+"angle": 77,
+"along": 80
+},
+{
+"type": "metamorphic_foliation",
+"mile": 24.0,
+"km": 0.14,
+"strike": 351,
+"dip": 85,
+"flow": 264,
+"angle": 87,
+"along": -85
+},
+{
+"type": "metamorphic_foliation",
+"mile": 25.5,
+"km": 0.29,
+"strike": 30,
+"dip": 82,
+"flow": 295,
+"angle": 85,
+"along": -82
+},
+{
+"type": "metamorphic_foliation",
+"mile": 23.0,
+"km": 0.25,
+"strike": 47,
+"dip": 72,
+"flow": 268,
+"angle": 41,
+"along": -64
+},
+{
+"type": "metamorphic_foliation",
+"mile": 30.0,
+"km": 0.45,
+"strike": 347,
+"dip": 40,
+"flow": 286,
+"angle": 61,
+"along": -36
+},
+{
+"type": "metamorphic_foliation",
+"mile": 28.5,
+"km": 0.21,
+"strike": 36,
+"dip": 77,
+"flow": 264,
+"angle": 48,
+"along": -73
+},
+{
+"type": "metamorphic_vertical_foliation",
+"mile": 29.0,
+"km": 0.23,
+"strike": 43,
+"dip": 90,
+"flow": 270,
+"angle": 47,
+"along": -90
+},
+{
+"type": "metamorphic_foliation",
+"mile": 25.0,
+"km": 0.31,
+"strike": 7,
+"dip": 75,
+"flow": 283,
+"angle": 84,
+"along": -75
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 25.0,
+"km": 0.21,
+"strike": 25,
+"dip": 83,
+"flow": 283,
+"angle": 78,
+"along": -83
+},
+{
+"type": "metamorphic_foliation",
+"mile": 20.0,
+"km": 1.11,
+"strike": 64,
+"dip": 76,
+"flow": 296,
+"angle": 52,
+"along": -73
+},
+{
+"type": "metamorphic_foliation",
+"mile": 24.5,
+"km": 0.19,
+"strike": 234,
+"dip": 82,
+"flow": 266,
+"angle": 32,
+"along": 75
+},
+{
+"type": "metamorphic_foliation",
+"mile": 27.5,
+"km": 0.79,
+"strike": 210,
+"dip": 0,
+"flow": 249,
+"angle": 39,
+"along": 0
+},
+{
+"type": "metamorphic_foliation",
+"mile": 29.0,
+"km": 0.5,
+"strike": 233,
+"dip": 84,
+"flow": 270,
+"angle": 37,
+"along": 80
+},
+{
+"type": "metamorphic_foliation",
+"mile": 23.0,
+"km": 0.34,
+"strike": 243,
+"dip": 81,
+"flow": 268,
+"angle": 25,
+"along": 70
+},
+{
+"type": "metamorphic_foliation",
+"mile": 28.0,
+"km": 0.6,
+"strike": 232,
+"dip": 60,
+"flow": 255,
+"angle": 23,
+"along": 34
+},
+{
+"type": "metamorphic_foliation",
+"mile": 44.5,
+"km": 3.87,
+"strike": 82,
+"dip": 86,
+"flow": 306,
+"angle": 44,
+"along": -84
+},
+{
+"type": "metamorphic_foliation",
+"mile": 44.5,
+"km": 3.67,
+"strike": 110,
+"dip": 66,
+"flow": 306,
+"angle": 16,
+"along": -32
+},
+{
+"type": "metamorphic_foliation",
+"mile": 44.0,
+"km": 3.52,
+"strike": 90,
+"dip": 57,
+"flow": 323,
+"angle": 53,
+"along": -51
+},
+{
+"type": "metamorphic_foliation",
+"mile": 44.0,
+"km": 3.03,
+"strike": 94,
+"dip": 71,
+"flow": 323,
+"angle": 49,
+"along": -66
+},
+{
+"type": "metamorphic_foliation",
+"mile": 47.0,
+"km": 0.59,
+"strike": 283,
+"dip": 75,
+"flow": 269,
+"angle": 14,
+"along": -41
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 47.0,
+"km": 0.16,
+"strike": 235,
+"dip": 73,
+"flow": 269,
+"angle": 34,
+"along": 62
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 48.0,
+"km": 0.51,
+"strike": 217,
+"dip": 83,
+"flow": 246,
+"angle": 29,
+"along": 76
+},
+{
+"type": "metamorphic_foliation",
+"mile": 47.0,
+"km": 0.29,
+"strike": 257,
+"dip": 65,
+"flow": 269,
+"angle": 12,
+"along": 25
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 29.5,
+"km": 0.48,
+"strike": 222,
+"dip": 88,
+"flow": 277,
+"angle": 55,
+"along": 88
+},
+{
+"type": "metamorphic_foliation",
+"mile": 18.5,
+"km": 1.61,
+"strike": 224,
+"dip": 83,
+"flow": 309,
+"angle": 85,
+"along": 83
+},
+{
+"type": "metamorphic_vertical_foliation",
+"mile": 18.5,
+"km": 1.52,
+"strike": 215,
+"dip": 90,
+"flow": 309,
+"angle": 86,
+"along": 90
+},
+{
+"type": "metamorphic_foliation",
+"mile": 20.0,
+"km": 0.62,
+"strike": 68,
+"dip": 5,
+"flow": 296,
+"angle": 48,
+"along": -4
+},
+{
+"type": "metamorphic_foliation",
+"mile": 19.5,
+"km": 1.01,
+"strike": 31,
+"dip": 80,
+"flow": 294,
+"angle": 83,
+"along": -80
+},
+{
+"type": "metamorphic_foliation",
+"mile": 20.5,
+"km": 0.25,
+"strike": 195,
+"dip": 4,
+"flow": 300,
+"angle": 75,
+"along": 4
+},
+{
+"type": "metamorphic_foliation",
+"mile": 20.5,
+"km": 0.13,
+"strike": 169,
+"dip": 61,
+"flow": 300,
+"angle": 49,
+"along": 54
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 30.0,
+"km": 1.25,
+"strike": 45,
+"dip": 82,
+"flow": 286,
+"angle": 61,
+"along": -81
+},
+{
+"type": "metamorphic_foliation",
+"mile": 19.5,
+"km": 0.56,
+"strike": 38,
+"dip": 82,
+"flow": 294,
+"angle": 76,
+"along": -82
+},
+{
+"type": "metamorphic_foliation",
+"mile": 19.0,
+"km": 0.86,
+"strike": 222,
+"dip": 86,
+"flow": 299,
+"angle": 77,
+"along": 86
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 24.0,
+"km": 1.33,
+"strike": 226,
+"dip": 81,
+"flow": 264,
+"angle": 38,
+"along": 75
+},
+{
+"type": "metamorphic_foliation",
+"mile": 19.0,
+"km": 0.61,
+"strike": 220,
+"dip": 77,
+"flow": 299,
+"angle": 79,
+"along": 77
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 18.5,
+"km": 0.2,
+"strike": 226,
+"dip": 68,
+"flow": 309,
+"angle": 83,
+"along": 68
+},
+{
+"type": "metamorphic_foliation",
+"mile": 18.0,
+"km": 1.03,
+"strike": 41,
+"dip": 85,
+"flow": 314,
+"angle": 87,
+"along": -85
+},
+{
+"type": "metamorphic_foliation",
+"mile": 18.0,
+"km": 0.81,
+"strike": 125,
+"dip": 88,
+"flow": 314,
+"angle": 9,
+"along": -78
+},
+{
+"type": "metamorphic_foliation",
+"mile": 18.0,
+"km": 0.59,
+"strike": 257,
+"dip": 80,
+"flow": 314,
+"angle": 57,
+"along": 78
+},
+{
+"type": "metamorphic_foliation",
+"mile": 18.5,
+"km": 0.2,
+"strike": 235,
+"dip": 77,
+"flow": 309,
+"angle": 74,
+"along": 76
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 18.0,
+"km": 0.33,
+"strike": 237,
+"dip": 80,
+"flow": 314,
+"angle": 77,
+"along": 80
+},
+{
+"type": "metamorphic_foliation",
+"mile": 18.0,
+"km": 0.18,
+"strike": 140,
+"dip": 79,
+"flow": 314,
+"angle": 6,
+"along": 27
+},
+{
+"type": "metamorphic_foliation",
+"mile": 17.5,
+"km": 0.47,
+"strike": 226,
+"dip": 85,
+"flow": 313,
+"angle": 87,
+"along": 85
+},
+{
+"type": "metamorphic_foliation",
+"mile": 17.5,
+"km": 0.15,
+"strike": 60,
+"dip": 80,
+"flow": 313,
+"angle": 73,
+"along": -80
+},
+{
+"type": "incipient_crenulation_clvg",
+"mile": 17.0,
+"km": 0.21,
+"strike": 312,
+"dip": 79,
+"flow": 308,
+"angle": 4,
+"along": -20
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 17.0,
+"km": 0.3,
+"strike": 49,
+"dip": 88,
+"flow": 308,
+"angle": 79,
+"along": -88
+},
+{
+"type": "metamorphic_foliation",
+"mile": 16.0,
+"km": 0.13,
+"strike": 308,
+"dip": 55,
+"flow": 305,
+"angle": 3,
+"along": -5
+},
+{
+"type": "main_crenulation_clvg",
+"mile": 16.0,
+"km": 0.65,
+"strike": 51,
+"dip": 84,
+"flow": 305,
+"angle": 74,
+"along": -84
+},
+{
+"type": "metamorphic_foliation",
+"mile": 16.0,
+"km": 0.94,
+"strike": 9,
+"dip": 76,
+"flow": 305,
+"angle": 64,
+"along": -75
+}
+]

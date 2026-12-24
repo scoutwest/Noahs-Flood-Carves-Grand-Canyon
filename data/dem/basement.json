@@ -1,0 +1,502 @@
+{
+ "crack_sites": [
+  {
+   "river_mile": 77.8,
+   "site": "Mineral Canyon",
+   "says": "irregular, near vertical; trends slightly west of north and N 60 E",
+   "source": "WSP 556",
+   "flow_direction": 305,
+   "known": false
+  },
+  {
+   "river_mile": 85.1,
+   "site": "Granite Wall",
+   "says": "main cracks dip steeply north, across a west-flowing river",
+   "source": "WSP 556",
+   "flow_direction": 268,
+   "known": true
+  },
+  {
+   "river_mile": 87.5,
+   "site": "Kaibab Trail to Bright Angel",
+   "says": "near vertical, mostly N 55-80 W",
+   "source": "Hodgson 1961, figure in NASA report 19690023421",
+   "flow_direction": 291,
+   "known": true
+  },
+  {
+   "river_mile": 105.5,
+   "site": "Ruby to Serpentine",
+   "says": "sheeting strikes north-west, dips 20-30 NE, 4 square miles of gabbro",
+   "source": "Noble & Hunter 1916, PP 98-I",
+   "flow_direction": 323,
+   "known": true
+  },
+  {
+   "river_mile": 110.7,
+   "site": "Hakatai",
+   "says": "numerous, irregular",
+   "source": "WSP 556",
+   "flow_direction": 218,
+   "known": false
+  },
+  {
+   "river_mile": 225.9,
+   "site": "Diamond Creek",
+   "says": "irregular, large blocks; the clearest run slightly west of north; dip not given",
+   "source": "WSP 556",
+   "flow_direction": 220,
+   "known": false
+  },
+  {
+   "river_mile": 228.6,
+   "site": "Travertine Canyon",
+   "says": "irregular",
+   "source": "WSP 556",
+   "flow_direction": 221,
+   "known": false
+  },
+  {
+   "river_mile": 236.3,
+   "site": "Upper Gneiss",
+   "says": "2 joints mapped, dip not given",
+   "source": "PP 1909",
+   "flow_direction": 273,
+   "known": false
+  },
+  {
+   "river_mile": 237.5,
+   "site": "Lower Gneiss",
+   "says": "8 joints mapped, dip not given",
+   "source": "PP 1909",
+   "flow_direction": 305,
+   "known": false
+  },
+  {
+   "river_mile": 239.3,
+   "site": "Upper Separation",
+   "says": "3 joints mapped, dip not given; 2 shear planes dip 60-65 across the river",
+   "source": "PP 1909",
+   "flow_direction": 324,
+   "known": false
+  },
+  {
+   "river_mile": 240.2,
+   "site": "Lower Separation",
+   "says": "4 joints mapped, dip not given",
+   "source": "PP 1909",
+   "flow_direction": 306,
+   "known": false
+  },
+  {
+   "river_mile": 246.2,
+   "site": "Spencer Canyon",
+   "says": "main cracks flat, near vertical, and about 45 degrees dipping DOWNSTREAM",
+   "source": "WSP 556",
+   "flow_direction": 225,
+   "known": true
+  },
+  {
+   "river_mile": 255.5,
+   "site": "Devils Slide",
+   "says": "few cracks",
+   "source": "WSP 556",
+   "flow_direction": 306,
+   "known": false
+  }
+ ],
+ "hodgson_basement_joints": {
+  "flow": 291,
+  "share_within_30_deg_of_river": 0.59,
+  "share_within_30_deg_of_square": 0.25
+ },
+ "gabbro_sheeting_along_flow_dip": [
+  8,
+  13,
+  3,
+  5,
+  -11,
+  -18
+ ],
+ "mapped_joints_angle_to_river": {
+  "Upper Gneiss": [
+   65,
+   87
+  ],
+  "Lower Gneiss": [
+   44,
+   49,
+   40,
+   47,
+   30,
+   68,
+   55,
+   76
+  ],
+  "Upper Separation": [
+   33,
+   74,
+   74
+  ],
+  "Lower Separation": [
+   88,
+   72,
+   84,
+   67
+  ],
+  "all": 17,
+  "within_30_of_square": 10,
+  "within_30_of_river": 1
+ },
+ "layering_upper_gorge_within_1_km": {
+  "miles 18-52": {
+   "readings": 87,
+   "middle_angle_to_river": 60,
+   "share_within_30_deg_of_square": 0.51,
+   "dips_upstream_20_to_75": 0.22,
+   "dips_downstream_20_to_75": 0.28,
+   "steeper_than_75_or_flat": 0.51
+  },
+  "miles 18-23": {
+   "readings": 12,
+   "middle_angle_to_river": 75,
+   "share_within_30_deg_of_square": 0.67,
+   "dips_upstream_20_to_75": 0.0,
+   "dips_downstream_20_to_75": 0.33,
+   "steeper_than_75_or_flat": 0.67
+  },
+  "miles 23-29": {
+   "readings": 17,
+   "middle_angle_to_river": 48,
+   "share_within_30_deg_of_square": 0.47,
+   "dips_upstream_20_to_75": 0.18,
+   "dips_downstream_20_to_75": 0.29,
+   "steeper_than_75_or_flat": 0.53
+  },
+  "miles 29-36": {
+   "readings": 23,
+   "middle_angle_to_river": 65,
+   "share_within_30_deg_of_square": 0.65,
+   "dips_upstream_20_to_75": 0.13,
+   "dips_downstream_20_to_75": 0.3,
+   "steeper_than_75_or_flat": 0.57
+  },
+  "miles 36-46": {
+   "readings": 10,
+   "middle_angle_to_river": 40,
+   "share_within_30_deg_of_square": 0.5,
+   "dips_upstream_20_to_75": 0.4,
+   "dips_downstream_20_to_75": 0.2,
+   "steeper_than_75_or_flat": 0.4
+  },
+  "miles 46-52": {
+   "readings": 25,
+   "middle_angle_to_river": 31,
+   "share_within_30_deg_of_square": 0.32,
+   "dips_upstream_20_to_75": 0.36,
+   "dips_downstream_20_to_75": 0.24,
+   "steeper_than_75_or_flat": 0.4
+  }
+ },
+ "layering_against_miles": 12.5,
+ "power_at_a_fall_kW_m2": {
+  "600,000 km3, year 0": 7465,
+  "600,000 km3, year 3": 4728,
+  "600,000 km3, year 7": 3169
+ },
+ "threshold_kW_m2": {
+  "cracks 0.65 m, vertical": 989,
+  "same, 80 deg downstream": 664,
+  "same, 80 deg upstream": 1066,
+  "same, 45 deg downstream": 541,
+  "same, 45 deg upstream": 541,
+  "worst: strongest rock, 3 m, one set, rough, 85 deg upstream, long blocks": 4894
+ },
+ "ricobayo_after_the_stall": {
+  "retreat_m": 40,
+  "flood_days": 630,
+  "m_per_day": 0.063,
+  "share_of_law": [
+   0.0026,
+   0.005
+  ]
+ },
+ "grand_coulee_share_of_law_if_floods": {
+  "6": 4.34,
+  "15": 1.73,
+  "19": 1.37,
+  "52": 0.5,
+  "108": 0.24
+ },
+ "basement_miles": {
+  "all": 74.0,
+  "cracks_known": 13.5,
+  "cracks_not_known": 60.5
+ },
+ "runs": {
+  "600,000 km3, nothing stalls": {
+   "ends": "Lees Ferry",
+   "lake_yr": 5.4,
+   "lees_yr": 7.0,
+   "miles_main": 224,
+   "miles_marble": 67
+  },
+  "600,000 km3, unknown miles at 0.11": {
+   "ends": "stalled",
+   "lake_yr": 14.8,
+   "lees_yr": null,
+   "miles_main": 224,
+   "miles_marble": 10
+  },
+  "600,000 km3, layering acts as cracks, 0.11": {
+   "ends": "Lees Ferry",
+   "lake_yr": 6.5,
+   "lees_yr": 8.4,
+   "miles_main": 224,
+   "miles_marble": 67
+  },
+  "600,000 km3, all basement at 0.11": {
+   "ends": "stalled",
+   "lake_yr": null,
+   "lees_yr": null,
+   "miles_main": 218,
+   "miles_marble": 0
+  },
+  "600,000 km3, unknown miles at 0.06": {
+   "ends": "stalled",
+   "lake_yr": null,
+   "lees_yr": null,
+   "miles_main": 181,
+   "miles_marble": 0
+  },
+  "600,000 km3, layering acts as cracks, 0.06": {
+   "ends": "Lees Ferry",
+   "lake_yr": 7.7,
+   "lees_yr": 10.1,
+   "miles_main": 224,
+   "miles_marble": 67
+  },
+  "600,000 km3, all basement at 0.06": {
+   "ends": "stalled",
+   "lake_yr": null,
+   "lees_yr": null,
+   "miles_main": 170,
+   "miles_marble": 0
+  },
+  "600,000 km3, unknown miles at 0.004": {
+   "ends": "stalled",
+   "lake_yr": null,
+   "lees_yr": null,
+   "miles_main": 28,
+   "miles_marble": 0
+  },
+  "600,000 km3, layering acts as cracks, 0.004": {
+   "ends": "stalled",
+   "lake_yr": null,
+   "lees_yr": null,
+   "miles_main": 111,
+   "miles_marble": 0
+  },
+  "600,000 km3, all basement at 0.004": {
+   "ends": "stalled",
+   "lake_yr": null,
+   "lees_yr": null,
+   "miles_main": 28,
+   "miles_marble": 0
+  },
+  "600,000 km3, lower gorge only at 0.11": {
+   "ends": "stalled",
+   "lake_yr": 11.4,
+   "lees_yr": null,
+   "miles_main": 224,
+   "miles_marble": 58
+  },
+  "600,000 km3, upper gorge only at 0.11": {
+   "ends": "Lees Ferry",
+   "lake_yr": 8.6,
+   "lees_yr": 11.8,
+   "miles_main": 224,
+   "miles_marble": 67
+  },
+  "600,000 km3, lower gorge only at 0.06": {
+   "ends": "stalled",
+   "lake_yr": null,
+   "lees_yr": null,
+   "miles_main": 170,
+   "miles_marble": 0
+  },
+  "600,000 km3, upper gorge only at 0.06": {
+   "ends": "stalled",
+   "lake_yr": 13.1,
+   "lees_yr": null,
+   "miles_main": 224,
+   "miles_marble": 27
+  },
+  "600,000 km3, miles 176-178 at 0.004": {
+   "ends": "stalled",
+   "lake_yr": null,
+   "lees_yr": null,
+   "miles_main": 210,
+   "miles_marble": 0
+  },
+  "600,000 km3, miles 176-180 at 0.004": {
+   "ends": "stalled",
+   "lake_yr": null,
+   "lees_yr": null,
+   "miles_main": 93,
+   "miles_marble": 0
+  },
+  "600,000 km3, miles 30-32 at 0.004": {
+   "ends": "stalled",
+   "lake_yr": 12.4,
+   "lees_yr": null,
+   "miles_main": 224,
+   "miles_marble": 39
+  },
+  "1,000,000 km3, nothing stalls": {
+   "ends": "Lees Ferry",
+   "lake_yr": 2.8,
+   "lees_yr": 3.5,
+   "miles_main": 224,
+   "miles_marble": 67
+  },
+  "1,000,000 km3, unknown miles at 0.11": {
+   "ends": "Lees Ferry",
+   "lake_yr": 6.2,
+   "lees_yr": 7.4,
+   "miles_main": 224,
+   "miles_marble": 67
+  },
+  "1,000,000 km3, layering acts as cracks, 0.11": {
+   "ends": "Lees Ferry",
+   "lake_yr": 3.4,
+   "lees_yr": 4.1,
+   "miles_main": 224,
+   "miles_marble": 67
+  },
+  "1,000,000 km3, all basement at 0.11": {
+   "ends": "Lees Ferry",
+   "lake_yr": 7.2,
+   "lees_yr": 8.6,
+   "miles_main": 224,
+   "miles_marble": 67
+  },
+  "1,000,000 km3, unknown miles at 0.06": {
+   "ends": "Lees Ferry",
+   "lake_yr": 11.8,
+   "lees_yr": 15.6,
+   "miles_main": 224,
+   "miles_marble": 67
+  },
+  "1,000,000 km3, layering acts as cracks, 0.06": {
+   "ends": "Lees Ferry",
+   "lake_yr": 4.0,
+   "lees_yr": 4.8,
+   "miles_main": 224,
+   "miles_marble": 67
+  },
+  "1,000,000 km3, all basement at 0.06": {
+   "ends": "stalled",
+   "lake_yr": 16.3,
+   "lees_yr": null,
+   "miles_main": 224,
+   "miles_marble": 18
+  },
+  "1,000,000 km3, unknown miles at 0.004": {
+   "ends": "stalled",
+   "lake_yr": null,
+   "lees_yr": null,
+   "miles_main": 30,
+   "miles_marble": 0
+  },
+  "1,000,000 km3, layering acts as cracks, 0.004": {
+   "ends": "stalled",
+   "lake_yr": null,
+   "lees_yr": null,
+   "miles_main": 176,
+   "miles_marble": 0
+  },
+  "1,000,000 km3, all basement at 0.004": {
+   "ends": "stalled",
+   "lake_yr": null,
+   "lees_yr": null,
+   "miles_main": 30,
+   "miles_marble": 0
+  },
+  "1,000,000 km3, lower gorge only at 0.11": {
+   "ends": "Lees Ferry",
+   "lake_yr": 4.9,
+   "lees_yr": 5.9,
+   "miles_main": 224,
+   "miles_marble": 67
+  },
+  "1,000,000 km3, upper gorge only at 0.11": {
+   "ends": "Lees Ferry",
+   "lake_yr": 4.6,
+   "lees_yr": 5.5,
+   "miles_main": 224,
+   "miles_marble": 67
+  },
+  "1,000,000 km3, lower gorge only at 0.06": {
+   "ends": "Lees Ferry",
+   "lake_yr": 8.3,
+   "lees_yr": 9.9,
+   "miles_main": 224,
+   "miles_marble": 67
+  },
+  "1,000,000 km3, upper gorge only at 0.06": {
+   "ends": "Lees Ferry",
+   "lake_yr": 6.7,
+   "lees_yr": 7.9,
+   "miles_main": 224,
+   "miles_marble": 67
+  },
+  "1,000,000 km3, miles 176-178 at 0.004": {
+   "ends": "Lees Ferry",
+   "lake_yr": 6.6,
+   "lees_yr": 7.8,
+   "miles_main": 224,
+   "miles_marble": 67
+  },
+  "1,000,000 km3, miles 176-180 at 0.004": {
+   "ends": "stalled",
+   "lake_yr": 20.7,
+   "lees_yr": null,
+   "miles_main": 224,
+   "miles_marble": 0
+  },
+  "1,000,000 km3, miles 30-32 at 0.004": {
+   "ends": "Lees Ferry",
+   "lake_yr": 6.4,
+   "lees_yr": 7.6,
+   "miles_main": 224,
+   "miles_marble": 67
+  }
+ },
+ "most_basement_that_may_stall": {
+  "600,000 km3 at 0.11": {
+   "share": 0.547,
+   "miles": 40.5
+  },
+  "600,000 km3 at 0.06": {
+   "share": 0.281,
+   "miles": 20.8
+  },
+  "600,000 km3 at 0.004": {
+   "share": 0.016,
+   "miles": 1.2
+  },
+  "1,000,000 km3 at 0.11": {
+   "share": 1.0,
+   "miles": 74.0
+  },
+  "1,000,000 km3 at 0.06": {
+   "share": 0.875,
+   "miles": 64.8
+  },
+  "1,000,000 km3 at 0.004": {
+   "share": 0.055,
+   "miles": 4.1
+  }
+ }
+}

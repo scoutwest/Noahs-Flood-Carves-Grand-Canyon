@@ -22,8 +22,9 @@ def start(shape, top, end):
     elif shape == "flat": k = np.clip((mi-286)/(mi[-1]-286), 0, 1); z = top-(top-e)*k                         # lake floor level as far as the head of Black Canyon
     else: z = np.minimum(np.where(mi < 232, top, D["med"]), top); z[-1] = e; z = np.maximum.accumulate(z[::-1])[::-1]     # today's middle ground within 5 km, hollows filled
     return np.maximum(z, bed)
-BASE = dict(VF=4e14, tau=5*YR, land="valley", shape="straight", top=900., end=0., falls="all", soft=0., cap=0., softmi=999., burden=1., Dcoarse=.36, M=1., a=3., Pc=930., alpha=.02, face=54., D=.65, split=0., d=3e-4, coarse=.36, sandy=.40, Qin=100., Wmax=5000., share=.8, cfl=.5, tmax=60., stall=1., Rcap=np.inf)      # stall: pace of the main fall while it is in basement rock; Rcap: ceiling on the plucking speed, m/day (both for model/steady.py)
+BASE = dict(VF=4e14, tau=5*YR, land="valley", shape="straight", top=900., end=0., falls="all", soft=0., cap=0., softmi=999., burden=1., Dcoarse=.36, M=1., a=3., Pc=930., alpha=.02, face=54., D=.65, split=0., d=3e-4, coarse=.36, sandy=.40, Qin=100., Wmax=5000., share=.8, cfl=.5, tmax=60., stall=1., Rcap=np.inf)      # stall: pace of the main fall while it is in basement rock, or a list of (from mile, to mile, pace) (model/basement.py); Rcap: ceiling on the plucking speed, m/day (both for model/steady.py)
 BASEMENT = ((18., 52.), (162., 202.))      # miles below the confluence with basement at river level (model/canyon_layers.py)
+def pace(mb, s): return next((v for a, b, v in ([(a, b, s) for a, b in BASEMENT] if np.isscalar(s) else s) if a <= mb <= b), 1.)
 def run(**k):
     p = {**BASE, **k}; R = c.R; x, rim = R["x"], R["rim"]; n = len(x); Lc = x[-1]; col = np.arange(n); z = c.surface({**c.BASE, "land": p["land"]}); cap = [c.Cap(p["alpha"], p["D"], s, p["split"]) for s in (R["Sm"], R["Sb"])]
     y = start(p["shape"], p["top"], p["end"]) if p["top"] else D["bed"].copy(); y0 = y.copy(); ny = len(y); F = np.zeros(ny); dec = np.exp(-p["alpha"]*c.DX/1000); Sg = np.logspace(-6, 0, 240); X = Lc; t = rock = rockd = 0.; C, ZL, T = [0.], [y[0]], [0.]; split = None; why = "time"; Fc = 0.; cut = {}
@@ -39,7 +40,7 @@ def run(**k):
         if rd > lim: E *= lim/rd; rd = lim
         F = np.minimum(Fin+E*mk, cy(S))
         # --- main fall, over the level it feels (delayed)
-        R1 = Rp if on else 0.; mb = (X-x[c.NM-1])/MI; R1 *= p["stall"] if any(a <= mb <= b for a, b in BASEMENT) else 1.; felt = float(np.interp(C[-1]-(Lc-X), C, ZL)); zt = float(np.interp(X, x, z)); bd = float(np.interp(X, x, R["bed"]))+max(felt-D["bed"][0], 0); HH = max(zt-bd-p["face"], 60.); i = min(int(X/c.DX), n-2); u = X/c.DX-i; area = lambda i: float(np.interp(zt, c.LEV, R["A"][i])); Ar = max((1-u)*area(i)+u*area(i+1), 1.); cp = cap[0 if X < x[c.NM-1] else 1]
+        R1 = Rp if on else 0.; mb = (X-x[c.NM-1])/MI; R1 *= pace(mb, p["stall"]); felt = float(np.interp(C[-1]-(Lc-X), C, ZL)); zt = float(np.interp(X, x, z)); bd = float(np.interp(X, x, R["bed"]))+max(felt-D["bed"][0], 0); HH = max(zt-bd-p["face"], 60.); i = min(int(X/c.DX), n-2); u = X/c.DX-i; area = lambda i: float(np.interp(zt, c.LEV, R["A"][i])); Ar = max((1-u)*area(i)+u*area(i+1), 1.); cp = cap[0 if X < x[c.NM-1] else 1]
         lo, hi = 0., 1.
         for _ in range(12): m = (lo+hi)/2; Hc = max(HH*(1-m), 1.); g = min(cp(q, Hc)*min(Hc/60, 1)*W/p["coarse"], max(lim-rd, 0))/Ar; lo, hi = (m, hi) if g > m*R1 else (lo, m)
         r = lo*R1; Fc = r*Ar*p["coarse"]*np.exp(-p["alpha"]*(Lc-X)/1000)

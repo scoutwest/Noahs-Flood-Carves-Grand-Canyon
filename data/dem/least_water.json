@@ -1,0 +1,20 @@
+{
+ "least_km3": {
+  "base": 510000.0,
+  "grinding 5%": 210000.0,
+  "blocks 0.3 m": 420000.0,
+  "both": 190000.0,
+  "both, boulder share 0.25": 150000.0,
+  "all three, basement at 0.11": 350000.0
+ },
+ "rock_share_of_flow": {
+  "600,000 km3": 0.006,
+  "150,000 km3": 0.025
+ },
+ "boulders_carried_in_muddy_water": {
+  "0.6%": 1.02,
+  "2.5%": 1.1,
+  "10.0%": 1.42,
+  "20.0%": 1.96
+ }
+}
