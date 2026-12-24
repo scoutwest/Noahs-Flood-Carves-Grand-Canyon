@@ -30,7 +30,7 @@
 | Small falls in the limestone | **Weakened** | Not needed by the storm river: 81 years without them. The draining flood then needs about 670,000 km3 (8.6) |
 | Lava dams | **Weakened** | An error made our sum too harsh: the limit is blocks of 0.15 m, not 0.1. If the river ran 3 times today's flow for some 1,300 years, 0.2 m blocks clear (0.3 m if the channel stays narrow) (8.8) |
 | Gulf sediment timing | Open | No progress |
-| Low valley across the Kaibab | **Depends on the case** | Draining flood: not needed, but high water is. Storm river: **needed**, with its floor below about 1,690-1,705 m. **Tested: there is room for one, but no evidence of one (8.14).** Still open |
+| Low valley across the Kaibab | **Depends on the case** | Draining flood: not needed, but high water is. Storm river: **needed**, with its floor below about 1,690-1,705 m. **Tested twice: there is room for one, but neither the land nor the side canyons record one (8.14).** Now carried as a plain assumption |
 | Missing boulders | **Weakened** | A river gravel of the right size and position exists downstream (8.7) |
 | Thick beds, Marble Canyon, rapids past the cliffs | **Solved in the model** | 8.4, 8.5, 8.6 |
 
@@ -621,7 +621,7 @@ Three times today's flow stays below the largest old flood reported near Lees Fe
 10. The final bed is set to today's river profile.
 
 ### 8.10 Next steps
-1. **Test the storm river (8.13).** (a) Valley across the Kaibab: room for it, no evidence yet (8.14). Next, check whether side canyons grade to a floor near 1,700 m. (b) Ask whether any climate model with a warm ocean can hold 9-26 m of rain a year over 366,000 km2 for decades. (c) Check whether that rain would have cut up the rest of the plateau more than we see.
+1. **Test the storm river (8.13).** (a) Valley across the Kaibab: treat as an assumption. The terrain has been searched (8.14); reopen only for new field evidence. (b) Ask whether any climate model with a warm ocean can hold 9-26 m of rain a year over 366,000 km2 for decades. (c) Check whether that rain would have cut up the rest of the plateau more than we see.
    Smaller blocks and faster grinding still pay best: with 0.3 m and 5 percent per km the rain needed falls from 26 to 9 m a year.
 2. **Get the crack dips at river miles 236-240.** Reclamation's 1943 dam-site reports by J.N. Murdock (National Archives) are the best lead. Also: the USGS Lower Granite Gorge map database (doi 10.5066/P145YKQB) and the University of New Mexico theses by Bailey (2024) and Boryszewski. These three need a person to click through a web check.
 3. **Look for falls in the limestone:** dry waterfalls, plunge pools or stepped channels on Grapevine Mesa.
@@ -808,7 +808,21 @@ The tightest place across the Kaibab is near 36.03 N, 111.97 W. If all the water
 | An old canyon across the Kaibab with its floor at about 1.5-1.8 km (Karlstrom et al. 2017, as cited by Heizler et al. 2021) | **The right height, but we cannot use it.** It rests on radiometric cooling ages, which P1 and R8 exclude |
 | Lake beds east of the Kaibab at 1,805-2,250 m, flat toward the west, "consistent with" water against the Kaibab (He et al. 2026) | **Against an early valley.** While that lake stood, no valley can have been open below its water |
 
-**Verdict: room only. The blocker stays open.** The valley is not ruled out, and nothing we can use supports it.
+**Do the side canyons remember it? No** (`model/side_canyons.py`, about 10 s; results in `data/dem/side_canyons.json`). If a river had run at 1,700 m for long, side canyons should keep a gentle upper reach still aimed at that level, above a steep step.
+
+*Rule, fixed before running:* supported if at least half the side canyons aim at 1,600-1,800 m, that band beats all others, and the steps follow a level rather than a rock layer.
+
+| Ten side canyons, river miles 62-106 | Aim at 1,600-1,800 m |
+|---|---:|
+| Real canyons, nine versions of the fit | **0-10 percent** |
+| Control: the same canyons with a 1,700 m reach planted in them | 81-92 percent found |
+| Most common aim in the real canyons | **within about 1,900-2,300 m, in 30-50 percent** |
+
+- So the method can see such a reach, and it is not there. What the side canyons do keep points near the plateau top.
+- *Changed after the first run:* three pieces in the fit missed the Little Colorado's known upper reach, so four and five were added, with the control. The Little Colorado was then left out: it has its own valley, and the map cuts it off. The rule was not changed.
+- **Limits.** Only ten canyons. The planted reaches are intact, so worn ones would be harder to find. A valley cut in weeks as the Flood drained might never have shaped its side canyons, and later cutting may have removed the traces. So this does not rule the valley out.
+
+**Verdict: room only. The blocker stays open.** The valley is not ruled out, and nothing we can use supports it. We now count it as an assumption, not something the land shows.
 
 **What the lake paper offers.** Its sand matches the Colorado River's, so a river-fed lake stood just east of the Kaibab. That is much better support for P3 than we had. The authors put the sill near 2,300 m, only about 50 m above the highest beds, and favor a spillover. A spill from that lake could have cut the valley. **Two problems:** a lake that high would leave by Telegraph Flat (1,715 m) on today's land, and the spill would have to cut about 600 m down before our flood began. Neither has been tested. Karlstrom disputes the spillover.
 
@@ -833,6 +847,7 @@ The tightest place across the Kaibab is near 36.03 N, 111.97 W. If all the water
 - Dalrymple & Hamblin 1998, lava-dam heights, *PNAS* 95:9744-9749. https://pmc.ncbi.nlm.nih.gov/articles/PMC21407 The lakes were filled at 18.5 km3/yr, from memory; the USGS gauge gives 15.1, so filling takes nearer 33 years than 27.
 - Flood peaks: Missoula 17 +/- 3 million m3/s and Bonneville about 1 million (O'Connor et al. review, https://pubs.usgs.gov/publication/70217223). **Search summaries only for the Missoula figure.**
 - He et al. 2026, Colorado River sand in the Bidahochi lake, *Science*, 16 April 2026. **Key passages read.** https://doi.org/10.1126/science.adz6826 Bed elevations, 1,805-2,250 m, are from this paper; they replace a Wikipedia figure of 1,920-2,012 m. Karlstrom's objection: **search summary only,** https://www.scientificamerican.com/article/how-the-grand-canyon-formed-is-a-surprisingly-messy-story-heres-the-latest-clue/
+- Perron & Royden 2013, plotting river profiles against drainage area ("chi"), *Earth Surface Processes and Landforms* 38:570. **Standard method, used from memory, to verify.**
 - Hill, Ranney, Scarborough & Powell 2005, search for an ancestral Colorado River. **Abstract, read.** https://gsa.confex.com/gsa/2005RM/webprogram/Paper86566.html
 - Heizler et al. 2021, *Geosphere* 17(2):438. **Key passages read.** https://doi.org/10.1130/GES02319.1 Karlstrom et al. 2017, *Geosphere* 13(1):49, is **not read**, only cited there.
 - Karlstrom et al. 2014, *Nature Geoscience* 7:239. **Key passages read.** https://doi.org/10.1038/ngeo2065
@@ -903,7 +918,7 @@ The tightest place across the Kaibab is near 36.03 N, 111.97 W. If all the water
 | Assumed, not measured | Where it matters |
 |---|---|
 | Amount and drain time of the Flood water `[F]` | Everything |
-| Storm river: steady rain for decades, OUT-OF-RANGE in area and duration; a valley across the Kaibab below about 1,700 m `[F]` | 8.13 |
+| Storm river: steady rain for decades, OUT-OF-RANGE in area and duration; a valley across the Kaibab below about 1,700 m `[F]`, looked for and not found | 8.13, 8.14 |
 | Plucking rate from one short flood, held for years `[D]`, OUT-OF-RANGE in duration | 8.8 |
 | Grinding of 2 percent per km for 0.65 m boulders `[D]`, extrapolated from pebbles | 8.3 |
 | Small falls along the rapids and in the limestone `[F]` | 8.4, 8.6 |
