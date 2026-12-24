@@ -12,22 +12,22 @@
 
 ---
 
-## 0. Where things stand (2026-12-23, after the fifth review)
+## 0. Where things stand (2026-12-23, after the notch test)
 
-**Start here.** Section 8 is the current model. Everything it replaced is kept, word for word, in [Set-aside ideas and lab notebook](<Set-aside ideas and lab notebook.md>), with a table of what would bring each idea back. Section numbers 11A-11AA and 14 refer to that file.
+**Start here.** Section 8 is the current model. Everything it replaced is kept, word for word, in [Set-aside ideas and lab notebook](<Set-aside ideas and lab notebook.md>), with a table of what would bring each idea back. Section numbers 11A-11AC and 14 refer to that file.
 
-1. **Solved, at a price: Marble Canyon.** The model used to stop at the lake. The same physics, with nothing retuned, now carries on 67 miles to Lees Ferry (Section 8.5).
-2. **The price is water.** The old 300,000 km3 example stops a third of the way up Marble Canyon. **The new example is 400,000 km3: lake reached in 5.8 years, Lees Ferry in 8.4.** The least that works is 350,000.
-3. **About 1 run in 27 now cuts both canyons.** About 1 in 15 still reaches the lake.
-4. **A second gorge was tested, with mixed results.** At Ricobayo, Spain, jointed granite broke at far lower power than our threshold requires. But averaged over its first flood season it retreated about **9 to 18 times slower** than our law says. At that pace no amount of water tested finishes the canyon (Section 8.6).
-5. **Lava dams were tried and not solved.** The waterfall could cut back in time, but the river could not carry the blocks unless they were about 0.15 m or smaller (Section 8.6).
-6. **Still unsolved:** what supplied that much water, the Gulf sediment timing, and a low crossing of the Kaibab.
+1. **The best lead on the water has failed.** The idea was a high rim whose outlet cuts its own way down and so meters the water. Solved together with the lake and the waterfall, the notch either never starts or cuts too fast (Section 8.10).
+2. **The source of the water is still the main blocker, and we have no working lead for it.**
+3. **New problem: where the waterfall lands.** Just before the river arrived, a lake floor of limestone stood at about 840-930 m at the foot of the cliffs. The model lets the water fall to 347 m. If the limestone stayed in place, 400,000 km3 no longer finishes either canyon (Section 8.10).
+4. **Cutting everything from the rim needs about 420,000 km3**, not 350,000-400,000. The lower figures assume a valley already existed.
+5. **Still standing, if the water is granted:** 400,000 km3 over 5 years, with a valley already cut and a fall to today's river level, reaches the lake in 5.8 years and Lees Ferry in 8.4. About 1 run in 27 cuts both canyons.
+6. **Still unsolved:** the water, the landing level, whether a long flood keeps cutting fast (Section 8.6), the lava dams, the Gulf sediment timing, and a low crossing of the Kaibab.
 
 | Gate | Status | Why |
 |---|---|---|
 | G1 lake level and route | **Conditional** | Needs a crossing of the Kaibab at or below about 1,715 m. None has been found |
-| G2 water | **Fails for the lake; conditional for Flood water** | No run works below 100,000 km3; both canyons need about 350,000 |
-| G3 erosion | **Conditional** | The rock breaks at falls. The speed holds only if a years-long flood keeps up the rate of a few-day flood |
+| G2 water | **Fails for the lake; no source found for Flood water** | No run works below 100,000 km3; both canyons need about 350,000, or 420,000 from the rim |
+| G3 erosion | **Conditional** | The rock breaks at falls. The speed holds only if a years-long flood keeps up the rate of a few-day flood, and only if the fall is high enough |
 | G4 sediment sink | **Volume passes; timing conflict** | The Gulf deposit matches erosion of the whole plateau, not just the canyon |
 | G5 dam failure | **Not needed** | A brim-full rock sill simply overflows |
 | G6 source of the lake | **Conditional** | Water left behind by the Flood |
@@ -463,7 +463,7 @@ So the dams fit only if the lava broke into pieces of about 0.15 m or less. Lava
 | **Marble Canyon (solved, 8.5)** | **The same cut carries on to Lees Ferry**, if about 400,000 km3 is available | A way through the rise south of Lees Ferry at or below 1,715 m |
 
 ### 8.8 What still counts against the scenario
-1. **The water supply. This is the main blocker.** 400,000 km3 is about 1.2 km deep over the plateau, and nothing in the terrain could hold it. A valley 5 km wide would drain most of such a sheet in weeks, and the last few metres in about a year (set-aside file, 11Z), but the model now works best when the water takes 2-15 years. **This got worse again in this review.**
+1. **The water supply. This is the main blocker.** 400,000 km3 is about 1.2 km deep over the plateau, and nothing in the terrain could hold it. A valley 5 km wide would drain most of such a sheet in weeks, and the last few metres in about a year (set-aside file, 11Z), but the model works best when the water takes 2-15 years. **The best lead, a self-cutting notch in a high rim, was tested and fails (Section 8.10).** Cut from the rim, the need rises to about 420,000 km3.
 2. **Sustained flow.** The new example's peak, 2.5 million m3/s, is well inside the record (Missoula, about 17 million). Its **duration** is still **OUT-OF-RANGE**: those floods lasted days to months.
 3. **The Gulf sediment** must also arrive in the short timescale, nearly all of it during the Flood stage. No progress.
 4. **The missing boulders.** At 2 percent per km, about **120 km3 of boulders passes the Grand Wash Cliffs**, 44 km3 of it gets 50 km farther, and 16 km3 gets 100 km. No such deposit is reported.
@@ -472,17 +472,82 @@ So the dams fit only if the lava broke into pieces of about 0.15 m or less. Lava
 7. **The rapids run past the cliffs** early on, for roughly 100 km. The model assumes a confined channel there at today's river slope.
 8. **The plucking rate may not last.** Ricobayo averaged 9-18 times slower than our law over a season (Section 8.6).
 9. The final bed is set to today's river profile, and Glen Canyon is not included.
+10. **The landing level.** A limestone lake floor, at an elevation of about 840-930 m, lay at the foot of the cliffs just before the river arrived. The model has the water falling to 347 m (Section 8.10).
 
 The lake burst is not a conflict: 1.4-2.7 million m3/s, 90 percent drained in 3-4 weeks. Bonneville was about 1 million.
 
 ### 8.9 Next steps
-1. **Find the water.** Best lead: a high-rimmed basin whose outlet cuts its own way down, which meters the water by itself (set-aside file, 11AA; not yet proven). Older, untested lead: water squeezed out of kilometres of fresh, wet Flood sediment. The amount could be the right size, but mud passes water very slowly, so the rate looks far too low.
+1. **Settle the landing level.** Let the flood cut down through the limestone and the basin fill below the cliffs, and see how fast the base drops. This can be computed, and it could sink the scenario whatever the water source.
+   **Then the water.** There is no working lead. The cheapest direction left is to **need less of it**: if boulders were 10 percent of the rock instead of 36, the need would drop from 420,000 to 180,000 km3. That takes evidence that the thick limestones broke to sand and mud, not blocks. We have none; the measured joints point to blocks.
 2. **Look for the boulders** below the Grand Wash Cliffs. 120 km3, mostly starting at 0.3-1 m, is a clear, checkable prediction.
 3. **Look for the crossing** at or below 1,715 m.
 4. **A long flood far above the threshold.** Does retreat stay fast for months, or pause as at Ricobayo? The scenario now depends on this as much as on grinding.
 5. **Bidahochi elevations** from the geologic maps, to confirm item 6 of 8.8.
 6. **Block sizes in the lava-dam remnants**, and what the outburst floods could carry.
 7. Grinding rates for metre-size and cherty limestone are still needed.
+
+### 8.10 The self-cutting notch: tested, and it fails
+
+Code: `model/coupled_notch.py` (about 1 min; add `sweep` for the random runs). Results: `data/dem/coupled_notch.json`. Details: set-aside file, Section 11AB.
+
+**The test.** One model now solves the lake level, the notch, the route and the main waterfall together, from Lees Ferry to the cliffs. The notch's speed is calculated, not typed in. All rock is cut from the rim and all water is counted once. Given the old inputs, it repeats the old answers: 5.8 and 8.3 years (documents: 5.8 and 8.4).
+
+**Question 1: can the notch cut?** Only if small falls line the route from the first day, and then it cuts too fast.
+
+| Rim at 3,650 m (406,000 km3) | Notch speed | Peak flow, million m3/s | Miles cut, of 223.5 to the lake |
+|---|---:|---:|---:|
+| No falls above the main one | **0, stalls** | 0.2 | 0.5 |
+| Falls only where the water runs fast enough to form them | 4.1 m/day | 42 | 152 |
+| Falls everywhere | 4.2 m/day | 42 | 163 |
+| High rim at the notch only, today's land beyond | 8.0 m/day | 385 | 83 |
+| Today's land, no added rim | 0, stalls | 0.2 | 0.3 |
+| Falls everywhere, plucking 0.3 | 0.5 m/day | 3.8 | 131 |
+| Falls everywhere, plucking 0.06 (Ricobayo) | 0.05 m/day | 0.25 | 27 |
+
+For scale, the largest flood on record, Missoula, was about 17 million m3/s.
+
+**Why no setting fixes it.** The notch's speed is simply *slope of the land x speed of the falls*. The small falls and the main waterfall obey the same law, so slowing one slows the other. The small falls carry little rock and the main one carries the whole canyon, so the lake is empty, or the notch has stalled, before the main waterfall arrives.
+
+**Attempts to rescue it.** Finer time steps, other widths, boulder sizes and grinding rates, other rim shapes, and even letting the rock above the main fall vanish for free: none reached the lake. In 240 random runs with falls allowed everywhere, **1 reached the lake and none finished Marble Canyon**.
+
+**Question 2: does the total work with a perfect notch?** With the speed typed in at its best value, and all rock charged:
+
+| Rim height | Reaches the lake | Reaches Lees Ferry |
+|---|---|---|
+| 3,000 m | no | no |
+| 3,100 m | yes, at 0.2-0.3 m/day | no |
+| 3,300 m | yes, at 0.6 m/day or slower | no, at most 48 of 67 miles |
+| 3,650 m | yes, at every speed tried | no, at most 52 miles |
+| 3,950 m | yes, at every speed tried | no, at most 56 miles |
+
+The earlier result, both canyons in 6.8 years, does not survive. Once the cut reaches the lake nothing meters the water, and the rest leaves in a rush.
+
+**Question 3: how high must the rim have been?** At least about **3,100 m**, even with a perfect notch, and then only as far as the lake. No height tried up to 3,950 m finishes both canyons.
+
+| Side | Lowest pass would have to rise | Length of rim below 3,100 m | Evidence it was higher |
+|---|---:|---:|---|
+| West | 1,340 m | 990 km | Land beyond dropped along faults |
+| South | 1,100 m | 625 km | Yes: gravels came from highlands to the south and west. No height found |
+| East | 1,040 m | 780 km | None found |
+| Northeast | 570 m | 265 km | None found |
+| North | 520 m | 20 km | Partial: old closed basins |
+
+A review of ancient-elevation studies (Heitmann et al. 2021) puts the plateau's lake beds at **about today's height or lower**: 1.9 km for the Bidahochi, 1.5 km for the Baca Formation in New Mexico, each good to about 0.5 km. That supports using today's basin floor. It gives no support for a rim 1 km higher.
+
+**Question 4: the order of events.** The order itself is possible: the land west of the cliffs dropped, a quiet lake laid down limestone there, and then the river came. **The heights are the problem.** The limestone cap of Grapevine Mesa "essentially marks the floor of a lake that immediately predates arrival of the Colorado River" (Faulds et al.). In our elevation data it stands at about 840-930 m. So the first drop at the cliffs was about 400 m, not 950.
+
+| Water, over 5 yr | Lands at today's river (347 m) | Lands at 600 m | Lands at 900 m |
+|---|---|---|---|
+| 400,000 km3 | both canyons, 8.3 yr | lake only, 9.8 yr | **neither**, 153 miles |
+| 600,000 km3 | both canyons, 4.7 yr | both canyons, 6.6 yr | lake only, 10.6 yr |
+
+This is a rough bound. A great flood would cut into the limestone (over 240 m thick) and lower the landing level as it went. How fast is not modelled. It also assumes the mesa has kept its height since; nearby faults moved the same limestone by about 300 m.
+
+**Question 5: is there a simpler source?** Not found.
+- **Rain or inflow:** 350,000 km3 in 15 years is about 23,000 km3 a year, or 70 m of rain a year over the plateau.
+- **Water squeezed from fresh sediment:** even a 1 km thickness of clean, coarse sand along 1,000 km of outlets passes about 50-500 km3 a year. That is 50-500 times too slow.
+
+**Limits.** The notch needs at least 15 m of water over it to start. The land between the rim and the cliffs is assumed, not known. Flow width is limited to 5 km (2 and 20 km were also tried). The highest flows are far outside the range the cutting law was calibrated on, and peak flows shift by about 20 percent with finer time steps. Boulders dropped on the flat parts of the route were not charged for, which favours the idea.
 
 ---
 
@@ -506,6 +571,10 @@ The lake burst is not a conflict: 1.4-2.7 million m3/s, 90 percent drained in 3-
 - Flood peaks: Missoula 17 +/- 3 million m3/s and Bonneville about 1 million (O'Connor et al. review, https://pubs.usgs.gov/publication/70217223). **Search summaries only for the Missoula figure.**
 - Bidahochi elevations, 1,920-2,012 m: **secondary source** (https://en.wikipedia.org/wiki/Bidahochi_Formation).
 - Fenton et al. 2004, lava-dam outburst floods, *Journal of Geology*. **Abstract only.**
+- Faulds et al., Colorado Plateau-Basin and Range boundary, field guide (Hualapai Limestone, Grapevine Mesa). **Searched, key passages read.** https://nbmg.unr.edu/staff/faulds/Faulds_et_al-final-i978-0-8137-0011-3-11-0-119.pdf
+- USGS Professional Paper 1111, Hualapai Limestone. **Searched, key passages read.** https://pubs.usgs.gov/pp/1111/report.pdf
+- Heitmann et al. 2021, plateau elevation review, *Frontiers in Earth Science* 9:648605. **Key passages read.** https://www.frontiersin.org/articles/10.3389/feart.2021.648605/full
+- Rim gravels (Elston & Young 1991). **Abstract only.** https://pubs.usgs.gov/publication/70016531
 - Engelund & Hansen 1967 (sand transport) and Sternberg's law: standard formulas, **used from memory, to verify.**
 
 **Earlier list, to be verified before use:**
