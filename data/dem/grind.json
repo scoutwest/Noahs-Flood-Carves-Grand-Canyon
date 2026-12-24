@@ -1,0 +1,1906 @@
+{
+ "checks": {
+  "tunnel granite, mm in 4 years": {
+   "law": 6.6,
+   "measured": 5.3
+  },
+  "measured_mm_per_million_t_per_m": {
+   "Pfaffensprung granite, cobbles": 16.7,
+   "LiWu River schist and quartzite, 2 years, all sediment (about 10 million t/yr, channel taken as 40 m)": [
+    12.0,
+    17.0
+   ]
+  }
+ },
+ "ricobayo": {
+  "1933-34": {
+   "rock_m3": 369300,
+   "mean_flow": 250,
+   "days": 88,
+   "m3_per_day": 4216,
+   "law_m_day": 18.1,
+   "share_of_law": 0.145
+  },
+  "1934-35": {
+   "rock_m3": 302561,
+   "mean_flow": 210,
+   "days": 209,
+   "m3_per_day": 1451,
+   "law_m_day": 16.1,
+   "share_of_law": 0.056
+  },
+  "1935-36": {
+   "rock_m3": 379000,
+   "mean_flow": 560,
+   "days": 163,
+   "m3_per_day": 2326,
+   "law_m_day": 31.0,
+   "share_of_law": 0.047
+  },
+  "1936-37": {
+   "rock_m3": 309000,
+   "mean_flow": 500,
+   "days": 131,
+   "m3_per_day": 2352,
+   "law_m_day": 28.7,
+   "share_of_law": 0.051
+  },
+  "Jan 1939": {
+   "rock_m3": 221495,
+   "mean_flow": 1500.0,
+   "days": 10,
+   "m3_per_day": 22150,
+   "law_m_day": 59.9,
+   "share_of_law": 0.23
+  },
+  "exponent of removal on flow": {
+   "after_stall_without_1939": 0.51,
+   "after_stall_with_1939": 1.41,
+   "all": 1.09,
+   "our_law": "about 0.67 (a little more near the threshold)"
+  }
+ },
+ "upper_falls": {
+  "power_kW_m2": [
+   7465,
+   4728,
+   3169
+  ],
+  "threshold_kW_m2": {
+   "Kaibab-Toroweap": [
+    866,
+    926,
+    976
+   ],
+   "Coconino": [
+    820,
+    885,
+    944
+   ],
+   "Hermit": [
+    269,
+    559,
+    935
+   ],
+   "Supai": [
+    672,
+    889,
+    958
+   ],
+   "Redwall-Temple Butte": [
+    806,
+    926,
+    994
+   ],
+   "Muav": [
+    632,
+    745,
+    940
+   ],
+   "Bright Angel": [
+    339,
+    649,
+    879
+   ],
+   "Tapeats": [
+    682,
+    880,
+    1075
+   ],
+   "Supergroup": [
+    769,
+    917,
+    1035
+   ],
+   "Basement": [
+    797,
+    963,
+    1110
+   ]
+  },
+  "toppling_safety": {
+   "blocks 0.65 m, sticking up 2 cm": [
+    0.93,
+    1.26,
+    1.64
+   ],
+   "blocks 0.65 m, sticking up 5 cm": [
+    0.42,
+    0.57,
+    0.75
+   ],
+   "blocks 0.65 m, sticking up 10 cm": [
+    0.22,
+    0.3,
+    0.39
+   ],
+   "blocks 1.0 m, sticking up 2 cm": [
+    1.97,
+    2.67,
+    3.49
+   ],
+   "blocks 1.0 m, sticking up 5 cm": [
+    0.95,
+    1.29,
+    1.69
+   ],
+   "blocks 1.0 m, sticking up 10 cm": [
+    0.51,
+    0.69,
+    0.91
+   ]
+  },
+  "drop_of_water_at_a_34_m_step": [
+   19.1,
+   21.8,
+   23.8
+  ]
+ },
+ "rubble_on_the_ledge": {
+  "year 0.5": {
+   "fall_at_mile": 202,
+   "wall_m_day": 223,
+   "wall_share_of_law": 0.31,
+   "boulders_m2_s": 1.083,
+   "river_can_carry_m2_s": 0.0749,
+   "pile_ends_km_below": 105,
+   "pile_height_m_at_km": {
+    "0": 322,
+    "25": 161,
+    "50": 69,
+    "100": 2,
+    "150": 0
+   }
+  },
+  "year 1": {
+   "fall_at_mile": 179,
+   "wall_m_day": 214,
+   "wall_share_of_law": 0.32,
+   "boulders_m2_s": 0.98,
+   "river_can_carry_m2_s": 0.0632,
+   "pile_ends_km_below": 110,
+   "pile_height_m_at_km": {
+    "0": 327,
+    "25": 165,
+    "50": 71,
+    "100": 3,
+    "150": 0
+   }
+  },
+  "year 2": {
+   "fall_at_mile": 140,
+   "wall_m_day": 124,
+   "wall_share_of_law": 0.21,
+   "boulders_m2_s": 1.684,
+   "river_can_carry_m2_s": 0.0473,
+   "pile_ends_km_below": 140,
+   "pile_height_m_at_km": {
+    "0": 727,
+    "25": 407,
+    "50": 212,
+    "100": 35,
+    "150": 0
+   }
+  },
+  "year 3": {
+   "fall_at_mile": 107,
+   "wall_m_day": 182,
+   "wall_share_of_law": 0.32,
+   "boulders_m2_s": 1.465,
+   "river_can_carry_m2_s": 0.0388,
+   "pile_ends_km_below": 140,
+   "pile_height_m_at_km": {
+    "0": 706,
+    "25": 394,
+    "50": 205,
+    "100": 33,
+    "150": 0
+   }
+  },
+  "year 4": {
+   "fall_at_mile": 70,
+   "wall_m_day": 159,
+   "wall_share_of_law": 0.3,
+   "boulders_m2_s": 1.299,
+   "river_can_carry_m2_s": 0.0312,
+   "pile_ends_km_below": 140,
+   "pile_height_m_at_km": {
+    "0": 701,
+    "25": 391,
+    "50": 203,
+    "100": 33,
+    "150": 0
+   }
+  },
+  "year 5": {
+   "fall_at_mile": 35,
+   "wall_m_day": 129,
+   "wall_share_of_law": 0.26,
+   "boulders_m2_s": 1.185,
+   "river_can_carry_m2_s": 0.0246,
+   "pile_ends_km_below": 140,
+   "pile_height_m_at_km": {
+    "0": 718,
+    "25": 402,
+    "50": 210,
+    "100": 35,
+    "150": 0
+   }
+  },
+  "year 6": {
+   "fall_at_mile": 11,
+   "wall_m_day": 107,
+   "wall_share_of_law": 0.23,
+   "boulders_m2_s": 1.171,
+   "river_can_carry_m2_s": 0.0189,
+   "pile_ends_km_below": 145,
+   "pile_height_m_at_km": {
+    "0": 797,
+    "25": 452,
+    "50": 240,
+    "100": 44,
+    "150": 0
+   }
+  }
+ },
+ "grinding": {
+  "600,000, low": {
+   "ground_off_km3": 0.0,
+   "rubble_done_yr": 8.9,
+   "by_place": {
+    "mile 20": {
+     "need_m": 340,
+     "million_t_per_m": 83.0,
+     "worn_m": 0.01,
+     "fall_passed_yr": 5.6,
+     "needed_m_per_yr": 102.8,
+     "had_m_per_yr": 0.003
+    },
+    "mile 25": {
+     "need_m": 375,
+     "million_t_per_m": 91.0,
+     "worn_m": 0.01
+    },
+    "mile 30": {
+     "need_m": 177,
+     "million_t_per_m": 93.7,
+     "worn_m": 0.01,
+     "fall_passed_yr": 5.2,
+     "needed_m_per_yr": 47.6,
+     "had_m_per_yr": 0.003
+    },
+    "mile 35": {
+     "need_m": 177,
+     "million_t_per_m": 95.9,
+     "worn_m": 0.01
+    },
+    "mile 40": {
+     "need_m": 147,
+     "million_t_per_m": 98.1,
+     "worn_m": 0.01,
+     "fall_passed_yr": 4.8,
+     "needed_m_per_yr": 36.2,
+     "had_m_per_yr": 0.002
+    },
+    "mile 45": {
+     "need_m": 55,
+     "million_t_per_m": 99.7,
+     "worn_m": 0.02
+    },
+    "mile 50": {
+     "need_m": 35,
+     "million_t_per_m": 99.1,
+     "worn_m": 0.02,
+     "fall_passed_yr": 4.5,
+     "needed_m_per_yr": 8.0,
+     "had_m_per_yr": 0.005
+    },
+    "mile 163": {
+     "need_m": 59,
+     "million_t_per_m": 111.0,
+     "worn_m": 0.06,
+     "fall_passed_yr": 1.4,
+     "needed_m_per_yr": 7.8,
+     "had_m_per_yr": 0.008
+    },
+    "mile 170": {
+     "need_m": 194,
+     "million_t_per_m": 103.3,
+     "worn_m": 0.06
+    },
+    "mile 175": {
+     "need_m": 219,
+     "million_t_per_m": 96.0,
+     "worn_m": 0.06,
+     "fall_passed_yr": 1.1,
+     "needed_m_per_yr": 28.0,
+     "had_m_per_yr": 0.008
+    },
+    "mile 180": {
+     "need_m": 155,
+     "million_t_per_m": 89.7,
+     "worn_m": 0.06
+    },
+    "mile 185": {
+     "need_m": 155,
+     "million_t_per_m": 86.3,
+     "worn_m": 0.07,
+     "fall_passed_yr": 0.9,
+     "needed_m_per_yr": 19.3,
+     "had_m_per_yr": 0.009
+    },
+    "mile 190": {
+     "need_m": 111,
+     "million_t_per_m": 83.5,
+     "worn_m": 0.07
+    },
+    "mile 195": {
+     "need_m": 118,
+     "million_t_per_m": 80.2,
+     "worn_m": 0.07
+    },
+    "mile 200": {
+     "need_m": 126,
+     "million_t_per_m": 78.8,
+     "worn_m": 0.07,
+     "fall_passed_yr": 0.5,
+     "needed_m_per_yr": 15.1,
+     "had_m_per_yr": 0.008
+    },
+    "miles 18-52": {
+     "need_m": 182,
+     "million_t_per_m": 94.6,
+     "worn_m": 0.01,
+     "worn_enough_share": 0.0
+    },
+    "miles 162-202": {
+     "need_m": 141,
+     "million_t_per_m": 91.1,
+     "worn_m": 0.06,
+     "worn_enough_share": 0.0
+    }
+   }
+  },
+  "600,000, middle": {
+   "ground_off_km3": 0.01,
+   "rubble_done_yr": 8.9,
+   "by_place": {
+    "mile 20": {
+     "need_m": 340,
+     "million_t_per_m": 83.0,
+     "worn_m": 0.02,
+     "fall_passed_yr": 5.6,
+     "needed_m_per_yr": 102.8,
+     "had_m_per_yr": 0.006
+    },
+    "mile 25": {
+     "need_m": 375,
+     "million_t_per_m": 91.0,
+     "worn_m": 0.02
+    },
+    "mile 30": {
+     "need_m": 177,
+     "million_t_per_m": 93.7,
+     "worn_m": 0.02,
+     "fall_passed_yr": 5.2,
+     "needed_m_per_yr": 47.6,
+     "had_m_per_yr": 0.005
+    },
+    "mile 35": {
+     "need_m": 177,
+     "million_t_per_m": 95.9,
+     "worn_m": 0.03
+    },
+    "mile 40": {
+     "need_m": 147,
+     "million_t_per_m": 98.1,
+     "worn_m": 0.03,
+     "fall_passed_yr": 4.8,
+     "needed_m_per_yr": 36.2,
+     "had_m_per_yr": 0.007
+    },
+    "mile 45": {
+     "need_m": 55,
+     "million_t_per_m": 99.7,
+     "worn_m": 0.03
+    },
+    "mile 50": {
+     "need_m": 35,
+     "million_t_per_m": 99.1,
+     "worn_m": 0.04,
+     "fall_passed_yr": 4.5,
+     "needed_m_per_yr": 8.0,
+     "had_m_per_yr": 0.009
+    },
+    "mile 163": {
+     "need_m": 59,
+     "million_t_per_m": 111.0,
+     "worn_m": 0.13,
+     "fall_passed_yr": 1.4,
+     "needed_m_per_yr": 7.8,
+     "had_m_per_yr": 0.017
+    },
+    "mile 170": {
+     "need_m": 194,
+     "million_t_per_m": 103.3,
+     "worn_m": 0.13
+    },
+    "mile 175": {
+     "need_m": 219,
+     "million_t_per_m": 96.0,
+     "worn_m": 0.13,
+     "fall_passed_yr": 1.1,
+     "needed_m_per_yr": 28.0,
+     "had_m_per_yr": 0.017
+    },
+    "mile 180": {
+     "need_m": 155,
+     "million_t_per_m": 89.7,
+     "worn_m": 0.14
+    },
+    "mile 185": {
+     "need_m": 155,
+     "million_t_per_m": 86.3,
+     "worn_m": 0.14,
+     "fall_passed_yr": 0.9,
+     "needed_m_per_yr": 19.3,
+     "had_m_per_yr": 0.017
+    },
+    "mile 190": {
+     "need_m": 111,
+     "million_t_per_m": 83.5,
+     "worn_m": 0.14
+    },
+    "mile 195": {
+     "need_m": 118,
+     "million_t_per_m": 80.2,
+     "worn_m": 0.14
+    },
+    "mile 200": {
+     "need_m": 126,
+     "million_t_per_m": 78.8,
+     "worn_m": 0.16,
+     "fall_passed_yr": 0.5,
+     "needed_m_per_yr": 15.1,
+     "had_m_per_yr": 0.019
+    },
+    "miles 18-52": {
+     "need_m": 182,
+     "million_t_per_m": 94.6,
+     "worn_m": 0.03,
+     "worn_enough_share": 0.0
+    },
+    "miles 162-202": {
+     "need_m": 141,
+     "million_t_per_m": 91.1,
+     "worn_m": 0.13,
+     "worn_enough_share": 0.0
+    }
+   }
+  },
+  "600,000, lab constant": {
+   "ground_off_km3": 0.15,
+   "rubble_done_yr": 8.9,
+   "by_place": {
+    "mile 20": {
+     "need_m": 340,
+     "million_t_per_m": 83.0,
+     "worn_m": 0.3,
+     "fall_passed_yr": 5.6,
+     "needed_m_per_yr": 102.8,
+     "had_m_per_yr": 0.091
+    },
+    "mile 25": {
+     "need_m": 375,
+     "million_t_per_m": 91.0,
+     "worn_m": 0.31
+    },
+    "mile 30": {
+     "need_m": 177,
+     "million_t_per_m": 93.7,
+     "worn_m": 0.33,
+     "fall_passed_yr": 5.2,
+     "needed_m_per_yr": 47.6,
+     "had_m_per_yr": 0.089
+    },
+    "mile 35": {
+     "need_m": 177,
+     "million_t_per_m": 95.9,
+     "worn_m": 0.38
+    },
+    "mile 40": {
+     "need_m": 147,
+     "million_t_per_m": 98.1,
+     "worn_m": 0.43,
+     "fall_passed_yr": 4.8,
+     "needed_m_per_yr": 36.2,
+     "had_m_per_yr": 0.106
+    },
+    "mile 45": {
+     "need_m": 55,
+     "million_t_per_m": 99.7,
+     "worn_m": 0.46
+    },
+    "mile 50": {
+     "need_m": 35,
+     "million_t_per_m": 99.1,
+     "worn_m": 0.51,
+     "fall_passed_yr": 4.5,
+     "needed_m_per_yr": 8.0,
+     "had_m_per_yr": 0.116
+    },
+    "mile 163": {
+     "need_m": 59,
+     "million_t_per_m": 111.0,
+     "worn_m": 1.82,
+     "fall_passed_yr": 1.4,
+     "needed_m_per_yr": 7.8,
+     "had_m_per_yr": 0.241
+    },
+    "mile 170": {
+     "need_m": 194,
+     "million_t_per_m": 103.3,
+     "worn_m": 1.79
+    },
+    "mile 175": {
+     "need_m": 219,
+     "million_t_per_m": 96.0,
+     "worn_m": 1.8,
+     "fall_passed_yr": 1.1,
+     "needed_m_per_yr": 28.0,
+     "had_m_per_yr": 0.23
+    },
+    "mile 180": {
+     "need_m": 155,
+     "million_t_per_m": 89.7,
+     "worn_m": 1.9
+    },
+    "mile 185": {
+     "need_m": 155,
+     "million_t_per_m": 86.3,
+     "worn_m": 1.93,
+     "fall_passed_yr": 0.9,
+     "needed_m_per_yr": 19.3,
+     "had_m_per_yr": 0.24
+    },
+    "mile 190": {
+     "need_m": 111,
+     "million_t_per_m": 83.5,
+     "worn_m": 1.93
+    },
+    "mile 195": {
+     "need_m": 118,
+     "million_t_per_m": 80.2,
+     "worn_m": 1.93
+    },
+    "mile 200": {
+     "need_m": 126,
+     "million_t_per_m": 78.8,
+     "worn_m": 2.17,
+     "fall_passed_yr": 0.5,
+     "needed_m_per_yr": 15.1,
+     "had_m_per_yr": 0.26
+    },
+    "miles 18-52": {
+     "need_m": 182,
+     "million_t_per_m": 94.6,
+     "worn_m": 0.39,
+     "worn_enough_share": 0.0
+    },
+    "miles 162-202": {
+     "need_m": 141,
+     "million_t_per_m": 91.1,
+     "worn_m": 1.87,
+     "worn_enough_share": 0.0
+    }
+   }
+  },
+  "600,000, most favourable": {
+   "ground_off_km3": 0.59,
+   "rubble_done_yr": 8.9,
+   "by_place": {
+    "mile 20": {
+     "need_m": 340,
+     "million_t_per_m": 83.0,
+     "worn_m": 1.22,
+     "fall_passed_yr": 5.6,
+     "needed_m_per_yr": 102.8,
+     "had_m_per_yr": 0.369
+    },
+    "mile 25": {
+     "need_m": 375,
+     "million_t_per_m": 91.0,
+     "worn_m": 1.27
+    },
+    "mile 30": {
+     "need_m": 177,
+     "million_t_per_m": 93.7,
+     "worn_m": 1.36,
+     "fall_passed_yr": 5.2,
+     "needed_m_per_yr": 47.6,
+     "had_m_per_yr": 0.365
+    },
+    "mile 35": {
+     "need_m": 177,
+     "million_t_per_m": 95.9,
+     "worn_m": 1.57
+    },
+    "mile 40": {
+     "need_m": 147,
+     "million_t_per_m": 98.1,
+     "worn_m": 1.76,
+     "fall_passed_yr": 4.8,
+     "needed_m_per_yr": 36.2,
+     "had_m_per_yr": 0.433
+    },
+    "mile 45": {
+     "need_m": 55,
+     "million_t_per_m": 99.7,
+     "worn_m": 1.89
+    },
+    "mile 50": {
+     "need_m": 35,
+     "million_t_per_m": 99.1,
+     "worn_m": 2.09,
+     "fall_passed_yr": 4.5,
+     "needed_m_per_yr": 8.0,
+     "had_m_per_yr": 0.477
+    },
+    "mile 163": {
+     "need_m": 59,
+     "million_t_per_m": 111.0,
+     "worn_m": 7.49,
+     "fall_passed_yr": 1.4,
+     "needed_m_per_yr": 7.8,
+     "had_m_per_yr": 0.993
+    },
+    "mile 170": {
+     "need_m": 194,
+     "million_t_per_m": 103.3,
+     "worn_m": 7.34
+    },
+    "mile 175": {
+     "need_m": 219,
+     "million_t_per_m": 96.0,
+     "worn_m": 7.4,
+     "fall_passed_yr": 1.1,
+     "needed_m_per_yr": 28.0,
+     "had_m_per_yr": 0.945
+    },
+    "mile 180": {
+     "need_m": 155,
+     "million_t_per_m": 89.7,
+     "worn_m": 7.79
+    },
+    "mile 185": {
+     "need_m": 155,
+     "million_t_per_m": 86.3,
+     "worn_m": 7.91,
+     "fall_passed_yr": 0.9,
+     "needed_m_per_yr": 19.3,
+     "had_m_per_yr": 0.984
+    },
+    "mile 190": {
+     "need_m": 111,
+     "million_t_per_m": 83.5,
+     "worn_m": 7.94
+    },
+    "mile 195": {
+     "need_m": 118,
+     "million_t_per_m": 80.2,
+     "worn_m": 7.91
+    },
+    "mile 200": {
+     "need_m": 126,
+     "million_t_per_m": 78.8,
+     "worn_m": 8.88,
+     "fall_passed_yr": 0.5,
+     "needed_m_per_yr": 15.1,
+     "had_m_per_yr": 1.062
+    },
+    "miles 18-52": {
+     "need_m": 182,
+     "million_t_per_m": 94.6,
+     "worn_m": 1.58,
+     "worn_enough_share": 0.0
+    },
+    "miles 162-202": {
+     "need_m": 141,
+     "million_t_per_m": 91.1,
+     "worn_m": 7.7,
+     "worn_enough_share": 0.0
+    }
+   }
+  },
+  "600,000, most favourable, rubble gathered in a 315 m slot": {
+   "ground_off_km3": 0.55,
+   "rubble_done_yr": 8.9,
+   "by_place": {
+    "mile 20": {
+     "need_m": 340,
+     "million_t_per_m": 83.0,
+     "worn_m": 0.4,
+     "fall_passed_yr": 5.6,
+     "needed_m_per_yr": 102.8,
+     "had_m_per_yr": 0.121
+    },
+    "mile 25": {
+     "need_m": 375,
+     "million_t_per_m": 91.0,
+     "worn_m": 0.57
+    },
+    "mile 30": {
+     "need_m": 177,
+     "million_t_per_m": 93.7,
+     "worn_m": 0.67,
+     "fall_passed_yr": 5.2,
+     "needed_m_per_yr": 47.6,
+     "had_m_per_yr": 0.18
+    },
+    "mile 35": {
+     "need_m": 177,
+     "million_t_per_m": 95.9,
+     "worn_m": 0.78
+    },
+    "mile 40": {
+     "need_m": 147,
+     "million_t_per_m": 98.1,
+     "worn_m": 0.85,
+     "fall_passed_yr": 4.8,
+     "needed_m_per_yr": 36.2,
+     "had_m_per_yr": 0.209
+    },
+    "mile 45": {
+     "need_m": 55,
+     "million_t_per_m": 99.7,
+     "worn_m": 0.94
+    },
+    "mile 50": {
+     "need_m": 35,
+     "million_t_per_m": 99.1,
+     "worn_m": 1.03,
+     "fall_passed_yr": 4.5,
+     "needed_m_per_yr": 8.0,
+     "had_m_per_yr": 0.235
+    },
+    "mile 163": {
+     "need_m": 59,
+     "million_t_per_m": 111.0,
+     "worn_m": 6.05,
+     "fall_passed_yr": 1.4,
+     "needed_m_per_yr": 7.8,
+     "had_m_per_yr": 0.802
+    },
+    "mile 170": {
+     "need_m": 194,
+     "million_t_per_m": 103.3,
+     "worn_m": 6.65
+    },
+    "mile 175": {
+     "need_m": 219,
+     "million_t_per_m": 96.0,
+     "worn_m": 7.22,
+     "fall_passed_yr": 1.1,
+     "needed_m_per_yr": 28.0,
+     "had_m_per_yr": 0.922
+    },
+    "mile 180": {
+     "need_m": 155,
+     "million_t_per_m": 89.7,
+     "worn_m": 7.92
+    },
+    "mile 185": {
+     "need_m": 155,
+     "million_t_per_m": 86.3,
+     "worn_m": 8.96,
+     "fall_passed_yr": 0.9,
+     "needed_m_per_yr": 19.3,
+     "had_m_per_yr": 1.115
+    },
+    "mile 190": {
+     "need_m": 111,
+     "million_t_per_m": 83.5,
+     "worn_m": 10.31
+    },
+    "mile 195": {
+     "need_m": 118,
+     "million_t_per_m": 80.2,
+     "worn_m": 11.44
+    },
+    "mile 200": {
+     "need_m": 126,
+     "million_t_per_m": 78.8,
+     "worn_m": 10.35,
+     "fall_passed_yr": 0.5,
+     "needed_m_per_yr": 15.1,
+     "had_m_per_yr": 1.238
+    },
+    "miles 18-52": {
+     "need_m": 182,
+     "million_t_per_m": 94.6,
+     "worn_m": 0.75,
+     "worn_enough_share": 0.0
+    },
+    "miles 162-202": {
+     "need_m": 141,
+     "million_t_per_m": 91.1,
+     "worn_m": 8.28,
+     "worn_enough_share": 0.0
+    }
+   }
+  },
+  "600,000, middle, no cover at all": {
+   "ground_off_km3": 1.04,
+   "rubble_done_yr": 8.9,
+   "by_place": {
+    "mile 20": {
+     "need_m": 340,
+     "million_t_per_m": 83.0,
+     "worn_m": 9.19,
+     "fall_passed_yr": 5.6,
+     "needed_m_per_yr": 102.6,
+     "had_m_per_yr": 2.772
+    },
+    "mile 25": {
+     "need_m": 375,
+     "million_t_per_m": 91.2,
+     "worn_m": 9.76
+    },
+    "mile 30": {
+     "need_m": 177,
+     "million_t_per_m": 93.7,
+     "worn_m": 9.67,
+     "fall_passed_yr": 5.2,
+     "needed_m_per_yr": 47.5,
+     "had_m_per_yr": 2.593
+    },
+    "mile 35": {
+     "need_m": 177,
+     "million_t_per_m": 96.0,
+     "worn_m": 9.6
+    },
+    "mile 40": {
+     "need_m": 147,
+     "million_t_per_m": 98.1,
+     "worn_m": 9.55,
+     "fall_passed_yr": 4.8,
+     "needed_m_per_yr": 36.1,
+     "had_m_per_yr": 2.345
+    },
+    "mile 45": {
+     "need_m": 55,
+     "million_t_per_m": 99.6,
+     "worn_m": 9.47
+    },
+    "mile 50": {
+     "need_m": 35,
+     "million_t_per_m": 99.0,
+     "worn_m": 9.18,
+     "fall_passed_yr": 4.5,
+     "needed_m_per_yr": 8.0,
+     "had_m_per_yr": 2.093
+    },
+    "mile 163": {
+     "need_m": 59,
+     "million_t_per_m": 110.9,
+     "worn_m": 7.98,
+     "fall_passed_yr": 1.4,
+     "needed_m_per_yr": 7.8,
+     "had_m_per_yr": 1.057
+    },
+    "mile 170": {
+     "need_m": 194,
+     "million_t_per_m": 103.4,
+     "worn_m": 7.24
+    },
+    "mile 175": {
+     "need_m": 219,
+     "million_t_per_m": 96.1,
+     "worn_m": 6.57,
+     "fall_passed_yr": 1.1,
+     "needed_m_per_yr": 28.0,
+     "had_m_per_yr": 0.839
+    },
+    "mile 180": {
+     "need_m": 155,
+     "million_t_per_m": 89.7,
+     "worn_m": 6.02
+    },
+    "mile 185": {
+     "need_m": 155,
+     "million_t_per_m": 86.3,
+     "worn_m": 5.72,
+     "fall_passed_yr": 0.9,
+     "needed_m_per_yr": 19.3,
+     "had_m_per_yr": 0.712
+    },
+    "mile 190": {
+     "need_m": 111,
+     "million_t_per_m": 83.5,
+     "worn_m": 5.48
+    },
+    "mile 195": {
+     "need_m": 118,
+     "million_t_per_m": 80.2,
+     "worn_m": 5.2
+    },
+    "mile 200": {
+     "need_m": 126,
+     "million_t_per_m": 78.8,
+     "worn_m": 5.09,
+     "fall_passed_yr": 0.5,
+     "needed_m_per_yr": 15.1,
+     "had_m_per_yr": 0.609
+    },
+    "miles 18-52": {
+     "need_m": 182,
+     "million_t_per_m": 94.6,
+     "worn_m": 9.5,
+     "worn_enough_share": 0.0
+    },
+    "miles 162-202": {
+     "need_m": 141,
+     "million_t_per_m": 91.1,
+     "worn_m": 6.18,
+     "worn_enough_share": 0.0
+    }
+   }
+  },
+  "600,000, most favourable, no cover at all": {
+   "ground_off_km3": 9.33,
+   "rubble_done_yr": 8.4,
+   "by_place": {
+    "mile 20": {
+     "need_m": 340,
+     "million_t_per_m": 52.8,
+     "worn_m": 341.0,
+     "fall_passed_yr": 5.3,
+     "needed_m_per_yr": 110.0,
+     "had_m_per_yr": 110.308
+    },
+    "mile 25": {
+     "need_m": 375,
+     "million_t_per_m": 59.8,
+     "worn_m": 374.8
+    },
+    "mile 30": {
+     "need_m": 177,
+     "million_t_per_m": 27.8,
+     "worn_m": 177.38,
+     "fall_passed_yr": 4.9,
+     "needed_m_per_yr": 50.8,
+     "had_m_per_yr": 50.907
+    },
+    "mile 35": {
+     "need_m": 177,
+     "million_t_per_m": 28.3,
+     "worn_m": 177.45
+    },
+    "mile 40": {
+     "need_m": 147,
+     "million_t_per_m": 23.5,
+     "worn_m": 146.6,
+     "fall_passed_yr": 4.6,
+     "needed_m_per_yr": 38.6,
+     "had_m_per_yr": 38.464
+    },
+    "mile 45": {
+     "need_m": 55,
+     "million_t_per_m": 17.3,
+     "worn_m": 107.28
+    },
+    "mile 50": {
+     "need_m": 35,
+     "million_t_per_m": 16.6,
+     "worn_m": 101.58,
+     "fall_passed_yr": 4.3,
+     "needed_m_per_yr": 8.5,
+     "had_m_per_yr": 24.764
+    },
+    "mile 163": {
+     "need_m": 59,
+     "million_t_per_m": 30.2,
+     "worn_m": 145.1,
+     "fall_passed_yr": 1.3,
+     "needed_m_per_yr": 8.4,
+     "had_m_per_yr": 20.547
+    },
+    "mile 170": {
+     "need_m": 194,
+     "million_t_per_m": 42.4,
+     "worn_m": 194.03
+    },
+    "mile 175": {
+     "need_m": 219,
+     "million_t_per_m": 50.0,
+     "worn_m": 219.42,
+     "fall_passed_yr": 1.1,
+     "needed_m_per_yr": 29.8,
+     "had_m_per_yr": 29.906
+    },
+    "mile 180": {
+     "need_m": 155,
+     "million_t_per_m": 35.1,
+     "worn_m": 155.42
+    },
+    "mile 185": {
+     "need_m": 155,
+     "million_t_per_m": 35.5,
+     "worn_m": 155.57,
+     "fall_passed_yr": 0.9,
+     "needed_m_per_yr": 20.5,
+     "had_m_per_yr": 20.615
+    },
+    "mile 190": {
+     "need_m": 111,
+     "million_t_per_m": 24.9,
+     "worn_m": 111.09
+    },
+    "mile 195": {
+     "need_m": 118,
+     "million_t_per_m": 27.1,
+     "worn_m": 118.56
+    },
+    "mile 200": {
+     "need_m": 126,
+     "million_t_per_m": 29.3,
+     "worn_m": 126.15,
+     "fall_passed_yr": 0.5,
+     "needed_m_per_yr": 16.0,
+     "had_m_per_yr": 16.049
+    },
+    "miles 18-52": {
+     "need_m": 182,
+     "million_t_per_m": 31.7,
+     "worn_m": 199.5,
+     "worn_enough_share": 1.0
+    },
+    "miles 162-202": {
+     "need_m": 141,
+     "million_t_per_m": 34.5,
+     "worn_m": 154.27,
+     "worn_enough_share": 1.0
+    }
+   }
+  },
+  "1,000,000, low": {
+   "ground_off_km3": 0.0,
+   "rubble_done_yr": 3.9,
+   "by_place": {
+    "mile 20": {
+     "need_m": 340,
+     "million_t_per_m": 50.9,
+     "worn_m": 0.01,
+     "fall_passed_yr": 2.8,
+     "needed_m_per_yr": 303.5,
+     "had_m_per_yr": 0.009
+    },
+    "mile 25": {
+     "need_m": 375,
+     "million_t_per_m": 57.3,
+     "worn_m": 0.01
+    },
+    "mile 30": {
+     "need_m": 177,
+     "million_t_per_m": 60.0,
+     "worn_m": 0.01,
+     "fall_passed_yr": 2.6,
+     "needed_m_per_yr": 138.1,
+     "had_m_per_yr": 0.008
+    },
+    "mile 35": {
+     "need_m": 177,
+     "million_t_per_m": 62.5,
+     "worn_m": 0.01
+    },
+    "mile 40": {
+     "need_m": 147,
+     "million_t_per_m": 64.8,
+     "worn_m": 0.01,
+     "fall_passed_yr": 2.5,
+     "needed_m_per_yr": 103.2,
+     "had_m_per_yr": 0.007
+    },
+    "mile 45": {
+     "need_m": 55,
+     "million_t_per_m": 66.8,
+     "worn_m": 0.01
+    },
+    "mile 50": {
+     "need_m": 35,
+     "million_t_per_m": 67.6,
+     "worn_m": 0.01,
+     "fall_passed_yr": 2.3,
+     "needed_m_per_yr": 22.4,
+     "had_m_per_yr": 0.006
+    },
+    "mile 163": {
+     "need_m": 59,
+     "million_t_per_m": 103.8,
+     "worn_m": 0.04,
+     "fall_passed_yr": 0.8,
+     "needed_m_per_yr": 18.9,
+     "had_m_per_yr": 0.013
+    },
+    "mile 170": {
+     "need_m": 194,
+     "million_t_per_m": 97.6,
+     "worn_m": 0.04
+    },
+    "mile 175": {
+     "need_m": 219,
+     "million_t_per_m": 91.2,
+     "worn_m": 0.04,
+     "fall_passed_yr": 0.6,
+     "needed_m_per_yr": 66.9,
+     "had_m_per_yr": 0.012
+    },
+    "mile 180": {
+     "need_m": 155,
+     "million_t_per_m": 85.6,
+     "worn_m": 0.04
+    },
+    "mile 185": {
+     "need_m": 155,
+     "million_t_per_m": 82.7,
+     "worn_m": 0.04,
+     "fall_passed_yr": 0.5,
+     "needed_m_per_yr": 45.7,
+     "had_m_per_yr": 0.012
+    },
+    "mile 190": {
+     "need_m": 111,
+     "million_t_per_m": 80.5,
+     "worn_m": 0.04
+    },
+    "mile 195": {
+     "need_m": 118,
+     "million_t_per_m": 77.6,
+     "worn_m": 0.04
+    },
+    "mile 200": {
+     "need_m": 126,
+     "million_t_per_m": 76.6,
+     "worn_m": 0.04,
+     "fall_passed_yr": 0.3,
+     "needed_m_per_yr": 35.2,
+     "had_m_per_yr": 0.011
+    },
+    "miles 18-52": {
+     "need_m": 182,
+     "million_t_per_m": 61.6,
+     "worn_m": 0.01,
+     "worn_enough_share": 0.0
+    },
+    "miles 162-202": {
+     "need_m": 141,
+     "million_t_per_m": 87.0,
+     "worn_m": 0.04,
+     "worn_enough_share": 0.0
+    }
+   }
+  },
+  "1,000,000, middle": {
+   "ground_off_km3": 0.01,
+   "rubble_done_yr": 3.9,
+   "by_place": {
+    "mile 20": {
+     "need_m": 340,
+     "million_t_per_m": 50.9,
+     "worn_m": 0.02,
+     "fall_passed_yr": 2.8,
+     "needed_m_per_yr": 303.5,
+     "had_m_per_yr": 0.018
+    },
+    "mile 25": {
+     "need_m": 375,
+     "million_t_per_m": 57.3,
+     "worn_m": 0.02
+    },
+    "mile 30": {
+     "need_m": 177,
+     "million_t_per_m": 60.0,
+     "worn_m": 0.02,
+     "fall_passed_yr": 2.6,
+     "needed_m_per_yr": 138.1,
+     "had_m_per_yr": 0.016
+    },
+    "mile 35": {
+     "need_m": 177,
+     "million_t_per_m": 62.5,
+     "worn_m": 0.02
+    },
+    "mile 40": {
+     "need_m": 147,
+     "million_t_per_m": 64.8,
+     "worn_m": 0.02,
+     "fall_passed_yr": 2.5,
+     "needed_m_per_yr": 103.2,
+     "had_m_per_yr": 0.014
+    },
+    "mile 45": {
+     "need_m": 55,
+     "million_t_per_m": 66.8,
+     "worn_m": 0.02
+    },
+    "mile 50": {
+     "need_m": 35,
+     "million_t_per_m": 67.6,
+     "worn_m": 0.03,
+     "fall_passed_yr": 2.3,
+     "needed_m_per_yr": 22.4,
+     "had_m_per_yr": 0.019
+    },
+    "mile 163": {
+     "need_m": 59,
+     "million_t_per_m": 103.8,
+     "worn_m": 0.08,
+     "fall_passed_yr": 0.8,
+     "needed_m_per_yr": 18.9,
+     "had_m_per_yr": 0.026
+    },
+    "mile 170": {
+     "need_m": 194,
+     "million_t_per_m": 97.6,
+     "worn_m": 0.08
+    },
+    "mile 175": {
+     "need_m": 219,
+     "million_t_per_m": 91.2,
+     "worn_m": 0.08,
+     "fall_passed_yr": 0.6,
+     "needed_m_per_yr": 66.9,
+     "had_m_per_yr": 0.024
+    },
+    "mile 180": {
+     "need_m": 155,
+     "million_t_per_m": 85.6,
+     "worn_m": 0.09
+    },
+    "mile 185": {
+     "need_m": 155,
+     "million_t_per_m": 82.7,
+     "worn_m": 0.09,
+     "fall_passed_yr": 0.5,
+     "needed_m_per_yr": 45.7,
+     "had_m_per_yr": 0.027
+    },
+    "mile 190": {
+     "need_m": 111,
+     "million_t_per_m": 80.5,
+     "worn_m": 0.09
+    },
+    "mile 195": {
+     "need_m": 118,
+     "million_t_per_m": 77.6,
+     "worn_m": 0.09
+    },
+    "mile 200": {
+     "need_m": 126,
+     "million_t_per_m": 76.6,
+     "worn_m": 0.09,
+     "fall_passed_yr": 0.3,
+     "needed_m_per_yr": 35.2,
+     "had_m_per_yr": 0.025
+    },
+    "miles 18-52": {
+     "need_m": 182,
+     "million_t_per_m": 61.6,
+     "worn_m": 0.02,
+     "worn_enough_share": 0.0
+    },
+    "miles 162-202": {
+     "need_m": 141,
+     "million_t_per_m": 87.0,
+     "worn_m": 0.08,
+     "worn_enough_share": 0.0
+    }
+   }
+  },
+  "1,000,000, lab constant": {
+   "ground_off_km3": 0.1,
+   "rubble_done_yr": 3.9,
+   "by_place": {
+    "mile 20": {
+     "need_m": 340,
+     "million_t_per_m": 50.9,
+     "worn_m": 0.21,
+     "fall_passed_yr": 2.8,
+     "needed_m_per_yr": 303.5,
+     "had_m_per_yr": 0.187
+    },
+    "mile 25": {
+     "need_m": 375,
+     "million_t_per_m": 57.3,
+     "worn_m": 0.24
+    },
+    "mile 30": {
+     "need_m": 177,
+     "million_t_per_m": 60.0,
+     "worn_m": 0.27,
+     "fall_passed_yr": 2.6,
+     "needed_m_per_yr": 138.1,
+     "had_m_per_yr": 0.211
+    },
+    "mile 35": {
+     "need_m": 177,
+     "million_t_per_m": 62.5,
+     "worn_m": 0.3
+    },
+    "mile 40": {
+     "need_m": 147,
+     "million_t_per_m": 64.8,
+     "worn_m": 0.32,
+     "fall_passed_yr": 2.5,
+     "needed_m_per_yr": 103.2,
+     "had_m_per_yr": 0.225
+    },
+    "mile 45": {
+     "need_m": 55,
+     "million_t_per_m": 66.8,
+     "worn_m": 0.33
+    },
+    "mile 50": {
+     "need_m": 35,
+     "million_t_per_m": 67.6,
+     "worn_m": 0.37,
+     "fall_passed_yr": 2.3,
+     "needed_m_per_yr": 22.4,
+     "had_m_per_yr": 0.237
+    },
+    "mile 163": {
+     "need_m": 59,
+     "million_t_per_m": 103.8,
+     "worn_m": 1.09,
+     "fall_passed_yr": 0.8,
+     "needed_m_per_yr": 18.9,
+     "had_m_per_yr": 0.35
+    },
+    "mile 170": {
+     "need_m": 194,
+     "million_t_per_m": 97.6,
+     "worn_m": 1.08
+    },
+    "mile 175": {
+     "need_m": 219,
+     "million_t_per_m": 91.2,
+     "worn_m": 1.16,
+     "fall_passed_yr": 0.6,
+     "needed_m_per_yr": 66.9,
+     "had_m_per_yr": 0.354
+    },
+    "mile 180": {
+     "need_m": 155,
+     "million_t_per_m": 85.6,
+     "worn_m": 1.19
+    },
+    "mile 185": {
+     "need_m": 155,
+     "million_t_per_m": 82.7,
+     "worn_m": 1.2,
+     "fall_passed_yr": 0.5,
+     "needed_m_per_yr": 45.7,
+     "had_m_per_yr": 0.353
+    },
+    "mile 190": {
+     "need_m": 111,
+     "million_t_per_m": 80.5,
+     "worn_m": 1.2
+    },
+    "mile 195": {
+     "need_m": 118,
+     "million_t_per_m": 77.6,
+     "worn_m": 1.19
+    },
+    "mile 200": {
+     "need_m": 126,
+     "million_t_per_m": 76.6,
+     "worn_m": 1.21,
+     "fall_passed_yr": 0.3,
+     "needed_m_per_yr": 35.2,
+     "had_m_per_yr": 0.338
+    },
+    "miles 18-52": {
+     "need_m": 182,
+     "million_t_per_m": 61.6,
+     "worn_m": 0.29,
+     "worn_enough_share": 0.0
+    },
+    "miles 162-202": {
+     "need_m": 141,
+     "million_t_per_m": 87.0,
+     "worn_m": 1.19,
+     "worn_enough_share": 0.0
+    }
+   }
+  },
+  "1,000,000, most favourable": {
+   "ground_off_km3": 0.39,
+   "rubble_done_yr": 3.9,
+   "by_place": {
+    "mile 20": {
+     "need_m": 340,
+     "million_t_per_m": 50.9,
+     "worn_m": 0.88,
+     "fall_passed_yr": 2.8,
+     "needed_m_per_yr": 303.5,
+     "had_m_per_yr": 0.786
+    },
+    "mile 25": {
+     "need_m": 375,
+     "million_t_per_m": 57.3,
+     "worn_m": 1.0
+    },
+    "mile 30": {
+     "need_m": 177,
+     "million_t_per_m": 60.0,
+     "worn_m": 1.09,
+     "fall_passed_yr": 2.6,
+     "needed_m_per_yr": 138.1,
+     "had_m_per_yr": 0.85
+    },
+    "mile 35": {
+     "need_m": 177,
+     "million_t_per_m": 62.5,
+     "worn_m": 1.22
+    },
+    "mile 40": {
+     "need_m": 147,
+     "million_t_per_m": 64.8,
+     "worn_m": 1.3,
+     "fall_passed_yr": 2.5,
+     "needed_m_per_yr": 103.2,
+     "had_m_per_yr": 0.912
+    },
+    "mile 45": {
+     "need_m": 55,
+     "million_t_per_m": 66.8,
+     "worn_m": 1.37
+    },
+    "mile 50": {
+     "need_m": 35,
+     "million_t_per_m": 67.6,
+     "worn_m": 1.5,
+     "fall_passed_yr": 2.3,
+     "needed_m_per_yr": 22.4,
+     "had_m_per_yr": 0.961
+    },
+    "mile 163": {
+     "need_m": 59,
+     "million_t_per_m": 103.8,
+     "worn_m": 4.46,
+     "fall_passed_yr": 0.8,
+     "needed_m_per_yr": 18.9,
+     "had_m_per_yr": 1.43
+    },
+    "mile 170": {
+     "need_m": 194,
+     "million_t_per_m": 97.6,
+     "worn_m": 4.45
+    },
+    "mile 175": {
+     "need_m": 219,
+     "million_t_per_m": 91.2,
+     "worn_m": 4.78,
+     "fall_passed_yr": 0.6,
+     "needed_m_per_yr": 66.9,
+     "had_m_per_yr": 1.46
+    },
+    "mile 180": {
+     "need_m": 155,
+     "million_t_per_m": 85.6,
+     "worn_m": 4.9
+    },
+    "mile 185": {
+     "need_m": 155,
+     "million_t_per_m": 82.7,
+     "worn_m": 4.95,
+     "fall_passed_yr": 0.5,
+     "needed_m_per_yr": 45.7,
+     "had_m_per_yr": 1.458
+    },
+    "mile 190": {
+     "need_m": 111,
+     "million_t_per_m": 80.5,
+     "worn_m": 4.95
+    },
+    "mile 195": {
+     "need_m": 118,
+     "million_t_per_m": 77.6,
+     "worn_m": 4.9
+    },
+    "mile 200": {
+     "need_m": 126,
+     "million_t_per_m": 76.6,
+     "worn_m": 4.96,
+     "fall_passed_yr": 0.3,
+     "needed_m_per_yr": 35.2,
+     "had_m_per_yr": 1.385
+    },
+    "miles 18-52": {
+     "need_m": 182,
+     "million_t_per_m": 61.6,
+     "worn_m": 1.2,
+     "worn_enough_share": 0.0
+    },
+    "miles 162-202": {
+     "need_m": 141,
+     "million_t_per_m": 87.0,
+     "worn_m": 4.88,
+     "worn_enough_share": 0.0
+    }
+   }
+  },
+  "1,000,000, most favourable, rubble gathered in a 315 m slot": {
+   "ground_off_km3": 0.3,
+   "rubble_done_yr": 3.9,
+   "by_place": {
+    "mile 20": {
+     "need_m": 340,
+     "million_t_per_m": 50.9,
+     "worn_m": 0.04,
+     "fall_passed_yr": 2.8,
+     "needed_m_per_yr": 303.5,
+     "had_m_per_yr": 0.036
+    },
+    "mile 25": {
+     "need_m": 375,
+     "million_t_per_m": 57.3,
+     "worn_m": 0.1
+    },
+    "mile 30": {
+     "need_m": 177,
+     "million_t_per_m": 60.0,
+     "worn_m": 0.18,
+     "fall_passed_yr": 2.6,
+     "needed_m_per_yr": 138.1,
+     "had_m_per_yr": 0.14
+    },
+    "mile 35": {
+     "need_m": 177,
+     "million_t_per_m": 62.5,
+     "worn_m": 0.24
+    },
+    "mile 40": {
+     "need_m": 147,
+     "million_t_per_m": 64.8,
+     "worn_m": 0.29,
+     "fall_passed_yr": 2.5,
+     "needed_m_per_yr": 103.2,
+     "had_m_per_yr": 0.204
+    },
+    "mile 45": {
+     "need_m": 55,
+     "million_t_per_m": 66.8,
+     "worn_m": 0.35
+    },
+    "mile 50": {
+     "need_m": 35,
+     "million_t_per_m": 67.6,
+     "worn_m": 1.25,
+     "fall_passed_yr": 2.3,
+     "needed_m_per_yr": 22.4,
+     "had_m_per_yr": 0.801
+    },
+    "mile 163": {
+     "need_m": 59,
+     "million_t_per_m": 103.8,
+     "worn_m": 3.34,
+     "fall_passed_yr": 0.8,
+     "needed_m_per_yr": 18.9,
+     "had_m_per_yr": 1.071
+    },
+    "mile 170": {
+     "need_m": 194,
+     "million_t_per_m": 97.6,
+     "worn_m": 3.52
+    },
+    "mile 175": {
+     "need_m": 219,
+     "million_t_per_m": 91.2,
+     "worn_m": 3.79,
+     "fall_passed_yr": 0.6,
+     "needed_m_per_yr": 66.9,
+     "had_m_per_yr": 1.157
+    },
+    "mile 180": {
+     "need_m": 155,
+     "million_t_per_m": 85.6,
+     "worn_m": 4.22
+    },
+    "mile 185": {
+     "need_m": 155,
+     "million_t_per_m": 82.8,
+     "worn_m": 4.73,
+     "fall_passed_yr": 0.5,
+     "needed_m_per_yr": 45.7,
+     "had_m_per_yr": 1.393
+    },
+    "mile 190": {
+     "need_m": 111,
+     "million_t_per_m": 80.5,
+     "worn_m": 5.28
+    },
+    "mile 195": {
+     "need_m": 118,
+     "million_t_per_m": 77.6,
+     "worn_m": 6.07
+    },
+    "mile 200": {
+     "need_m": 126,
+     "million_t_per_m": 76.6,
+     "worn_m": 8.69,
+     "fall_passed_yr": 0.3,
+     "needed_m_per_yr": 35.2,
+     "had_m_per_yr": 2.427
+    },
+    "miles 18-52": {
+     "need_m": 182,
+     "million_t_per_m": 61.6,
+     "worn_m": 0.31,
+     "worn_enough_share": 0.0
+    },
+    "miles 162-202": {
+     "need_m": 141,
+     "million_t_per_m": 87.0,
+     "worn_m": 4.7,
+     "worn_enough_share": 0.0
+    }
+   }
+  },
+  "1,000,000, middle, no cover at all": {
+   "ground_off_km3": 0.56,
+   "rubble_done_yr": 3.9,
+   "by_place": {
+    "mile 20": {
+     "need_m": 340,
+     "million_t_per_m": 51.1,
+     "worn_m": 3.65,
+     "fall_passed_yr": 2.8,
+     "needed_m_per_yr": 303.1,
+     "had_m_per_yr": 3.254
+    },
+    "mile 25": {
+     "need_m": 375,
+     "million_t_per_m": 57.3,
+     "worn_m": 4.0
+    },
+    "mile 30": {
+     "need_m": 177,
+     "million_t_per_m": 60.0,
+     "worn_m": 4.08,
+     "fall_passed_yr": 2.6,
+     "needed_m_per_yr": 137.9,
+     "had_m_per_yr": 3.179
+    },
+    "mile 35": {
+     "need_m": 177,
+     "million_t_per_m": 62.5,
+     "worn_m": 4.16
+    },
+    "mile 40": {
+     "need_m": 147,
+     "million_t_per_m": 64.8,
+     "worn_m": 4.23,
+     "fall_passed_yr": 2.5,
+     "needed_m_per_yr": 103.1,
+     "had_m_per_yr": 2.966
+    },
+    "mile 45": {
+     "need_m": 55,
+     "million_t_per_m": 67.0,
+     "worn_m": 4.31
+    },
+    "mile 50": {
+     "need_m": 35,
+     "million_t_per_m": 67.6,
+     "worn_m": 4.27,
+     "fall_passed_yr": 2.3,
+     "needed_m_per_yr": 22.4,
+     "had_m_per_yr": 2.733
+    },
+    "mile 163": {
+     "need_m": 59,
+     "million_t_per_m": 103.8,
+     "worn_m": 5.37,
+     "fall_passed_yr": 0.8,
+     "needed_m_per_yr": 18.9,
+     "had_m_per_yr": 1.722
+    },
+    "mile 170": {
+     "need_m": 194,
+     "million_t_per_m": 97.6,
+     "worn_m": 4.94
+    },
+    "mile 175": {
+     "need_m": 219,
+     "million_t_per_m": 91.2,
+     "worn_m": 4.53,
+     "fall_passed_yr": 0.6,
+     "needed_m_per_yr": 66.9,
+     "had_m_per_yr": 1.383
+    },
+    "mile 180": {
+     "need_m": 155,
+     "million_t_per_m": 85.6,
+     "worn_m": 4.18
+    },
+    "mile 185": {
+     "need_m": 155,
+     "million_t_per_m": 82.7,
+     "worn_m": 4.01,
+     "fall_passed_yr": 0.5,
+     "needed_m_per_yr": 45.7,
+     "had_m_per_yr": 1.181
+    },
+    "mile 190": {
+     "need_m": 111,
+     "million_t_per_m": 80.5,
+     "worn_m": 3.88
+    },
+    "mile 195": {
+     "need_m": 118,
+     "million_t_per_m": 77.8,
+     "worn_m": 3.72
+    },
+    "mile 200": {
+     "need_m": 126,
+     "million_t_per_m": 76.6,
+     "worn_m": 3.65,
+     "fall_passed_yr": 0.3,
+     "needed_m_per_yr": 35.2,
+     "had_m_per_yr": 1.019
+    },
+    "miles 18-52": {
+     "need_m": 182,
+     "million_t_per_m": 61.6,
+     "worn_m": 4.11,
+     "worn_enough_share": 0.0
+    },
+    "miles 162-202": {
+     "need_m": 141,
+     "million_t_per_m": 87.0,
+     "worn_m": 4.3,
+     "worn_enough_share": 0.0
+    }
+   }
+  },
+  "1,000,000, most favourable, no cover at all": {
+   "ground_off_km3": 9.19,
+   "rubble_done_yr": 3.8,
+   "by_place": {
+    "mile 20": {
+     "need_m": 340,
+     "million_t_per_m": 51.6,
+     "worn_m": 210.07,
+     "fall_passed_yr": 2.7,
+     "needed_m_per_yr": 310.9,
+     "had_m_per_yr": 192.097
+    },
+    "mile 25": {
+     "need_m": 375,
+     "million_t_per_m": 57.8,
+     "worn_m": 229.84
+    },
+    "mile 30": {
+     "need_m": 177,
+     "million_t_per_m": 44.7,
+     "worn_m": 177.61,
+     "fall_passed_yr": 2.5,
+     "needed_m_per_yr": 141.3,
+     "had_m_per_yr": 141.814
+    },
+    "mile 35": {
+     "need_m": 177,
+     "million_t_per_m": 45.2,
+     "worn_m": 177.22
+    },
+    "mile 40": {
+     "need_m": 147,
+     "million_t_per_m": 37.3,
+     "worn_m": 146.99,
+     "fall_passed_yr": 2.4,
+     "needed_m_per_yr": 105.5,
+     "had_m_per_yr": 105.447
+    },
+    "mile 45": {
+     "need_m": 55,
+     "million_t_per_m": 31.6,
+     "worn_m": 124.82
+    },
+    "mile 50": {
+     "need_m": 35,
+     "million_t_per_m": 30.2,
+     "worn_m": 118.45,
+     "fall_passed_yr": 2.3,
+     "needed_m_per_yr": 23.0,
+     "had_m_per_yr": 77.691
+    },
+    "mile 163": {
+     "need_m": 59,
+     "million_t_per_m": 48.3,
+     "worn_m": 158.73,
+     "fall_passed_yr": 0.8,
+     "needed_m_per_yr": 19.5,
+     "had_m_per_yr": 52.459
+    },
+    "mile 170": {
+     "need_m": 194,
+     "million_t_per_m": 61.6,
+     "worn_m": 193.76
+    },
+    "mile 175": {
+     "need_m": 219,
+     "million_t_per_m": 73.2,
+     "worn_m": 219.49,
+     "fall_passed_yr": 0.6,
+     "needed_m_per_yr": 68.9,
+     "had_m_per_yr": 69.049
+    },
+    "mile 180": {
+     "need_m": 155,
+     "million_t_per_m": 50.4,
+     "worn_m": 155.1
+    },
+    "mile 185": {
+     "need_m": 155,
+     "million_t_per_m": 51.0,
+     "worn_m": 155.49,
+     "fall_passed_yr": 0.5,
+     "needed_m_per_yr": 47.0,
+     "had_m_per_yr": 47.143
+    },
+    "mile 190": {
+     "need_m": 111,
+     "million_t_per_m": 35.1,
+     "worn_m": 110.96
+    },
+    "mile 195": {
+     "need_m": 118,
+     "million_t_per_m": 38.1,
+     "worn_m": 118.62
+    },
+    "mile 200": {
+     "need_m": 126,
+     "million_t_per_m": 40.8,
+     "worn_m": 126.02,
+     "fall_passed_yr": 0.3,
+     "needed_m_per_yr": 36.2,
+     "had_m_per_yr": 36.203
+    },
+    "miles 18-52": {
+     "need_m": 182,
+     "million_t_per_m": 42.3,
+     "worn_m": 167.83,
+     "worn_enough_share": 0.74
+    },
+    "miles 162-202": {
+     "need_m": 141,
+     "million_t_per_m": 49.9,
+     "worn_m": 155.22,
+     "worn_enough_share": 1.0
+    }
+   }
+  }
+ }
+}

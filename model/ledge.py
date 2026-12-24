@@ -1,4 +1,4 @@
-"""If the basement stalls, does the whole canyon stall?  The wall above the basement and the basement ledge are cut separately.  (main document, Section 8.8)  about 4 min, 6 processes: python -m model.ledge   ("extra" instead adds the longest stalled stretch and the least water, ~1.5 min)
+"""If the basement stalls, does the whole canyon stall?  The wall above the basement and the basement ledge are cut separately.  (main document, Section 8.8)  about 6 min, 6 processes: python -m model.ledge   ("extra" instead adds the longest stalled stretch and the least water, ~1.5 min)
 
 model/basement.py slowed the WHOLE wall wherever basement is at river level. The basement is only the bottom eighth of that wall. Here, in the reaches named as slow:
   wall     the main fall cuts only the rock above the basement, at the full law, and lands on the ledge (all other physics as in model/limestone.py).
@@ -7,6 +7,10 @@ model/basement.py slowed the WHOLE wall wherever basement is at river level. The
   its fall each ledge ends downstream in a step. That step moves upstream at 'pace' x the law, starting when the main fall has passed; once through its ledge it goes on at the full law through the
            held-up flat rock behind it, as far as the next ledge (or Lees Ferry). Every step shares the flow's sand and boulder capacity with everything else being cut.
            The ledge does NOT wear down along its top: at Ricobayo, floods larger than these did no significant work in the spillway until there was a waterfall (Anton et al. 2015, p. 9).
+  rubble   just below the main fall the boulders need a steeper slope than the river's, so they pile up. Where that pile (one_drop.ramp's own law, model/grind.py) stands higher than the ledge,
+           the ledge's step is buried and waits (bury=False: ignore this, as in the first version).
+           It changes no result: at those times the main fall's boulders already use up the river's whole carrying capacity, so front() has stopped the step anyway.
+  grind    test: passing rubble and sand wear the ledge's top as well (model/grind.py)
   down     test only: the ledge's whole top wears down as well, at Ricobayo's deepening after the stall, about 45 m (100 m in all, less 35 m before the stall and about 20 m in January 1939) in
            630 flood days = 0.07 m/day as measured, or 0.004 of the law. There it happened under a waterfall, so spreading it along 34-40 miles of ledge is NOT supported by that case.
   grade    1 = the held-up bed rises upstream at the river's average grade (needed to carry the sand); 0 = a flat pool, the kindest case.
@@ -17,7 +21,7 @@ Paces for the ledge, from Ricobayo after its waterfall stalled, as shares of the
   0.06 / 0.11  the first season itself
 'counter' leaves out the holding-up and never cuts the ledge: the reviewer's counter-test."""
 import json, sys, numpy as np
-import model.coupled_notch as c, model.water_ledger as w, model.phase2_headcut as h, model.limestone as L
+import model.coupled_notch as c, model.water_ledger as w, model.phase2_headcut as h, model.limestone as L, model.grind as gr
 from model.basement import KNOWN, rest
 G, YR, DAY, MI, TAN = c.G, c.YR, c.DAY, c.MI, c.TAN
 FLOOD_DAYS = 630.; REMOVAL = ((302561+687857)/FLOOD_DAYS)/(369300/166)      # share of the first season's daily rock removal that went on after the stall
@@ -28,7 +32,7 @@ def load():
     for a, b in L.BASEMENT:                                    # stations just outside the outcrop read as 'none': use the nearest station inside
         q = np.where((mb >= a) & (mb <= b))[0]; g = q[~bad[q]]; t[q] = t[g[np.abs(q[:, None]-g[None]).argmin(1)]]
     TOP = np.where(np.any([(mb >= a) & (mb <= b) for a, b in L.BASEMENT], axis=0), np.maximum(t, c.R["bed"]), c.R["bed"])
-def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., keep=False, track=None, **k):
+def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., grind=None, bury=True, keep=False, track=None, **k):
     """slow: list of (from mile, to mile) where the basement is left as a ledge."""
     p = {**L.BASE, "land": "today", "VF": 6e14, **k}; R = c.R; x, rim, bed = R["x"], R["rim"], R["bed"]; n = len(x); Lc = x[-1]; DX = c.DX; mb = (x-x[c.NM-1])/MI; ni = np.arange(n); z = c.surface({**c.BASE, "land": p["land"]}); D = L.D; cap = [c.Cap(p["alpha"], p["D"], s, p["split"]) for s in (R["Sm"], R["Sb"])]; Pcb = Pcb or p["Pc"]
     own = np.zeros(n, bool)
@@ -37,7 +41,7 @@ def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., keep=False
     lev = np.where(own, TOP, bed); own &= lev > bed+1; held = lev.copy()      # lev: rock standing now. held: what the main fall left, never cleared, so a step's height is not blended with rock it has already cut
     edge = np.flatnonzero(np.diff(np.r_[0, own.astype(int), 0])); ends = [(int(a), int(b)-1) for a, b in zip(edge[::2], edge[1::2])]; ends.sort(key=lambda e: -e[1])       # (upstream node, downstream node) of each ledge
     steps = [dict(X=min(e[1]*DX+DX, Lc), end=(ends[i+1][1]*DX+DX if i+1 < len(ends) else 0.), live=False, t=None) for i, e in enumerate(ends)]
-    area = lambda i, l: float(np.interp(l, c.LEV, R["A"][i])); y = L.start(p["shape"], p["top"], p["end"]); y0 = y.copy(); ny = len(y); F = np.zeros(ny); dec = np.exp(-p["alpha"]*DX/1000); Sg = np.logspace(-6, 0, 240); X = Lc; t = rock = 0.; C, ZL = [0.], [y[0]]; lake = lees = ledge_t = None; why = "time"; Fc = 0.; seen = n; left3 = None
+    area = lambda i, l: float(np.interp(l, c.LEV, R["A"][i])); y = L.start(p["shape"], p["top"], p["end"]); y0 = y.copy(); ny = len(y); F = np.zeros(ny); dec = np.exp(-p["alpha"]*DX/1000); Sg = np.logspace(-6, 0, 240); X = Lc; t = rock = 0.; C, ZL = [0.], [y[0]]; lake = lees = ledge_t = None; why = "time"; Fc = 0.; seen = n; left3 = None; worn = np.zeros(n); tools = np.zeros(n); lead = []; buried = [0., 0.]; ground = 0.
     while True:
         Q = p["Qin"]+p["VF"]/p["tau"]*np.exp(-t/p["tau"])*(p["share"] if lake else 1); W = min(p["a"]*np.sqrt(Q), p["Wmax"]); q = Q/W; hc = (q*q/G)**(1/3); on = 9.81*q >= p["Pc"]; onb = 9.81*q >= Pcb; Rp = min(p["M"]*h.K*max(9810*hc-h.b.TAU_C, 0), p["Rcap"]/DAY); lim = float(w.sand(q, R["Sb"], p["d"]))/p["sandy"]*Q
         # --- below the cliffs: unchanged from model/limestone.py (small falls everywhere)
@@ -59,8 +63,9 @@ def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., keep=False
             if mode == "full": 
                 dist = np.cumsum(np.r_[0, grade[:-1]*DX]); up = np.where(lev > bed+1, lev+dist, -1e9); hold = np.maximum(bed, np.maximum.accumulate(up[::-1])[::-1]-dist)          # each point is at least as high as the river's grade up from any ledge still standing below it
             hold = np.maximum(hold, np.where(own, lev, bed)); hold = np.minimum(hold, z)
-            r, A = front(X, (z[i], z[i+1]), (hold[i], hold[i+1]), max(felt-D["bed"][0], 0), Rp if on else 0., 0.); sand = max(sand-r*A, 0); Fc += r*A*p["coarse"]*np.exp(-p["alpha"]*(Lc-X)/1000); rock_r = r*A
-        else: rock_r = 0.
+            r, A = front(X, (z[i], z[i+1]), (hold[i], hold[i+1]), max(felt-D["bed"][0], 0), Rp if on else 0., 0.); sand = max(sand-r*A, 0); Fc += r*A*p["coarse"]*np.exp(-p["alpha"]*(Lc-X)/1000); rock_r = r*A; qb0 = rock_r*p["coarse"]/W
+        else: rock_r = qb0 = 0.
+        src = [(X, rock_r)]
         # --- the steps at the ledges
         dt = min(p["cfl"]*DX/max(Rp, 1e-9), 10*DAY); mv = []
         for s in steps if mode == "full" else []:
@@ -71,6 +76,10 @@ def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., keep=False
                 i = min(int(max(s["X"]-1., 0)/DX), n-2); inside = own[i] or own[i+1]; vv = (Rp*pace if onb else 0.) if inside else (Rp if on else 0.)
                 if max(held[i]-bed[i], held[i+1]-bed[i+1]) < 1: v, A = vv, 0.
                 else: v, A = front(s["X"], (held[i], held[i+1]), (bed[i], bed[i+1]), 0., vv, Fc*np.exp(p["alpha"]*(Lc-s["X"])/1000)); sand = max(sand-v*A, 0); Fc += v*A*p["coarse"]*np.exp(-p["alpha"]*(Lc-s["X"])/1000)
+                if inside and bury and qb0 > 0:                     # rubble from the main fall stands higher than the ledge here: no step, no fall
+                    dep = gr.rubble_depth((s["X"]-X)/1000, qb0, q, R["Sb"], p["alpha"], p["D"]); buried[1] += dt; tall = max(held[i]-bed[i], held[i+1]-bed[i+1])
+                    if dep >= tall: v = 0.; buried[0] += dt
+                src.append((s["X"], v*A))
             mv.append((s, v, stop))
         if r > 0: dt_ = min(dt, max(X, 1.)/r)
         else: dt_ = dt
@@ -79,6 +88,10 @@ def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., keep=False
             a, b = int(np.ceil(Xn/DX)), seen
             if a < b: lev[a:b] = held[a:b] = hold[a:b]; seen = a
         X = Xn
+        if grind:                                                  # rubble and sand wear the ledge's top behind the main fall
+            k = np.flatnonzero(own & (x > X) & (lev > bed)); 
+            if len(k):
+                e, Fe, m_ = gr.wear(x[k], X, src, q, W, R["Sb"], grind, p["alpha"], p["D"], p["coarse"], p["sandy"]); dz = np.minimum(e*dt_, lev[k]-bed[k]); ground += sum(area(i, lev[i])-area(i, lev[i]-z_) for i, z_ in zip(k, dz))*DX; worn[k] += e*dt_; tools[k] += m_*dt_/1e9; lev[k] -= dz; held[k] = lev[k]
         if down:                                                   # the whole top of the ledge wears down behind the main fall, at down[0] m/day or down[1] x the law
             k = own & (x > X) & (lev > bed); dz = np.where(k & onb, np.minimum((down[0]/DAY+down[1]*Rp)*dt_, lev-bed), 0); vol = sum(area(i, lev[i])-area(i, lev[i]-dz[i]) for i in np.flatnonzero(dz > 0))*DX; f_ = min(1., sand*dt_/vol) if vol > 0 else 1.; lev -= dz*f_
             for s, e in zip(steps, ends):
@@ -98,7 +111,9 @@ def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., keep=False
     f = lambda v: round(float(v/YR), 1) if v is not None else None; km3 = sum(area(i, lev[i])-area(i, bed[i]) for i in range(n) if x[i] >= X)*DX/1e9
     o = dict(ends=why, wall_at_lake_yr=f(lake), wall_at_lees_yr=f(lees), all_cut_yr=f(ledge_t), wall_miles=round(float((Lc-X)/MI)), wall_rock_km3=round(rock/1e9), water_left_when_wall_done_km3=round(left3) if left3 else None, left_standing_km3=round(float(km3), 1),
         ledge_miles_left=round(float((own & (lev > bed+1)).sum()*DX/MI), 1), dam_at_little_colorado_m=round(float(lev[c.NM-1]-bed[c.NM-1])) if X <= x[c.NM-1] else None, dam_at_lees_ferry_m=round(float(lev[0]-bed[0])) if X <= 0 else None)
-    return (o, lev) if keep else o
+    o["buried_share"] = round(buried[0]/buried[1], 2) if buried[1] else None
+    if grind: o["ground_off_km3"] = round(ground/1e9, 2)
+    return (o, lev, worn, tools) if keep else o
 def job(a): return a[0], run(**a[1])
 def least_pace(a):
     """Lowest ledge pace with which everything is cut."""
@@ -127,7 +142,7 @@ if __name__ == "__main__":
     from concurrent.futures import ProcessPoolExecutor
     B = [tuple(b) for b in L.BASEMENT]; L_ = json.load(open("data/geology/basement_layering.json")); near = [l for l in L_ if l["km"] <= 1 and l["dip"] >= 10]; ag = []
     for q in range(18, 52): l = min(near, key=lambda l: (abs(l["mile"]-q-.5), l["km"])); ag += [(q, q+1)] if -75 <= l["along"] <= -20 else []
-    ag += [(176.5, 180.)]; un = rest(KNOWN); V = dict((("600,000", 6e14), ("1,000,000", 1e15))); P = [.004, round(.06*REMOVAL, 3), round(.11*REMOVAL, 3), .06, .11]
+    ag += [(176.5, 180.)]; un = rest(KNOWN); V = dict((("600,000", 6e14), ("1,000,000", 1e15))); P = [.004, round(.06*REMOVAL, 3), round(.11*REMOVAL, 3), .06, .11, .23]      # .23: Ricobayo's single 10-day flood of January 1939 (model/grind.py)
     J = {}
     for n, v in V.items():
         J[f"{n}, no ledge"] = dict(VF=v); J[f"{n}, counter-test, all basement"] = dict(VF=v, slow=B, mode="counter")
@@ -138,6 +153,8 @@ if __name__ == "__main__":
         for a in (.06,): J[f"{n}, all 74 miles, ledge at {a}, half step"] = dict(VF=v, slow=B, pace=a, cfl=.25)
         for a in (.004, .06): J[f"{n}, all 74 miles, ledge at {a}, flat pool"] = dict(VF=v, slow=B, pace=a, grade=0.)
         for nm, d in (("0.07 m/day", (.07, 0.)), ("0.004 of the law", (0., .004))): J[f"{n}, all 74 miles, ledge at 0.004 and wearing down at {nm}"] = dict(VF=v, slow=B, pace=.004, down=d)
+        for a in (.042, .078, .11): J[f"{n}, all 74 miles, ledge at {a}, burial ignored"] = dict(VF=v, slow=B, pace=a, bury=False); J[f"{n}, 60.5 unknown miles, ledge at {a}, burial ignored"] = dict(VF=v, slow=un, pace=a, bury=False)
+        for g_ in ("middle", "most favourable"): J[f"{n}, all 74 miles, ledge at 0.06, grinding added, {g_}"] = dict(VF=v, slow=B, pace=.06, grind=gr.CASES[g_]); J[f"{n}, 60.5 unknown miles, ledge at 0.042, grinding added, {g_}"] = dict(VF=v, slow=un, pace=.042, grind=gr.CASES[g_])
         J[f"{n}, all 74 miles, ledge at 0.06, wall at 0.7"] = dict(VF=v, slow=B, pace=.06/.7, M=.7)
     M = {f"{n}, {nm}": dict(VF=v, slow=s) for n, v in V.items() for nm, s in (("all 74 miles", B), ("60.5 unknown miles", un), ("layering upstream, 12.5 miles", ag), ("miles 176-178", [(176., 178.)]), ("miles 176-180", [(176., 180.)]))}
     M |= {f"{n}, all 74 miles, flat pool": dict(VF=v, slow=B, grade=0.) for n, v in V.items()}
@@ -145,4 +162,4 @@ if __name__ == "__main__":
     load(); x = c.R["x"]; mb = (x-x[c.NM-1])/MI; g = {}
     for u, v in B: q = (mb >= u) & (mb <= v); g[f"{u:.0f}-{v:.0f}"] = dict(ledge_m=round(float((TOP-c.R["bed"])[q].mean())), wall_m=round(float((c.R["rim"]-c.R["bed"])[q].mean())), highest_top_m=round(float(TOP[q].max())), ledge_km3=round(sum(float(np.interp(TOP[i], c.LEV, c.R["A"][i])) for i in np.flatnonzero(q))*c.DX/1e9, 1))
     out = dict(geometry=g, removal_after_stall_over_before=round(REMOVAL, 2), least_ledge_pace=a, runs=r); json.dump(out, open("data/dem/ledge.json", "w"), indent=1)
-    print(json.dumps({k: v for k, v in out.items() if k != "runs"}, indent=0)); [print(k, "|", *v.values()) for k, v in r.items()]
+    print(json.dumps({k: v for k, v in out.items() if k != "runs"}, indent=0)); [print(k, "|", *list(v.values())[:12]) for k, v in r.items()]

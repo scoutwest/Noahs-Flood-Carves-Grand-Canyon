@@ -40,7 +40,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": null
   },
   "600,000, counter-test, all basement": {
    "ends": "finished",
@@ -53,7 +54,8 @@
    "left_standing_km3": 8.5,
    "ledge_miles_left": 73.6,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": null
   },
   "600,000, all 74 miles, ledge at 0.004": {
    "ends": "ledge left",
@@ -66,7 +68,8 @@
    "left_standing_km3": 70.1,
    "ledge_miles_left": 68.1,
    "dam_at_little_colorado_m": 357,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.14
   },
   "600,000, all 74 miles, ledge at 0.042": {
    "ends": "ledge left",
@@ -79,7 +82,8 @@
    "left_standing_km3": 63.2,
    "ledge_miles_left": 32.3,
    "dam_at_little_colorado_m": 357,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.14
   },
   "600,000, all 74 miles, ledge at 0.078": {
    "ends": "ledge left",
@@ -92,7 +96,8 @@
    "left_standing_km3": 47.5,
    "ledge_miles_left": 8.5,
    "dam_at_little_colorado_m": 357,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.15
   },
   "600,000, all 74 miles, ledge at 0.06": {
    "ends": "ledge left",
@@ -105,7 +110,8 @@
    "left_standing_km3": 49.7,
    "ledge_miles_left": 25.8,
    "dam_at_little_colorado_m": 357,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.14
   },
   "600,000, all 74 miles, ledge at 0.11": {
    "ends": "ledge left",
@@ -118,7 +124,22 @@
    "left_standing_km3": 10.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.17
+  },
+  "600,000, all 74 miles, ledge at 0.23": {
+   "ends": "finished",
+   "wall_at_lake_yr": 6.5,
+   "wall_at_lees_yr": 9.0,
+   "all_cut_yr": 11.9,
+   "wall_miles": 290,
+   "wall_rock_km3": 3300,
+   "water_left_when_wall_done_km3": 99820,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.21
   },
   "600,000, 60.5 unknown miles, ledge at 0.004": {
    "ends": "ledge left",
@@ -131,7 +152,8 @@
    "left_standing_km3": 64.7,
    "ledge_miles_left": 49.2,
    "dam_at_little_colorado_m": 347,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.17
   },
   "600,000, 60.5 unknown miles, ledge at 0.042": {
    "ends": "ledge left",
@@ -144,7 +166,8 @@
    "left_standing_km3": 9.8,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.19
   },
   "600,000, 60.5 unknown miles, ledge at 0.078": {
    "ends": "finished",
@@ -157,7 +180,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.24
   },
   "600,000, 60.5 unknown miles, ledge at 0.06": {
    "ends": "finished",
@@ -170,7 +194,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.22
   },
   "600,000, 60.5 unknown miles, ledge at 0.11": {
    "ends": "finished",
@@ -183,7 +208,22 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.28
+  },
+  "600,000, 60.5 unknown miles, ledge at 0.23": {
+   "ends": "finished",
+   "wall_at_lake_yr": 6.5,
+   "wall_at_lees_yr": 8.9,
+   "all_cut_yr": 9.9,
+   "wall_miles": 290,
+   "wall_rock_km3": 3305,
+   "water_left_when_wall_done_km3": 101263,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.35
   },
   "600,000, layering upstream, 12.5 miles, ledge at 0.004": {
    "ends": "ledge left",
@@ -196,7 +236,8 @@
    "left_standing_km3": 30.1,
    "ledge_miles_left": 3.0,
    "dam_at_little_colorado_m": 165,
-   "dam_at_lees_ferry_m": 165
+   "dam_at_lees_ferry_m": 165,
+   "buried_share": 0.31
   },
   "600,000, layering upstream, 12.5 miles, ledge at 0.042": {
    "ends": "finished",
@@ -209,7 +250,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.44
   },
   "600,000, layering upstream, 12.5 miles, ledge at 0.078": {
    "ends": "finished",
@@ -222,7 +264,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.51
   },
   "600,000, layering upstream, 12.5 miles, ledge at 0.06": {
    "ends": "finished",
@@ -235,7 +278,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.48
   },
   "600,000, layering upstream, 12.5 miles, ledge at 0.11": {
    "ends": "finished",
@@ -248,7 +292,22 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.54
+  },
+  "600,000, layering upstream, 12.5 miles, ledge at 0.23": {
+   "ends": "finished",
+   "wall_at_lake_yr": 6.3,
+   "wall_at_lees_yr": 8.3,
+   "all_cut_yr": 9.3,
+   "wall_miles": 290,
+   "wall_rock_km3": 3338,
+   "water_left_when_wall_done_km3": 114274,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.58
   },
   "600,000, miles 176-178, ledge at 0.004": {
    "ends": "ledge left",
@@ -261,7 +320,8 @@
    "left_standing_km3": 19.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 165,
-   "dam_at_lees_ferry_m": 165
+   "dam_at_lees_ferry_m": 165,
+   "buried_share": 0.14
   },
   "600,000, miles 176-178, ledge at 0.042": {
    "ends": "finished",
@@ -274,7 +334,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.35
   },
   "600,000, miles 176-178, ledge at 0.078": {
    "ends": "finished",
@@ -287,7 +348,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.4
   },
   "600,000, miles 176-178, ledge at 0.06": {
    "ends": "finished",
@@ -300,7 +362,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.38
   },
   "600,000, miles 176-178, ledge at 0.11": {
    "ends": "finished",
@@ -313,7 +376,22 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.43
+  },
+  "600,000, miles 176-178, ledge at 0.23": {
+   "ends": "finished",
+   "wall_at_lake_yr": 6.3,
+   "wall_at_lees_yr": 8.3,
+   "all_cut_yr": 9.3,
+   "wall_miles": 290,
+   "wall_rock_km3": 3339,
+   "water_left_when_wall_done_km3": 114482,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.47
   },
   "600,000, miles 176-180, ledge at 0.004": {
    "ends": "ledge left",
@@ -326,7 +404,8 @@
    "left_standing_km3": 32.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 165,
-   "dam_at_lees_ferry_m": 165
+   "dam_at_lees_ferry_m": 165,
+   "buried_share": 0.13
   },
   "600,000, miles 176-180, ledge at 0.042": {
    "ends": "finished",
@@ -339,7 +418,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.3
   },
   "600,000, miles 176-180, ledge at 0.078": {
    "ends": "finished",
@@ -352,7 +432,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.36
   },
   "600,000, miles 176-180, ledge at 0.06": {
    "ends": "finished",
@@ -365,7 +446,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.33
   },
   "600,000, miles 176-180, ledge at 0.11": {
    "ends": "finished",
@@ -378,7 +460,22 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.39
+  },
+  "600,000, miles 176-180, ledge at 0.23": {
+   "ends": "finished",
+   "wall_at_lake_yr": 6.3,
+   "wall_at_lees_yr": 8.3,
+   "all_cut_yr": 9.3,
+   "wall_miles": 290,
+   "wall_rock_km3": 3338,
+   "water_left_when_wall_done_km3": 114273,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.44
   },
   "600,000, all 74 miles, ledge at 0.06, threshold 1066": {
    "ends": "ledge left",
@@ -391,7 +488,8 @@
    "left_standing_km3": 50.0,
    "ledge_miles_left": 27.3,
    "dam_at_little_colorado_m": 357,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.14
   },
   "600,000, all 74 miles, ledge at 0.06, threshold 4894": {
    "ends": "ledge left",
@@ -404,7 +502,8 @@
    "left_standing_km3": 70.6,
    "ledge_miles_left": 73.1,
    "dam_at_little_colorado_m": 357,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.14
   },
   "600,000, all 74 miles, ledge at 0.11, threshold 1066": {
    "ends": "ledge left",
@@ -417,7 +516,8 @@
    "left_standing_km3": 10.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.17
   },
   "600,000, all 74 miles, ledge at 0.11, threshold 4894": {
    "ends": "ledge left",
@@ -430,7 +530,8 @@
    "left_standing_km3": 70.5,
    "ledge_miles_left": 72.1,
    "dam_at_little_colorado_m": 357,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.14
   },
   "600,000, all 74 miles, ledge at 1.0, threshold 1066": {
    "ends": "finished",
@@ -443,7 +544,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.31
   },
   "600,000, all 74 miles, ledge at 1.0, threshold 4894": {
    "ends": "ledge left",
@@ -456,7 +558,8 @@
    "left_standing_km3": 69.5,
    "ledge_miles_left": 59.2,
    "dam_at_little_colorado_m": 357,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.14
   },
   "600,000, all 74 miles, ledge at 0.06, half step": {
    "ends": "ledge left",
@@ -469,7 +572,8 @@
    "left_standing_km3": 49.7,
    "ledge_miles_left": 25.8,
    "dam_at_little_colorado_m": 357,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.14
   },
   "600,000, all 74 miles, ledge at 0.004, flat pool": {
    "ends": "ledge left",
@@ -482,7 +586,8 @@
    "left_standing_km3": 38.7,
    "ledge_miles_left": 69.1,
    "dam_at_little_colorado_m": 300,
-   "dam_at_lees_ferry_m": 168
+   "dam_at_lees_ferry_m": 168,
+   "buried_share": 0.21
   },
   "600,000, all 74 miles, ledge at 0.06, flat pool": {
    "ends": "ledge left",
@@ -495,7 +600,8 @@
    "left_standing_km3": 31.3,
    "ledge_miles_left": 20.4,
    "dam_at_little_colorado_m": 300,
-   "dam_at_lees_ferry_m": 168
+   "dam_at_lees_ferry_m": 168,
+   "buried_share": 0.21
   },
   "600,000, all 74 miles, ledge at 0.004 and wearing down at 0.07 m/day": {
    "ends": "ledge left",
@@ -508,7 +614,8 @@
    "left_standing_km3": 40.8,
    "ledge_miles_left": 8.9,
    "dam_at_little_colorado_m": 346,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.15
   },
   "600,000, all 74 miles, ledge at 0.004 and wearing down at 0.004 of the law": {
    "ends": "finished",
@@ -521,7 +628,152 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.45
+  },
+  "600,000, all 74 miles, ledge at 0.042, burial ignored": {
+   "ends": "ledge left",
+   "wall_at_lake_yr": 6.5,
+   "wall_at_lees_yr": 9.0,
+   "all_cut_yr": null,
+   "wall_miles": 290,
+   "wall_rock_km3": 3300,
+   "water_left_when_wall_done_km3": 100115,
+   "left_standing_km3": 63.2,
+   "ledge_miles_left": 32.3,
+   "dam_at_little_colorado_m": 357,
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": null
+  },
+  "600,000, 60.5 unknown miles, ledge at 0.042, burial ignored": {
+   "ends": "ledge left",
+   "wall_at_lake_yr": 6.5,
+   "wall_at_lees_yr": 8.9,
+   "all_cut_yr": null,
+   "wall_miles": 290,
+   "wall_rock_km3": 3305,
+   "water_left_when_wall_done_km3": 101385,
+   "left_standing_km3": 9.8,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": null
+  },
+  "600,000, all 74 miles, ledge at 0.078, burial ignored": {
+   "ends": "ledge left",
+   "wall_at_lake_yr": 6.5,
+   "wall_at_lees_yr": 9.0,
+   "all_cut_yr": null,
+   "wall_miles": 290,
+   "wall_rock_km3": 3300,
+   "water_left_when_wall_done_km3": 100059,
+   "left_standing_km3": 47.5,
+   "ledge_miles_left": 8.5,
+   "dam_at_little_colorado_m": 357,
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": null
+  },
+  "600,000, 60.5 unknown miles, ledge at 0.078, burial ignored": {
+   "ends": "finished",
+   "wall_at_lake_yr": 6.5,
+   "wall_at_lees_yr": 8.9,
+   "all_cut_yr": 10.8,
+   "wall_miles": 290,
+   "wall_rock_km3": 3305,
+   "water_left_when_wall_done_km3": 101284,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": null
+  },
+  "600,000, all 74 miles, ledge at 0.11, burial ignored": {
+   "ends": "ledge left",
+   "wall_at_lake_yr": 6.5,
+   "wall_at_lees_yr": 9.0,
+   "all_cut_yr": null,
+   "wall_miles": 290,
+   "wall_rock_km3": 3300,
+   "water_left_when_wall_done_km3": 99991,
+   "left_standing_km3": 10.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": null
+  },
+  "600,000, 60.5 unknown miles, ledge at 0.11, burial ignored": {
+   "ends": "finished",
+   "wall_at_lake_yr": 6.5,
+   "wall_at_lees_yr": 8.9,
+   "all_cut_yr": 10.3,
+   "wall_miles": 290,
+   "wall_rock_km3": 3305,
+   "water_left_when_wall_done_km3": 101122,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": null
+  },
+  "600,000, all 74 miles, ledge at 0.06, grinding added, middle": {
+   "ends": "ledge left",
+   "wall_at_lake_yr": 6.5,
+   "wall_at_lees_yr": 9.0,
+   "all_cut_yr": null,
+   "wall_miles": 290,
+   "wall_rock_km3": 3300,
+   "water_left_when_wall_done_km3": 100082,
+   "left_standing_km3": 49.7,
+   "ledge_miles_left": 25.8,
+   "dam_at_little_colorado_m": 357,
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.14,
+   "ground_off_km3": 0.01
+  },
+  "600,000, 60.5 unknown miles, ledge at 0.042, grinding added, middle": {
+   "ends": "ledge left",
+   "wall_at_lake_yr": 6.5,
+   "wall_at_lees_yr": 8.9,
+   "all_cut_yr": null,
+   "wall_miles": 290,
+   "wall_rock_km3": 3305,
+   "water_left_when_wall_done_km3": 101385,
+   "left_standing_km3": 9.8,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.19,
+   "ground_off_km3": 0.01
+  },
+  "600,000, all 74 miles, ledge at 0.06, grinding added, most favourable": {
+   "ends": "ledge left",
+   "wall_at_lake_yr": 6.5,
+   "wall_at_lees_yr": 9.0,
+   "all_cut_yr": null,
+   "wall_miles": 290,
+   "wall_rock_km3": 3300,
+   "water_left_when_wall_done_km3": 100092,
+   "left_standing_km3": 49.7,
+   "ledge_miles_left": 25.8,
+   "dam_at_little_colorado_m": 357,
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.14,
+   "ground_off_km3": 0.47
+  },
+  "600,000, 60.5 unknown miles, ledge at 0.042, grinding added, most favourable": {
+   "ends": "ledge left",
+   "wall_at_lake_yr": 6.5,
+   "wall_at_lees_yr": 8.9,
+   "all_cut_yr": null,
+   "wall_miles": 290,
+   "wall_rock_km3": 3305,
+   "water_left_when_wall_done_km3": 101391,
+   "left_standing_km3": 9.8,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.19,
+   "ground_off_km3": 0.33
   },
   "600,000, all 74 miles, ledge at 0.06, wall at 0.7": {
    "ends": "ledge left",
@@ -534,7 +786,8 @@
    "left_standing_km3": 50.8,
    "ledge_miles_left": 32.8,
    "dam_at_little_colorado_m": 357,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.12
   },
   "1,000,000, no ledge": {
    "ends": "finished",
@@ -547,7 +800,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": null
   },
   "1,000,000, counter-test, all basement": {
    "ends": "finished",
@@ -560,7 +814,8 @@
    "left_standing_km3": 8.5,
    "ledge_miles_left": 73.6,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": null
   },
   "1,000,000, all 74 miles, ledge at 0.004": {
    "ends": "ledge left",
@@ -573,7 +828,8 @@
    "left_standing_km3": 69.5,
    "ledge_miles_left": 63.1,
    "dam_at_little_colorado_m": 357,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.12
   },
   "1,000,000, all 74 miles, ledge at 0.042": {
    "ends": "ledge left",
@@ -586,7 +842,8 @@
    "left_standing_km3": 38.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 357,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.12
   },
   "1,000,000, all 74 miles, ledge at 0.078": {
    "ends": "finished",
@@ -599,7 +856,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.12
   },
   "1,000,000, all 74 miles, ledge at 0.06": {
    "ends": "finished",
@@ -612,7 +870,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.12
   },
   "1,000,000, all 74 miles, ledge at 0.11": {
    "ends": "finished",
@@ -625,7 +884,22 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.12
+  },
+  "1,000,000, all 74 miles, ledge at 0.23": {
+   "ends": "finished",
+   "wall_at_lake_yr": 3.1,
+   "wall_at_lees_yr": 3.9,
+   "all_cut_yr": 5.2,
+   "wall_miles": 290,
+   "wall_rock_km3": 3300,
+   "water_left_when_wall_done_km3": 455316,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.16
   },
   "1,000,000, 60.5 unknown miles, ledge at 0.004": {
    "ends": "ledge left",
@@ -638,7 +912,8 @@
    "left_standing_km3": 62.5,
    "ledge_miles_left": 36.8,
    "dam_at_little_colorado_m": 347,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.15
   },
   "1,000,000, 60.5 unknown miles, ledge at 0.042": {
    "ends": "finished",
@@ -651,7 +926,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.15
   },
   "1,000,000, 60.5 unknown miles, ledge at 0.078": {
    "ends": "finished",
@@ -664,7 +940,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.19
   },
   "1,000,000, 60.5 unknown miles, ledge at 0.06": {
    "ends": "finished",
@@ -677,7 +954,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.17
   },
   "1,000,000, 60.5 unknown miles, ledge at 0.11": {
    "ends": "finished",
@@ -690,7 +968,22 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.21
+  },
+  "1,000,000, 60.5 unknown miles, ledge at 0.23": {
+   "ends": "finished",
+   "wall_at_lake_yr": 3.1,
+   "wall_at_lees_yr": 3.9,
+   "all_cut_yr": 4.3,
+   "wall_miles": 290,
+   "wall_rock_km3": 3305,
+   "water_left_when_wall_done_km3": 456368,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.28
   },
   "1,000,000, layering upstream, 12.5 miles, ledge at 0.004": {
    "ends": "finished",
@@ -703,7 +996,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.28
   },
   "1,000,000, layering upstream, 12.5 miles, ledge at 0.042": {
    "ends": "finished",
@@ -716,7 +1010,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.38
   },
   "1,000,000, layering upstream, 12.5 miles, ledge at 0.078": {
    "ends": "finished",
@@ -729,7 +1024,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.45
   },
   "1,000,000, layering upstream, 12.5 miles, ledge at 0.06": {
    "ends": "finished",
@@ -742,7 +1038,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.42
   },
   "1,000,000, layering upstream, 12.5 miles, ledge at 0.11": {
    "ends": "finished",
@@ -755,7 +1052,22 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.49
+  },
+  "1,000,000, layering upstream, 12.5 miles, ledge at 0.23": {
+   "ends": "finished",
+   "wall_at_lake_yr": 3.0,
+   "wall_at_lees_yr": 3.8,
+   "all_cut_yr": 4.2,
+   "wall_miles": 290,
+   "wall_rock_km3": 3339,
+   "water_left_when_wall_done_km3": 466871,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.56
   },
   "1,000,000, miles 176-178, ledge at 0.004": {
    "ends": "finished",
@@ -768,7 +1080,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.15
   },
   "1,000,000, miles 176-178, ledge at 0.042": {
    "ends": "finished",
@@ -781,7 +1094,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.33
   },
   "1,000,000, miles 176-178, ledge at 0.078": {
    "ends": "finished",
@@ -794,7 +1108,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.39
   },
   "1,000,000, miles 176-178, ledge at 0.06": {
    "ends": "finished",
@@ -807,7 +1122,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.36
   },
   "1,000,000, miles 176-178, ledge at 0.11": {
    "ends": "finished",
@@ -820,7 +1136,22 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.42
+  },
+  "1,000,000, miles 176-178, ledge at 0.23": {
+   "ends": "finished",
+   "wall_at_lake_yr": 3.0,
+   "wall_at_lees_yr": 3.8,
+   "all_cut_yr": 4.3,
+   "wall_miles": 290,
+   "wall_rock_km3": 3339,
+   "water_left_when_wall_done_km3": 467055,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.47
   },
   "1,000,000, miles 176-180, ledge at 0.004": {
    "ends": "ledge left",
@@ -833,7 +1164,8 @@
    "left_standing_km3": 4.5,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 165
+   "dam_at_lees_ferry_m": 165,
+   "buried_share": 0.14
   },
   "1,000,000, miles 176-180, ledge at 0.042": {
    "ends": "finished",
@@ -846,7 +1178,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.26
   },
   "1,000,000, miles 176-180, ledge at 0.078": {
    "ends": "finished",
@@ -859,7 +1192,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.32
   },
   "1,000,000, miles 176-180, ledge at 0.06": {
    "ends": "finished",
@@ -872,7 +1206,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.3
   },
   "1,000,000, miles 176-180, ledge at 0.11": {
    "ends": "finished",
@@ -885,7 +1220,22 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.35
+  },
+  "1,000,000, miles 176-180, ledge at 0.23": {
+   "ends": "finished",
+   "wall_at_lake_yr": 3.0,
+   "wall_at_lees_yr": 3.8,
+   "all_cut_yr": 4.3,
+   "wall_miles": 290,
+   "wall_rock_km3": 3339,
+   "water_left_when_wall_done_km3": 466873,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.41
   },
   "1,000,000, all 74 miles, ledge at 0.06, threshold 1066": {
    "ends": "finished",
@@ -898,7 +1248,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.12
   },
   "1,000,000, all 74 miles, ledge at 0.06, threshold 4894": {
    "ends": "ledge left",
@@ -911,7 +1262,8 @@
    "left_standing_km3": 67.9,
    "ledge_miles_left": 44.2,
    "dam_at_little_colorado_m": 357,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.12
   },
   "1,000,000, all 74 miles, ledge at 0.11, threshold 1066": {
    "ends": "finished",
@@ -924,7 +1276,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.12
   },
   "1,000,000, all 74 miles, ledge at 0.11, threshold 4894": {
    "ends": "ledge left",
@@ -937,7 +1290,8 @@
    "left_standing_km3": 50.7,
    "ledge_miles_left": 32.3,
    "dam_at_little_colorado_m": 357,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.12
   },
   "1,000,000, all 74 miles, ledge at 1.0, threshold 1066": {
    "ends": "finished",
@@ -950,7 +1304,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.25
   },
   "1,000,000, all 74 miles, ledge at 1.0, threshold 4894": {
    "ends": "finished",
@@ -963,7 +1318,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.25
   },
   "1,000,000, all 74 miles, ledge at 0.06, half step": {
    "ends": "finished",
@@ -976,7 +1332,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.12
   },
   "1,000,000, all 74 miles, ledge at 0.004, flat pool": {
    "ends": "ledge left",
@@ -989,7 +1346,8 @@
    "left_standing_km3": 38.5,
    "ledge_miles_left": 64.1,
    "dam_at_little_colorado_m": 300,
-   "dam_at_lees_ferry_m": 168
+   "dam_at_lees_ferry_m": 168,
+   "buried_share": 0.21
   },
   "1,000,000, all 74 miles, ledge at 0.06, flat pool": {
    "ends": "finished",
@@ -1002,7 +1360,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.21
   },
   "1,000,000, all 74 miles, ledge at 0.004 and wearing down at 0.07 m/day": {
    "ends": "ledge left",
@@ -1015,7 +1374,8 @@
    "left_standing_km3": 42.4,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 353,
-   "dam_at_lees_ferry_m": 182
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": 0.12
   },
   "1,000,000, all 74 miles, ledge at 0.004 and wearing down at 0.004 of the law": {
    "ends": "finished",
@@ -1028,7 +1388,152 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.43
+  },
+  "1,000,000, all 74 miles, ledge at 0.042, burial ignored": {
+   "ends": "ledge left",
+   "wall_at_lake_yr": 3.1,
+   "wall_at_lees_yr": 3.9,
+   "all_cut_yr": null,
+   "wall_miles": 290,
+   "wall_rock_km3": 3300,
+   "water_left_when_wall_done_km3": 455345,
+   "left_standing_km3": 38.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 357,
+   "dam_at_lees_ferry_m": 182,
+   "buried_share": null
+  },
+  "1,000,000, 60.5 unknown miles, ledge at 0.042, burial ignored": {
+   "ends": "finished",
+   "wall_at_lake_yr": 3.1,
+   "wall_at_lees_yr": 3.9,
+   "all_cut_yr": 7.7,
+   "wall_miles": 290,
+   "wall_rock_km3": 3305,
+   "water_left_when_wall_done_km3": 456417,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": null
+  },
+  "1,000,000, all 74 miles, ledge at 0.078, burial ignored": {
+   "ends": "finished",
+   "wall_at_lake_yr": 3.1,
+   "wall_at_lees_yr": 3.9,
+   "all_cut_yr": 10.4,
+   "wall_miles": 290,
+   "wall_rock_km3": 3300,
+   "water_left_when_wall_done_km3": 455338,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": null
+  },
+  "1,000,000, 60.5 unknown miles, ledge at 0.078, burial ignored": {
+   "ends": "finished",
+   "wall_at_lake_yr": 3.1,
+   "wall_at_lees_yr": 3.9,
+   "all_cut_yr": 5.2,
+   "wall_miles": 290,
+   "wall_rock_km3": 3305,
+   "water_left_when_wall_done_km3": 456409,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": null
+  },
+  "1,000,000, all 74 miles, ledge at 0.11, burial ignored": {
+   "ends": "finished",
+   "wall_at_lake_yr": 3.1,
+   "wall_at_lees_yr": 3.9,
+   "all_cut_yr": 8.0,
+   "wall_miles": 290,
+   "wall_rock_km3": 3300,
+   "water_left_when_wall_done_km3": 455333,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": null
+  },
+  "1,000,000, 60.5 unknown miles, ledge at 0.11, burial ignored": {
+   "ends": "finished",
+   "wall_at_lake_yr": 3.1,
+   "wall_at_lees_yr": 3.9,
+   "all_cut_yr": 4.6,
+   "wall_miles": 290,
+   "wall_rock_km3": 3305,
+   "water_left_when_wall_done_km3": 456400,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": null
+  },
+  "1,000,000, all 74 miles, ledge at 0.06, grinding added, middle": {
+   "ends": "finished",
+   "wall_at_lake_yr": 3.1,
+   "wall_at_lees_yr": 3.9,
+   "all_cut_yr": 13.8,
+   "wall_miles": 290,
+   "wall_rock_km3": 3300,
+   "water_left_when_wall_done_km3": 455341,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.12,
+   "ground_off_km3": 0.01
+  },
+  "1,000,000, 60.5 unknown miles, ledge at 0.042, grinding added, middle": {
+   "ends": "finished",
+   "wall_at_lake_yr": 3.1,
+   "wall_at_lees_yr": 3.9,
+   "all_cut_yr": 7.7,
+   "wall_miles": 290,
+   "wall_rock_km3": 3305,
+   "water_left_when_wall_done_km3": 456417,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.15,
+   "ground_off_km3": 0.01
+  },
+  "1,000,000, all 74 miles, ledge at 0.06, grinding added, most favourable": {
+   "ends": "finished",
+   "wall_at_lake_yr": 3.1,
+   "wall_at_lees_yr": 3.9,
+   "all_cut_yr": 13.7,
+   "wall_miles": 290,
+   "wall_rock_km3": 3300,
+   "water_left_when_wall_done_km3": 455341,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.12,
+   "ground_off_km3": 0.34
+  },
+  "1,000,000, 60.5 unknown miles, ledge at 0.042, grinding added, most favourable": {
+   "ends": "finished",
+   "wall_at_lake_yr": 3.1,
+   "wall_at_lees_yr": 3.9,
+   "all_cut_yr": 7.7,
+   "wall_miles": 290,
+   "wall_rock_km3": 3305,
+   "water_left_when_wall_done_km3": 456417,
+   "left_standing_km3": 0.0,
+   "ledge_miles_left": 0.0,
+   "dam_at_little_colorado_m": 0,
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.15,
+   "ground_off_km3": 0.32
   },
   "1,000,000, all 74 miles, ledge at 0.06, wall at 0.7": {
    "ends": "finished",
@@ -1041,7 +1546,8 @@
    "left_standing_km3": 0.0,
    "ledge_miles_left": 0.0,
    "dam_at_little_colorado_m": 0,
-   "dam_at_lees_ferry_m": 0
+   "dam_at_lees_ferry_m": 0,
+   "buried_share": 0.1
   }
  },
  "longest_stretch_at_0.004_miles": {

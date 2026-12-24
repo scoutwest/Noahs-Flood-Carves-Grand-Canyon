@@ -38,6 +38,8 @@ Companion to [Noah's Flood Carves Grand Canyon](<Noah's Flood Carves Grand Canyo
 | Waterfall landing at today's river level from the first day; 400,000 km3 example | 11AD | A limestone lake floor stood about 550 m higher at the foot of the cliffs | Proof that the floor was already cut when the flood came |
 | Boulders breaking at the falls, to save water | Main document, 8.4 | Real, but the water needed does not change | Proof that blocks shatter at the very first fall |
 | A ready-made low valley across the Kaibab | Main document, 8.3 | Saves only about 5 percent of the water | Old gravels or a bench below 1,715 m |
+| Rubble grinding the basement ledge away | Main document, 8.8; 11Q | Centimetres to a few metres of wear where 141-182 m is needed; the bed is also buried much of the time | Measured wear of hard rock at least 100 times faster than in the Pfaffensprung tunnel |
+| Ocean water spilling into a dry basin; the plateau rising out of the sea | Main document, 8.12 | The basin fills and drowns the fall; the rising plateau sheds too little | Evidence of a deep dry basin of over 2 million km2 to the west |
 | A basement stall stopping the whole canyon wall | Main document, 8.8 | Basement is only the bottom eighth of the wall; only the ledge would stall | Proof that the flat layers above cannot retreat ahead of the basement |
 | Muddy water carrying more boulders, to save water | Main document, 8.11 | The canyon's own rock is too small a share of the flow | A separate, lasting source of thick mud upstream |
 | Water squeezed out of fresh Flood sediment | 11AE, 8.10 | Even clean coarse sand passes it 50-500 times too slowly | Open conduits hundreds of km long |
@@ -707,6 +709,8 @@ Caveat: the pre-canyon surface is the closing reconstruction (R = 10 km), which 
 3. **The erosion law already includes a flood's own debris.** `K` is calibrated on Canyon Lake Gorge (Section 11C), a real flood that carried its own sediment. Adding abrasion on top would count it twice unless the model is recalibrated. The one clearly new effect is the higher bulk density of a sediment-laden flow, which raises bed shear stress. At the most extreme measured concentrations (Toutle, 57 percent by volume, Section 11K) that is at most about 2x.
 4. **Cavitation is suppressed in deep flow.** It is documented mainly on dam spillways, which have fast, shallow flow over smooth surfaces. It needs local pressure to fall below the vapour pressure of water, and deep flow raises the ambient pressure at the bed. In flows tens to hundreds of metres deep it would be limited to local features such as steps. It pits and wears surfaces; it does not "pull" debris. Whipple, Hancock and Anderson (2000, *GSA Bulletin*, "River incision into bedrock: mechanics and relative efficacy of plucking, abrasion, and cavitation", cited from memory, **to verify**) rate cavitation the least important of the three in most settings.
 5. **Size of the speed-up needed.** In the corrected run almost all the cutting happens in about the last 1.5 days, at roughly 10 miles/day. Covering the remaining ~340 miles with the same water needs about 225 miles/day, **about 20 times faster**. Plausible debris effects (up to about 2x from density, a bounded tools gain that reverses under cover, and little from cavitation in deep flow) come nowhere near 20x. And none of them matters until a downhill route exists.
+
+> **Update 2026-12-24:** the tools-and-cover sum suggested below has now been done, for the basement ledge (main document, 8.8; `model/grind.py`). Points 2 and 3 above held up: cover shields the bed, and some grinding is counted twice. Grinding is still far too slow.
 
 **Status:** not adopted as an explanation. It is worth adding as a **sensitivity term** (a tools-and-cover abrasion law with parameters swept across measured ranges, per R6) **after** downstream water routing exists (Section 11R, step 1), so the model can show how much debris actually changes the distance.
 
@@ -2321,6 +2325,60 @@ Code: `model/basement.py` (about 1.5 min). Results: `data/dem/basement.json`; la
 **From "Non-scientific overview.md":**
 
 - **The hard rock at the bottom might stop the waterfall.** For about 74 miles, the river runs through very old, hard rock called the basement. In Spain, a waterfall in hard granite raced ahead and then nearly stopped, at a place where the cracks in the rock leaned upstream. If our waterfall stopped like that for even a mile or two, the flood would run out before the canyon was finished. So we looked for old records of the cracks. Where they were measured, none leans steeply upstream, and at one place the main cracks lean downstream, which helps. **But that covers only about 13 of the 74 miles.** For the rest, no one seems to have published which way the cracks lean. This question is still open.
+
+## 11AI. Main document text replaced after the grinding test (2026-12-24), word for word
+
+Replaced because the two assumptions behind the ledge result were tested, grinding was worked out, Ricobayo's pace was set against flow, and the needs of a water source were listed (new Section 8.12). Code: `model/grind.py`.
+
+**From Section 0:**
+
+## 0. Where things stand (2026-12-24, after the basement ledge test)
+
+**From Section 0:**
+
+| **Basement rock left standing as a ledge** | **Open, but smaller than we said** | The basement is only the bottom eighth of the canyon wall. If it stalls, the wall above is still cut to Lees Ferry in about 9 years. The question is the ledge, which holds up the river behind it. At Ricobayo's rate of removing rock, 600,000 km3 clears 12.5 slow miles, only just clears or just misses 60.5, and cannot clear all 74. Crack dips are known for 13.5 miles (8.8) |
+
+**From Section 0:**
+
+| **Source of the water** | **Open. The main blocker, with no lead** | At least 470,000 km3 is needed from the rim; about 150,000 even with every input at its most helpful measured value (8.3) |
+
+**From Section 8:**
+
+Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 4 min), `model/least_water.py`, `model/lava_dams.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
+
+**From Section 8.8:**
+
+| **All rock removed**, per flood day (1,570 m3, against 2,225 in the first season) | **0.04-0.08** | **Best match to the question** |
+
+**From Section 8.8:**
+
+| All 74 miles | 0.06-0.11 | **Not finished** | 8.0-13.8 yr |
+
+**From Section 8.8:**
+
+- **Assumed:** the falls in the upper layers can run ahead, and their boulders can cross the ledge.
+
+**From Section 8.9:**
+
+2. **A long flood may slow down.** Below about half our law's pace, 600,000 km3 does not finish. **The basement is the likeliest place. It would not stop the wall above, but could leave a ledge that dams the river.** At Ricobayo's rate of rock removal, 600,000 km3 cannot clear all 74 miles, and is borderline for the 60.5 with no crack dips (8.8).
+
+**From Section 8.10:**
+
+1. **Find the water, or need less of it.** Smaller blocks are the cheapest direction left: at 0.3 m, the low end of the measured joints, the rim case needs about 400,000 km3.
+
+**From Section 8.11:**
+
+| Muddy water carrying more boulders | Real but small: the canyon's own rock is only 0.6 percent of the flow, which adds 2 percent (10 percent at 150,000 km3). Thick mud for years is closed in 11E | `model/least_water.py` |
+
+**From Section 12:**
+
+| Falls in the upper layers can run ahead of the basement, and their boulders can cross the ledge `[F]` | 8.8 |
+
+**From "Non-scientific overview.md":**
+
+- **The hard rock at the bottom might be left behind.** For about 74 miles, the river runs through very old, hard rock called the basement. In Spain, a waterfall in hard granite raced ahead and then nearly stopped, at a place where the cracks in the rock leaned upstream. We first said that a stall like that over a mile or so would stop the whole flood. **That was a mistake.** The hard rock is only the bottom eighth of the canyon wall. The flood could still cut the softer layers above it, all the way to Lees Ferry, in about nine years. But it could leave a ledge of hard rock across the river, like a dam. If the hard rock came away as slowly as it did in Spain, our flood could clear about 12 slow miles. For 60 miles it would be a very close call, and it could not clear all 74. With two-thirds more water, it could do it in most cases. Old records of the cracks show none leaning steeply upstream, **but they cover only about 13 of the 74 miles.** This question is still open.
+
+- **It takes a huge amount of water.** With too little water, the waterfall stops partway. In our example it keeps draining for years, and the idea works best that way. If it all drained in one year, we would need about a third more. The Bible says the land was dry about a year after the Flood began. We take that to mean the land around Mount Ararat, where Noah was, while other places kept draining. We do not know where so much water was held. We have tested several ideas for holding it back, and none has worked. We also asked whether far less water could do it. Even if every guess is pushed in our favor, it still takes about 12 times the biggest version of the lake anyone has suggested. This is the biggest hole in the story.
 
 ## 14. Gate Log
 

@@ -12,7 +12,7 @@
 
 ---
 
-## 0. Where things stand (2026-12-24, after the basement ledge test)
+## 0. Where things stand (2026-12-24, after the grinding test)
 
 **Start here.** Section 8 is the current model. Dead ends and earlier versions are kept, word for word, in [Set-aside ideas and lab notebook](<Set-aside ideas and lab notebook.md>), with what would bring each one back.
 
@@ -20,8 +20,8 @@
 
 | Blocker | Now | Why |
 |---|---|---|
-| **Source of the water** | **Open. The main blocker, with no lead** | At least 470,000 km3 is needed from the rim; about 150,000 even with every input at its most helpful measured value (8.3) |
-| **Basement rock left standing as a ledge** | **Open, but smaller than we said** | The basement is only the bottom eighth of the canyon wall. If it stalls, the wall above is still cut to Lees Ferry in about 9 years. The question is the ledge, which holds up the river behind it. At Ricobayo's rate of removing rock, 600,000 km3 clears 12.5 slow miles, only just clears or just misses 60.5, and cannot clear all 74. Crack dips are known for 13.5 miles (8.8) |
+| **Source of the water** | **Open. The main blocker, with no lead.** What a source must do is now listed in 8.12; no idea meets it | At least 470,000 km3 is needed from the rim; about 150,000 even with every input at its most helpful measured value (8.3) |
+| **Basement rock left standing as a ledge** | **Open, but smaller than we said** | The basement is only the bottom eighth of the canyon wall. If it stalls, the wall above is still cut to Lees Ferry in about 9 years. The question is the ledge, which holds up the river behind it. At Ricobayo's rate of removing rock, 600,000 km3 clears 12.5 slow miles, only just clears or just misses 60.5, and cannot clear all 74. **Grinding by passing rubble does not help: it is about 100 times too slow or worse** in most cases. Crack dips are known for 13.5 miles (8.8) |
 | **A long flood that keeps cutting fast** | **Weakened** | The scenario needs about half our law's pace. Small floods managed a tenth. Grand Coulee probably beat the law, but could be as low as a quarter of it if every recorded flood was needed (8.8) |
 | Small falls in the limestone | Open | Without them the need rises to about 670,000 km3 (8.6) |
 | Lava dams | Open, evidence split | Our clearing sum got worse; field evidence points to short-lived dams (8.8) |
@@ -194,7 +194,7 @@ The model reports these regardless of outcome:
 
 ## 8. The model today
 
-Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 4 min), `model/least_water.py`, `model/lava_dams.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
+Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 6 min), `model/grind.py` (grinding, rubble and Ricobayo's pace), `model/least_water.py`, `model/lava_dams.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
 
 ### 8.1 The idea
 
@@ -411,7 +411,8 @@ At Grand Coulee the falls did strip the layers off the granite. **But the granit
 | Measure | Share | Use |
 |---|---:|---|
 | Lip retreat only | 0.004 | Too low: rock removal there went on, downward and sideways |
-| **All rock removed**, per flood day (1,570 m3, against 2,225 in the first season) | **0.04-0.08** | **Best match to the question** |
+| **All rock removed**, per flood day (1,570 m3, against 2,225 in the first season) | **0.04-0.08** | **Best match to the question.** Checked against flow below: about 0.05 |
+| One 10-day flood, January 1939 | about 0.23 | Single event; shown in the table, not relied on |
 | First season, for comparison | 0.06-0.11 | |
 
 **Results.** The wall reaches Lees Ferry in every case: 8-9 years with 600,000 km3, about 4 with 1,000,000. The table gives the year the **ledge** is gone too.
@@ -423,7 +424,8 @@ At Grand Coulee the falls did strip the layers off the granite. **But the granit
 | All 60.5 unmeasured miles | 0.06-0.11 | 10.3-12.6 yr | 4.6-6.1 yr |
 | | 0.04 | **Not finished**; the ledge goes, but upper Marble Canyon is uncut | 7.7 yr |
 | | 0.004 | **Not finished** | **Not finished** |
-| All 74 miles | 0.06-0.11 | **Not finished** | 8.0-13.8 yr |
+| All 74 miles | 0.23 (the 1939 flood) | 11.9 yr | 5.2 yr |
+| | 0.06-0.11 | **Not finished** | 8.0-13.8 yr |
 | | 0.04 | **Not finished** | **Not finished** |
 | | 0.004 | **Not finished** | **Not finished** |
 | Miles 238-240 only | 0.04-0.11 | 9.3 yr | 4.3 yr |
@@ -447,7 +449,67 @@ At Grand Coulee the falls did strip the layers off the granite. **But the granit
 - **Cutting down along the whole ledge at once.** If all of its top wore down at 0.004 of the law, 600,000 km3 would finish in 10.1 years even with the step stalled. At Ricobayo's measured 0.07 m/day it would not. Neither is supported: before the waterfall formed, larger floods did no significant work in that spillway.
 - **Strongest rock, cracks 3 m apart** (threshold 4,900 kW/m2): with 600,000 km3 the ledge is not cleared at any pace.
 - A flat pool behind the ledge, instead of a river with its normal slope, changes little (0.13 instead of 0.14).
-- **Assumed:** the falls in the upper layers can run ahead, and their boulders can cross the ledge.
+
+**Can the wall run ahead of the ledge? Plausible, not proven** (`model/grind.py`)
+
+| Check | Result |
+|---|---|
+| Power at each fall against rock threshold | 3,200-7,500 kW/m2, against 270-1,080 for the layers above and 800-1,110 for the basement. **Both pass**, so strength alone does not hold the ledge back; crack direction might |
+| Undercutting | Not needed: columns can topple. The weakest well-measured layer, the Bright Angel Shale, also lies just above the ledge |
+| Toppling (Lamb & Dietrich 2009) | Blocks 0.65 m wide fall if they stick up 5 cm into the flow, in every year. At 2 cm, only in the first year or so. Blocks 1 m wide need about 10 cm |
+| Pace needed | The wall moves at only 0.2-0.3 of our law, because carrying the rubble limits it. That is still 3 or more times the ledge's 0.04-0.08 |
+
+If the wall itself ran at Ricobayo's pace, the canyon would fail anyway (above).
+
+**Can the boulders cross the ledge? Not at the river's normal slope.** Just below the main fall there are about 1-1.7 m2/s of boulders, and the river can carry 0.02-0.07. They pile up until the slope is steep enough: 300-800 m high at the fall, 70-240 m high 50 km downstream, gone by 100-145 km.
+- **So the pile buries the ledge for a time**, and its step stops. In the runs this lasts 12-58 percent of the time the main fall is still working.
+- **This costs nothing extra.** The first version already stopped the step whenever the main fall's boulders used up the river's carrying capacity, and those turn out to be the same periods. Two separate sums agree, and the table above does not change.
+- **Not modelled:** the time to clear the last of the pile after the main fall has finished. It is taken as short.
+
+**Could passing rubble grind the ledge down? No, far too slowly.** Wear law: Sklar & Dietrich 2004, plus Lamb et al. 2008 for suspended sand. Rock strength: this canyon's own schist and granite, 3.8-11.2 MPa in tension. Counted: only rock cut upstream after the main fall has passed. Case: 600,000 km3.
+
+| River mile | Wear needed | Needed, m a year | Had, middle case | Had, most favourable |
+|---|---:|---:|---:|---:|
+| 81 | 340 m | 103 | 0.006 | 0.4 |
+| 91 | 177 m | 48 | 0.005 | 0.4 |
+| 101 | 147 m | 36 | 0.007 | 0.4 |
+| 111 | 35 m | 8 | 0.009 | 0.5 |
+| 224 | 59 m | 8 | 0.02 | 1.0 |
+| 236 | 219 m | 28 | 0.02 | 0.9 |
+| 246 | 155 m | 19 | 0.02 | 1.0 |
+| 261 | 126 m | 15 | 0.02 | 1.1 |
+
+| Total wear, average | Upper gorge (needs 182 m) | Lower gorge (needs 141 m) |
+|---|---:|---:|
+| Middle: wear rate measured on granite, average strength | 0.03 m | 0.13 m |
+| Laboratory wear constant instead | 0.4 m | 1.9 m |
+| Most favourable: that constant, weakest sample everywhere | 1.6 m | 7.7 m |
+| Same, all rubble gathered into a slot as narrow as today's gorge | 0.8 m | 8.3 m |
+| Middle, bed never covered | 9.5 m | 6.2 m |
+| Most favourable **and** never covered | 200 m | 154 m |
+
+- **Only the last row is enough.** It needs three things at once: a laboratory constant 14 times faster than measured granite, the weakest sample over all 74 miles, and no rubble shielding a bed that is in fact buried.
+- **Checked against real wear.** Granite blocks in the Pfaffensprung sediment tunnel, Switzerland, lost 5.3 mm while 1.4 million tonnes of cobbles passed over them; the law gives 6.6 mm with the constant fitted there. Per tonne, that matches the LiWu River in Taiwan, where 6-8.5 mm of schist and quartzite went in about two years. The fastest gorge we found, the Da'an in Taiwan, cut up to 15 m a year at one spot (abstract only), in rock whose strength we did not check. Five of the eight places above need more than that.
+- **The upper gorge does wear less, but not for lack of rubble.** About the same tonnage per metre of width passes both gorges, because boulders wear away within about 100 km. The upper one is covered for more of the time.
+- **Counting twice** (notebook 11Q). Our breaking law comes from a flood that carried its own rubble, so it already holds some grinding. Adding wear on top counts part of it twice, in the scenario's favour. It still fails.
+
+Added to the runs, grinding changes no result by more than 0.1 year.
+
+**Does Ricobayo's removal rate rise with flow?** Volumes from the paper; flows read off its figure 7, so rough.
+
+| Season | Average flow, m3/s | Rock per flood day, m3 | Share of our law |
+|---|---:|---:|---:|
+| 1933-34, before the stall | 250 | 4,200 | 0.15 |
+| 1934-35 | 210 | 1,450 | 0.056 |
+| 1935-36 | 560 | 2,300 | 0.047 |
+| 1936-37 | 500 | 2,350 | 0.051 |
+| January 1939, 10 days | about 1,500 | 22,000 | 0.23 |
+
+- **Somewhat, but it does not settle anything.** After the stall, 2.5 times the flow gave 1.6 times the rock, close to what our law expects. So the share stays near 0.05, inside the range used.
+- The 1939 flood did far better, but it is one event. The authors see no link between flow and yearly volume.
+- Our flow is about 100 times larger per metre of width. **Nothing here says what happens at that size.** We keep 0.04-0.08.
+- The first season's share is 0.15 by this count, not 0.06-0.11, because water ran over the spillway on only about 88 of the 166 days. That helps a little, but is still below the 0.49 the whole canyon needs.
+
 
 **Reasons a Ricobayo stall may not apply.** None is proof.
 - Our flow has 3,200-7,500 kW/m2 at a fall, against a basement threshold of about 540-1,070 for cracks 0.65 m apart, whichever way they lean. Ricobayo had 9-109. But the same index says Ricobayo should not have broken at all, so it is a weak guide. In the worst case (strongest rock, cracks 3 m apart) the threshold is 4,900, and the flood falls below it before year 3.
@@ -485,7 +547,7 @@ The last row now uses the real pre-dam daily flows (USGS gauge, 1922-62) in plac
 
 ### 8.9 What still counts against the scenario
 1. **The water supply.** 470,000 km3 is about 1.4 km deep over the plateau, and nothing in the terrain could hold it. A valley 5 km wide would drain most of such a sheet in weeks, but the model needs it to last about 2-15 years. Every brake tried has failed (8.11).
-2. **A long flood may slow down.** Below about half our law's pace, 600,000 km3 does not finish. **The basement is the likeliest place. It would not stop the wall above, but could leave a ledge that dams the river.** At Ricobayo's rate of rock removal, 600,000 km3 cannot clear all 74 miles, and is borderline for the 60.5 with no crack dips (8.8).
+2. **A long flood may slow down.** Below about half our law's pace, 600,000 km3 does not finish. **The basement is the likeliest place. It would not stop the wall above, but could leave a ledge that dams the river.** At Ricobayo's rate of rock removal, 600,000 km3 cannot clear all 74 miles, and is borderline for the 60.5 with no crack dips. Grinding does not rescue it (8.8).
 3. **Duration is OUT-OF-RANGE.** The peak, about 3.8 million m3/s, is inside the record (Missoula, about 17 million), but those floods lasted days to months.
 4. **Falls in the limestone** are assumed (8.6).
 5. **The Gulf sediment** must also arrive in the short timescale, nearly all of it during the Flood stage.
@@ -496,7 +558,7 @@ The last row now uses the real pre-dam daily flows (USGS gauge, 1922-62) in plac
 10. The final bed is set to today's river profile.
 
 ### 8.10 Next steps
-1. **Find the water, or need less of it.** Smaller blocks are the cheapest direction left: at 0.3 m, the low end of the measured joints, the rim case needs about 400,000 km3.
+1. **Find the water, or need less of it.** Test any new idea against the list in 8.12 first. Smaller blocks are the cheapest direction left: at 0.3 m, the low end of the measured joints, the rim case needs about 400,000 km3.
 2. **Get the crack dips at river miles 236-240.** Reclamation's 1943 dam-site reports by J.N. Murdock (National Archives) are the best lead. Also: the USGS Lower Granite Gorge map database (doi 10.5066/P145YKQB) and the University of New Mexico theses by Bailey (2024) and Boryszewski. These three need a person to click through a web check.
 3. **Look for falls in the limestone:** dry waterfalls, plunge pools or stepped channels on Grapevine Mesa.
 4. **Look for a boulder bed** between the Grand Wash Cliffs and Hoover Dam, and get stone counts from the Bullhead Alluvium.
@@ -517,7 +579,33 @@ Do not reopen these without new evidence. Details are in the notebook sections s
 | The lake as the main carver | Under 1 percent of the water needed | 11T |
 | Soft rock, tilting, giant dams | Not needed | 11D, 14 |
 | Boulders breaking at the falls, to save water | Real, but saves none | 8.4 above |
+| Rubble grinding the basement ledge away | 0.03-8 m of wear where 141-182 m is needed; adds nothing to the runs | 8.8, 11Q |
+| The plateau rising out of the sea, letting the water off slowly | Same as a falling sea seen from the land: under 20,000 km3 is useful | 8.12, 11Z |
+| Ocean water spilling into a dry basin to the west | A Nevada-sized hole would fill 1.6 km deep and drown the waterfall; no such hole is known | 8.12 |
 | Muddy water carrying more boulders | Real but small: the canyon's own rock is only 0.6 percent of the flow, which adds 2 percent (10 percent at 150,000 km3). Thick mud for years is closed in 11E | `model/least_water.py` |
+
+### 8.12 What any water source must do
+
+| Need | Amount | From |
+|---|---|---|
+| **Volume** | At least 470,000 km3; 570,000-1,200,000 if 60-74 miles of basement are slow | 8.3, 8.8 |
+| **How long** | Spread over about 2-15 years. All in one year takes about a third more | 8.3 |
+| **Flow** | Starts near 3.8 million m3/s. Below about 80,000 m3/s the falls stop breaking rock | 8.3 |
+| **Height** | Above the 2,300 m crest until the cut is through it, about 5 years. Over 60 percent of the water must pass in that time | 8.3 |
+| **Held in** | Every other way out blocked or higher: Telegraph Flat is at 1,715 m, the west side 1,759, the south 2,002, the east 2,063 | 8.1, 11AA |
+| **When** | After the layers were hard, the cliffs stood and the limestone lake had come and gone. Before the lava dams | 8.6, 8.8 |
+| **Below the cliffs** | Dry enough for a fall. Standing water at 550 m at Laughlin already raises the need to about 560,000 km3. **The sea must be gone before the flood starts** | 8.6 |
+| **Where it ends** | In the Gulf, with the plateau's sediment | 8.9 |
+
+**Does any idea we have not closed meet this? No.** Three were checked against the list:
+
+| Idea | Verdict |
+|---|---|
+| The plateau rises out of the sea and sheds water as it goes | **Fails on volume and height.** Land rising through a sea is a sea falling past the land, which was tested: 740-20,000 km3 is useful (11Z) |
+| Ocean water spills west into a deep dry basin, as may have refilled the Mediterranean. The only natural case we know of with enough water | **Fails on "below the cliffs" and "where it ends".** 470,000 km3 would fill a hole the size of Nevada 1.6 km deep. To rise under 200 m, the hole must cover 2.3 million km2. The whole region must then rise over 2 km. No evidence for any of it |
+| Open channels deep in the rock (what would reopen "squeezed water") | **Fails on volume.** Even draining a fifth of the rock's bulk takes a layer 7 km thick under the whole plateau. No such channels are mapped |
+
+**The hardest pair is height and time.** Anything that holds water above 2,300 m for years needs a closed rim, and today's land has none. Anything without a rim drains in days to weeks.
 
 ---
 
@@ -573,6 +661,14 @@ Do not reopen these without new evidence. Details are in the notebook sections s
 - Waitt et al. 2021, Upper Grand Coulee field guide. **Key passages read.** https://par.nsf.gov/servlets/purl/10635924
 - Bonneville flood; Norris et al. 2021 (Lake Agassiz, https://doi.org/10.1029/2021GL093919); Mediterranean refilling. **Search summaries only.**
 
+- Sklar & Dietrich 2004, wear by bouncing rubble, *Water Resources Research* 40, W06301. https://doi.org/10.1029/2003WR002496 **Not read; the law is used as written out in the next two papers.**
+- Lamb, Dietrich & Sklar 2008, wear by suspended and rolling sediment, *J. Geophys. Res.* 113, F03025. **Model sections read.** https://lamb.caltech.edu/documents/19600/Lamb_et_al_JGR_2008_2.pdf
+- Mueller-Hagmann et al. 2020, wear of granite and concrete in sediment tunnels, *Water* 12:469. **Key passages and tables read.** https://doi.org/10.3390/w12020469
+- Hartshorn et al. 2002, LiWu River, *Science* 297:2036. **Most of it read.** https://doi.org/10.1126/science.1075078 The river's width, 40 m, is taken from the length of their survey line.
+- Lamb & Dietrich 2009 (above): **the toppling section has now been read.**
+- Cook et al. 2013 and later abstracts, Da'an River gorge. **Search summary only.** https://doi.org/10.1002/esp.3313
+- Area of Nevada, 286,000 km2: from memory.
+
 **Earlier list, to be verified before use:**
 
 - Austin, S.A. (ed.), *Grand Canyon: Monument to Catastrophe*, Institute for Creation Research, 1994.
@@ -595,7 +691,7 @@ Do not reopen these without new evidence. Details are in the notebook sections s
 | Small falls along the rapids and in the limestone `[F]` | 8.4, 8.6 |
 | Limestone and old land surface have not moved since `[F]` | 8.6 |
 | The basement ledge is cleared before the water runs out, though 60.5 of its miles have no crack dips `[F]` | 8.8 |
-| Falls in the upper layers can run ahead of the basement, and their boulders can cross the ledge `[F]` | 8.8 |
+| Falls in the upper layers can run ahead of the basement `[F]`: enough power and able to topple, but never seen at this size | 8.8 |
 
 Sources cited in Sections 8.7 and 8.8 give radiometric or exposure ages. Only their positions, sizes and layering are used here (rule R8).
 
