@@ -117,7 +117,7 @@ This story grew out of two earlier ones. Both are still in the full model.
 
 - **Plug height:** some plugs were 3,100 feet tall; the tallest natural dam known is about 2,000.
 - **Plug life:** nearly 1,000 miles of plugged rim had to hold for about 3½ years without one break.
-- **Plug remains:** the wood would have rotted, but great banks of sand and gravel should remain.
+- **Plug remains:** wood rots, but sand banks should remain; the lowest gap's map shows none.
 - **The open gap:** it had to let the water out slowly, not wash wide open all at once.
 - **Kinder rock:** with average rock, this version needs over 600 feet of rain a year.
 - **Rain:** 33 feet a year had to fall over the whole high country, not just in one spot.

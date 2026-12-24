@@ -22,7 +22,7 @@
 
 **New lead: a river that rain keeps refilling, not a pool that empties (8.13).** A steady 300,000 m3/s cuts both canyons in 48 years, inside premise P7 (years to decades). The sea supplies the water again and again, so no huge store, high rim or brake is needed. It also passes most of the slow-rock cases that stop the draining flood. **The price:** about 26 m of rain a year over the whole basin for decades, seen only at one spot on Earth for one year, and a valley already cut across the Kaibab.
 
-**Newest scenario: a plugged reservoir with rain (8.15).** Logs, brush and mud plug the low exits, the water stands above the Kaibab crest, lakes along the canyon burst from west to east, and rain tops it all up. With every rock input at its helpful end it cuts both canyons in **10 years on about 5 m of rain a year**, or in 4 years on 45. **No Kaibab valley is needed, and about 217,000 km3 is enough.** **The price:** plugs up to 760 m tall that hold for 9 years (mud alone fails; sand and gravel sealed with brush and mud could stand), something to meter the outflow, and favourable rock. With middle rock inputs it needs 77 m of rain a year, and only 1 of 120 random draws succeeds. The plain-language overview now tells a 4-year version of it, with higher water; the draining flood stays the working example here.
+**Newest scenario: a plugged reservoir with rain (8.15).** Logs, brush and mud plug the low exits, the water stands above the Kaibab crest, lakes along the canyon burst from west to east, and rain tops it all up. With every rock input at its helpful end it cuts both canyons in **10 years on about 5 m of rain a year**, or in 4 years on 45. **No Kaibab valley is needed, and about 217,000 km3 is enough.** **The price:** plugs up to 760 m tall that hold for 9 years (mud alone fails; sand and gravel sealed with brush and mud could stand), something to meter the outflow, and favourable rock. With middle rock inputs it needs 77 m of rain a year, and only 1 of 120 random draws succeeds. The plain-language overview now tells a 4-year version of it, with higher water; the draining flood stays the working example here. **A first search found no remains of the plugs, and the map of the lowest gap counts against one there (8.16).**
 
 | Blocker | Now | Why |
 |---|---|---|
@@ -621,7 +621,7 @@ Three times today's flow stays below the largest old flood reported near Lees Fe
 8. **No boulder bed in the first 100 km** below the cliffs (8.7).
 9. **A lake with no beds of its own.** The Bidahochi beds stand at 1,805-2,250 m (He et al. 2026), above our 1,710 m lake. The lake is under 1 percent of the water, so the carving does not depend on it, but the direct evidence for P3 is for a higher, earlier lake (8.14).
 10. The final bed is set to today's river profile.
-11. **Plugs never seen at this size** (8.15): over 1,200 km of rim, up to 760 m tall, holding for about 9 years. No remains of any are known.
+11. **Plugs never seen at this size** (8.15): over 1,200 km of rim, up to 760 m tall, holding for about 9 years. The map of the lowest gap, Telegraph Flat, shows no remains (8.16).
 
 ### 8.10 Next steps
 1. **Test the storm river (8.13).** (a) Valley across the Kaibab: treat as an assumption. The terrain has been searched (8.14); reopen only for new field evidence. (b) Ask whether any climate model with a warm ocean can hold 9-26 m of rain a year over 366,000 km2 for decades. (c) Check whether that rain would have cut up the rest of the plateau more than we see.
@@ -631,7 +631,7 @@ Three times today's flow stays below the largest old flood reported near Lees Fe
 4. **Look for a boulder bed** between the Grand Wash Cliffs and Hoover Dam, and get stone counts from the Bullhead Alluvium.
 5. **Block sizes in the lava-dam remnants.**
 6. Grinding rates for metre-size and cherty limestone.
-7. **Find the plugs (8.15).** (a) Look for banks of sand and gravel, with mud and matted plant debris, at Telegraph Flat and the other low exits. (b) Could currents pile sand that high? (c) What meters the outflow at the Kaibab?
+7. **Find the plugs (8.15, 8.16).** (0) Test whether Telegraph Flat itself has worn down by hundreds of metres. (a) Check the other 32 low gaps for banks of sand and gravel, with mud and matted plant debris, at Telegraph Flat and the other low exits. (b) Could currents pile sand that high? (c) What meters the outflow at the Kaibab?
 
 ### 8.11 Tried and closed
 
@@ -950,6 +950,33 @@ Shorter means higher water and taller plugs. It does not mean more carving per k
 
 **Verdict: a scenario, not a solution.** It needs less water than any other version and no old valley. It moves the burden from the water's source to the plugs. Mud plugs fail; sand and gravel plugs sealed with brush and mud could stand at 2,510 m. **Those would leave remains, so it can be checked:** great banks of sand and gravel, with mud and plant debris on the basin side, at Telegraph Flat and the other low exits.
 
+### 8.16 Did the plugs leave a mark? None found so far
+
+**Rule, fixed before searching, with generous credit to erosion.** Wood is taken as gone. Loose sand may wear away at up to 10 cm a year, 437 m in 4,370 years.
+- *Support:* foreign gravel, sand banks, shorelines near 2,700 m or lake mud, in two places or of two kinds, that its own authors do not tie to a local stream, glacier, wind or older rock unit.
+- *Lead:* one such deposit, or one whose origin is disputed.
+- *Neutral:* nothing reported, not mapped, or erosion could have removed it.
+- *Against:* a plug over 437 m tall that left nothing in a gap mapped in detail, or older loose material lying undisturbed.
+
+About 31 percent of the plugged rim needs plugs that tall.
+
+| Imprint | Found | Verdict |
+|---|---|---|
+| Sand banks at **Telegraph Flat** (lowest gap, plug 949 m) | The USGS map (Sable & Hereford 2004, 1:100,000) shows bedrock at the surface with thin, local stream deposits. No thick bank of sand or gravel | **Against** |
+| Foreign gravel near Telegraph Flat | Quartzite cobbles at Kitchen Corral Wash, Wire Pass and Johnson Canyon; none on the Kaibab Plateau. The authors trace them to rocks just north, carried by streams (Hill et al. 2005) | Neutral |
+| Gravel along the Mogollon Rim, where the southern gaps are | Over 100 km of it on the divide, but its stones came from the south and west, not from inside the basin | Neutral |
+| Quartzite cobbles on Grand Mesa, Colorado | Real and foreign, but on a mesa top at about 3,000 m, above the reservoir. The author suggests an old river | Neutral |
+| Gap near Thoreau, New Mexico (plug about 440 m) | Map legend lists only thin upland sand and silt, under 1.5 m, and valley fill | Neutral |
+| Shorelines near 2,700 m | None reported in the searches made | Neutral |
+| Shorelines lower down | Terraces with lime crusts at Wagon Box Draw, claimed as Hopi Lake shores (Austin et al. 2023), disputed by Oard | **Lead**, for Hopi Lake |
+| Lake mud | Bidahochi beds at 1,805-2,250 m (8.14) | **Lead**, for a lake there; nothing ties it to a level of 2,700 m |
+
+**Verdict: no support for the plugs, and one result against them, at the gap that matters most.** The two leads fit a lake in the Hopi basin, not a reservoir 400 m higher.
+
+**Limits.** Of 34 separate low places on the rim, one was checked on the map itself and one from a map legend. The rest are unchecked. Most of the search used summaries, not full papers.
+
+**What might answer it.** Telegraph Flat is cut in soft shale and siltstone. If the ground there has itself worn down since, the gap was once higher, its plug shorter, and its remains gone with the rock beneath. The same 10 cm a year would make it 437 m higher and the plug about 510 m tall. **Not tested.** The land around it would need to show that much recent loss too.
+
 ---
 
 ## 11. References
@@ -1028,6 +1055,11 @@ Shorter means higher water and taller plugs. It does not mean more carving per k
 - Beaver dams: Parks Canada, Wood Buffalo (775-850 m long). **Search summary only.** https://parks.canada.ca/pn-np/nt/woodbuffalo/nature/beaver_gallery Heights of 4-5 m are from **search summaries only.**
 - Usoi landslide dam, USGS. **Search summary only.** https://pubs.usgs.gov/publication/70206242 Nurek Dam, 300 m, Guinness World Records. **Search summary only.** https://www.guinnessworldrecords.com/world-records/381900-tallest-embankment-dam
 - How soon natural dams fail: Costa & Schuster, USGS Open-File Report 87-392 and *GSA Bulletin* 100 (1988). **Search summary only.** https://pubs.usgs.gov/publication/70013832
+- Sable & Hereford 2004, geologic map of the Kanab quadrangle, USGS I-2655. **Unit descriptions read; map read by eye at Telegraph Flat.** https://pubs.usgs.gov/imap/2655
+- Yeend 1969, Grand Mesa, USGS Professional Paper 617. **Cobble section read.** https://pubs.usgs.gov/pp/0617/report.pdf
+- Thoreau NE geologic map, New Mexico Bureau of Geology OFGM-148. **Legend read.** https://geoinfo.nmt.edu/publications/maps/geologic/ofgm/downloads/148/OFGM-148_ThoreauNE.pdf
+- Mogollon Rim gravels: Potochnik et al. 2012. **Search summary only.** https://gsa.confex.com/gsa/2012RM/webprogram/Paper203744.html
+- Austin, Holroyd, Folks & Loper 2023, Hopi Lake terraces, *Proceedings of the International Conference on Creationism* 9. **Search summary, one page read.** https://publications.cedarville.edu/icc_proceedings/vol_9_2023/359/
 - World tree count (5 trillion) and brush (0.2 km3): from the user. Wood per tree (0.18 m3), density and friction of mud: assumed.
 
 **Earlier list, to be verified before use:**
