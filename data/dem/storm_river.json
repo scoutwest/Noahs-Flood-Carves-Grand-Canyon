@@ -1,0 +1,786 @@
+{
+ "flow": {
+  "100,000 | base": {
+   "ends": "time",
+   "rain_m_yr": 8.6,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 131.0
+  },
+  "100,000 | half step": {
+   "ends": "time",
+   "rain_m_yr": 8.6,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 130.0
+  },
+  "100,000 | half pace": {
+   "ends": "time",
+   "rain_m_yr": 8.6,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 127.0
+  },
+  "100,000 | pace 0.1": {
+   "ends": "time",
+   "rain_m_yr": 8.6,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 100.0
+  },
+  "100,000 | no falls in limestone": {
+   "ends": "time",
+   "rain_m_yr": 8.6,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 125.0
+  },
+  "100,000 | 60.5 slow miles at 0.05": {
+   "ends": "time",
+   "rain_m_yr": 8.6,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 81.0
+  },
+  "100,000 | 74 slow miles at 0.05": {
+   "ends": "time",
+   "rain_m_yr": 8.6,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 81.0
+  },
+  "100,000 | 74 slow miles at 0.04": {
+   "ends": "time",
+   "rain_m_yr": 8.6,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 81.0
+  },
+  "100,000 | 74 slow miles at 0.004": {
+   "ends": "time",
+   "rain_m_yr": 8.6,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 81.0
+  },
+  "100,000 | never faster than 85 m/day": {
+   "ends": "time",
+   "rain_m_yr": 8.6,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 125.0
+  },
+  "100,000 | grinding 1%": {
+   "ends": "time",
+   "rain_m_yr": 8.6,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 36.0
+  },
+  "100,000 | blocks 1 m": {
+   "ends": "time",
+   "rain_m_yr": 8.6,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 0.0
+  },
+  "100,000 | threshold 1,720": {
+   "ends": "wall stalled",
+   "rain_m_yr": 8.6,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 0.0
+  },
+  "100,000 | blocks 0.3 m, grinding 5%": {
+   "ends": "wall stalled",
+   "rain_m_yr": 8.6,
+   "lake_yr": 32.3,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 224
+  },
+  "150,000 | base": {
+   "ends": "time",
+   "rain_m_yr": 12.9,
+   "lake_yr": 111.5,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 277.0
+  },
+  "150,000 | half step": {
+   "ends": "time",
+   "rain_m_yr": 12.9,
+   "lake_yr": 111.4,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 277.0
+  },
+  "150,000 | half pace": {
+   "ends": "time",
+   "rain_m_yr": 12.9,
+   "lake_yr": 117.4,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 277.0
+  },
+  "150,000 | pace 0.1": {
+   "ends": "time",
+   "rain_m_yr": 12.9,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 205.0
+  },
+  "150,000 | no falls in limestone": {
+   "ends": "time",
+   "rain_m_yr": 12.9,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 222.0
+  },
+  "150,000 | 60.5 slow miles at 0.05": {
+   "ends": "time",
+   "rain_m_yr": 12.9,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 206.0
+  },
+  "150,000 | 74 slow miles at 0.05": {
+   "ends": "time",
+   "rain_m_yr": 12.9,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 203.0
+  },
+  "150,000 | 74 slow miles at 0.04": {
+   "ends": "time",
+   "rain_m_yr": 12.9,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 203.0
+  },
+  "150,000 | blocks 0.3 m, grinding 5%": {
+   "ends": "finished",
+   "rain_m_yr": 12.9,
+   "lake_yr": 22.2,
+   "lees_yr": 26.0,
+   "all_cut_yr": 26.0,
+   "water_km3": 123000.0,
+   "wall_miles": 290
+  },
+  "200,000 | base": {
+   "ends": "finished",
+   "rain_m_yr": 17.2,
+   "lake_yr": 71.4,
+   "lees_yr": 88.2,
+   "all_cut_yr": 88.2,
+   "water_km3": 557000.0,
+   "wall_miles": 290.0
+  },
+  "200,000 | half step": {
+   "ends": "finished",
+   "rain_m_yr": 17.2,
+   "lake_yr": 71.3,
+   "lees_yr": 88.1,
+   "all_cut_yr": 88.1,
+   "water_km3": 556000.0,
+   "wall_miles": 290.0
+  },
+  "200,000 | half pace": {
+   "ends": "finished",
+   "rain_m_yr": 17.2,
+   "lake_yr": 76.5,
+   "lees_yr": 95.2,
+   "all_cut_yr": 95.2,
+   "water_km3": 601000.0,
+   "wall_miles": 290.0
+  },
+  "200,000 | pace 0.1": {
+   "ends": "finished",
+   "rain_m_yr": 17.2,
+   "lake_yr": 114.5,
+   "lees_yr": 148.0,
+   "all_cut_yr": 148.0,
+   "water_km3": 934000.0,
+   "wall_miles": 290.0
+  },
+  "200,000 | no falls in limestone": {
+   "ends": "finished",
+   "rain_m_yr": 17.2,
+   "lake_yr": 102.3,
+   "lees_yr": 147.2,
+   "all_cut_yr": 147.2,
+   "water_km3": 929000.0,
+   "wall_miles": 290.0
+  },
+  "200,000 | 60.5 slow miles at 0.05": {
+   "ends": "finished",
+   "rain_m_yr": 17.2,
+   "lake_yr": 98.7,
+   "lees_yr": 132.8,
+   "all_cut_yr": 134.3,
+   "water_km3": 848000.0,
+   "wall_miles": 290.0
+  },
+  "200,000 | 74 slow miles at 0.05": {
+   "ends": "finished",
+   "rain_m_yr": 17.2,
+   "lake_yr": 100.2,
+   "lees_yr": 135.1,
+   "all_cut_yr": 136.6,
+   "water_km3": 862000.0,
+   "wall_miles": 290.0
+  },
+  "200,000 | grinding 1%": {
+   "ends": "time",
+   "rain_m_yr": 17.2,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 176
+  },
+  "200,000 | blocks 1 m": {
+   "ends": "time",
+   "rain_m_yr": 17.2,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 151
+  },
+  "200,000 | threshold 1,720": {
+   "ends": "wall stalled",
+   "rain_m_yr": 17.2,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 0
+  },
+  "200,000 | sea at 550 m at Laughlin": {
+   "ends": "finished",
+   "rain_m_yr": 17.2,
+   "lake_yr": 102.3,
+   "lees_yr": 147.2,
+   "all_cut_yr": 147.2,
+   "water_km3": 929000.0,
+   "wall_miles": 290
+  },
+  "200,000 | half pace + no falls + 60.5 slow": {
+   "ends": "time",
+   "rain_m_yr": 17.2,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 180
+  },
+  "200,000 | blocks 0.3 m, grinding 5%": {
+   "ends": "finished",
+   "rain_m_yr": 17.2,
+   "lake_yr": 17.3,
+   "lees_yr": 20.3,
+   "all_cut_yr": 20.3,
+   "water_km3": 128000.0,
+   "wall_miles": 290
+  },
+  "200,000 | 74 slow miles at 0.04": {
+   "ends": "finished",
+   "rain_m_yr": 17.2,
+   "lake_yr": 100.2,
+   "lees_yr": 135.1,
+   "all_cut_yr": 136.7,
+   "water_km3": 863000.0,
+   "wall_miles": 290
+  },
+  "200,000 | 74 slow miles at 0.004": {
+   "ends": "time",
+   "rain_m_yr": 17.2,
+   "lake_yr": 99.9,
+   "lees_yr": 134.8,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 290
+  },
+  "200,000 | never faster than 85 m/day": {
+   "ends": "finished",
+   "rain_m_yr": 17.2,
+   "lake_yr": 81.8,
+   "lees_yr": 102.0,
+   "all_cut_yr": 102.0,
+   "water_km3": 644000.0,
+   "wall_miles": 290
+  },
+  "300,000 | base": {
+   "ends": "finished",
+   "rain_m_yr": 25.9,
+   "lake_yr": 40.8,
+   "lees_yr": 48.2,
+   "all_cut_yr": 48.2,
+   "water_km3": 456000.0,
+   "wall_miles": 290.0
+  },
+  "300,000 | half step": {
+   "ends": "finished",
+   "rain_m_yr": 25.9,
+   "lake_yr": 40.7,
+   "lees_yr": 48.1,
+   "all_cut_yr": 48.1,
+   "water_km3": 455000.0,
+   "wall_miles": 290.0
+  },
+  "300,000 | half pace": {
+   "ends": "finished",
+   "rain_m_yr": 25.9,
+   "lake_yr": 45.1,
+   "lees_yr": 53.9,
+   "all_cut_yr": 53.9,
+   "water_km3": 510000.0,
+   "wall_miles": 290.0
+  },
+  "300,000 | pace 0.1": {
+   "ends": "finished",
+   "rain_m_yr": 25.9,
+   "lake_yr": 76.4,
+   "lees_yr": 96.2,
+   "all_cut_yr": 96.2,
+   "water_km3": 911000.0,
+   "wall_miles": 290.0
+  },
+  "300,000 | no falls in limestone": {
+   "ends": "finished",
+   "rain_m_yr": 25.9,
+   "lake_yr": 60.6,
+   "lees_yr": 80.5,
+   "all_cut_yr": 80.5,
+   "water_km3": 762000.0,
+   "wall_miles": 290.0
+  },
+  "300,000 | 60.5 slow miles at 0.05": {
+   "ends": "finished",
+   "rain_m_yr": 25.9,
+   "lake_yr": 52.2,
+   "lees_yr": 64.3,
+   "all_cut_yr": 65.0,
+   "water_km3": 615000.0,
+   "wall_miles": 290.0
+  },
+  "300,000 | 74 slow miles at 0.05": {
+   "ends": "finished",
+   "rain_m_yr": 25.9,
+   "lake_yr": 52.6,
+   "lees_yr": 64.9,
+   "all_cut_yr": 73.4,
+   "water_km3": 695000.0,
+   "wall_miles": 290.0
+  },
+  "300,000 | 74 slow miles at 0.04": {
+   "ends": "finished",
+   "rain_m_yr": 25.9,
+   "lake_yr": 52.6,
+   "lees_yr": 65.0,
+   "all_cut_yr": 77.5,
+   "water_km3": 734000.0,
+   "wall_miles": 290.0
+  },
+  "300,000 | 74 slow miles at 0.004": {
+   "ends": "time",
+   "rain_m_yr": 25.9,
+   "lake_yr": 52.6,
+   "lees_yr": 64.8,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 290.0
+  },
+  "300,000 | never faster than 85 m/day": {
+   "ends": "finished",
+   "rain_m_yr": 25.9,
+   "lake_yr": 51.2,
+   "lees_yr": 61.8,
+   "all_cut_yr": 61.8,
+   "water_km3": 585000.0,
+   "wall_miles": 290.0
+  },
+  "300,000 | grinding 1%": {
+   "ends": "finished",
+   "rain_m_yr": 25.9,
+   "lake_yr": 93.4,
+   "lees_yr": 112.2,
+   "all_cut_yr": 112.2,
+   "water_km3": 1062000.0,
+   "wall_miles": 290.0
+  },
+  "300,000 | blocks 1 m": {
+   "ends": "time",
+   "rain_m_yr": 25.9,
+   "lake_yr": 106.3,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 259
+  },
+  "300,000 | threshold 1,720": {
+   "ends": "wall stalled",
+   "rain_m_yr": 25.9,
+   "lake_yr": 40.8,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 224
+  },
+  "300,000 | sea at 550 m at Laughlin": {
+   "ends": "finished",
+   "rain_m_yr": 25.9,
+   "lake_yr": 58.7,
+   "lees_yr": 76.3,
+   "all_cut_yr": 76.3,
+   "water_km3": 722000.0,
+   "wall_miles": 290
+  },
+  "300,000 | half pace + no falls + 60.5 slow": {
+   "ends": "time",
+   "rain_m_yr": 25.9,
+   "lake_yr": 132.5,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 233
+  },
+  "300,000 | blocks 0.3 m, grinding 5%": {
+   "ends": "finished",
+   "rain_m_yr": 25.9,
+   "lake_yr": 12.3,
+   "lees_yr": 14.5,
+   "all_cut_yr": 14.5,
+   "water_km3": 137000.0,
+   "wall_miles": 290
+  },
+  "470,000 | base": {
+   "ends": "finished",
+   "rain_m_yr": 40.5,
+   "lake_yr": 23.7,
+   "lees_yr": 27.6,
+   "all_cut_yr": 27.6,
+   "water_km3": 409000.0,
+   "wall_miles": 290.0
+  },
+  "470,000 | half step": {
+   "ends": "finished",
+   "rain_m_yr": 40.5,
+   "lake_yr": 23.7,
+   "lees_yr": 27.5,
+   "all_cut_yr": 27.5,
+   "water_km3": 408000.0,
+   "wall_miles": 290.0
+  },
+  "470,000 | half pace": {
+   "ends": "finished",
+   "rain_m_yr": 40.5,
+   "lake_yr": 27.2,
+   "lees_yr": 32.1,
+   "all_cut_yr": 32.1,
+   "water_km3": 476000.0,
+   "wall_miles": 290.0
+  },
+  "470,000 | pace 0.1": {
+   "ends": "finished",
+   "rain_m_yr": 40.5,
+   "lake_yr": 53.0,
+   "lees_yr": 66.2,
+   "all_cut_yr": 66.2,
+   "water_km3": 982000.0,
+   "wall_miles": 290.0
+  },
+  "470,000 | no falls in limestone": {
+   "ends": "finished",
+   "rain_m_yr": 40.5,
+   "lake_yr": 35.5,
+   "lees_yr": 45.0,
+   "all_cut_yr": 45.0,
+   "water_km3": 667000.0,
+   "wall_miles": 290.0
+  },
+  "470,000 | 60.5 slow miles at 0.05": {
+   "ends": "finished",
+   "rain_m_yr": 40.5,
+   "lake_yr": 29.0,
+   "lees_yr": 34.4,
+   "all_cut_yr": 36.0,
+   "water_km3": 534000.0,
+   "wall_miles": 290.0
+  },
+  "470,000 | 74 slow miles at 0.05": {
+   "ends": "finished",
+   "rain_m_yr": 40.5,
+   "lake_yr": 29.1,
+   "lees_yr": 34.6,
+   "all_cut_yr": 45.2,
+   "water_km3": 670000.0,
+   "wall_miles": 290.0
+  },
+  "470,000 | 74 slow miles at 0.04": {
+   "ends": "finished",
+   "rain_m_yr": 40.5,
+   "lake_yr": 29.1,
+   "lees_yr": 34.6,
+   "all_cut_yr": 50.1,
+   "water_km3": 743000.0,
+   "wall_miles": 290.0
+  },
+  "470,000 | 74 slow miles at 0.004": {
+   "ends": "time",
+   "rain_m_yr": 40.5,
+   "lake_yr": 29.1,
+   "lees_yr": 34.6,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 290.0
+  },
+  "470,000 | never faster than 85 m/day": {
+   "ends": "finished",
+   "rain_m_yr": 40.5,
+   "lake_yr": 33.9,
+   "lees_yr": 40.8,
+   "all_cut_yr": 40.8,
+   "water_km3": 605000.0,
+   "wall_miles": 290.0
+  },
+  "470,000 | grinding 1%": {
+   "ends": "finished",
+   "rain_m_yr": 40.5,
+   "lake_yr": 50.3,
+   "lees_yr": 57.9,
+   "all_cut_yr": 57.9,
+   "water_km3": 859000.0,
+   "wall_miles": 290.0
+  },
+  "470,000 | blocks 1 m": {
+   "ends": "finished",
+   "rain_m_yr": 40.5,
+   "lake_yr": 43.0,
+   "lees_yr": 146.7,
+   "all_cut_yr": 146.7,
+   "water_km3": 2176000.0,
+   "wall_miles": 290
+  },
+  "470,000 | threshold 1,720": {
+   "ends": "finished",
+   "rain_m_yr": 40.5,
+   "lake_yr": 23.7,
+   "lees_yr": 27.6,
+   "all_cut_yr": 27.6,
+   "water_km3": 409000.0,
+   "wall_miles": 290
+  },
+  "470,000 | sea at 550 m at Laughlin": {
+   "ends": "finished",
+   "rain_m_yr": 40.5,
+   "lake_yr": 32.4,
+   "lees_yr": 39.8,
+   "all_cut_yr": 39.8,
+   "water_km3": 590000.0,
+   "wall_miles": 290
+  },
+  "470,000 | half pace + no falls + 60.5 slow": {
+   "ends": "finished",
+   "rain_m_yr": 40.5,
+   "lake_yr": 70.9,
+   "lees_yr": 96.2,
+   "all_cut_yr": 96.6,
+   "water_km3": 1433000.0,
+   "wall_miles": 290
+  },
+  "470,000 | blocks 0.3 m, grinding 5%": {
+   "ends": "finished",
+   "rain_m_yr": 40.5,
+   "lake_yr": 8.7,
+   "lees_yr": 10.3,
+   "all_cut_yr": 10.3,
+   "water_km3": 153000.0,
+   "wall_miles": 290
+  },
+  "300,000 | pace 0.06": {
+   "ends": "finished",
+   "rain_m_yr": 25.9,
+   "lake_yr": 101.7,
+   "lees_yr": 130.4,
+   "all_cut_yr": 130.4,
+   "water_km3": 1234000.0,
+   "wall_miles": 290
+  },
+  "470,000 | pace 0.06": {
+   "ends": "finished",
+   "rain_m_yr": 40.5,
+   "lake_yr": 74.0,
+   "lees_yr": 94.1,
+   "all_cut_yr": 94.1,
+   "water_km3": 1396000.0,
+   "wall_miles": 290
+  }
+ },
+ "least": {
+  "base, 100 yr": {
+   "flow_m3_s": 200000.0,
+   "rain_m_yr": 17.1
+  },
+  "no falls in limestone, 100 yr": {
+   "flow_m3_s": 270000.0,
+   "rain_m_yr": 22.9
+  },
+  "grinding 1%, 100 yr": {
+   "flow_m3_s": 320000.0,
+   "rain_m_yr": 27.8
+  },
+  "half pace, 100 yr": {
+   "flow_m3_s": 200000.0,
+   "rain_m_yr": 17.1
+  },
+  "74 slow miles at 0.05, 100 yr": {
+   "flow_m3_s": 240000.0,
+   "rain_m_yr": 20.8
+  },
+  "blocks 0.3 m, grinding 5%, 100 yr": {
+   "flow_m3_s": 110000.0,
+   "rain_m_yr": 9.1
+  }
+ },
+ "water": {
+  "50,000 mean | half-year pulses": {
+   "ends": "time",
+   "rain_m_yr": 4.3,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 59
+  },
+  "100,000 mean | half-year pulses": {
+   "ends": "time",
+   "rain_m_yr": 8.6,
+   "lake_yr": 142.8,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 236
+  },
+  "150,000 mean | half-year pulses": {
+   "ends": "finished",
+   "rain_m_yr": 12.9,
+   "lake_yr": 81.6,
+   "lees_yr": 96.4,
+   "all_cut_yr": 96.4,
+   "water_km3": 456000.0,
+   "wall_miles": 290
+  },
+  "200,000 mean | half-year pulses": {
+   "ends": "finished",
+   "rain_m_yr": 17.2,
+   "lake_yr": 57.2,
+   "lees_yr": 66.6,
+   "all_cut_yr": 66.6,
+   "water_km3": 420000.0,
+   "wall_miles": 290
+  },
+  "200,000 | fading over 30 yr": {
+   "ends": "wall stalled",
+   "rain_m_yr": 17.2,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 30
+  },
+  "200,000 | fading over 50 yr": {
+   "ends": "wall stalled",
+   "rain_m_yr": 17.2,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 55
+  },
+  "200,000 | fading over 100 yr": {
+   "ends": "wall stalled",
+   "rain_m_yr": 17.2,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 132
+  },
+  "300,000 | fading over 30 yr": {
+   "ends": "wall stalled",
+   "rain_m_yr": 25.9,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 72
+  },
+  "300,000 | fading over 50 yr": {
+   "ends": "wall stalled",
+   "rain_m_yr": 25.9,
+   "lake_yr": null,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 144
+  },
+  "300,000 | fading over 100 yr": {
+   "ends": "wall stalled",
+   "rain_m_yr": 25.9,
+   "lake_yr": 59.0,
+   "lees_yr": null,
+   "all_cut_yr": null,
+   "water_km3": null,
+   "wall_miles": 279
+  }
+ },
+ "draws": {
+  "300000": {
+   "runs": 120,
+   "reach_lake": 38,
+   "both_within_100_yr": 27
+  }
+ }
+}

@@ -2439,6 +2439,80 @@ Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (
 
 - **It takes a huge amount of water.** With too little water, the waterfall stops partway. In our example it keeps draining for years, and the idea works best that way. If it all drained in one year, we would need about a third more. The Bible says the land was dry about a year after the Flood began. We take that to mean the land around Mount Ararat, where Noah was, while other places kept draining. We do not know where so much water was held. We have tested several ideas for holding it back, and none has worked. We also asked whether far less water could do it. Even if every guess is pushed in our favor, it still takes about 12 times the biggest version of the lake anyone has suggested. This is the biggest hole in the story. We have now written down what any source must do. It must hold at least 110,000 cubic miles of water, stand higher than the high ground for about five years, let the water out slowly over years, and leave the land below the western cliffs dry. **We know of nothing that does all of that.**
 
+## 11AK. Main document text replaced after the storm-river test (2026-12-24), word for word
+
+Replaced because every earlier test assumed one body of water draining away, and because the lava-dam table used 1 percent grinding instead of 2. Code: `model/storm_river.py`, `model/lava_wet.py`. Results: `data/dem/storm_river.json`, `lava_wet.json`.
+
+**Main document:**
+
+**Recommended replacement, not yet adopted:** 800,000 km3 over about 2 years. It reaches Lees Ferry in 2.2 years and survives more of the bad cases, for a third more water (8.3).
+
+**Main document:**
+
+| **Source of the water** | **Open. The main blocker, with no lead.** What a source must do is listed in 8.12; no idea meets it | At least 470,000 km3 is needed from the rim; about 150,000 even with every input at its most helpful measured value. **It need not last 5 years:** 1 to 2 will do, for 540,000 km3 or less (8.3). That cuts the brake needed from about 280 times to 57-114. It does not supply a source, and a bigger catchment does not help (8.12) |
+
+**Main document:**
+
+| **Basement rock left standing as a ledge** | **Open, but smaller than we said** | The basement is only the bottom eighth of the canyon wall. If it stalls, the wall above is still cut to Lees Ferry in about 9 years. The question is the ledge, which holds up the river behind it. At Ricobayo's rate of removing rock, 600,000 km3 clears 12.5 slow miles, only just clears or just misses 60.5, and cannot clear all 74. **Grinding by passing rubble does not help: it is about 100 times too slow or worse** in most cases. Crack dips are known for 13.5 miles (8.8) |
+
+**Main document:**
+
+| **A long flood that keeps cutting fast** | **Weakened** | The scenario needs about half our law's pace. Small floods managed a tenth. Grand Coulee probably beat the law, but could be as low as a quarter of it if every recorded flood was needed (8.8) |
+
+**Main document:**
+
+| Small falls in the limestone | Open | Without them the need rises to about 670,000 km3 (8.6) |
+
+**Main document:**
+
+| Lava dams | Open, evidence split | Our clearing sum got worse; field evidence points to short-lived dams (8.8) |
+
+**Main document:**
+
+| Low valley across the Kaibab | **Folded into the water question** | Cutting from the rim needs only about 5 percent more water than using a valley (8.3) |
+
+**Main document:**
+
+| G1 lake level and route | **Conditional** | No low valley is needed, but the water must then stand above the 2,300 m crest until the cut is through, or it leaves by Telegraph Flat. That is part of the water problem |
+
+**Main document:**
+
+| G2 water | **Fails for the lake; no source found for Flood water** | About 450,000 km3 with a valley, 470,000 from the rim |
+
+**Main document:**
+
+| Time for the river to carry all the lava away, blocks 0.1 m: **4,300 years**; 0.15 m: 8,900 | **Does not fit** unless blocks were 0.1 m or less |
+
+**Main document:**
+
+The last row now uses the real pre-dam daily flows (USGS gauge, 1922-62) in place of a flow quoted from memory. **That made it worse:** the limit was 0.15 m before. Columns of lava are usually wider than that, and outburst deposits hold boulders over 10 m across. Cooling time is extra.
+
+**Main document:**
+
+1. **The water supply.** 470,000 km3 is about 1.4 km deep over the plateau, and nothing in the terrain could hold it. A valley 5 km wide would drain most of such a sheet in weeks, but the model needs it to last at least about 1 year (8.3). Every brake tried has failed (8.11).
+2. **A long flood may slow down.** Below about half our law's pace, 600,000 km3 does not finish. **The basement is the likeliest place. It would not stop the wall above, but could leave a ledge that dams the river.** At Ricobayo's rate of rock removal, 600,000 km3 cannot clear all 74 miles, and is borderline for the 60.5 with no crack dips. Grinding does not rescue it (8.8).
+3. **Duration is OUT-OF-RANGE.** The peak, 3.8 million m3/s (12.7 in the recommended example), is inside the record (Missoula, about 17 million), but those floods lasted days to months. Even a 1-year drain cuts for 3 years.
+
+**Main document:**
+
+1. **Find the water, or need less of it.** Test any new idea against the list in 8.12 first. Smaller blocks are the cheapest direction left: at 0.3 m, the low end of the measured joints, the rim case needs about 400,000 km3.
+
+**Main document:**
+
+| Rain or river inflow | Needs 70 m of rain a year over the plateau | 11AE |
+
+**Overview:**
+
+So a faster flood makes the water problem smaller, **but it does not solve it.** We now think a better example is one third more water, draining in about two years. It survives more of the things that could go wrong.
+
+**Overview:**
+
+we find that works only if the lava broke into pieces smaller than about 4 inches.
+
+**Overview:**
+
+- **The old valley may not be needed.** No one has found it. But our model can now cut
+
 ## 14. Gate Log
 
 > **Corrected in Section 11S:** this log tests only ways to raise the outlets or drop the crest by tectonics. A pre-cut valley at or below 1,798 m needs none of them. See the revised gate table in 11S.

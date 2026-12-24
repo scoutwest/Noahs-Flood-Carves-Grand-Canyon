@@ -12,30 +12,32 @@
 
 ---
 
-## 0. Where things stand (2026-12-24, after the drain-time test)
+## 0. Where things stand (2026-12-24, after the storm-river test)
 
 **Start here.** Section 8 is the current model. Dead ends and earlier versions are kept, word for word, in [Set-aside ideas and lab notebook](<Set-aside ideas and lab notebook.md>), with what would bring each one back.
 
 **Working example:** 600,000 km3 of Flood water draining over about 5 years, cutting everything from the rim, limestone included. It reaches the lake in 5.4 years and Lees Ferry in 7.0. No valley cut beforehand is needed. **The water itself is granted, not explained.**
 
-**Recommended replacement, not yet adopted:** 800,000 km3 over about 2 years. It reaches Lees Ferry in 2.2 years and survives more of the bad cases, for a third more water (8.3).
+**Better draining example, not yet adopted:** 800,000 km3 over about 2 years. It reaches Lees Ferry in 2.2 years and survives more of the bad cases, for a third more water (8.3).
+
+**New lead: a river that rain keeps refilling, not a pool that empties (8.13).** A steady 300,000 m3/s cuts both canyons in 48 years, inside premise P7 (years to decades). The sea supplies the water again and again, so no huge store, high rim or brake is needed. It also passes most of the slow-rock cases that stop the draining flood. **The price:** about 26 m of rain a year over the whole basin for decades, seen only at one spot on Earth for one year, and a valley already cut across the Kaibab.
 
 | Blocker | Now | Why |
 |---|---|---|
-| **Source of the water** | **Open. The main blocker, with no lead.** What a source must do is listed in 8.12; no idea meets it | At least 470,000 km3 is needed from the rim; about 150,000 even with every input at its most helpful measured value. **It need not last 5 years:** 1 to 2 will do, for 540,000 km3 or less (8.3). That cuts the brake needed from about 280 times to 57-114. It does not supply a source, and a bigger catchment does not help (8.12) |
-| **Basement rock left standing as a ledge** | **Open, but smaller than we said** | The basement is only the bottom eighth of the canyon wall. If it stalls, the wall above is still cut to Lees Ferry in about 9 years. The question is the ledge, which holds up the river behind it. At Ricobayo's rate of removing rock, 600,000 km3 clears 12.5 slow miles, only just clears or just misses 60.5, and cannot clear all 74. **Grinding by passing rubble does not help: it is about 100 times too slow or worse** in most cases. Crack dips are known for 13.5 miles (8.8) |
-| **A long flood that keeps cutting fast** | **Weakened** | The scenario needs about half our law's pace. Small floods managed a tenth. Grand Coulee probably beat the law, but could be as low as a quarter of it if every recorded flood was needed (8.8) |
-| Small falls in the limestone | Open | Without them the need rises to about 670,000 km3 (8.6) |
-| Lava dams | Open, evidence split | Our clearing sum got worse; field evidence points to short-lived dams (8.8) |
+| **Source of the water** | **Weakened: one lead, not solved** | *Draining pool:* still no source for 470,000 km3 or more (8.12). *Storm river:* the store, the rim and the brake all drop out. What is left is a climate question: 26 m of rain a year with middle inputs, 9 with the most helpful ones, against 8-13 in the wettest region today (8.13) |
+| **Basement rock left standing as a ledge** | **Weakened: cleared in the storm-river case** | A steady river has time to clear it: all 74 miles at Ricobayo's rate in 73-78 years. A total stall (0.004) still fails. For the draining flood it stays open: 600,000 km3 clears 12.5 slow miles, not 74 (8.8) |
+| **A long flood that keeps cutting fast** | **Weakened further** | At a tenth of our law's pace the storm river still finishes, in 96 years. At 0.06, the slowest reading of Ricobayo, it takes 130, past our 100-year limit, unless the flow is larger. Capped at Canyon Lake's peak speed it takes 62. The draining flood needs about half our pace (8.8) |
+| Small falls in the limestone | **Weakened** | Not needed by the storm river: 81 years without them. The draining flood then needs about 670,000 km3 (8.6) |
+| Lava dams | **Weakened** | An error made our sum too harsh: the limit is blocks of 0.15 m, not 0.1. If the river ran 3 times today's flow for some 1,300 years, 0.2 m blocks clear (0.3 m if the channel stays narrow) (8.8) |
 | Gulf sediment timing | Open | No progress |
-| Low valley across the Kaibab | **Folded into the water question** | Cutting from the rim needs only about 5 percent more water than using a valley (8.3) |
+| Low valley across the Kaibab | **Depends on the case** | Draining flood: not needed, but high water is. Storm river: **needed**, with its floor below about 1,690-1,705 m. None has been found |
 | Missing boulders | **Weakened** | A river gravel of the right size and position exists downstream (8.7) |
 | Thick beds, Marble Canyon, rapids past the cliffs | **Solved in the model** | 8.4, 8.5, 8.6 |
 
 | Gate | Status | Why |
 |---|---|---|
-| G1 lake level and route | **Conditional** | No low valley is needed, but the water must then stand above the 2,300 m crest until the cut is through, or it leaves by Telegraph Flat. That is part of the water problem |
-| G2 water | **Fails for the lake; no source found for Flood water** | About 450,000 km3 with a valley, 470,000 from the rim |
+| G1 lake level and route | **Conditional** | Either the water stands above the 2,300 m crest until the cut is through (draining flood), or a valley already crossed the Kaibab below about 1,690-1,705 m (storm river). Otherwise it leaves by Telegraph Flat, 1,715 m |
+| G2 water | **Fails for the lake; no source for a draining flood; conditional for a storm river** | 470,000 km3 from the rim, all at once; or about 456,000 km3 as rain over 48 years (8.13) |
 | G3 erosion | **Conditional** | The rock breaks at falls. A years-long flood must keep up at least about half the rate of a few-day flood, and must also cut through any basement ledge before the water runs out |
 | G4 sediment sink | **Volume passes; timing conflict** | The Gulf deposit matches erosion of the whole plateau, not just the canyon |
 | G5 dam failure | **Not needed** | A brim-full rock sill simply overflows |
@@ -196,7 +198,7 @@ The model reports these regardless of outcome:
 
 ## 8. The model today
 
-Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 6 min), `model/grind.py` (grinding, rubble and Ricobayo's pace), `model/fast_drain.py` (drain time, bad cases combined), `model/catchment.py` (bigger catchments, brake; terrain from `model/fetch_dem_continent.py`), `model/least_water.py`, `model/lava_dams.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
+Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 6 min), `model/grind.py` (grinding, rubble and Ricobayo's pace), `model/fast_drain.py` (drain time, bad cases combined), `model/catchment.py` (bigger catchments, brake; terrain from `model/fetch_dem_continent.py`), `model/storm_river.py` (steady rain-fed river; run its parts side by side, about 10 min in all), `model/least_water.py`, `model/lava_dams.py`, `model/lava_wet.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
 
 ### 8.1 The idea
 
@@ -591,14 +593,25 @@ Ricobayo also **supports 8.4**: strong jointed granite broke at a fall at 9-109 
 | The lakes would fill in about 33 years, all 13 together | Fits |
 | Most lakes never silted up, so most dams "likely failed tens to hundreds of years after formation" (Crow et al.) | **Fits** |
 | The longest dam "may have lasted for hundreds to thousands of years" (Crow et al.) | Tight |
-| Time for the river to carry all the lava away, blocks 0.1 m: **4,300 years**; 0.15 m: 8,900 | **Does not fit** unless blocks were 0.1 m or less |
+| Time for the river to carry all the lava away at today's flow: blocks 0.1 m, **2,300 years**; 0.15 m, 4,100; 0.2 m, 8,600 | **Fits only for blocks of about 0.15 m or less** |
 
-The last row now uses the real pre-dam daily flows (USGS gauge, 1922-62) in place of a flow quoted from memory. **That made it worse:** the limit was 0.15 m before. Columns of lava are usually wider than that, and outburst deposits hold boulders over 10 m across. Cooling time is extra.
+**Correction.** This table used to say 4,300 and 8,900 years. Those figures assumed grinding of 1 percent per km, while the rest of the model uses 2. (All use the real pre-dam daily flows, USGS gauge, 1922-62.)
+
+**A wetter river helps a lot** (`model/lava_wet.py`). Years to clear all 13 dams, for two assumptions about width (fixed at 100 m / growing with flow):
+
+| Daily flows, times today's | Largest day, m3/s | Blocks 0.15 m | 0.2 m | 0.3 m | 0.5 m |
+|---|---:|---:|---:|---:|---:|
+| 1 | 3,200 | 4,100 / 5,400 | 8,600 / 30,000 | never | never |
+| 2 | 6,400 | 1,100 / 1,500 | 1,500 / 3,100 | 3,600 / never | never |
+| **3** | **9,600** | 560 / 760 | **720 / 1,300** | 1,300 / 18,000 | 6,500 / never |
+| 5 | 16,000 | 270 / 350 | 320 / 540 | 460 / 2,000 | 1,100 / never |
+
+Three times today's flow stays below the largest old flood reported near Lees Ferry, about 14,000 m3/s (O'Connor et al. 1994; later work says that figure is too high). **Still against us:** columns of lava are usually wider than 0.3 m, outburst deposits hold boulders over 10 m across, cooling time is extra, and no evidence yet shows the river ran that high for centuries.
 
 ### 8.9 What still counts against the scenario
-1. **The water supply.** 470,000 km3 is about 1.4 km deep over the plateau, and nothing in the terrain could hold it. A valley 5 km wide would drain most of such a sheet in weeks, but the model needs it to last at least about 1 year (8.3). Every brake tried has failed (8.11).
-2. **A long flood may slow down.** Below about half our law's pace, 600,000 km3 does not finish. **The basement is the likeliest place. It would not stop the wall above, but could leave a ledge that dams the river.** At Ricobayo's rate of rock removal, 600,000 km3 cannot clear all 74 miles, and is borderline for the 60.5 with no crack dips. Grinding does not rescue it (8.8).
-3. **Duration is OUT-OF-RANGE.** The peak, 3.8 million m3/s (12.7 in the recommended example), is inside the record (Missoula, about 17 million), but those floods lasted days to months. Even a 1-year drain cuts for 3 years.
+1. **The water supply.** *Draining flood:* 470,000 km3 is about 1.4 km deep over the plateau, and nothing in the terrain could hold it for the year or more needed (8.3). Every brake tried has failed (8.11). *Storm river:* needs rain never seen over so large an area or so long a time, and a valley no one has found (8.13).
+2. **A long flood may slow down.** This stops the draining flood below about half our law's pace. The storm river survives a tenth, but at 0.06 needs 130 years. **A total stall in the basement defeats both** (8.8).
+3. **Duration is OUT-OF-RANGE.** No flood lasting years has been measured, and the storm river must last decades. Its flow, though, is only about a fiftieth of Missoula's peak.
 4. **Falls in the limestone** are assumed (8.6).
 5. **The Gulf sediment** must also arrive in the short timescale, nearly all of it during the Flood stage.
 6. **Lava dams** (8.8).
@@ -608,7 +621,8 @@ The last row now uses the real pre-dam daily flows (USGS gauge, 1922-62) in plac
 10. The final bed is set to today's river profile.
 
 ### 8.10 Next steps
-1. **Find the water, or need less of it.** Test any new idea against the list in 8.12 first. Smaller blocks are the cheapest direction left: at 0.3 m, the low end of the measured joints, the rim case needs about 400,000 km3.
+1. **Test the storm river (8.13).** (a) Look for a valley floor below about 1,700 m across the Kaibab. (b) Ask whether any climate model with a warm ocean can hold 9-26 m of rain a year over 366,000 km2 for decades. (c) Check whether that rain would have cut up the rest of the plateau more than we see.
+   Smaller blocks and faster grinding still pay best: with 0.3 m and 5 percent per km the rain needed falls from 26 to 9 m a year.
 2. **Get the crack dips at river miles 236-240.** Reclamation's 1943 dam-site reports by J.N. Murdock (National Archives) are the best lead. Also: the USGS Lower Granite Gorge map database (doi 10.5066/P145YKQB) and the University of New Mexico theses by Bailey (2024) and Boryszewski. These three need a person to click through a web check.
 3. **Look for falls in the limestone:** dry waterfalls, plunge pools or stepped channels on Grapevine Mesa.
 4. **Look for a boulder bed** between the Grand Wash Cliffs and Hoover Dam, and get stone counts from the Bullhead Alluvium.
@@ -625,7 +639,7 @@ Do not reopen these without new evidence. Details are in the notebook sections s
 | Log jams or a slowly falling sea as the brake | Logs must slow the water about 280 times for a 5-year drain, 57 for 1 year, 29 for 6 months, with every other exit sealed; the sea drowns the waterfall | 11Z, 8.12 |
 | A bigger catchment behind the same outlet | Water leaves by other exits in minutes to hours. With 5,000 km or more of rim sealed, about 1 km high or more, it works only at 8 times Missoula's flow or more | 8.12 |
 | Water squeezed from fresh sediment | 50-500 times too slow | 11AE |
-| Rain or river inflow | Needs 70 m of rain a year over the plateau | 11AE |
+| Rain **within 5 years** | Needs 70 m of rain a year over the plateau. **Reopened over decades: 8.13** | 11AE |
 | Ice Age meltwater | Hundreds of times too small | 11G |
 | The lake as the main carver | Under 1 percent of the water needed | 11T |
 | Soft rock, tilting, giant dams | Not needed | 11D, 14 |
@@ -636,6 +650,8 @@ Do not reopen these without new evidence. Details are in the notebook sections s
 | Muddy water carrying more boulders | Real but small: the canyon's own rock is only 0.6 percent of the flow, which adds 2 percent (10 percent at 150,000 km3). Thick mud for years is closed in 11E | `model/least_water.py` |
 
 ### 8.12 What any water source must do
+
+*This list is for one body of water draining away. A rain-fed river escapes the volume, height and "held in" rows: see 8.13.*
 
 | Need | Amount | From |
 |---|---|---|
@@ -698,6 +714,75 @@ If the other exits are open, only 3-9 percent ever uses our valley, however much
 - **Limits:** level pool; real friction would slow water crossing the Plains, but not by a factor of thousands. Our 5 km outlet width is assumed, as in 11Z.
 
 **The hardest pair is still height and time.** A shorter drain makes the hold shorter and the brake 2.5-5 times weaker. **It does not give the water a source.** Anything that holds water above 2,300 m for a year or more needs a closed rim, and today's land has none.
+
+### 8.13 The storm river: rain that keeps refilling the flood
+
+Code: `model/storm_river.py`. Results: `data/dem/storm_river.json`. Same physics as everywhere else; only the water changes.
+
+**The wrong idea.** Every earlier test treated the water as a bathtub: all there on day one, then draining. That is what demanded a giant store, a high rim and a brake. Rain was closed because it would need 70 m a year, but that figure assumed a 5-year flood. Premise P7 allows decades. Over decades the same water can go round many times: sea, cloud, rain, river, sea.
+
+**Steady flow, valley already there**
+
+| Flow, m3/s | Rain over the basin, m a year | Lake reached | Lees Ferry | Water used, km3 |
+|---:|---:|---:|---:|---:|
+| 100,000 | 8.6 | not in 150 yr | no | |
+| 150,000 | 12.9 | 112 yr | no | |
+| 200,000 | 17 | 71 yr | 88 yr | 557,000 |
+| **300,000** | **26** | **41 yr** | **48 yr** | **456,000** |
+| 470,000 | 41 | 24 yr | 28 yr | 409,000 |
+| 150,000 average, all in half of each year | 13 | 82 yr | 96 yr | 456,000 |
+
+(Rain = flow over 366,000 km2, with all of it running off.) Below about 80,000 m3/s the falls stop breaking rock.
+
+**Bad cases, years until everything is cut**
+
+| Case | 300,000 m3/s | 470,000 m3/s | 600,000 km3 draining over 5 yr |
+|---|---:|---:|---|
+| Half our cutting pace | 54 | 32 | Passes |
+| **A tenth of our pace** (the slow gorges, 8.8) | **96** | 66 | Fails |
+| 0.06 of our pace (their slowest reading) | 130 | 94 | Fails |
+| Falls never faster than 85 m/day (Canyon Lake's peak) | 62 | 41 | Fails |
+| No falls in the limestone | 81 | 45 | Fails |
+| 60.5 slow basement miles at 0.05 | 65 | 36 | Fails |
+| All 74 miles at 0.05 / 0.04 | 73 / 78 | 45 / 50 | Fails |
+| Grinding 1 percent per km | 112 | 58 | Fails |
+| Water at 550 m at Laughlin | 76 | 40 | Passes |
+| Half pace + no falls + 60.5 slow miles | **Fails** | 97 | Fails |
+| Strongest rock, threshold 1,720 | **Fails** | 28 | not run |
+| Blocks 1 m | **Fails** | 147 | not run |
+| All 74 miles at 0.004 (total stall) | **Fails** | **Fails** | Fails |
+
+"Fails" for the storm river means not finished in 150 years. P7 success is counted at 100 years. **In the usual 120 random draws at 300,000 m3/s, 27 cut both canyons within 100 years,** against 9 for the current example and 18 for 800,000 km3 over 2 years. These are shares of the swept ranges, not probabilities, and the valley is granted here but not there.
+
+**Why it is sturdier.** The draining flood is in a race with its own water. A steady river just takes longer.
+
+**Least rain that finishes in 100 years, m a year**
+
+| Middle inputs | Half pace | 74 slow miles at 0.05 | No falls in limestone | Grinding 1% | Blocks 0.3 m, grinding 5% |
+|---:|---:|---:|---:|---:|---:|
+| 17 | 17 | 21 | 23 | 28 | **9** |
+
+**Is that much rain possible?**
+
+| | Storm river, 300,000 m3/s | Seen on Earth |
+|---|---|---|
+| Moisture needed | 300 million kg/s | One average Pacific "atmospheric river" carries 470 million, give or take 200 (Ralph et al. 2017) |
+| Heat released | 7 x 10^14 W | One average hurricane: 6 x 10^14 W (NOAA) |
+| Cooling of the whole ocean, over 48 years | about 0.2 C | |
+| Rain in one year | 26 m over 366,000 km2 | **26.5 m, at one gauge,** Cherrapunji 1860-61 |
+| Rain, long-term average | 26 m (9 at the helpful end) | **8-13 m in the wettest region,** Choco, Colombia |
+| How long | 48 years without a break | **Days, for one storm** |
+
+So the water and the energy are within nature's reach: about one large storm's worth. **What is OUT-OF-RANGE is one such storm, wrung dry over one basin, for decades.**
+
+**What counts against it**
+- **The climate is not shown.** Creationist modelling of a warm ocean gave 2-4 times more rain at Yosemite (Vardiman & Brewer 2010). This needs roughly 25-75 times what the basin gets today.
+- **The rain must not fade early.** Starting at 300,000 m3/s and fading over 100 years, the cut stops 11 miles short of Lees Ferry. Fading over 50 years, it gets halfway.
+- **The valley comes back.** A rain-fed lake leaves by its lowest exit. Telegraph Flat is at 1,715 m, and this flow stands 11-22 m deep in the outlet, so the valley floor must be below about 1,690-1,705 m. The runs used 1,710. We have no evidence for the valley.
+- **Side effects are not modelled.** So much rain would also cut side canyons and strip the plateau. That may suit the Gulf sediment, which matches the whole plateau's erosion, or it may demand more erosion than we see.
+- The missing boulder bed (8.7) is not helped.
+
+**Verdict: the best water lead so far, not a solution.** It trades three needs that nothing meets (a store, a rim, a brake) for one extreme climate and one missing valley. **Either could be looked for.**
 
 ---
 
@@ -762,6 +847,14 @@ If the other exits are open, only 3-9 percent ever uses our valley, however much
 - Area of Nevada, 286,000 km2: from memory.
 - Terrain Tiles, public elevation data on AWS (USGS 3DEP and others), used for the bigger catchments. https://registry.opendata.aws/terrain-tiles/
 
+- Ralph et al. 2017, moisture carried by atmospheric rivers, *J. Hydrometeorology* 18. **Search summary only.** https://doi.org/10.1175/JHM-D-17-0036.1
+- Hurricane heat release, NOAA Hurricane FAQ D7. **Search summary only.** https://www.aoml.noaa.gov/hrd/tcfaq/D7.html
+- Greatest 12-month rainfall, 26.47 m, World Meteorological Organization. **Search summary only.** https://wmo.int/asu-map?map=Rain_043
+- Poveda & Mesa 2000, Choco rainfall, *Geophys. Res. Lett.* 27:1675. **Search summary only.** https://doi.org/10.1029/1999GL006091
+- Vardiman & Brewer 2010, warm ocean and Yosemite, *Answers Research Journal* 3:23-36. **Search summary only.** https://www.icr.org/article/ice-age-yosemite-national-park
+- O'Connor et al. 1994, old floods near Lees Ferry, *Journal of Geology* 102:1-9. **Search summary only.** https://pubs.usgs.gov/publication/70017874
+- Drainage area at the Grand Canyon gauge (366,000 km2), ocean mass and heat capacity, and today's basin rainfall (about 0.35 m a year): from memory, to verify.
+
 **Earlier list, to be verified before use:**
 
 - Austin, S.A. (ed.), *Grand Canyon: Monument to Catastrophe*, Institute for Creation Research, 1994.
@@ -779,6 +872,7 @@ If the other exits are open, only 3-9 percent ever uses our valley, however much
 | Assumed, not measured | Where it matters |
 |---|---|
 | Amount and drain time of the Flood water `[F]` | Everything |
+| Storm river: steady rain for decades, OUT-OF-RANGE in area and duration; a valley across the Kaibab below about 1,700 m `[F]` | 8.13 |
 | Plucking rate from one short flood, held for years `[D]`, OUT-OF-RANGE in duration | 8.8 |
 | Grinding of 2 percent per km for 0.65 m boulders `[D]`, extrapolated from pebbles | 8.3 |
 | Small falls along the rapids and in the limestone `[F]` | 8.4, 8.6 |
@@ -796,6 +890,7 @@ Sources cited in Sections 8.7 and 8.8 give radiometric or exposure ages. Only th
 |----------|-----------------------|
 | May Flood water keep draining across the plateau for years after Day 371 (Genesis 8:14)? | **Decided 2026-12-23: yes** `[A]`. Genesis 8:14 is read as describing the land around Ararat, not the whole earth |
 | Lake source: Scenario A (Flood runoff), B (Ice Age meltwater), or both as comparison runs? | Both, run separately |
+| Which water case should lead: the draining flood (working example) or the storm river of 8.13? | Keep both; the draining flood stays the working example |
 | Include Grand Lake as a second, upstream lake? | Yes, optional toggle, off by default |
 | Length of the intense-flow phase? | **Decided 2026-12-23: years to decades** (success measured at 100 years) |
 | If a Gate 0 check fails, should the model still run and illustrate the scenario, with the failure shown prominently on every output? | Yes, run it, with the FAIL and OUT-OF-RANGE labels on all outputs |

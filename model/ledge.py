@@ -20,7 +20,7 @@ Paces for the ledge, from Ricobayo after its waterfall stalled, as shares of the
   0.04 - 0.08  all rock removed, down and sideways included: (302,561 + 687,857 m3)/630 days against 369,300 m3/166 days in the first season, times that season's 0.06-0.11
   0.06 / 0.11  the first season itself
 'counter' leaves out the holding-up and never cuts the ledge: the reviewer's counter-test."""
-import json, sys, numpy as np
+import functools, json, sys, numpy as np
 import model.coupled_notch as c, model.water_ledger as w, model.phase2_headcut as h, model.limestone as L, model.grind as gr
 from model.basement import KNOWN, rest
 G, YR, DAY, MI, TAN = c.G, c.YR, c.DAY, c.MI, c.TAN
@@ -32,24 +32,29 @@ def load():
     for a, b in L.BASEMENT:                                    # stations just outside the outcrop read as 'none': use the nearest station inside
         q = np.where((mb >= a) & (mb <= b))[0]; g = q[~bad[q]]; t[q] = t[g[np.abs(q[:, None]-g[None]).argmin(1)]]
     TOP = np.where(np.any([(mb >= a) & (mb <= b) for a, b in L.BASEMENT], axis=0), np.maximum(t, c.R["bed"]), c.R["bed"])
+@functools.lru_cache(maxsize=8)
+def table(kind, *a): return kind(*a)          # same inputs, same table
 def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., grind=None, bury=True, keep=False, track=None, **k):
     """slow: list of (from mile, to mile) where the basement is left as a ledge."""
-    p = {**L.BASE, "land": "today", "VF": 6e14, **k}; R = c.R; x, rim, bed = R["x"], R["rim"], R["bed"]; n = len(x); Lc = x[-1]; DX = c.DX; mb = (x-x[c.NM-1])/MI; ni = np.arange(n); z = c.surface({**c.BASE, "land": p["land"]}); D = L.D; cap = [c.Cap(p["alpha"], p["D"], s, p["split"]) for s in (R["Sm"], R["Sb"])]; Pcb = Pcb or p["Pc"]
+    p = {**L.BASE, "land": "today", "VF": 6e14, **k}; R = c.R; x, rim, bed = R["x"], R["rim"], R["bed"]; n = len(x); Lc = x[-1]; DX = c.DX; mb = (x-x[c.NM-1])/MI; ni = np.arange(n); z = c.surface({**c.BASE, "land": p["land"]}); D = L.D; cap = [table(c.Cap, p["alpha"], p["D"], float(s), p["split"]) for s in (R["Sm"], R["Sb"])]; Pcb = Pcb or p["Pc"]
     own = np.zeros(n, bool)
     for a, b in slow: own |= (mb >= a) & (mb <= b)
     grade = grade*np.where(ni < c.NM, R["Sm"], R["Sb"])
     lev = np.where(own, TOP, bed); own &= lev > bed+1; held = lev.copy()      # lev: rock standing now. held: what the main fall left, never cleared, so a step's height is not blended with rock it has already cut
     edge = np.flatnonzero(np.diff(np.r_[0, own.astype(int), 0])); ends = [(int(a), int(b)-1) for a, b in zip(edge[::2], edge[1::2])]; ends.sort(key=lambda e: -e[1])       # (upstream node, downstream node) of each ledge
     steps = [dict(X=min(e[1]*DX+DX, Lc), end=(ends[i+1][1]*DX+DX if i+1 < len(ends) else 0.), live=False, t=None) for i, e in enumerate(ends)]
-    area = lambda i, l: float(np.interp(l, c.LEV, R["A"][i])); y = L.start(p["shape"], p["top"], p["end"]); y0 = y.copy(); ny = len(y); F = np.zeros(ny); dec = np.exp(-p["alpha"]*DX/1000); Sg = np.logspace(-6, 0, 240); X = Lc; t = rock = 0.; C, ZL = [0.], [y[0]]; lake = lees = ledge_t = crest_t = tele_t = None; up_ = np.maximum.accumulate(z); ic = x[np.argmax(z > 2200)]; it = x[np.argmax(up_ > 1759)]; why = "time"; Fc = 0.; seen = n; left3 = None; worn = np.zeros(n); tools = np.zeros(n); lead = []; buried = [0., 0.]; ground = 0.
+    area = lambda i, l: float(np.interp(l, c.LEV, R["A"][i])); y = L.start(p["shape"], p["top"], p["end"]); y0 = y.copy(); ny = len(y); F = np.zeros(ny); dec = np.exp(-p["alpha"]*DX/1000); Sg = np.logspace(-6, 0, 240); X = Lc; t = rock = 0.; C, ZL = [0.], [y[0]]; lake = lees = ledge_t = crest_t = tele_t = None; up_ = np.maximum.accumulate(z); ic = x[np.argmax(z > 2200)]; it = x[np.argmax(up_ > 1759)]; why = "time"; Fc = 0.; seen = n; left3 = None; worn = np.zeros(n); tools = np.zeros(n); lead = []; buried = [0., 0.]; ground = 0.; below = True
     while True:
         Q = p["Qin"]+p["VF"]/p["tau"]*np.exp(-t/p["tau"])*(p["share"] if lake else 1); W = min(p["a"]*np.sqrt(Q), p["Wmax"]); q = Q/W; hc = (q*q/G)**(1/3); on = 9.81*q >= p["Pc"]; onb = 9.81*q >= Pcb; Rp = min(p["M"]*h.K*max(9810*hc-h.b.TAU_C, 0), p["Rcap"]/DAY); lim = float(w.sand(q, R["Sb"], p["d"]))/p["sandy"]*Q
         # --- below the cliffs: unchanged from model/limestone.py (small falls everywhere)
-        S = np.zeros(ny); S[:-1] = np.maximum((y[:-1]-y[1:])/DX, 0); qc = np.maximum.accumulate(w.boulders(q, Sg, p["D"]))*W; cy = lambda s: np.interp(s, Sg, qc); B = W+2*(y0-y)/TAN; Fin = np.r_[Fc*p["burden"], F[:-1]]*dec; mk = p["Dcoarse"]*B*DX; lo, hi = np.zeros(ny), np.ones(ny)
-        for _ in range(9): m = (lo+hi)/2; g = cy((1-m)*S) > Fin+m*S*Rp*mk; lo = np.where(g, m, lo); hi = np.where(g, hi, m)
-        E = np.where((S > 0) & (y > D["bed"]+.01) & on & (p["falls"] != "none"), lo*S*Rp, 0); rd = float((E*B).sum()*DX)
-        if rd > lim: E *= lim/rd; rd = lim
-        F = np.minimum(Fin+E*mk, cy(S)); sand = max(lim-rd, 0); Fc = 0.
+        if below and (not on or p["falls"] == "none" or not (y > D["bed"]+.01).any()): below = False; E = np.zeros(ny); rd = 0.       # nothing left to cut there, now or later: skip the sum
+        if below:
+            S = np.zeros(ny); S[:-1] = np.maximum((y[:-1]-y[1:])/DX, 0); qc = np.maximum.accumulate(w.boulders(q, Sg, p["D"]))*W; cy = lambda s: np.interp(s, Sg, qc); B = W+2*(y0-y)/TAN; Fin = np.r_[Fc*p["burden"], F[:-1]]*dec; mk = p["Dcoarse"]*B*DX; lo, hi = np.zeros(ny), np.ones(ny)
+            for _ in range(9): m = (lo+hi)/2; g = cy((1-m)*S) > Fin+m*S*Rp*mk; lo = np.where(g, m, lo); hi = np.where(g, hi, m)
+            E = np.where((S > 0) & (y > D["bed"]+.01) & on & (p["falls"] != "none"), lo*S*Rp, 0); rd = float((E*B).sum()*DX)
+            if rd > lim: E *= lim/rd; rd = lim
+            F = np.minimum(Fin+E*mk, cy(S))
+        sand = max(lim-rd, 0); Fc = 0.
         def front(X, top, low, extra, v, bcap):
             """Speed of one step standing at X: rock from level 'low' to 'top', against its own drop, the shared sand capacity and the boulders already in the river."""
             i = min(int(X/DX), n-2); u = X/DX-i; A = max((1-u)*(area(i, top[0])-area(i, low[0]))+u*(area(i+1, top[1])-area(i+1, low[1])), 1.); HH = max((1-u)*(top[0]-low[0])+u*(top[1]-low[1])-extra-p["face"], 60.); cp = cap[0 if X < x[c.NM-1] else 1]; lo, hi = 0., 1.
