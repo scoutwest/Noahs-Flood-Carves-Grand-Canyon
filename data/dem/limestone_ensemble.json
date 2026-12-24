@@ -1,0 +1,6 @@
+{
+ "setup": "300,000-1,000,000 km3, all rock from the rim, limestone included, falls everywhere, no breakage; ranges as one_drop.ens",
+ "runs": 120,
+ "reach_lake": 15,
+ "both_canyons": 11
+}

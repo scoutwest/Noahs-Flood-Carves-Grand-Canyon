@@ -18,5 +18,6 @@
 | toutle_wri83_4197.pdf | USGS WRI 83-4197, Toutle River |
 | The Colorado Plateau as a Virtual Laboratory for Mobile Games for.pdf | Bursztyn 2015, Utah State University dissertation, rock strength (App. D); https://digitalcommons.usu.edu/etd/4449/ |
 | (not kept; public at pubs.usgs.gov/of/1989/0463) | Roller 1989, USGS Open-File Report 89-463, joints in the Redwall |
+| (not kept; links in the main document, Section 11) | Gili et al. 2016; House et al. 2008; Howard et al. 2013; Crow et al., Lava Dams |
 | review_dec2026/ | Anton et al. 2015 (Ricobayo gorge); Lamb & Fonstad 2010; Lamb et al. 2008, 2014; Dorsey 2010; Dorsey & Lazear 2011 poster; Pells et al. (Copeton Dam spillway); UC Davis chapter on Grand Canyon lava dams. Links in the main document, Section 11 |
 | Journal of Geophysical Research ... Attal ... .pdf | Attal & Lave 2009, pebble abrasion during fluvial transport; https://doi.org/10.1029/2009JF001328 |

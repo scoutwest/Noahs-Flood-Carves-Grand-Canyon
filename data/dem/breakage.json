@@ -1,0 +1,103 @@
+{
+ "impact_m_s": {
+  "fall 9 m": {
+   "year 0": 1.8,
+   "year 3": 2.4,
+   "year 6": 3.2,
+   "year 9": 4.1
+  },
+  "fall 20 m": {
+   "year 0": 3.9,
+   "year 3": 5.2,
+   "year 6": 6.7,
+   "year 9": 8.4
+  },
+  "fall 30 m": {
+   "year 0": 5.8,
+   "year 3": 7.6,
+   "year 6": 9.6,
+   "year 9": 11.7
+  },
+  "fall 54 m": {
+   "year 0": 10.1,
+   "year 3": 12.8,
+   "year 6": 15.6,
+   "year 9": 18.4
+  }
+ },
+ "impact_drag_check_54m_year0": {
+  "0.4": 16.5,
+  "0.8": 10.1,
+  "1.5": 5.7
+ },
+ "canyon_lake_8m_fall": [
+  11.7,
+  9.5
+ ],
+ "median_size_after_0-6_falls": {
+  "strict": [
+   0.65,
+   0.65,
+   0.6,
+   0.56,
+   0.53,
+   0.52,
+   0.51
+  ],
+  "extended": [
+   0.65,
+   0.65,
+   0.6,
+   0.54,
+   0.48,
+   0.36,
+   0.31
+  ]
+ },
+ "model_inputs": {
+  "strict": {
+   "D": 0.65,
+   "split": 2.9e-06
+  },
+  "extended": {
+   "D": 0.65,
+   "split": 8.9e-06
+  }
+ },
+ "least_km3_both_canyons_limestone_included": {
+  "valley": {
+   "no breakage": 450000.0,
+   "strict": 450000.0,
+   "extended": 450000.0
+  },
+  "from rim": {
+   "no breakage": 470000.0,
+   "strict": 470000.0,
+   "extended": 470000.0
+  },
+  "from rim, no falls in limestone": {
+   "no breakage": 670000.0,
+   "strict": 670000.0,
+   "extended": 670000.0
+  },
+  "from rim, plucking 0.3": {
+   "no breakage": 840000.0,
+   "strict": 840000.0,
+   "extended": 840000.0
+  },
+  "from rim, grinding 1%": {
+   "no breakage": 840000.0,
+   "strict": 840000.0,
+   "extended": 840000.0
+  },
+  "from rim, drains over 2 yr": {
+   "no breakage": 470000.0
+  },
+  "from rim, drains over 10 yr": {
+   "no breakage": 500000.0
+  },
+  "from rim, drains over 15 yr": {
+   "no breakage": 530000.0
+  }
+ }
+}

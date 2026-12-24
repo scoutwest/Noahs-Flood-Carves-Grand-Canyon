@@ -4,8 +4,8 @@ Second gorge: Ricobayo spillway, Spain, 1934-39 (Anton et al. 2015): jointed gra
  1. its retreat, with idle time counted, is applied to the lava dams directly (per unit width the Colorado carries as much water or more);
  2. it tests the plucking law behind model/one_drop.py.
 Dams (heights, volumes: Dalrymple & Hamblin 1998): length = the wedge, full height at the vents and thinning to nothing downstream, that holds the
-published volume in today's canyon. RESULT: the waterfall can retreat in time, but the river cannot carry the blocks unless they are about 0.15 m or less.
-From memory, to verify: the river's flow (2,200 m3/s for 60 days, 270 the rest) and the cooling rule (0.0115 yr x thickness in m squared)."""
+published volume in today's canyon. RESULT: the waterfall can retreat in time, but the river cannot carry the blocks unless they are about 0.1 m or less.
+From memory, to verify: the cooling rule (0.0115 yr x thickness in m squared)."""
 import json, numpy as np, rasterio
 from scipy.spatial import cKDTree
 import model.one_drop as o, model.phase2_headcut as h
@@ -41,10 +41,10 @@ def length(Hd, V, sec):
     for _ in range(30): m = (lo+hi)/2; lo, hi = (m, hi) if vol(m*1e3) < V else (lo, m)
     return (lo+hi)/2
 
-def carry(Hd, alpha, D, W=100., Sb=.0015):
-    """Rock carried per year (km3): snowmelt flood 2,200 m3/s for 60 days, 270 m3/s the rest (18.5 km3/yr); and at a steady 586 m3/s."""
-    f = lambda Q: float(o.ramp(Q/W, alpha, Hd, D, Sb, 400, 20, 40)[0])*W
-    return (f(2200)*60+f(270)*305)*DAY/1e9, f(586)*YR/1e9
+def carry(alphas, Ds, W=100., Sb=.0015):
+    """Rock carried per year (km3), dam x grinding x block size, over the measured pre-dam daily flows (USGS gauge 09402500, 1922-62)."""
+    B = json.load(open("data/dem/gauge_grand_canyon_predam.json"))["bins"]; H = [v[0] or 300. for v in DAMS.values()]; q = np.array([b["flow_m3_s"] for b in B])/W; s = np.array([b["share_of_days"] for b in B])
+    g = np.meshgrid(q, alphas, H, Ds, indexing="ij"); f = o.ramp(g[0], g[1], g[2], g[3], Sb, 200, 12, 32)[0]*W*YR/1e9; return np.tensordot(s, f, 1).transpose(1, 0, 2)
 
 if __name__ == "__main__":
     fill = json.load(open("data/dem/one_drop.json"))["lava_fill_years"]; sec = sections(); out = dict(ricobayo=ricobayo(), dams={}); rc = out["ricobayo"]
@@ -54,5 +54,6 @@ if __name__ == "__main__":
         out["dams"][n] = dict(height=Hd, volume=round(V, 2), length_km=round(L, 1), fill_yr=fill[n][1], cool_yr_if_dry=round(.0115*thick**2*nf), **{"retreat_yr_"+k: round(L*1e3/r) for k, r in RATE.items()})
     d = out["dams"].values(); out["sum"] = {k: round(sum(r[k] for r in d)) for k in next(iter(d)) if k != "height"}
     # Years to carry all 22 km3 away. Above about 0.2 m the blocks hardly move and the figure only means "never".
-    out["carry_yr_by_block_and_grinding"] = {f"{D} m": {f"{al*100:g}%/km": (lambda t: float(f"{t:.2g}") if t < 1e5 else "never")(sum((V or VMISS)/carry(H or 300, al, D)[0] for H, V, _, _ in DAMS.values())) for al in (.005, .01, .02, .05)} for D in (.05, .1, .15, .2, .3)}
+    AL, DS = (.005, .01, .02, .05), (.05, .1, .15, .2, .3); yr = (np.array([v[1] or VMISS for v in DAMS.values()])[:, None, None]/np.maximum(carry(AL, DS), 1e-12)).sum(0)
+    out["carry_yr_by_block_and_grinding"] = {f"{D} m": {f"{al*100:g}%/km": float(f"{yr[i, j]:.2g}") if yr[i, j] < 1e5 else "never" for i, al in enumerate(AL)} for j, D in enumerate(DS)}
     print(json.dumps(out, indent=1)); json.dump(out, open("data/dem/lava_dams.json", "w"), indent=1)

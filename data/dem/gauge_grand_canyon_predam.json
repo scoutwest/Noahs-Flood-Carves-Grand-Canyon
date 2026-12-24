@@ -1,0 +1,100 @@
+{
+ "source": "USGS 09402500 Colorado River near Grand Canyon, daily mean flow, 1922-10-01 to 1962-12-31, https://waterdata.usgs.gov",
+ "days": 14702,
+ "mean_m3_s": 477.6,
+ "max_m3_s": 3511,
+ "bins": [
+  {
+   "flow_m3_s": 28.0,
+   "share_of_days": 6.8e-05
+  },
+  {
+   "flow_m3_s": 34.0,
+   "share_of_days": 6.8e-05
+  },
+  {
+   "flow_m3_s": 42.9,
+   "share_of_days": 0.000476
+  },
+  {
+   "flow_m3_s": 54.6,
+   "share_of_days": 0.002653
+  },
+  {
+   "flow_m3_s": 68.1,
+   "share_of_days": 0.003605
+  },
+  {
+   "flow_m3_s": 83.4,
+   "share_of_days": 0.01544
+  },
+  {
+   "flow_m3_s": 103.9,
+   "share_of_days": 0.029928
+  },
+  {
+   "flow_m3_s": 130.0,
+   "share_of_days": 0.065773
+  },
+  {
+   "flow_m3_s": 159.8,
+   "share_of_days": 0.153585
+  },
+  {
+   "flow_m3_s": 195.4,
+   "share_of_days": 0.172289
+  },
+  {
+   "flow_m3_s": 242.7,
+   "share_of_days": 0.116855
+  },
+  {
+   "flow_m3_s": 302.7,
+   "share_of_days": 0.072847
+  },
+  {
+   "flow_m3_s": 375.9,
+   "share_of_days": 0.062985
+  },
+  {
+   "flow_m3_s": 469.0,
+   "share_of_days": 0.049721
+  },
+  {
+   "flow_m3_s": 584.4,
+   "share_of_days": 0.043463
+  },
+  {
+   "flow_m3_s": 724.0,
+   "share_of_days": 0.038294
+  },
+  {
+   "flow_m3_s": 900.6,
+   "share_of_days": 0.035029
+  },
+  {
+   "flow_m3_s": 1124.2,
+   "share_of_days": 0.037206
+  },
+  {
+   "flow_m3_s": 1386.9,
+   "share_of_days": 0.036186
+  },
+  {
+   "flow_m3_s": 1734.8,
+   "share_of_days": 0.029248
+  },
+  {
+   "flow_m3_s": 2125.5,
+   "share_of_days": 0.020541
+  },
+  {
+   "flow_m3_s": 2630.1,
+   "share_of_days": 0.011223
+  },
+  {
+   "flow_m3_s": 3198.3,
+   "share_of_days": 0.002517
+  }
+ ]
+}

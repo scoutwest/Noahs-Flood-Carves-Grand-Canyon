@@ -1,4 +1,4 @@
-"""Joint spacing of the canyon's rock, and the plucking threshold it gives (spec Section 8.6).  <1 s: python -m model.joints
+"""Joint spacing of the canyon's rock, and the plucking threshold it gives (main document, Section 8.4).  <1 s: python -m model.joints
 Spacing scores: Bursztyn 2015 (Utah State dissertation), Appendix D Table 1C, one score per outcrop, read from the scanned pages at high magnification.
 Key (Selby 1980, as reproduced by Simon et al. 2015, Table 2): 30 = over 3 m, 28 = 1-3 m, 21 = 0.3-1 m, 15 = 0.05-0.3 m, 8 = under 0.05 m.
 Compressive strengths: same source, Table 1B means. Threshold: Annandale index, model/erodibility.py."""

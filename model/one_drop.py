@@ -16,10 +16,10 @@ import model.water_ledger as w, model.phase2_headcut as h
 G, YR, MI = 9.81, h.YR, h.MI
 LQ, LA, LH, LD = np.linspace(np.log(3), np.log(6000), 15), np.linspace(np.log(.002), np.log(.05), 9), np.linspace(np.log(60), np.log(1700), 9), np.linspace(np.log(.3), np.log(2), 6)
 
-def ramp(q, al, H, D, Sb, n=100, it=6, bis=24):
-    """Boulder flux (m2/s) and slope at the head of rapids that spend drop H (m) above river grade Sb."""
+def ramp(q, al, H, D, Sb, n=100, it=6, bis=24, split=0.):
+    """Boulder flux (m2/s) and slope at the head of rapids that spend drop H (m) above river grade Sb. split: extra fining per m by breakage at falls (model/breakage.py), no mass lost."""
     q, al, H, D = (np.asarray(v, float)[..., None] for v in (q, al, H, D)); y = np.linspace(0, 12, n); dx = (y[1]-y[0])*1000/al
-    d = D*np.exp(-y/3); hs = (q*d**(1/6)/(8.1*np.sqrt(G)))**.6                          # depth = hs S^-0.3
+    d = D*np.exp(-y*(1/3+split/al)); hs = (q*d**(1/6)/(8.1*np.sqrt(G)))**.6                          # depth = hs S^-0.3
     def slope(qb):
         S = np.full(np.broadcast(q, y).shape, .01); e = (qb*np.exp(-y)/(5.7*np.sqrt(1.65*G*d**3)))**(2/3)
         for _ in range(it): S = ((e+.15*S**.25)*1.65*d/hs)**(1/.7)

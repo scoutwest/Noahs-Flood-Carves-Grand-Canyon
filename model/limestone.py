@@ -1,4 +1,4 @@
-"""Can the flood cut down through the limestone lake floor below the cliffs in time?  (main document, Section 8.10)  ~1 min, 6 processes: python -m model.limestone   ("least" instead finds the least water per case, ~1 min)
+"""Can the flood cut down through the limestone lake floor below the cliffs in time?  (main document, Section 8.6)  ~1 min, 6 processes: python -m model.limestone   ("least" instead finds the least water per case, ~1 min)
 
 model/coupled_notch.py (given water, no notch) with the route carried on past the Grand Wash Cliffs to Laughlin, 135 miles. The level the main fall lands on is now an output.
   start     limestone floor at 900 m at the cliffs (measured cap of Grapevine Mesa: 840-930 m). Farther down the old surface is NOT known: three shapes.
@@ -22,9 +22,9 @@ def start(shape, top, end):
     elif shape == "flat": k = np.clip((mi-286)/(mi[-1]-286), 0, 1); z = top-(top-e)*k                         # lake floor level as far as the head of Black Canyon
     else: z = np.minimum(np.where(mi < 232, top, D["med"]), top); z[-1] = e; z = np.maximum.accumulate(z[::-1])[::-1]     # today's middle ground within 5 km, hollows filled
     return np.maximum(z, bed)
-BASE = dict(VF=4e14, tau=5*YR, land="valley", shape="straight", top=900., end=0., falls="all", soft=0., cap=0., softmi=999., burden=1., Dcoarse=.36, M=1., a=3., Pc=930., alpha=.02, face=54., D=.65, d=3e-4, coarse=.36, sandy=.40, Qin=100., Wmax=5000., share=.8, cfl=.5, tmax=60.)
+BASE = dict(VF=4e14, tau=5*YR, land="valley", shape="straight", top=900., end=0., falls="all", soft=0., cap=0., softmi=999., burden=1., Dcoarse=.36, M=1., a=3., Pc=930., alpha=.02, face=54., D=.65, split=0., d=3e-4, coarse=.36, sandy=.40, Qin=100., Wmax=5000., share=.8, cfl=.5, tmax=60.)
 def run(**k):
-    p = {**BASE, **k}; R = c.R; x, rim = R["x"], R["rim"]; n = len(x); Lc = x[-1]; col = np.arange(n); z = c.surface({**c.BASE, "land": p["land"]}); cap = [c.Cap(p["alpha"], p["D"], s) for s in (R["Sm"], R["Sb"])]
+    p = {**BASE, **k}; R = c.R; x, rim = R["x"], R["rim"]; n = len(x); Lc = x[-1]; col = np.arange(n); z = c.surface({**c.BASE, "land": p["land"]}); cap = [c.Cap(p["alpha"], p["D"], s, p["split"]) for s in (R["Sm"], R["Sb"])]
     y = start(p["shape"], p["top"], p["end"]) if p["top"] else D["bed"].copy(); y0 = y.copy(); ny = len(y); F = np.zeros(ny); dec = np.exp(-p["alpha"]*c.DX/1000); Sg = np.logspace(-6, 0, 240); X = Lc; t = rock = rockd = 0.; C, ZL, T = [0.], [y[0]], [0.]; split = None; why = "time"; Fc = 0.; cut = {}
     while True:
         Q = p["Qin"]+p["VF"]/p["tau"]*np.exp(-t/p["tau"])*(p["share"] if split else 1); W = min(p["a"]*np.sqrt(Q), p["Wmax"]); q = Q/W; hc = (q*q/G)**(1/3); on = 9.81*q >= p["Pc"]; Rp = p["M"]*h.K*max(9810*hc-h.b.TAU_C, 0); lim = float(w.sand(q, R["Sb"], p["d"]))/p["sandy"]*Q
