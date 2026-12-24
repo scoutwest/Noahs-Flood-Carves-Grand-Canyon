@@ -32,6 +32,7 @@ Companion to [Noah's Flood Carves Grand Canyon](<Noah's Flood Carves Grand Canyo
 | Boulders 1 m across | 11X | Joints in these rocks are mostly 0.3-1 m apart | Boulder counts below the cliffs showing larger blocks |
 | 300,000 km3 as enough water | 11Y | It reaches the lake but stops a third of the way up Marble Canyon | Marble Canyon shown to be older than the rest, or cut some other way |
 | One wide fill radius (8 km) for the old surface at Marble Canyon | `model/marble.py` | It bridges to the Vermilion Cliffs and puts the rim beside Navajo Bridge 560 m too high | None; it is a mapping error |
+| Log jams or a slowly falling sea as the brake on the water | 11Z | Logs would have to slow the water about 250 times and seal every other pass; a slow sea drowns the waterfall | Proof that the plateau then had a high, closed rim with one narrow outlet |
 | Lava dams solved by fast waterfall retreat alone | Main document, 8.6 | The river cannot carry blocks larger than about 0.15 m | Measured block sizes in the dam remnants of 0.15 m or less |
 | Original output plan, folder layout and milestones | 8-10 below | Overtaken by events | Resume when animations are wanted |
 
@@ -1486,6 +1487,34 @@ The lake burst is not a conflict: 1.4-2.7 million m3/s, 90 percent drained in 3-
 4. **A second gorge with a known retreat rate.** The plucking rate is now the input that matters most after grinding.
 5. **Bidahochi elevations** from the geologic maps, to confirm item 6 of 8.6.
 6. Extend to Marble Canyon. Grinding rates for metre-size and cherty limestone are still needed.
+
+## 11Z. What could hold the water back? Runoff, log jams and a falling sea (2026-12-23)
+
+Ideas from Ray: Flood runoff from the surrounding states, jams of fallen trees, and trees held upright by rocks in their roots. Code: `model/drain_logs.py`, `model/falling_sea.py`. Results: `data/dem/drain_logs.json`, `data/dem/falling_sea.json`.
+
+**Setup.** Today's land with canyons filled in, a valley 5 km wide with its floor at 1,710 m, and water standing at 3,000 m (about 228,000 km3) or 3,650 m (about 392,000 km3). Only water passing the valley after the outside has dropped below 1,710 m counts as useful, because before that there is no waterfall.
+
+| Case | Useful water, km3 | Time for 63% to pass, yr | Miles cut, of 223.5 to the lake |
+|---|---:|---:|---:|
+| 3,000 m, sea gone at once, no logs | 20,000 | 0.01 | 6 |
+| 3,000 m, sea falls in 0.6 yr (Days 150-371) | 3,400 | 0.04 | 1.5 |
+| 3,000 m, sea falls in 5 yr | 740 | 0.05 | 0.2 |
+| 0.6 yr, logs slow every exit 10 times | 8,600 | 0.3 | 4 |
+| 0.6 yr, other passes sealed, our valley slowed 10 times | 79,000 | 0.2 | 45 |
+| 3,650 m, 0.6 yr, others sealed, valley slowed 10 times | 109,000 | 0.2 | 56 |
+| Same, valley slowed 50 times | 289,000 | 0.9 | 186 |
+| **Same, valley slowed 250 times** | **367,000** | **4.6** | **223.5, reaches the lake** |
+| Same 250 times at every exit, none sealed | 17,000 | 3.4 | 3 |
+
+**What it shows**
+- A slowly falling sea makes things worse. The plateau's water goes down with it, and little is left when the waterfall can start.
+- Sealing the other passes matters as much as slowing the valley. About 2,600 km of the rim is below 3,000 m today.
+- Logs on their own cannot do either. The basin's share is about 11 billion trees, or 2 km3 of wood. Rooted trees resting on the bed are swept away at about 1-4 m/s; the valley would run at 27 m/s when 300 m deep.
+- No published share of upright logs was found. Coffin's 1987 sonar estimate of 19,500 upright stumps (search summary only), over about a million logs (from memory), is about 2 percent.
+
+**Correction.** The main document said the water would drain to a few metres deep in about a year. Most of it leaves much sooner: 63 percent in about a week.
+
+**Limits.** Level pool; today's land; the modelled basin is 266,000 km2, about a quarter less than the real drainage area. Tree numbers are rough and from memory. Marble Canyon is not included in the miles cut.
 
 ## 14. Gate Log
 

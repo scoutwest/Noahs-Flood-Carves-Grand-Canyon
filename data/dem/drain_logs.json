@@ -1,0 +1,307 @@
+{
+ "basin_km2": 265600,
+ "exits": {
+  "1720": {
+   "km_of_rim_below": 0,
+   "water_km3": 0
+  },
+  "1750": {
+   "km_of_rim_below": 0,
+   "water_km3": 1879
+  },
+  "1800": {
+   "km_of_rim_below": 12,
+   "water_km3": 5515
+  },
+  "1900": {
+   "km_of_rim_below": 33,
+   "water_km3": 14720
+  },
+  "2000": {
+   "km_of_rim_below": 55,
+   "water_km3": 26364
+  },
+  "2200": {
+   "km_of_rim_below": 449,
+   "water_km3": 56644
+  },
+  "2500": {
+   "km_of_rim_below": 1261,
+   "water_km3": 114530
+  },
+  "3000": {
+   "km_of_rim_below": 2578,
+   "water_km3": 228113
+  }
+ },
+ "lowest_other_passes": [
+  [
+   1759,
+   37.08,
+   -112.18
+  ],
+  [
+   1854,
+   36.2,
+   -111.8
+  ],
+  [
+   2002,
+   35.67,
+   -111.88
+  ],
+  [
+   2062,
+   34.2,
+   -110.04
+  ],
+  [
+   2063,
+   35.92,
+   -107.42
+  ],
+  [
+   2112,
+   37.4,
+   -112.16
+  ],
+  [
+   2153,
+   35.06,
+   -111.7
+  ],
+  [
+   2157,
+   34.3,
+   -110.4
+  ]
+ ],
+ "drain": {
+  "1800 m, no logs": {
+   "water_km3": 5515,
+   "by_valley_km3": 4968,
+   "share": 0.901,
+   "yr_to_63pct": 0.037,
+   "yr_to_90pct": 0.093
+  },
+  "1800 m, all exits 2x": {
+   "water_km3": 5515,
+   "by_valley_km3": 4968,
+   "share": 0.901,
+   "yr_to_63pct": 0.073,
+   "yr_to_90pct": 0.19
+  },
+  "1800 m, all exits 10x": {
+   "water_km3": 5515,
+   "by_valley_km3": 4968,
+   "share": 0.901,
+   "yr_to_63pct": 0.37,
+   "yr_to_90pct": 0.93
+  },
+  "1800 m, other exits sealed": {
+   "water_km3": 5515,
+   "by_valley_km3": 5515,
+   "share": 1.0,
+   "yr_to_63pct": 0.036,
+   "yr_to_90pct": 0.093
+  },
+  "1800 m, others sealed, valley 2x": {
+   "water_km3": 5515,
+   "by_valley_km3": 5515,
+   "share": 1.0,
+   "yr_to_63pct": 0.073,
+   "yr_to_90pct": 0.19
+  },
+  "1800 m, others sealed, valley 10x": {
+   "water_km3": 5515,
+   "by_valley_km3": 5515,
+   "share": 1.0,
+   "yr_to_63pct": 0.36,
+   "yr_to_90pct": 0.93
+  },
+  "1900 m, no logs": {
+   "water_km3": 14720,
+   "by_valley_km3": 9101,
+   "share": 0.618,
+   "yr_to_63pct": 0.026,
+   "yr_to_90pct": 0.079
+  },
+  "1900 m, all exits 2x": {
+   "water_km3": 14720,
+   "by_valley_km3": 9101,
+   "share": 0.618,
+   "yr_to_63pct": 0.052,
+   "yr_to_90pct": 0.16
+  },
+  "1900 m, all exits 10x": {
+   "water_km3": 14720,
+   "by_valley_km3": 9101,
+   "share": 0.618,
+   "yr_to_63pct": 0.26,
+   "yr_to_90pct": 0.79
+  },
+  "1900 m, other exits sealed": {
+   "water_km3": 14720,
+   "by_valley_km3": 14720,
+   "share": 1.0,
+   "yr_to_63pct": 0.028,
+   "yr_to_90pct": 0.077
+  },
+  "1900 m, others sealed, valley 2x": {
+   "water_km3": 14720,
+   "by_valley_km3": 14720,
+   "share": 1.0,
+   "yr_to_63pct": 0.055,
+   "yr_to_90pct": 0.15
+  },
+  "1900 m, others sealed, valley 10x": {
+   "water_km3": 14720,
+   "by_valley_km3": 14720,
+   "share": 1.0,
+   "yr_to_63pct": 0.28,
+   "yr_to_90pct": 0.77
+  },
+  "2000 m, no logs": {
+   "water_km3": 26364,
+   "by_valley_km3": 12243,
+   "share": 0.464,
+   "yr_to_63pct": 0.019,
+   "yr_to_90pct": 0.07
+  },
+  "2000 m, all exits 2x": {
+   "water_km3": 26364,
+   "by_valley_km3": 12243,
+   "share": 0.464,
+   "yr_to_63pct": 0.039,
+   "yr_to_90pct": 0.14
+  },
+  "2000 m, all exits 10x": {
+   "water_km3": 26364,
+   "by_valley_km3": 12243,
+   "share": 0.464,
+   "yr_to_63pct": 0.19,
+   "yr_to_90pct": 0.7
+  },
+  "2000 m, other exits sealed": {
+   "water_km3": 26364,
+   "by_valley_km3": 26364,
+   "share": 1.0,
+   "yr_to_63pct": 0.024,
+   "yr_to_90pct": 0.066
+  },
+  "2000 m, others sealed, valley 2x": {
+   "water_km3": 26364,
+   "by_valley_km3": 26364,
+   "share": 1.0,
+   "yr_to_63pct": 0.048,
+   "yr_to_90pct": 0.13
+  },
+  "2000 m, others sealed, valley 10x": {
+   "water_km3": 26364,
+   "by_valley_km3": 26364,
+   "share": 1.0,
+   "yr_to_63pct": 0.24,
+   "yr_to_90pct": 0.66
+  },
+  "2500 m, no logs": {
+   "water_km3": 114530,
+   "by_valley_km3": 18559,
+   "share": 0.162,
+   "yr_to_63pct": 0.012,
+   "yr_to_90pct": 0.055
+  },
+  "2500 m, all exits 2x": {
+   "water_km3": 114530,
+   "by_valley_km3": 18559,
+   "share": 0.162,
+   "yr_to_63pct": 0.023,
+   "yr_to_90pct": 0.11
+  },
+  "2500 m, all exits 10x": {
+   "water_km3": 114530,
+   "by_valley_km3": 18559,
+   "share": 0.162,
+   "yr_to_63pct": 0.12,
+   "yr_to_90pct": 0.55
+  },
+  "2500 m, other exits sealed": {
+   "water_km3": 114530,
+   "by_valley_km3": 114530,
+   "share": 1.0,
+   "yr_to_63pct": 0.019,
+   "yr_to_90pct": 0.049
+  },
+  "2500 m, others sealed, valley 2x": {
+   "water_km3": 114530,
+   "by_valley_km3": 114530,
+   "share": 1.0,
+   "yr_to_63pct": 0.039,
+   "yr_to_90pct": 0.097
+  },
+  "2500 m, others sealed, valley 10x": {
+   "water_km3": 114530,
+   "by_valley_km3": 114530,
+   "share": 1.0,
+   "yr_to_63pct": 0.19,
+   "yr_to_90pct": 0.49
+  },
+  "3000 m, no logs": {
+   "water_km3": 228113,
+   "by_valley_km3": 19863,
+   "share": 0.087,
+   "yr_to_63pct": 0.01,
+   "yr_to_90pct": 0.053
+  },
+  "3000 m, all exits 2x": {
+   "water_km3": 228113,
+   "by_valley_km3": 19863,
+   "share": 0.087,
+   "yr_to_63pct": 0.021,
+   "yr_to_90pct": 0.11
+  },
+  "3000 m, all exits 10x": {
+   "water_km3": 228113,
+   "by_valley_km3": 19863,
+   "share": 0.087,
+   "yr_to_63pct": 0.1,
+   "yr_to_90pct": 0.53
+  },
+  "3000 m, other exits sealed": {
+   "water_km3": 228113,
+   "by_valley_km3": 228113,
+   "share": 1.0,
+   "yr_to_63pct": 0.019,
+   "yr_to_90pct": 0.045
+  },
+  "3000 m, others sealed, valley 2x": {
+   "water_km3": 228113,
+   "by_valley_km3": 228113,
+   "share": 1.0,
+   "yr_to_63pct": 0.038,
+   "yr_to_90pct": 0.091
+  },
+  "3000 m, others sealed, valley 10x": {
+   "water_km3": 228113,
+   "by_valley_km3": 228113,
+   "share": 1.0,
+   "yr_to_63pct": 0.19,
+   "yr_to_90pct": 0.45
+  }
+ },
+ "trees": {
+  "per_hectare": 403,
+  "basin_billion": 10.7,
+  "wood_km3": 1.9
+ },
+ "speed_that_sweeps_a_rooted_tree_m_s": {
+  "0.5 t net": 0.9,
+  "2 t net": 1.7,
+  "10 t net": 3.8
+ },
+ "valley_speed_m_s": {
+  "50 m deep": 8.3,
+  "100 m deep": 13.2,
+  "300 m deep": 27.4,
+  "800 m deep": 48.1
+ }
+}

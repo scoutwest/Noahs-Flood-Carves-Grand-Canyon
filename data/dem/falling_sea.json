@@ -1,0 +1,147 @@
+{
+ "sea gone at once, no logs": {
+  "start_km3": 228692,
+  "through_valley_km3": 20461,
+  "useful_km3": 20456,
+  "useful_yr_63pct": 0.012,
+  "at_cliffs_km3": 20455,
+  "at_cliffs_yr_63pct": 0.012,
+  "miles_cut": 5.9
+ },
+ "sea falls in 0.6 yr (Day 150-371)": {
+  "start_km3": 228692,
+  "through_valley_km3": 16790,
+  "useful_km3": 3409,
+  "useful_yr_63pct": 0.044,
+  "at_cliffs_km3": 1151,
+  "at_cliffs_yr_63pct": 0.05,
+  "miles_cut": 1.5
+ },
+ "sea falls in 2 yr": {
+  "start_km3": 228692,
+  "through_valley_km3": 16634,
+  "useful_km3": 1661,
+  "useful_yr_63pct": 0.049,
+  "at_cliffs_km3": 0,
+  "miles_cut": 0.6
+ },
+ "sea falls in 5 yr": {
+  "start_km3": 228692,
+  "through_valley_km3": 16604,
+  "useful_km3": 744,
+  "useful_yr_63pct": 0.047,
+  "at_cliffs_km3": 0,
+  "miles_cut": 0.2
+ },
+ "sea falls in 15 yr": {
+  "start_km3": 228692,
+  "through_valley_km3": 16606,
+  "useful_km3": 146,
+  "useful_yr_63pct": 0.018,
+  "at_cliffs_km3": 0,
+  "miles_cut": 0.0
+ },
+ "0.6 yr + logs 2x everywhere": {
+  "start_km3": 228692,
+  "through_valley_km3": 17088,
+  "useful_km3": 4786,
+  "useful_yr_63pct": 0.083,
+  "at_cliffs_km3": 2564,
+  "at_cliffs_yr_63pct": 0.1,
+  "miles_cut": 2.1
+ },
+ "0.6 yr + logs 10x everywhere": {
+  "start_km3": 228692,
+  "through_valley_km3": 17676,
+  "useful_km3": 8591,
+  "useful_yr_63pct": 0.28,
+  "at_cliffs_km3": 6692,
+  "at_cliffs_yr_63pct": 0.36,
+  "miles_cut": 3.9
+ },
+ "5 yr + logs 10x everywhere": {
+  "start_km3": 228692,
+  "through_valley_km3": 16832,
+  "useful_km3": 3721,
+  "useful_yr_63pct": 0.43,
+  "at_cliffs_km3": 1449,
+  "at_cliffs_yr_63pct": 0.5,
+  "miles_cut": 1.0
+ },
+ "0.6 yr + logs seal other passes": {
+  "start_km3": 228692,
+  "through_valley_km3": 228235,
+  "useful_km3": 5622,
+  "useful_yr_63pct": 0.038,
+  "at_cliffs_km3": 1662,
+  "at_cliffs_yr_63pct": 0.049,
+  "miles_cut": 2.5
+ },
+ "5 yr + logs seal other passes": {
+  "start_km3": 228692,
+  "through_valley_km3": 228239,
+  "useful_km3": 754,
+  "useful_yr_63pct": 0.047,
+  "at_cliffs_km3": 0,
+  "miles_cut": 0.2
+ },
+ "0.6 yr + others sealed + valley 10x": {
+  "start_km3": 228692,
+  "through_valley_km3": 228236,
+  "useful_km3": 78577,
+  "useful_yr_63pct": 0.2,
+  "at_cliffs_km3": 61406,
+  "at_cliffs_yr_63pct": 0.21,
+  "miles_cut": 45.1
+ },
+ "everything: 3,650 m, 0.6 yr, others sealed, valley 10x": {
+  "start_km3": 392330,
+  "through_valley_km3": 391618,
+  "useful_km3": 108724,
+  "useful_yr_63pct": 0.19,
+  "at_cliffs_km3": 89022,
+  "at_cliffs_yr_63pct": 0.2,
+  "miles_cut": 56.3
+ },
+ "everything, valley 50x": {
+  "start_km3": 392330,
+  "through_valley_km3": 391562,
+  "useful_km3": 288921,
+  "useful_yr_63pct": 0.94,
+  "at_cliffs_km3": 276728,
+  "at_cliffs_yr_63pct": 0.94,
+  "miles_cut": 185.7
+ },
+ "everything, valley 250x": {
+  "start_km3": 392330,
+  "through_valley_km3": 390703,
+  "useful_km3": 366741,
+  "useful_yr_63pct": 4.6,
+  "at_cliffs_km3": 363470,
+  "at_cliffs_yr_63pct": 4.6,
+  "miles_cut": 223.5
+ },
+ "3,650 m, 0.6 yr, all exits 250x, none sealed": {
+  "start_km3": 392330,
+  "through_valley_km3": 19828,
+  "useful_km3": 16602,
+  "useful_yr_63pct": 3.4,
+  "at_cliffs_km3": 16146,
+  "at_cliffs_yr_63pct": 3.5,
+  "miles_cut": 3.1
+ },
+ "3,650 m, 0.6 yr, others sealed, valley 250x, 5 yr sea": {
+  "start_km3": 392330,
+  "through_valley_km3": 390649,
+  "useful_km3": 238569,
+  "useful_yr_63pct": 4.7,
+  "at_cliffs_km3": 222323,
+  "at_cliffs_yr_63pct": 4.7,
+  "miles_cut": 195.5
+ },
+ "step_check": [
+  8609,
+  8591,
+  8588
+ ]
+}

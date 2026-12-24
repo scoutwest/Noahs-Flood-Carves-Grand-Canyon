@@ -14,7 +14,7 @@
 
 ## 0. Where things stand (2026-12-23, after the fifth review)
 
-**Start here.** Section 8 is the current model. Everything it replaced is kept, word for word, in [Set-aside ideas and lab notebook](<Set-aside ideas and lab notebook.md>), with a table of what would bring each idea back. Section numbers 11A-11Y and 14 refer to that file.
+**Start here.** Section 8 is the current model. Everything it replaced is kept, word for word, in [Set-aside ideas and lab notebook](<Set-aside ideas and lab notebook.md>), with a table of what would bring each idea back. Section numbers 11A-11Z and 14 refer to that file.
 
 1. **Solved, at a price: Marble Canyon.** The model used to stop at the lake. The same physics, with nothing retuned, now carries on 67 miles to Lees Ferry (Section 8.5).
 2. **The price is water.** The old 300,000 km3 example stops a third of the way up Marble Canyon. **The new example is 400,000 km3: lake reached in 5.8 years, Lees Ferry in 8.4.** The least that works is 350,000.
@@ -463,7 +463,7 @@ So the dams fit only if the lava broke into pieces of about 0.15 m or less. Lava
 | **Marble Canyon (solved, 8.5)** | **The same cut carries on to Lees Ferry**, if about 400,000 km3 is available | A way through the rise south of Lees Ferry at or below 1,715 m |
 
 ### 8.8 What still counts against the scenario
-1. **The water supply. This is the main blocker.** 400,000 km3 is about 1.2 km deep over the plateau, and nothing in the terrain could hold it. A valley 5 km wide would drain such a sheet to a depth of a few metres in about a year, but the model now works best when the water takes 2-15 years. **This got worse again in this review.**
+1. **The water supply. This is the main blocker.** 400,000 km3 is about 1.2 km deep over the plateau, and nothing in the terrain could hold it. A valley 5 km wide would drain most of such a sheet in weeks, and the last few metres in about a year (set-aside file, 11Z), but the model now works best when the water takes 2-15 years. **This got worse again in this review.**
 2. **Sustained flow.** The new example's peak, 2.5 million m3/s, is well inside the record (Missoula, about 17 million). Its **duration** is still **OUT-OF-RANGE**: those floods lasted days to months.
 3. **The Gulf sediment** must also arrive in the short timescale, nearly all of it during the Flood stage. No progress.
 4. **The missing boulders.** At 2 percent per km, about **120 km3 of boulders passes the Grand Wash Cliffs**, 44 km3 of it gets 50 km farther, and 16 km3 gets 100 km. No such deposit is reported.
