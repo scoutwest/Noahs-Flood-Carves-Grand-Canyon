@@ -16,13 +16,15 @@
 
 **Start here.** Section 8 is the current model. Dead ends and earlier versions are kept, word for word, in [Set-aside ideas and lab notebook](<notes/Set-aside ideas and lab notebook.md>), with what would bring each one back.
 
-**Working example:** 600,000 km3 of Flood water draining over about 5 years, cutting everything from the rim, limestone included. It reaches the lake in 5.4 years and Lees Ferry in 7.0. No valley cut beforehand is needed. **The water itself is granted, not explained.**
+**Lead version (chosen 2026-12-24): the plugged reservoir with rain.** Sand, logs, brush and mud plug the low gaps, and water stands at 2,700 m behind them. It spills west through one open gap, on 10 m of rain a year, through a chain of 20 lakes. Both canyons are cut in about 4 years; then the plugs break (8.15, 8.18). If a hard basement ledge is left, 15 m of rain a year clears it in 31-39 years (8.19). This is the version the plain-language overview tells. **It rests on five blockers, listed below.** The two older versions, the draining flood and the storm river, are kept for comparison.
 
-**Better draining example, not yet adopted:** 800,000 km3 over about 2 years. It reaches Lees Ferry in 2.2 years and survives more of the bad cases, for a third more water (8.3).
+**Draining flood, the earlier working example** (still the "working example" in Sections 8.3-8.8): 600,000 km3 of Flood water draining over about 5 years, cutting everything from the rim, limestone included. It reaches the lake in 5.4 years and Lees Ferry in 7.0. No valley cut beforehand is needed. **The water itself is granted, not explained.**
 
-**New lead: a river that rain keeps refilling, not a pool that empties (8.13).** A steady 300,000 m3/s cuts both canyons in 48 years, inside premise P7 (years to decades). The sea supplies the water again and again, so no huge store, high rim or brake is needed. It also passes most of the slow-rock cases that stop the draining flood. **The price:** about 26 m of rain a year over the whole basin for decades, seen only at one spot on Earth for one year, and a valley already cut across the Kaibab.
+**Better draining example:** 800,000 km3 over about 2 years. It reaches Lees Ferry in 2.2 years and survives more of the bad cases, for a third more water (8.3).
 
-**Newest scenario: a plugged reservoir with rain (8.15).** Logs, brush and mud plug the low exits, the water stands above the Kaibab crest, lakes along the canyon burst from west to east, and rain tops it all up. With every rock input at its helpful end it cuts both canyons in **10 years on about 5 m of rain a year**, or in 4 years on 45. **No Kaibab valley is needed, and about 217,000 km3 is enough.** **The price:** plugs up to 760 m tall that hold for 9 years (mud alone fails; sand and gravel sealed with brush and mud could stand), something to meter the outflow, and favourable rock. With middle rock inputs it needs 77 m of rain a year, and only 1 of 120 random draws succeeds. The plain-language overview now tells a 4-year version of it, with higher water; the draining flood stays the working example here. **The missing plugs are now weakened as an objection (8.18):** if the plugs broke just after the crest was cut, late in year 4, the escaping water could carry off all the sand in the tall ones within about 10 weeks. That works for sand, not gravel, and such floods should have scarred the gaps.
+**Storm river: a river that rain keeps refilling, not a pool that empties (8.13).** A steady 300,000 m3/s cuts both canyons in 48 years, inside premise P7 (years to decades). The sea supplies the water again and again, so no huge store, high rim or brake is needed. It also passes most of the slow-rock cases that stop the draining flood. **The price:** about 26 m of rain a year over the whole basin for decades, seen only at one spot on Earth for one year, and a valley already cut across the Kaibab.
+
+**The plugged reservoir at lower water (8.15).** Logs, brush and mud plug the low exits, the water stands above the Kaibab crest, lakes along the canyon burst from west to east, and rain tops it all up. With every rock input at its helpful end it cuts both canyons in **10 years on about 5 m of rain a year**, or in 4 years on 45. **No Kaibab valley is needed, and about 217,000 km3 is enough.** **The price:** plugs up to 760 m tall that hold for 9 years (mud alone fails; sand and gravel sealed with brush and mud could stand), something to meter the outflow, and favourable rock. With middle rock inputs it needs 77 m of rain a year, and only 1 of 120 random draws succeeds. The lead version above uses higher water to finish in 4 years. **The missing plugs are now weakened as an objection (8.18):** if the plugs broke just after the crest was cut, late in year 4, the escaping water could carry off all the sand in the tall ones within about 10 weeks. That works for sand, not gravel, and such floods should have scarred the gaps.
 
 **Plugs first, rain after (8.19).** If the rain goes on for decades after the plugs break, the hard basement ledge is cleared too, all 74 miles, and no old Kaibab valley is needed. With helpful rock: 15 m of rain a year with 4-year plugs, or about 10 with plugs that hold 7 years.
 
@@ -32,15 +34,19 @@ Any of these could stop the canyon from being carved, or speaks directly against
 
 | Blocker | Now | Why |
 |---|---|---|
-| **Source of the water** | **Weakened: one lead, not solved** | *Draining pool:* still no source for 470,000 km3 or more (8.12). *Storm river:* the store, the rim and the brake all drop out. What is left is a climate question: 26 m of rain a year with middle inputs, 9 with the most helpful ones, against 8-13 in the wettest region today (8.13). *Plugged reservoir:* with helpful rock, 155,000 km3 held behind plugs, 44,000 in lakes and 5 m of rain a year; whether the plugs could form and hold is the open question (8.15) |
-| **A long flood that keeps cutting fast** | **Weakened further** | At a tenth of our law's pace the storm river still finishes, in 96 years. At 0.06, the slowest reading of Ricobayo, it takes 130, past our 100-year limit, unless the flow is larger. Capped at Canyon Lake's peak speed it takes 62. The draining flood needs about half our pace (8.8) |
-| Low valley across the Kaibab | **Depends on the case** | Draining flood: not needed, but high water is. Storm river: **needed**, with its floor below about 1,690-1,705 m. **Tested twice: there is room for one, but neither the land nor the side canyons record one (8.14).** Now carried as a plain assumption. Plugged reservoir: not needed, **even when decades of rain follow**, if the plugs hold until the crest is cut (8.19) |
-| **Missing plugs** | **Weakened, not solved** | Late breaks can flush the sand (8.18). Still open: gravel would stay, no scar is mapped at Telegraph Flat, and no hill is shown to be plug material |
-| Thick beds, Marble Canyon, rapids past the cliffs | **Solved in the model** | 8.4, 8.5, 8.6 |
+| **Source of the water** | **Weakened: one lead, not solved** | *Lead version:* 213,000 km3 held behind plugs, 44,000 in lakes and 10 m of rain a year over the whole basin, with helpful rock. The wettest region today gets 8-13 m. *Draining pool:* still no source for 470,000 km3 or more (8.12). *Storm river:* the store, the rim and the brake all drop out. What is left is a climate question: 26 m of rain a year with middle inputs, 9 with the most helpful ones, against 8-13 in the wettest region today (8.13) |
+| **A long flood that keeps cutting fast** | **Weakened further** | *Lead version:* at half pace it needs 194 m of rain a year to finish in 4 years, or 9.5 m if the plugs hold 9 years. Never faster than 85 m/day, the plugs must hold about 15 years, on 46 m (8.15, 8.19). *Others:* At a tenth of our law's pace the storm river still finishes, in 96 years. At 0.06, the slowest reading of Ricobayo, it takes 130, past our 100-year limit, unless the flow is larger. Capped at Canyon Lake's peak speed it takes 62. The draining flood needs about half our pace (8.8) |
+| **The plugs: forming, holding, and leaving no trace** | **Weakened, not solved** | *Lead version:* plugs up to 949 m tall along 1,630 km of rim must hold about 3.6 years. The tallest natural dam known is about 600 m. Sand that high is rated open, not passed, and nothing shows how currents would pile it (8.15). Late breaks can flush the sand (8.18). Still open: gravel would stay, no scar is mapped at Telegraph Flat, and no hill is shown to be plug material |
+| **Favorable rock** | Open | Three rock inputs must sit at their helpful ends together. With middle rock the lead version needs 194 m of rain a year. At 2,510 m, with 13 m of rain, only 1 of 120 random draws finished in 10 years (8.15) |
+| **Outflow at the open gap** | Open | An even release is assumed. At 2,510 m the gap must start only about 50 m wide and not widen too fast. The one test of a gap that cuts itself failed (8.11, 8.15) |
+
+**Taken off the list 2026-12-24:**
+- *Low valley across the Kaibab.* The lead version does not need one, even when decades of rain follow, if the plugs hold until the crest is cut (8.19). It would return if the storm river led: that needs a floor below about 1,690-1,705 m. Tested twice: there is room for one, but neither the land nor the side canyons record one (8.14).
+- *Thick beds, Marble Canyon, rapids past the cliffs.* Solved in the model (8.4, 8.5, 8.6).
 
 ### Concerns
 
-Downgraded 2026-12-24, judged for the plugged reservoir with rain (8.15, 8.19). **Downgraded does not mean solved.** If the draining flood is the case, the basement ledge is a blocker again.
+Downgraded 2026-12-24, judged for the lead version. **Downgraded does not mean solved.** For the draining flood, the basement ledge would still be a blocker.
 
 | Concern | Now | Why |
 |---|---|---|
@@ -646,6 +652,9 @@ The full list. Section 0 sorts the main ones into blockers and concerns.
 11. **Plugs never seen at this size** (8.15): over 1,200 km of rim, up to 760 m tall, holding for about 9 years. The map of the lowest gap, Telegraph Flat, shows no remains (8.16). Slow wear does not explain that (8.17); a late break can, for sand (8.18), but the break-out flood should have left a scar and none is mapped.
 
 ### 8.10 Next steps
+
+For the lead version, step 7 comes first.
+
 1. **Test the storm river (8.13).** (a) Valley across the Kaibab: treat as an assumption. The terrain has been searched (8.14); reopen only for new field evidence. (b) Ask whether any climate model with a warm ocean can hold 9-26 m of rain a year over 366,000 km2 for decades. (c) Check whether that rain would have cut up the rest of the plateau more than we see.
    Smaller blocks and faster grinding still pay best: with 0.3 m and 5 percent per km the rain needed falls from 26 to 9 m a year.
 2. **Get the crack dips at river miles 236-240.** Reclamation's 1943 dam-site reports by J.N. Murdock (National Archives) are the best lead. Also: the USGS Lower Granite Gorge map database (doi 10.5066/P145YKQB) and the University of New Mexico theses by Bailey (2024) and Boryszewski. These three need a person to click through a web check.
@@ -1254,7 +1263,7 @@ Sources cited in Sections 8.7 and 8.8 give radiometric or exposure ages. Only th
 |----------|-----------------------|
 | May Flood water keep draining across the plateau for years after Day 371 (Genesis 8:14)? | **Decided 2026-12-23: yes** `[A]`. Genesis 8:14 is read as describing the land around Ararat, not the whole earth |
 | Lake source: Scenario A (Flood runoff), B (Ice Age meltwater), or both as comparison runs? | Both, run separately |
-| Which water case should lead: the draining flood (working example), the storm river (8.13) or the plugged reservoir (8.15)? | Keep all three; the draining flood stays the working example |
+| Which water case should lead: the draining flood, the storm river (8.13) or the plugged reservoir (8.15)? | **Decided 2026-12-24: the plugged reservoir leads.** The other two are kept for comparison |
 | Include Grand Lake as a second, upstream lake? | Yes, optional toggle, off by default |
 | Length of the intense-flow phase? | **Decided 2026-12-23: years to decades** (success measured at 100 years) |
 | If a Gate 0 check fails, should the model still run and illustrate the scenario, with the failure shown prominently on every output? | Yes, run it, with the FAIL and OUT-OF-RANGE labels on all outputs |
