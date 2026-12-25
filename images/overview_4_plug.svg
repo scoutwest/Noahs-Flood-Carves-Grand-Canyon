@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img">
 <title>Side view of a plugged gap: mostly sand, tied with logs and upright trees, sealed on the water side with brush and mud</title><defs><pattern id="water" width="14" height="8" patternUnits="userSpaceOnUse"><rect width="14" height="8" fill="#b9def2"/><path d="M0 4 Q3.5 1 7 4 T14 4" fill="none" stroke="#1f5f8b" stroke-width="1.3"/></pattern><pattern id="sand" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#e8d3a2"/><circle cx="2.5" cy="3" r="1" fill="#8a6a34"/><circle cx="7.5" cy="7.5" r="1" fill="#8a6a34"/></pattern></defs>
 <rect x="0" y="0" width="800" height="300" fill="#ffffff"/>
-<text x="400" y="22" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Inside a plugged gap</text>
+<text x="400" y="22" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Inside a plugged gap, made by logs, mud and brush, not man-made</text>
 <rect x="10" y="34" width="780" height="256" fill="#eef6fb"/>
 <path d="M10 78 L330 78 L330 250 L10 250 Z" fill="url(#water)" stroke="#1f5f8b" stroke-width="0.9"/>
 <path d="M150 250 L372 60 L412 60 L640 250 Z" fill="url(#sand)" stroke="#4a3318" stroke-width="1.5"/>

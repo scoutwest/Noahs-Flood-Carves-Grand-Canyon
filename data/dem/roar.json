@@ -1,0 +1,18 @@
+{
+ "flow_Mm3s": 1.5,
+ "width_m": 3677,
+ "fall_power_GW": 796,
+ "close_dB": [
+  111,
+  116
+ ],
+ "heard_km": {
+  "90 dB at Niagara, air loss 0.3 dB/km": 97,
+  "90 dB at Niagara, air loss 1.0 dB/km": 38,
+  "95 dB at Niagara, air loss 0.3 dB/km": 110,
+  "95 dB at Niagara, air loss 1.0 dB/km": 42
+ },
+ "most_the_fall_could_evaporate_share_of_flow": 0.0002,
+ "rock_km3_per_day": 2.37,
+ "retreat_ft_per_day": 1075
+}

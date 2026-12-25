@@ -14,7 +14,7 @@
 
 The Grand Canyon is about 277 miles long and a mile deep. Most geologists say the Colorado River took millions of years to carve it.
 
-**Could it have happened in about four years?** This idea starts with the Bible's account of the Flood. When the Flood ended, a huge amount of water had to run off the land. **Sand, logs, brush and mud plugged the low gaps around the high country and trapped that water in a giant reservoir. It had one way out, and it carved the canyon as it left.**
+**Could it have happened in about four years?** This idea starts with the Bible's account of the Flood. When the Flood ended, a huge amount of water had to run off the land. **Sand, logs, brush and mud plugged the low gaps around the high country and trapped that water in a giant reservoir. It had one way out, and it carved the canyon as it left.** The reservoir covered about 306,600 square kilometers (118,400 square miles) and averaged about 0.7 kilometers deep (2,400 feet).
 
 Think of a bathtub with several drains. Plug all but one, and all the water has to go down that one drain.
 
@@ -49,7 +49,7 @@ In all, there was enough water to fill Lake Superior about 22 times.
 
 ## Part 3: A waterfall that moves backward
 
-In the west, the land dropped off at a line of high cliffs. The water poured over the edge, more than half a mile down to where the river runs today. It was not one giant waterfall. It was **a waterfall about as tall as Niagara, with miles of steep, roaring rapids below it**. Here and there the rapids dropped over smaller falls.
+At the western end of what would become the Grand Canyon, the land dropped off at a line of high cliffs. The water poured over the edge, more than half a mile down to where the river runs today. It was not one giant waterfall. It was **a waterfall about as tall as Niagara, with miles of steep, roaring rapids below it**. Here and there the rapids dropped over smaller falls.
 
 Waterfalls do not stay put. The falling water breaks rock away from the edge, so the waterfall slowly backs up, leaving a canyon behind it. Niagara Falls has done this for as long as people have measured it.
 
@@ -61,11 +61,21 @@ What about the thickest layers of rock, the ones that make the canyon's tallest 
 
 ## Part 4: The lakes burst, one by one
 
+Picture a chain of lakes strung out along the path of today's Grand Canyon. They were small only beside the big reservoir: each held more water than Lake Ontario.
+
 As the waterfall backed up, it reached the first lake in the chain. The dam gave way, and the lake poured down the new canyon. Then the waterfall reached the next lake, and the next, from west to east. A lake burst about every ten weeks.
+
+It would have been a deafening, violent and deadly place. Water thundered over the edge, boulders smashed together, and logs ground against rock. On a calm day the roar might have carried 40 kilometers (25 miles) or more. The falls would also have made their own local weather: spray rose in a towering cloud and fell back as rain. Victoria Falls in Africa does this today, with a tiny fraction of the water.
 
 At last the waterfall cut through the high ground and reached the big reservoir itself. The water level fell fast. The plugs in the low gaps were no longer needed, and they broke. In a few weeks the escaping water swept their sand away, leaving at most a few scattered hills. **Hopi Lake**, in the low bowl of northeastern Arizona, was the last of the lakes to drain.
 
 ![The waterfall backs up toward the lakes](images/overview_2_waterfall_backs_up.svg)
+
+Here is the same chain from above, halfway through the carving. The waterfall undercuts one log dam after another, and each lake bursts in turn.
+
+![Map of the chain of lakes at the end of Year 2](images/overview_5_lakes.svg)
+
+*The river's path is real. The lakes are sketched, not drawn to size.*
 
 ## The map
 
@@ -106,12 +116,24 @@ On a much smaller scale, yes.
 
 The Grand Canyon is far bigger than any of these, and that is the hardest part of the idea.
 
-## The older versions
+## Staggering numbers
 
-This story grew out of two earlier ones. Both are still in the full model.
+All of these are estimates or model results, not measurements.
 
-- **The draining Flood.** Water simply drained off the land with no plugs. It needs about twice as much water, and takes 7 years or more.
-- **The storm river.** Rain alone did the work. It takes 48 years, about 85 feet of rain a year, and an old valley through the high ground.
+- **Trees felled by the Flood worldwide:** about 5 trillion.
+- **Trees in this area alone:** about 3 billion.
+- **Brush:** about 250 million cubic meters, enough to cover Manhattan 14 feet deep.
+- **Plugged rim:** about 1,000 miles, with the tallest plug about 3,100 feet high.
+- **Reservoir:** about 306,600 square kilometers (118,400 square miles).
+- **Water in all:** about 272,000 cubic kilometers (65,000 cubic miles).
+- **Deepest water:** more than 1 kilometer (over 3,200 feet).
+- **Flow:** about 1.5 million cubic meters every second, roughly seven Amazon Rivers.
+- **Length of the canyon:** 277 miles, or 290 with the cut up to Lees Ferry.
+- **Speed of the waterfall:** about 1,100 feet a day, on average.
+- **Rock removed:** about 3,400 cubic kilometers (810 cubic miles).
+- **Rock removed each day:** about 2.4 cubic kilometers, the size of 900 Great Pyramids.
+- **Noise near the falls:** roughly 110 to 115 decibels, as loud as a rock concert.
+- **Rain:** about 33 feet a year.
 
 ## What could prove it wrong
 

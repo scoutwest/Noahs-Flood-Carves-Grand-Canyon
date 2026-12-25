@@ -203,7 +203,7 @@ The model reports these regardless of outcome:
 
 ## 8. The model today
 
-Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 6 min), `model/grind.py` (grinding, rubble and Ricobayo's pace), `model/fast_drain.py` (drain time, bad cases combined), `model/catchment.py` (bigger catchments, brake; terrain from `model/fetch_dem_continent.py`), `model/storm_river.py` (steady rain-fed river; run its parts side by side, about 10 min in all), `model/log_plugs.py` and `model/plugged.py` (plugged reservoir; its parts run side by side, 1-3.5 min each), `model/plug_break.py` (plugs breaking and washing out), `model/gap_maps.py` (published maps at all 34 gaps, about 6 min), `model/plug_then_rain.py` (rain after the plugs; 4 parts), `model/plug_checks.py` (stress tests), `model/least_water.py`, `model/lava_dams.py`, `model/lava_wet.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
+Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 6 min), `model/grind.py` (grinding, rubble and Ricobayo's pace), `model/fast_drain.py` (drain time, bad cases combined), `model/catchment.py` (bigger catchments, brake; terrain from `model/fetch_dem_continent.py`), `model/storm_river.py` (steady rain-fed river; run its parts side by side, about 10 min in all), `model/log_plugs.py` and `model/plugged.py` (plugged reservoir; its parts run side by side, 1-3.5 min each), `model/plug_break.py` (plugs breaking and washing out), `model/gap_maps.py` (published maps at all 34 gaps, about 6 min), `model/plug_then_rain.py` (rain after the plugs; 4 parts), `model/plug_checks.py` (stress tests), `model/roar.py` (noise and spray), `model/least_water.py`, `model/lava_dams.py`, `model/lava_wet.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
 
 ### 8.1 The idea
 
@@ -1081,6 +1081,24 @@ Code: `model/plug_then_rain.py`. Results: `data/dem/plug_then_rain_*.json`. This
 - **Missing boulder bed (8.7): little help.** At 10 m of rain a year the river needs about 150-400 years to move 100 km3 of 0.1-0.3 m stones on today's slope, and cannot move 0.65 m blocks.
 - **Not modelled:** the climate, and what so much rain does to the rest of the plateau.
 
+### 8.20 The roar and the spray
+
+Ray's question: how loud was it, and did the mist make its own rain? Code: `model/roar.py`. Results: `data/dem/roar.json`. For the 4-year overview version, before the crest is cut. Order of magnitude only.
+
+| Item | Result | Basis |
+|---|---|---|
+| Average flow | 1.5 million m3/s | Reservoir, rain and lakes in the 4-year run |
+| Noise close to the falls | 111-116 dB | Niagara's 90-95 dB, raised for about 140 times the flow per metre of width |
+| Heard on a calm day over open ground | about 40-110 km | Same share of power turned to sound `[A]`; air loss 0.3-1 dB per km `[A]`; quiet background of 35 dB `[A]` |
+| Rock removed | 2.4 km3 a day | 3,372 km3 in 3.9 years |
+| Retreat, average | 1,075 ft a day | 290 miles in 3.9 years |
+
+- **Local rain from spray: yes, by comparison.** Victoria Falls sends spray 400 m up or more, and it feeds a rainforest beside the falls. Our flow is hundreds of times larger, though the main fall is about half as high.
+- **It adds no water to the budget.** Spray is the river's own water falling back. Even if all the energy of the main fall went into evaporation, only about 0.02 percent of the flow would evaporate. The 10 m of rain a year must still come from somewhere else.
+- **Limits.** The noise may be overstated: a study of seven Swiss waterfalls found that beyond a certain flow, more water is hardly noticed. Wind, hills and canyon walls would shorten the distance heard. Boulders and bursting lakes are not counted.
+
+**Reservoir size at 2,700 m** (terrain of `model/catchment.py`): 306,600 km2, 0.72 km deep on average. Hopi Lake at 1,710 m covers about 16,700 km2, or 1/18 of that. The water over Hopi Lake's surface is 990 m deep.
+
 ---
 
 ## 11. References
@@ -1172,6 +1190,10 @@ Code: `model/plug_then_rain.py`. Results: `data/dem/plug_then_rain_*.json`. This
 - Major et al. 2000, sediment yield at Mount St. Helens, *Geology*. **Search summary only.**
 - Forney 2023 (thesis), source and flow direction of the Rim gravels. **Search summary only.** https://openknowledge.nau.edu/id/eprint/6290/
 - Fence Lake Formation, New Mexico (McLellan et al. 1982; NMGS Guidebook 45). **Search summary only.** https://nmgs.nmt.edu/publications/guidebooks/downloads/45/45_p0047_p0077.pdf
+- Victoria Falls spray: Wikipedia, and IUCN World Heritage Outlook (500 m). **Search summary only.** https://worldheritageoutlook.iucn.org/node/1037
+- Niagara noise, 85-95 dB: Better Hearing Institute. **Search summary only.** https://www.betterhearing.org/newsroom/blogs/natures-loudest-sounds-can-the-great-outdoors-hurt-your-hearing/ Flow, width and distance used with it, and the Amazon's flow (about 209,000 m3/s): from memory.
+- Sound and flow at seven Swiss waterfalls, IAHR. **Search summary only.** https://www.iahr.org/library/info?pid=14810
+- Crowther et al. 2015, 3.04 trillion trees today, down about 46 percent since civilization began, *Nature* 525:201-205. That implies about 5.6 trillion before, close to the 5 trillion used here. **Search summary only.** https://www.nature.com/articles/nature14967
 - World tree count (5 trillion) and brush (0.2 km3): from the user. Wood per tree (0.18 m3), density and friction of mud: assumed.
 
 **Earlier list, to be verified before use:**
