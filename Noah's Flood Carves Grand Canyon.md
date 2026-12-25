@@ -26,18 +26,34 @@
 
 **Plugs first, rain after (8.19).** If the rain goes on for decades after the plugs break, the hard basement ledge is cleared too, all 74 miles, and no old Kaibab valley is needed. With helpful rock: 15 m of rain a year with 4-year plugs, or about 10 with plugs that hold 7 years.
 
+### Blockers
+
+Any of these could stop the canyon from being carved, or speaks directly against the scenario.
+
 | Blocker | Now | Why |
 |---|---|---|
 | **Source of the water** | **Weakened: one lead, not solved** | *Draining pool:* still no source for 470,000 km3 or more (8.12). *Storm river:* the store, the rim and the brake all drop out. What is left is a climate question: 26 m of rain a year with middle inputs, 9 with the most helpful ones, against 8-13 in the wettest region today (8.13). *Plugged reservoir:* with helpful rock, 155,000 km3 held behind plugs, 44,000 in lakes and 5 m of rain a year; whether the plugs could form and hold is the open question (8.15) |
-| **Basement rock left standing as a ledge** | **Weakened further: cleared in the storm-river case and now in the plugged case** | Rain has time to clear it: all 74 miles at Ricobayo's rate in 73-78 years (storm river), or 31-44 if plugs cut the crest first (8.19). A total stall (0.004) still fails. For the draining flood it stays open: 600,000 km3 clears 12.5 slow miles, not 74 (8.8) |
 | **A long flood that keeps cutting fast** | **Weakened further** | At a tenth of our law's pace the storm river still finishes, in 96 years. At 0.06, the slowest reading of Ricobayo, it takes 130, past our 100-year limit, unless the flow is larger. Capped at Canyon Lake's peak speed it takes 62. The draining flood needs about half our pace (8.8) |
-| Small falls in the limestone | **Weakened** | Not needed by the storm river: 81 years without them. The draining flood then needs about 670,000 km3 (8.6) |
-| Lava dams | **Weakened** | An error made our sum too harsh: the limit is blocks of 0.15 m, not 0.1. If the river ran 3 times today's flow for some 1,300 years, 0.2 m blocks clear (0.3 m if the channel stays narrow) (8.8) |
-| Gulf sediment timing | Open | No progress |
 | Low valley across the Kaibab | **Depends on the case** | Draining flood: not needed, but high water is. Storm river: **needed**, with its floor below about 1,690-1,705 m. **Tested twice: there is room for one, but neither the land nor the side canyons record one (8.14).** Now carried as a plain assumption. Plugged reservoir: not needed, **even when decades of rain follow**, if the plugs hold until the crest is cut (8.19) |
-| Missing boulders | **Weakened** | A river gravel of the right size and position exists downstream (8.7). Decades of rain help little with the missing bed near the cliffs (8.19) |
 | **Missing plugs** | **Weakened, not solved** | Late breaks can flush the sand (8.18). Still open: gravel would stay, no scar is mapped at Telegraph Flat, and no hill is shown to be plug material |
 | Thick beds, Marble Canyon, rapids past the cliffs | **Solved in the model** | 8.4, 8.5, 8.6 |
+
+### Concerns
+
+Downgraded 2026-12-24, judged for the plugged reservoir with rain (8.15, 8.19). **Downgraded does not mean solved.** If the draining flood is the case, the basement ledge is a blocker again.
+
+| Concern | Now | Why |
+|---|---|---|
+| **Basement rock left standing as a ledge** | **Weakened further: cleared in the storm-river case and now in the plugged case** | Rain has time to clear it: all 74 miles at Ricobayo's rate in 73-78 years (storm river), or 31-44 if plugs cut the crest first (8.19). A total stall (0.004) still fails. For the draining flood it stays open: 600,000 km3 clears 12.5 slow miles, not 74 (8.8) |
+| Small falls in the limestone | **Weakened** | Not needed by the storm river: 81 years without them. The draining flood then needs about 670,000 km3 (8.6) |
+| Lava dams | **Weakened** | An error made our sum too harsh: the limit is blocks of 0.15 m, not 0.1. If the river ran 3 times today's flow for some 1,300 years, 0.2 m blocks clear (0.3 m if the channel stays narrow) (8.8) |
+| Gulf sediment timing | Open, no progress | The volume passes; the timing does not. The deposit matches erosion of the whole plateau, so this is mostly a question for the wider Flood model (G4) |
+| Missing boulders | **Weakened** | A river gravel of the right size and position exists downstream (8.7). Decades of rain help little with the missing bed near the cliffs (8.19) |
+| Quiet river beds on the limestone | Open | Siltstone with early Colorado River gravel lies on it without a break, which looks like a modest river arriving, not a flood (8.9) |
+
+**What would make one a blocker again:** heavy rain that cannot last 30-40 years, or a total stall in the basement (ledge); plugs that cannot hold about 8 years (limestone falls); lava-dam blocks mostly larger than about 0.3 m; a proper field search below the cliffs that finds no boulder bed.
+
+### Gates
 
 | Gate | Status | Why |
 |---|---|---|
@@ -614,6 +630,9 @@ Ricobayo also **supports 8.4**: strong jointed granite broke at a fall at 9-109 
 Three times today's flow stays below the largest old flood reported near Lees Ferry, about 14,000 m3/s (O'Connor et al. 1994; later work says that figure is too high). **Still against us:** columns of lava are usually wider than 0.3 m, outburst deposits hold boulders over 10 m across, cooling time is extra, and no evidence yet shows the river ran that high for centuries.
 
 ### 8.9 What still counts against the scenario
+
+The full list. Section 0 sorts the main ones into blockers and concerns.
+
 1. **The water supply.** *Draining flood:* 470,000 km3 is about 1.4 km deep over the plateau, and nothing in the terrain could hold it for the year or more needed (8.3). Every brake tried has failed (8.11). *Storm river:* needs rain never seen over so large an area or so long a time, and a valley no one has found (8.13).
 2. **A long flood may slow down.** This stops the draining flood below about half our law's pace. The storm river survives a tenth, but at 0.06 needs 130 years. **A total stall in the basement defeats both** (8.8).
 3. **Duration is OUT-OF-RANGE.** No flood lasting years has been measured, and the storm river must last decades. Its flow, though, is only about a fiftieth of Missoula's peak.

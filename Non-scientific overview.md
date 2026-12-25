@@ -146,10 +146,15 @@ All of these are estimates or model results, not measurements.
 - **The open gap:** it had to let the water out slowly, not wash wide open all at once.
 - **Kinder rock:** with average rock, this version needs over 190 meters (620 feet) of rain a year.
 - **Rain:** 10 meters (33 feet) a year had to fall over the whole high country, not just in one spot.
-- **Boulder trail:** many cubic kilometers (cubic miles) of boulders should lie near the canyon; none are reported.
-- **Stone floor:** a limestone lake bed at the western cliffs had to be cut through as well.
 - **Cutting speed:** small floods in Spain and Kansas cut about ten times slower than our model.
+
+## Smaller concerns
+
+These are still open questions, but the idea could survive them.
+
 - **Hard bottom rock:** a 119-kilometer (74-mile) ledge could be left; clearing it takes 30 more years of heavy rain.
+- **Stone floor:** a limestone lake bed at the western cliffs had to be cut through as well.
+- **Boulder trail:** many cubic kilometers (cubic miles) of boulders should lie near the canyon; none are reported.
 - **Mud:** the mud near the Gulf of California had to arrive in a very short time.
 - **Lava dams:** the river could clear 13 of them only if the lava broke into 15-centimeter (6-inch) pieces.
 
