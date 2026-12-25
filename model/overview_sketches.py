@@ -6,7 +6,7 @@ R='fill="#c79a63" stroke="#4a3318" stroke-width="1.5"'; WA='fill="url(#water)" s
 P=lambda d,s: f'<path d="{d}" {s}/>'
 # --- five panels
 b=[]
-for i,(top,bot) in enumerate((("Flood ending","Water drains away"),("Gaps plugged","Reservoir stays full"),("Year 1","Waterfall backs up"),("Year 3","Lakes burst in turn"),("After 4 years","Canyon cut, plugs gone"))):
+for i,(top,bot) in enumerate((("Flood ending","Water drains away"),("Gaps plugged","Reservoir stays full"),("The cut begins","Waterfall backs up"),("Farther east","Lakes burst in turn"),("After 3-4 years","Canyon cut, plugs gone"))):
     x=8+158*i; p=lambda *q: "M"+" L".join(f"{x+u} {v}" for u,v in q)+" Z"
     b+=[t(x+76,18,top,15,1),f'<rect x="{x}" y="28" width="152" height="104" fill="#eef6fb"/>']
     if i==0: b.append(P(p((0,40),(152,46),(152,132),(0,132)),WA))

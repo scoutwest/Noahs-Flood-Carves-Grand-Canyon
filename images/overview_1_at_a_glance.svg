@@ -16,7 +16,7 @@
 <path d="M262 56.52 L274 56.52 L274 63.52 L262 62.52 Z" fill="url(#water)" stroke="#1f5f8b" stroke-width="0.9"/><path d="M274 64.52000000000001 L275 54.52 L278 64.52000000000001 Z" fill="#7a3b10"/>
 <path d="M280 57.6 L292 57.6 L292 64.6 L280 63.6 Z" fill="url(#water)" stroke="#1f5f8b" stroke-width="0.9"/><path d="M292 65.6 L293 55.6 L296 65.6 Z" fill="#7a3b10"/>
 <text x="242" y="150" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#222">Reservoir stays full</text>
-<text x="400" y="18" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">Year 1</text>
+<text x="400" y="18" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">The cut begins</text>
 <rect x="324" y="28" width="152" height="104" fill="#eef6fb"/>
 <path d="M332 52 L380 52 L380 110 L332 110 Z" fill="url(#water)" stroke="#1f5f8b" stroke-width="0.9"/>
 <path d="M324 132 L324 78 L334 78 L342 104 L364 104 L378 58 L436 66.9 L440 108 L460 116 L476 118 L476 132 Z" fill="#c79a63" stroke="#4a3318" stroke-width="1.5"/>
@@ -26,7 +26,7 @@
 <path d="M420 56.52 L432 56.52 L432 63.52 L420 62.52 Z" fill="url(#water)" stroke="#1f5f8b" stroke-width="0.9"/><path d="M432 64.52000000000001 L433 54.52 L436 64.52000000000001 Z" fill="#7a3b10"/>
 <path d="M428 60 L439 61 L443 107 L461 113 L476 115 L476 118 L460 116 L440 108 L436 66 L428 65 Z" fill="url(#water)" stroke="#1f5f8b" stroke-width="0.9"/>
 <text x="400" y="150" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#222">Waterfall backs up</text>
-<text x="558" y="18" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">Year 3</text>
+<text x="558" y="18" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">Farther east</text>
 <rect x="482" y="28" width="152" height="104" fill="#eef6fb"/>
 <path d="M490 52 L538 52 L538 110 L490 110 Z" fill="url(#water)" stroke="#1f5f8b" stroke-width="0.9"/>
 <path d="M482 132 L482 78 L492 78 L500 104 L522 104 L536 58 L564 65.4 L568 108 L618 116 L634 118 L634 132 Z" fill="#c79a63" stroke="#4a3318" stroke-width="1.5"/>
@@ -34,7 +34,7 @@
 <path d="M542 54.36 L554 54.36 L554 61.36 L542 60.36 Z" fill="url(#water)" stroke="#1f5f8b" stroke-width="0.9"/><path d="M554 62.36 L555 52.36 L558 62.36 Z" fill="#7a3b10"/>
 <path d="M556 60 L567 61 L571 107 L619 113 L634 115 L634 118 L618 116 L568 108 L564 66 L556 65 Z" fill="url(#water)" stroke="#1f5f8b" stroke-width="0.9"/>
 <text x="558" y="150" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#222">Lakes burst in turn</text>
-<text x="716" y="18" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">After 4 years</text>
+<text x="716" y="18" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold">After 3-4 years</text>
 <rect x="640" y="28" width="152" height="104" fill="#eef6fb"/>
 <path d="M640 132 L640 78 L650 78 L658 104 L680 105 L770 117 L792 119 L792 132 Z" fill="#c79a63" stroke="#4a3318" stroke-width="1.5"/>
 <path d="M658 102 L680 102 L770 114 L792 116 L792 119 L770 117 L680 105 L658 104 Z" fill="url(#water)" stroke="#1f5f8b" stroke-width="0.9"/>

@@ -2,14 +2,17 @@
 
 *A scenario tested against measured data. The title is the hypothesis, not a proven result.*
 
-A data-grounded test of a young-earth scenario in which a lake east of the Kaibab Uplift (Hopi Lake) overtops
-its rim and carves the Grand Canyon quickly. The young-earth timeline is a stated premise, not a finding.
+A data-grounded test of one young-earth model: Noah's Flood supplied the water, dams of logs, brush, sand and mud
+held it on the high plateau, and a waterfall working upstream cut the Grand Canyon in about 3-4 years.
+**Main open question:** what let the water out slowly enough? The one answer tested in full, a narrow outlet, failed.
+ The young-earth timeline is a stated premise, not a finding.
 Terrain, water, rock and sediment are checked against measured data, and failures are reported as failures.
 
 - **[Non-scientific overview](<Non-scientific overview.md>)** tells the whole story in plain language.
 - **[Noah's Flood Carves Grand Canyon](<Noah's Flood Carves Grand Canyon.md>)** is the current model. Start at **Section 0**, then **Section 8**.
 - **[Set-aside ideas and lab notebook](<notes/Set-aside ideas and lab notebook.md>)** keeps every earlier path, with what would bring each one back.
-- `notes/` also holds `ComputeLakeMeadPre1935Dem.md` (how the pre-dam Lake Mead floor was worked out).
+- `notes/` also holds `ComputeLakeMeadPre1935Dem.md` (how the pre-dam Lake Mead floor was worked out), and the
+  rules and results of the outlet test and the rock outlet search.
 - `model/`: Python code (numpy, scipy, rasterio). Run from this folder, for example `python -m model.one_drop`.
 - `data/dem/`: USGS elevation data and derived results. `outputs/`: figures.
 
