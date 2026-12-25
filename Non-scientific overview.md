@@ -63,17 +63,17 @@ What about the thickest layers of rock, the ones that make the canyon's tallest 
 
 ## Part 4: The lakes burst, one by one
 
-Picture a chain of lakes strung out along the path of today's Grand Canyon. They were small only beside the big reservoir: each held more water than Lake Ontario.
+Picture a chain of lakes strung out along the path of today's Grand Canyon. They were small only beside the big reservoir: each held about 2,200 cubic kilometers (530 cubic miles) of water, more than Lake Ontario.
 
-As the waterfall backed up, it reached the first lake in the chain. The dam gave way, and the lake poured down the new canyon. Then the waterfall reached the next lake, and the next, from west to east. A lake burst about every ten weeks.
+As the waterfall backed up, it reached the first lake in the chain. The dam gave way, and the lake poured down the new canyon. Then the waterfall reached the next lake, and the next, from west to east. **About every ten weeks, more than a whole Lake Ontario came gushing out!**
 
 It would have been a deafening, violent and deadly place. Water thundered over the edge, boulders smashed together, and logs ground against rock. On a calm day the roar might have carried 40 kilometers (25 miles) or more. The falls would also have made their own local weather: spray rose in a towering cloud and fell back as rain. Victoria Falls in Africa does this today, with a tiny fraction of the water.
 
-At last the waterfall cut through the high ground and reached the big reservoir itself. The water level fell fast. The plugs in the low gaps were no longer needed, and they broke. In a few weeks the escaping water swept their sand away, leaving at most a few scattered hills. **Hopi Lake**, in the low bowl of northeastern Arizona, was the last of the lakes to drain.
+At last the waterfall cut its way east through the high ground and reached the big reservoir itself. The water level fell fast. The plugs in the low gaps were no longer needed, and they broke. In a few weeks the escaping water swept their sand away, leaving at most a few scattered hills. **Hopi Lake**, in the low bowl of northeastern Arizona, was the last of the lakes to drain.
 
 ![The waterfall backs up toward the lakes](images/overview_2_waterfall_backs_up.svg)
 
-Here is the same chain from above, halfway through the carving. The waterfall undercuts one log dam after another, and each lake bursts in turn.
+Here is the same chain from above, halfway through the carving. The waterfall undercuts one log dam after another, and each lake bursts in turn, each holding more water than Lake Ontario.
 
 ![Map of the chain of lakes at the end of Year 2](images/overview_5_lakes.svg)
 
@@ -89,11 +89,11 @@ Here is the same chain from above, halfway through the carving. The waterfall un
 
 The Flood dates come from Genesis 7 and 8. The dates after the Flood come from one run of our computer model, in which the rock breaks into small blocks that grind down quickly.
 
-| When | In the canyon | At the reservoir |
+| When | In the Grand Canyon | At the reservoir |
 |---|---|---|
 | **Flood Days 1-150** | There is no canyon. Water covers the land. | There is no reservoir yet. |
 | **Flood Days 151-371** | The water runs off to the west. | Trees, sand, brush and mud plug the low gaps. The reservoir is trapped. |
-| **Day 1 of the waterfall** | Water pours over the western cliffs and begins to break the rock. | The reservoir is full and spills west through its one open gap. |
+| **Day 1 of the waterfall** | Water pours over the western cliffs and begins to break the rock where the Grand Canyon will be. | The reservoir is full and spills west through its one open gap. |
 | **Day 7** | The waterfall has backed up about 1.3 kilometers (0.8 miles). | The level has hardly changed. |
 | **Day 30** | The new canyon is about 5 kilometers (3 miles) long. | Small dams upstream leak and break, feeding the reservoir. |
 | **Day 90** (3 months) | About 15 kilometers (10 miles) long. The first of the twenty lakes has burst. | Slowly going down. |
@@ -151,6 +151,7 @@ All of these are estimates or model results, not measurements.
 - **Hard bottom rock:** a 119-kilometer (74-mile) ledge could be left; clearing it takes 30 more years of heavy rain.
 - **Mud:** the mud near the Gulf of California had to arrive in a very short time.
 - **Lava dams:** the river could clear 13 of them only if the lava broke into 15-centimeter (6-inch) pieces.
+- **Mist:** it adds only about 3 centimeters (1 inch) of rain a year; the 10 meters must come from elsewhere.
 
 ## In one sentence
 
