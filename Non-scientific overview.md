@@ -12,7 +12,7 @@
 
 ## The big idea
 
-The Grand Canyon is about 277 miles long and a mile deep. Most geologists say the Colorado River took millions of years to carve it.
+The Grand Canyon is about 446 kilometers (277 miles) long and 1.6 kilometers (1 mile) deep. Most geologists say the Colorado River took millions of years to carve it.
 
 **Could it have happened in about four years?** This idea starts with the Bible's account of the Flood. When the Flood ended, a huge amount of water had to run off the land. **Sand, logs, brush and mud plugged the low gaps around the high country and trapped that water in a giant reservoir. It had one way out, and it carved the canyon as it left.** The reservoir covered about 306,600 square kilometers (118,400 square miles) and averaged about 0.7 kilometers deep (2,400 feet).
 
@@ -37,27 +37,29 @@ Each part of the dam had a job:
 
 ## Part 2: A giant reservoir and a chain of lakes
 
-With the gaps plugged, the water could not run off. It stood about 8,900 feet above the sea, over parts of Utah, Colorado, Wyoming, Arizona and New Mexico. The reservoir covered a little more ground than the state of Arizona.
+With the gaps plugged, the water could not run off. It stood about 2,700 meters (8,900 feet) above the sea, over parts of Utah, Colorado, Wyoming, Arizona and New Mexico. The reservoir covered a little more ground than the state of Arizona.
 
 The only way out was over the high ground in northern Arizona, where the canyon is today. Water spilled west through that one gap. Three things kept it flowing:
 
 - **Small dams upstream.** Thousands of little log-and-mud dams held back water of their own. They leaked and broke over the years, feeding the reservoir.
 - **A chain of about twenty lakes.** They lay along the canyon's path, each behind its own dam.
-- **Rain.** About 33 feet fell each year, as much as in the rainiest places on Earth today.
+- **Rain.** About 10 meters (33 feet) fell each year, as much as in the rainiest places on Earth today.
 
 In all, there was enough water to fill Lake Superior about 22 times.
 
 ## Part 3: A waterfall that moves backward
 
-At the western end of what would become the Grand Canyon, the land dropped off at a line of high cliffs. The water poured over the edge, more than half a mile down to where the river runs today. It was not one giant waterfall. It was **a waterfall about as tall as Niagara, with miles of steep, roaring rapids below it**. Here and there the rapids dropped over smaller falls.
+At the western end of what would become the Grand Canyon, the land dropped off at a line of high cliffs. The water poured over the edge, more than 0.8 kilometers (half a mile) down to where the river runs today. It was not one giant waterfall. It was **a waterfall about as tall as Niagara, with many kilometers (miles) of steep, roaring rapids below it**. Here and there the rapids dropped over smaller falls.
 
 Waterfalls do not stay put. The falling water breaks rock away from the edge, so the waterfall slowly backs up, leaving a canyon behind it. Niagara Falls has done this for as long as people have measured it.
 
-How fast can a waterfall move? It depends on the flood. In ordinary times a big waterfall in Iceland, called Dettifoss, creeps back about a foot a year. But in great floods long ago, the waterfalls in that same canyon jumped back more than a mile. Once the water is deep enough, it topples whole blocks of rock.
+How fast can a waterfall move? It depends on the flood. In ordinary times a big waterfall in Iceland, called Dettifoss, creeps back about 0.3 meters (1 foot) a year. But in great floods long ago, the waterfalls in that same canyon jumped back more than 1.6 kilometers (1 mile). Once the water is deep enough, it topples whole blocks of rock.
 
 Then the flood has to carry those blocks away. **That is what sets the speed.** The blocks bang together as they roll, and grind down to sand and mud. The steep rapids do most of this work.
 
-What about the thickest layers of rock, the ones that make the canyon's tallest cliffs? They look solid, but they are full of cracks, mostly one to three feet apart. The rapids alone could not pull them apart. **The smaller falls could**, because falling water hits much harder. The flood in Texas in 2002 broke its rock the same way.
+In our model, the waterfall carved an average of **about 330 meters (1,100 feet) of new canyon every day**.
+
+What about the thickest layers of rock, the ones that make the canyon's tallest cliffs? They look solid, but they are full of cracks, mostly 0.3 to 1 meter (1 to 3 feet) apart. The rapids alone could not pull them apart. **The smaller falls could**, because falling water hits much harder. The flood in Texas in 2002 broke its rock the same way.
 
 ## Part 4: The lakes burst, one by one
 
@@ -92,15 +94,15 @@ The Flood dates come from Genesis 7 and 8. The dates after the Flood come from o
 | **Flood Days 1-150** | There is no canyon. Water covers the land. | There is no reservoir yet. |
 | **Flood Days 151-371** | The water runs off to the west. | Trees, sand, brush and mud plug the low gaps. The reservoir is trapped. |
 | **Day 1 of the waterfall** | Water pours over the western cliffs and begins to break the rock. | The reservoir is full and spills west through its one open gap. |
-| **Day 7** | The waterfall has backed up almost a mile. | The level has hardly changed. |
-| **Day 30** | The new canyon is about 3 miles long. | Small dams upstream leak and break, feeding the reservoir. |
-| **Day 90** (3 months) | About 10 miles long. The first of the twenty lakes has burst. | Slowly going down. |
-| **Day 180** (6 months) | About 25 miles long. | Slowly going down. |
-| **Year 1** | About 55 miles long. | Still far above the high ground. The plugs must hold. |
-| **Year 2** | About 111 miles long, halfway to the reservoir. About ten lakes have burst. | Still above the high ground. |
-| **Year 3** | About 183 miles long. | Close to the level of the high ground. |
-| **Year 3½** | About 223 miles long. The waterfall cuts through the high ground. | The reservoir breaks out, and its level drops fast. The plugs break too, and the rushing water carries their sand away. |
-| **Just before Year 4** | The cut runs on up Marble Canyon to Lees Ferry, 290 miles in all. **The carving is done.** | Hopi Lake, the last low pool, drains away. |
+| **Day 7** | The waterfall has backed up about 1.3 kilometers (0.8 miles). | The level has hardly changed. |
+| **Day 30** | The new canyon is about 5 kilometers (3 miles) long. | Small dams upstream leak and break, feeding the reservoir. |
+| **Day 90** (3 months) | About 15 kilometers (10 miles) long. The first of the twenty lakes has burst. | Slowly going down. |
+| **Day 180** (6 months) | About 40 kilometers (25 miles) long. | Slowly going down. |
+| **Year 1** | About 89 kilometers (55 miles) long. | Still far above the high ground. The plugs must hold. |
+| **Year 2** | About 179 kilometers (111 miles) long, halfway to the reservoir. About ten lakes have burst. | Still above the high ground. |
+| **Year 3** | About 294 kilometers (183 miles) long. | Close to the level of the high ground. |
+| **Year 3½** | About 360 kilometers (223 miles) long. The waterfall cuts through the high ground. | The reservoir breaks out, and its level drops fast. The plugs break too, and the rushing water carries their sand away. |
+| **Just before Year 4** | The cut runs on up Marble Canyon to Lees Ferry, 467 kilometers (290 miles) in all. **The carving is done.** | Hopi Lake, the last low pool, drains away. |
 | **The years that follow** | The flow shrinks to an ordinary river, the Colorado. Rocks fall, walls crumble and side canyons grow. | Only scattered hills are left of the plugs. The Little Colorado River crosses the old lake bed. |
 | **Today** | The river is still at work, but very slowly. | The land is high desert. |
 
@@ -108,11 +110,11 @@ The Flood dates come from Genesis 7 and 8. The dates after the Flood come from o
 
 On a much smaller scale, yes.
 
-- **Texas, 2002:** a flood below Canyon Lake cut a gorge about 23 feet deep through solid rock in about three days.
-- **Iceland, long ago:** great floods pushed waterfalls more than a mile back through solid rock.
-- **Mount St. Helens, 1982:** a mudflow cut a canyon up to 140 feet deep in about a day, through loose ash and rubble.
+- **Texas, 2002:** a flood below Canyon Lake cut a gorge about 7 meters (23 feet) deep through solid rock in about three days.
+- **Iceland, long ago:** great floods pushed waterfalls more than 1.6 kilometers (1 mile) back through solid rock.
+- **Mount St. Helens, 1982:** a mudflow cut a canyon up to 43 meters (140 feet) deep in about a day, through loose ash and rubble.
 - **Idaho, long ago:** a giant lake called Bonneville overflowed, cut through its edge and sent out an enormous flood.
-- **Tajikistan, 1911:** a rockslide dammed a river with a wall about 2,000 feet tall. It still holds today.
+- **Tajikistan, 1911:** a rockslide dammed a river with a wall about 600 meters (2,000 feet) tall. It still holds today.
 
 The Grand Canyon is far bigger than any of these, and that is the hardest part of the idea.
 
@@ -122,33 +124,33 @@ All of these are estimates or model results, not measurements.
 
 - **Trees felled by the Flood worldwide:** about 5 trillion.
 - **Trees in this area alone:** about 3 billion.
-- **Brush:** about 250 million cubic meters, enough to cover Manhattan 14 feet deep.
-- **Plugged rim:** about 1,000 miles, with the tallest plug about 3,100 feet high.
+- **Brush:** about 250 million cubic meters (330 million cubic yards), enough to cover Manhattan 4 meters (14 feet) deep.
+- **Plugged rim:** about 1,630 kilometers (1,000 miles), with the tallest plug about 950 meters (3,100 feet) high.
 - **Reservoir:** about 306,600 square kilometers (118,400 square miles).
 - **Water in all:** about 272,000 cubic kilometers (65,000 cubic miles).
 - **Deepest water:** more than 1 kilometer (over 3,200 feet).
-- **Flow:** about 1.5 million cubic meters every second, roughly seven Amazon Rivers.
-- **Length of the canyon:** 277 miles, or 290 with the cut up to Lees Ferry.
-- **Speed of the waterfall:** about 1,100 feet a day, on average.
+- **Flow:** about 1.5 million cubic meters (53 million cubic feet) every second, roughly seven Amazon Rivers.
+- **Length of the canyon:** 446 kilometers (277 miles), or 467 (290) with the cut up to Lees Ferry.
+- **Canyon carved each day:** about 330 meters (1,100 feet) of new length, on average.
 - **Rock removed:** about 3,400 cubic kilometers (810 cubic miles).
-- **Rock removed each day:** about 2.4 cubic kilometers, the size of 900 Great Pyramids.
+- **Rock removed each day:** about 2.4 cubic kilometers (0.6 cubic miles), the size of 900 Great Pyramids.
 - **Noise near the falls:** roughly 110 to 115 decibels, as loud as a rock concert.
-- **Rain:** about 33 feet a year.
+- **Rain:** about 10 meters (33 feet) a year.
 
 ## What could prove it wrong
 
-- **Plug height:** some plugs were 3,100 feet tall; the tallest natural dam known is about 2,000.
-- **Plug life:** nearly 1,000 miles of plugged rim had to hold for about 3½ years without one break.
+- **Plug height:** some were 950 meters (3,100 feet) tall; the tallest natural dam known is about 600 (2,000).
+- **Plug life:** 1,630 kilometers (1,000 miles) of plugs had to hold about 3½ years without one break.
 - **Plug remains:** the bursting plugs should have left flood scars; none is mapped at the lowest gap.
 - **The open gap:** it had to let the water out slowly, not wash wide open all at once.
-- **Kinder rock:** with average rock, this version needs over 600 feet of rain a year.
-- **Rain:** 33 feet a year had to fall over the whole high country, not just in one spot.
-- **Boulder trail:** many cubic miles of boulders should lie near the canyon; none are reported.
+- **Kinder rock:** with average rock, this version needs over 190 meters (620 feet) of rain a year.
+- **Rain:** 10 meters (33 feet) a year had to fall over the whole high country, not just in one spot.
+- **Boulder trail:** many cubic kilometers (cubic miles) of boulders should lie near the canyon; none are reported.
 - **Stone floor:** a limestone lake bed at the western cliffs had to be cut through as well.
 - **Cutting speed:** small floods in Spain and Kansas cut about ten times slower than our model.
-- **Hard bottom rock:** a 74-mile ledge could be left; clearing it takes 30 more years of heavy rain.
+- **Hard bottom rock:** a 119-kilometer (74-mile) ledge could be left; clearing it takes 30 more years of heavy rain.
 - **Mud:** the mud near the Gulf of California had to arrive in a very short time.
-- **Lava dams:** the river could clear 13 of them only if the lava broke into 6-inch pieces.
+- **Lava dams:** the river could clear 13 of them only if the lava broke into 15-centimeter (6-inch) pieces.
 
 ## In one sentence
 

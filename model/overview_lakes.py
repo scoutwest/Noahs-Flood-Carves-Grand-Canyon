@@ -29,7 +29,7 @@ if __name__ == "__main__":
     T(w[0], Y0+38, "The waterfall, end of Year 2", 15, b=1); T(w[0], Y0+56, "It creeps east and undercuts the next dam", 13); o.append(f'<path d="M{w[0]:.0f} {Y0+63:.0f} V{w[1]-13:.0f}" stroke="#222" stroke-width="1.3"/>')
     T(W[0]+5, W[1]-28, "Cliffs", 14, b=1); T(X0+350, Y0+H-105, "Canyon already cut", 15, b=1); T(X0+350, Y0+H-87, "Lakes here have burst", 13)
     T(X0+560, Y0+H-60, "Lakes still full", 15, b=1); T(X0+560, Y0+H-42, "Each waits behind its own log dam", 13); T(E[0]+12, E[1]-48, "To the big", 13, b=1); T(E[0]+12, E[1]-32, "reservoir", 13, b=1)
-    k = 25*1.60934*SC; sx, sy = X0+20, Y0+H-10; o.append(f'<path d="M{sx} {sy-6:.0f} V{sy:.0f} H{sx+k:.0f} V{sy-6:.0f}" fill="none" stroke="#222" stroke-width="2"/>'); T(sx+k/2, sy-9, "25 miles", 12)
+    k = 25*1.60934*SC; sx, sy = X0+20, Y0+H-10; o.append(f'<path d="M{sx} {sy-6:.0f} V{sy:.0f} H{sx+k:.0f} V{sy-6:.0f}" fill="none" stroke="#222" stroke-width="2"/>'); T(sx+k/2, sy-9, "40 km (25 miles)", 12)
     o.append(f'<path d="M{X0+755} {Y0+36} V{Y0+14} M{X0+749} {Y0+23} L{X0+755} {Y0+12} L{X0+761} {Y0+23}" fill="none" stroke="#222" stroke-width="2.5"/>'); T(X0+755, Y0+52, "N", 14, b=1)
     y = Y0+H+24; o.append(f'<circle cx="24" cy="{y-5:.0f}" r="9" fill="#fff" stroke="#222" stroke-width="1.5" stroke-dasharray="3 3"/>'); T(40, y, "Burst and drained", 14, "start")
     o.append(f'<rect x="196" y="{y-14:.0f}" width="22" height="17" rx="7" fill="url(#water)" stroke="#1f5f8b" stroke-width="1.5"/>'); T(225, y, "Full lake", 14, "start"); o.append(f'<path d="M320 {y-14:.0f} v17" stroke="#7a3b10" stroke-width="6" stroke-linecap="round"/>'); T(332, y, "Log dam", 14, "start"); T(420, y, "Numbers: the order in which they burst", 14, "start")

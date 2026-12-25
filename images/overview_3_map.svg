@@ -62,7 +62,7 @@
 <circle cx="174" cy="510" r="10" fill="#222" stroke="#fff" stroke-width="2"/><text x="174" y="515" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">3</text>
 <circle cx="143" cy="423" r="10" fill="#222" stroke="#fff" stroke-width="2"/><text x="143" y="428" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">2</text>
 <path d="M30 680 V686 H126 V680" fill="none" stroke="#222" stroke-width="2"/>
-<text x="78" y="677" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">100 miles</text>
+<text x="78" y="677" font-family="Arial, Helvetica, sans-serif" font-size="12" text-anchor="middle" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">160 km (100 miles)</text>
 <path d="M490 76 V54 M484 63 L490 52 L496 63" fill="none" stroke="#222" stroke-width="2.5"/>
 <text x="490" y="92" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#222" font-weight="bold" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">N</text>
 <circle cx="540" cy="59" r="10" fill="#222" stroke="#fff" stroke-width="2"/><text x="540" y="64" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">1</text>

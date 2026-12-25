@@ -1091,7 +1091,7 @@ Ray's question: how loud was it, and did the mist make its own rain? Code: `mode
 | Noise close to the falls | 111-116 dB | Niagara's 90-95 dB, raised for about 140 times the flow per metre of width |
 | Heard on a calm day over open ground | about 40-110 km | Same share of power turned to sound `[A]`; air loss 0.3-1 dB per km `[A]`; quiet background of 35 dB `[A]` |
 | Rock removed | 2.4 km3 a day | 3,372 km3 in 3.9 years |
-| Retreat, average | 1,075 ft a day | 290 miles in 3.9 years |
+| Retreat, average | about 330 m (1,075 ft) a day | 467 km (290 miles) in 3.9 years |
 
 - **Local rain from spray: yes, by comparison.** Victoria Falls sends spray 400 m up or more, and it feeds a rainforest beside the falls. Our flow is hundreds of times larger, though the main fall is about half as high.
 - **It adds no water to the budget.** Spray is the river's own water falling back. Even if all the energy of the main fall went into evaporation, only about 0.02 percent of the flow would evaporate. The 10 m of rain a year must still come from somewhere else.
