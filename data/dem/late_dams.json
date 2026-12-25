@@ -1,0 +1,270 @@
+{
+ "runs": {
+  "3000 m, 100 m, plug | none": {
+   "ends": "wall stalled",
+   "miles": 141,
+   "all_cut_yr": null
+  },
+  "3000 m, 100 m, plug | 30 m dams = 5490 km3 over 0.25 yr from yr 2": {
+   "ends": "wall stalled",
+   "miles": 157,
+   "all_cut_yr": null
+  },
+  "3000 m, 100 m, plug | 30 m dams = 5490 km3 over 1.0 yr from yr 2": {
+   "ends": "wall stalled",
+   "miles": 164,
+   "all_cut_yr": null
+  },
+  "3000 m, 100 m, plug | 30 m dams = 5490 km3 over 2.0 yr from yr 2": {
+   "ends": "wall stalled",
+   "miles": 165,
+   "all_cut_yr": null
+  },
+  "3000 m, 100 m, plug | 100 m dams = 18300 km3 over 0.25 yr from yr 2": {
+   "ends": "wall stalled",
+   "miles": 175,
+   "all_cut_yr": null
+  },
+  "3000 m, 100 m, plug | 100 m dams = 18300 km3 over 1.0 yr from yr 2": {
+   "ends": "wall stalled",
+   "miles": 196,
+   "all_cut_yr": null
+  },
+  "3000 m, 100 m, plug | 100 m dams = 18300 km3 over 2.0 yr from yr 2": {
+   "ends": "wall stalled",
+   "miles": 211,
+   "all_cut_yr": null
+  },
+  "2700 m, 100 m, plug | none": {
+   "ends": "wall stalled",
+   "miles": 91,
+   "all_cut_yr": null
+  },
+  "2700 m, 100 m, plug | 30 m dams = 5490 km3 over 0.25 yr from yr 2": {
+   "ends": "wall stalled",
+   "miles": 107,
+   "all_cut_yr": null
+  },
+  "2700 m, 100 m, plug | 30 m dams = 5490 km3 over 1.0 yr from yr 2": {
+   "ends": "wall stalled",
+   "miles": 113,
+   "all_cut_yr": null
+  },
+  "2700 m, 100 m, plug | 30 m dams = 5490 km3 over 2.0 yr from yr 2": {
+   "ends": "wall stalled",
+   "miles": 113,
+   "all_cut_yr": null
+  },
+  "2700 m, 100 m, plug | 100 m dams = 18300 km3 over 0.25 yr from yr 2": {
+   "ends": "wall stalled",
+   "miles": 142,
+   "all_cut_yr": null
+  },
+  "2700 m, 100 m, plug | 100 m dams = 18300 km3 over 1.0 yr from yr 2": {
+   "ends": "wall stalled",
+   "miles": 166,
+   "all_cut_yr": null
+  },
+  "2700 m, 100 m, plug | 100 m dams = 18300 km3 over 2.0 yr from yr 2": {
+   "ends": "wall stalled",
+   "miles": 180,
+   "all_cut_yr": null
+  },
+  "2510 m, 100 m, plug | none": {
+   "ends": "wall stalled",
+   "miles": 77,
+   "all_cut_yr": null
+  },
+  "2510 m, 100 m, plug | 30 m dams = 5490 km3 over 0.25 yr from yr 2": {
+   "ends": "wall stalled",
+   "miles": 86,
+   "all_cut_yr": null
+  },
+  "2510 m, 100 m, plug | 30 m dams = 5490 km3 over 1.0 yr from yr 2": {
+   "ends": "wall stalled",
+   "miles": 90,
+   "all_cut_yr": null
+  },
+  "2510 m, 100 m, plug | 30 m dams = 5490 km3 over 2.0 yr from yr 2": {
+   "ends": "wall stalled",
+   "miles": 92,
+   "all_cut_yr": null
+  },
+  "2510 m, 100 m, plug | 100 m dams = 18300 km3 over 0.25 yr from yr 2": {
+   "ends": "wall stalled",
+   "miles": 99,
+   "all_cut_yr": null
+  },
+  "2510 m, 100 m, plug | 100 m dams = 18300 km3 over 1.0 yr from yr 2": {
+   "ends": "wall stalled",
+   "miles": 124,
+   "all_cut_yr": null
+  },
+  "2510 m, 100 m, plug | 100 m dams = 18300 km3 over 2.0 yr from yr 2": {
+   "ends": "wall stalled",
+   "miles": 136,
+   "all_cut_yr": null
+  },
+  "3000 m, 100 m, fixed | none": {
+   "ends": "wall stalled",
+   "miles": 289,
+   "all_cut_yr": null
+  },
+  "3000 m, 100 m, fixed | 30 m dams = 5490 km3 over 0.25 yr from yr 2": {
+   "ends": "finished",
+   "miles": 290,
+   "all_cut_yr": 2.0
+  },
+  "3000 m, 100 m, fixed | 30 m dams = 5490 km3 over 1.0 yr from yr 2": {
+   "ends": "finished",
+   "miles": 290,
+   "all_cut_yr": 2.0
+  },
+  "3000 m, 100 m, fixed | 30 m dams = 5490 km3 over 2.0 yr from yr 2": {
+   "ends": "finished",
+   "miles": 290,
+   "all_cut_yr": 2.1
+  },
+  "3000 m, 100 m, fixed | 100 m dams = 18300 km3 over 0.25 yr from yr 2": {
+   "ends": "finished",
+   "miles": 290,
+   "all_cut_yr": 2.0
+  },
+  "3000 m, 100 m, fixed | 100 m dams = 18300 km3 over 1.0 yr from yr 2": {
+   "ends": "finished",
+   "miles": 290,
+   "all_cut_yr": 2.0
+  },
+  "3000 m, 100 m, fixed | 100 m dams = 18300 km3 over 2.0 yr from yr 2": {
+   "ends": "finished",
+   "miles": 290,
+   "all_cut_yr": 2.0
+  },
+  "3000 m, 200 m, fixed | none": {
+   "ends": "wall stalled",
+   "miles": 285,
+   "all_cut_yr": null
+  },
+  "3000 m, 200 m, fixed | 30 m dams = 5490 km3 over 0.25 yr from yr 2": {
+   "ends": "finished",
+   "miles": 290,
+   "all_cut_yr": 2.0
+  },
+  "3000 m, 200 m, fixed | 30 m dams = 5490 km3 over 1.0 yr from yr 2": {
+   "ends": "finished",
+   "miles": 290,
+   "all_cut_yr": 2.2
+  },
+  "3000 m, 200 m, fixed | 30 m dams = 5490 km3 over 2.0 yr from yr 2": {
+   "ends": "finished",
+   "miles": 290,
+   "all_cut_yr": 2.3
+  },
+  "3000 m, 200 m, fixed | 100 m dams = 18300 km3 over 0.25 yr from yr 2": {
+   "ends": "finished",
+   "miles": 290,
+   "all_cut_yr": 2.0
+  },
+  "3000 m, 200 m, fixed | 100 m dams = 18300 km3 over 1.0 yr from yr 2": {
+   "ends": "finished",
+   "miles": 290,
+   "all_cut_yr": 2.0
+  },
+  "3000 m, 200 m, fixed | 100 m dams = 18300 km3 over 2.0 yr from yr 2": {
+   "ends": "finished",
+   "miles": 290,
+   "all_cut_yr": 2.1
+  },
+  "3000 m, 400 m, fixed | none": {
+   "ends": "wall stalled",
+   "miles": 282,
+   "all_cut_yr": null
+  },
+  "3000 m, 400 m, fixed | 30 m dams = 5490 km3 over 0.25 yr from yr 2": {
+   "ends": "finished",
+   "miles": 290,
+   "all_cut_yr": 2.1
+  },
+  "3000 m, 400 m, fixed | 30 m dams = 5490 km3 over 1.0 yr from yr 2": {
+   "ends": "finished",
+   "miles": 290,
+   "all_cut_yr": 2.3
+  },
+  "3000 m, 400 m, fixed | 30 m dams = 5490 km3 over 2.0 yr from yr 2": {
+   "ends": "finished",
+   "miles": 290,
+   "all_cut_yr": 2.5
+  },
+  "3000 m, 400 m, fixed | 100 m dams = 18300 km3 over 0.25 yr from yr 2": {
+   "ends": "finished",
+   "miles": 290,
+   "all_cut_yr": 2.1
+  },
+  "3000 m, 400 m, fixed | 100 m dams = 18300 km3 over 1.0 yr from yr 2": {
+   "ends": "finished",
+   "miles": 290,
+   "all_cut_yr": 2.1
+  },
+  "3000 m, 400 m, fixed | 100 m dams = 18300 km3 over 2.0 yr from yr 2": {
+   "ends": "finished",
+   "miles": 290,
+   "all_cut_yr": 2.2
+  },
+  "half step: plug, none": {
+   "ends": "wall stalled",
+   "miles": 141,
+   "all_cut_yr": null
+  },
+  "half step: plug, 30 m dams, 2 yr": {
+   "ends": "wall stalled",
+   "miles": 170,
+   "all_cut_yr": null
+  },
+  "half step: plug, 100 m dams, 2 yr": {
+   "ends": "wall stalled",
+   "miles": 214,
+   "all_cut_yr": null
+  },
+  "half step: plug, 53,806 km3, 2 yr": {
+   "ends": "finished",
+   "miles": 290,
+   "all_cut_yr": 3.9
+  },
+  "half step: 200 m held, none": {
+   "ends": "wall stalled",
+   "miles": 285,
+   "all_cut_yr": null
+  },
+  "half step: 200 m held, 30 m dams, 2 yr": {
+   "ends": "finished",
+   "miles": 290,
+   "all_cut_yr": 2.3
+  }
+ },
+ "least_late_water": {
+  "3000 m, 100 m, plug | least late water, 1.0 yr": {
+   "late_water_km3": 108224,
+   "dam_height_m": 591
+  },
+  "3000 m, 100 m, plug | least late water, 2.0 yr": {
+   "late_water_km3": 53806,
+   "dam_height_m": 294
+  },
+  "2700 m, 100 m, plug | least late water, 1.0 yr": {
+   "late_water_km3": 164595,
+   "dam_height_m": 899
+  },
+  "2700 m, 100 m, plug | least late water, 2.0 yr": {
+   "late_water_km3": 94108,
+   "dam_height_m": 514
+  },
+  "2510 m, 100 m, plug | least late water, 1.0 yr": {
+   "late_water_km3": 189284,
+   "dam_height_m": 1034
+  },
+  "2510 m, 100 m, plug | least late water, 2.0 yr": {
+   "late_water_km3": 124457,
+   "dam_height_m": 680
+  }
+ }
+}

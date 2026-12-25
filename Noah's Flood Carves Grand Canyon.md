@@ -35,7 +35,7 @@ One answer has been tested in full, a narrow outlet at the Kaibab with water at 
 
 | Blocker | Question | Now |
 |---|---|---|
-| **1. Slow release** (main) | What let the water out slowly enough? | **Open.** The narrow outlet failed (8.23, 8.24) |
+| **1. Slow release** (main) | What let the water out slowly enough? | **Eased, still open.** Small dams that let go from Year 2 finish the cut with an outlet up to 400 m wide, but only if something holds that width (8.22). With the plug walls the terrain gives, it still fails (8.23, 8.24) |
 | **2. The dams** | How high can they grow, and would they hold 3-4 years? | **Open.** Water at 3,000 m needs dams up to about 1,250 m, twice the tallest natural dam known (8.15) |
 | **3. Kind rock** | Does it work without all three helpful rock inputs? | **Weakened.** Fast grinding alone is enough, but only with the outlet held at 50 m (8.23) |
 | **4. Cutting pace** | Would the falls keep up their speed for years? | **Weakened, not solved.** At half our pace it fails (8.8, 8.23) |
@@ -223,7 +223,7 @@ The model reports these regardless of outcome:
 
 ## 8. The model today
 
-Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 6 min), `model/grind.py` (grinding, rubble and Ricobayo's pace), `model/fast_drain.py` (drain time, bad cases combined), `model/catchment.py` (bigger catchments, brake; terrain from `model/fetch_dem_continent.py`), `model/storm_river.py` (steady rain-fed river; run its parts side by side, about 10 min in all), `model/log_plugs.py` and `model/plugged.py` (plugged reservoir; its parts run side by side, 1-3.5 min each), `model/plug_break.py` (plugs breaking and washing out), `model/gap_maps.py` (published maps at all 34 gaps, about 6 min), `model/plug_then_rain.py` (rain after the plugs; 4 parts), `model/plug_checks.py` (stress tests), `model/roar.py` (noise and spray), `model/brimful.py` (brim-full basin; 8 parts, each about 1 min or less), `model/flood_only.py` (no rain, small dams, moderate rain, repeating jams; 12 parts, mostly 2 min or less), `model/outlet.py` (an outlet that widens), `model/rock_outlet*.py` (search for a rock-walled outlet), `model/least_water.py`, `model/lava_dams.py`, `model/lava_wet.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
+Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 6 min), `model/grind.py` (grinding, rubble and Ricobayo's pace), `model/fast_drain.py` (drain time, bad cases combined), `model/catchment.py` (bigger catchments, brake; terrain from `model/fetch_dem_continent.py`), `model/storm_river.py` (steady rain-fed river; run its parts side by side, about 10 min in all), `model/log_plugs.py` and `model/plugged.py` (plugged reservoir; its parts run side by side, 1-3.5 min each), `model/plug_break.py` (plugs breaking and washing out), `model/gap_maps.py` (published maps at all 34 gaps, about 6 min), `model/plug_then_rain.py` (rain after the plugs; 4 parts), `model/plug_checks.py` (stress tests), `model/roar.py` (noise and spray), `model/brimful.py` (brim-full basin; 8 parts, each about 1 min or less), `model/flood_only.py` (no rain, small dams, moderate rain, repeating jams; 12 parts, mostly 2 min or less), `model/late_dams.py` (small dams that let go late), `model/outlet.py` (an outlet that widens), `model/rock_outlet*.py` (search for a rock-walled outlet), `model/least_water.py`, `model/lava_dams.py`, `model/lava_wet.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
 
 ### 8.1 The idea
 
@@ -546,7 +546,7 @@ Do not reopen these without new evidence. Details are in the notebook sections s
 | Muddy water carrying more boulders | Real but small: the canyon's own rock is only 0.6 percent of the flow, which adds 2 percent (10 percent at 150,000 km3). Thick mud for years is closed in 11E | `model/least_water.py` |
 | Many small lakes bursting, as extra cutting power | Bursts and a steady flow of the same total cut the same amount; what counts is the total | 8.15, 11AL |
 | Draining 500,000 km3 or more in 1-4 years through one gap | Cuts the canyon, but the gap must be only 40-100 m wide under 1,700 m of water | 11AL |
-| Small log-and-mud dams upstream (5-30 m), as a brake or a supply | Almost no effect at any outlet width | 8.22 |
+| Small log-and-mud dams upstream (5-30 m), as a brake or a supply | Released from the start: almost no effect at any outlet width. **Released from Year 2: a helper.** Finishes a nearly finished cut, but does not rescue an outlet with plug walls | 8.22 |
 | Moderate steady rain, 3 m a year or less, as a supplement | Too weak to break rock once the stored water is gone. Most outlets still need about 9 m | 8.22 |
 
 ### 8.12 What any water source must do
@@ -830,6 +830,32 @@ Code: `model/flood_only.py`. Results: `data/dem/flood_only_*.json`. **Superseded
 | Steady rain, 3 m a year or less | Turn a failed width into a pass | Only for outlets of about 50-100 m. The rest need 5-9 m | **Little help** |
 
 **Small dams in the outlet as a brake** do little: under 700 m of water, a 30 m dam leaves 94 percent of the flow.
+
+#### Small dams that let go late (Ray's "capacitors")
+
+Code: `model/late_dams.py`. Results: `data/dem/late_dams.json`. It uses 8.23's outlet model.
+
+**The idea (Ray).** Some 10,000 small log dams between Montana, Arizona, Utah and New Mexico sit underwater in Year 1. They come out as the reservoir falls, and release their water from Year 2.
+
+**Rule, fixed before running.** Help: dams of 30 m or less turn a failed outlet into a finish. Weak: only 30-100 m dams do.
+
+**Kind assumptions:** helpful rock; dams cover the whole 366,000 km2 basin (at 10,000 dams, a lake of about 37 km2 each); none breaks early; all their water goes through the canyon. Release is even, over 3 months to 2 years.
+
+| Outlet, water at 3,000 m | No small dams | 30 m dams, 5,490 km3 | 100 m dams, 18,300 km3 |
+|---|---:|---:|---:|
+| **Plug walls, which the terrain gives** | 141 of 290 mi | 157-165 mi | 175-211 mi |
+| Held at 100 m, granted | 289 mi | 2.0-2.1 yr | 2.0 yr |
+| Held at 200 m, granted | 285 mi | 2.0-2.3 yr | 2.0-2.1 yr |
+| Held at 400 m, granted | 282 mi | 2.1-2.5 yr | 2.0-2.2 yr |
+
+**Verdict: help if the outlet's width is held, no rescue if it is not.**
+- **Blocker 1 is eased.** The outlet may be 400 m wide instead of about 50 m. What holds it there is still open.
+- **Plug walls need far more water:** about 54,000 km3 over Years 2-4, ten times what 30 m dams hold. Dams would average about 290 m tall. It then finishes in about 3.9 years.
+- **Blocker 2 is unchanged.** The rim plugs are still needed. Starting at 2,510 m, the small dams would have to average about 680 m.
+- **For the idea:** a submerged dam has water on both sides, so it carries little load in Year 1.
+- **Still to explain:** how the small dams survive the reservoir draining around them, then let go over about two years.
+- **Difference from 8.15:** its 1,600 km3 for 30 m dams counts only the land above the crest. This counts the whole basin.
+- Half the time step gives the same verdicts.
 
 ### 8.23 Can the outlet stay narrow? Not with the walls it would have
 
