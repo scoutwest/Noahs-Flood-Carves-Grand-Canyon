@@ -4,7 +4,7 @@
 **Contact:** strdtime@outlook.com  
 **Copyright 2026. All Rights Reserved.**
 
-Companion to [Noah's Flood Carves Grand Canyon](<Noah's Flood Carves Grand Canyon.md>), whose **Section 8 is the current model**. The table lists each path set aside and what would bring it back. The original sections follow, unedited, with their old numbers. **Do not quote numbers from them without checking the table.**
+Companion to [Noah's Flood Carves Grand Canyon](<../Noah's Flood Carves Grand Canyon.md>), whose **Section 8 is the current model**. The table lists each path set aside and what would bring it back. The original sections follow, unedited, with their old numbers. **Do not quote numbers from them without checking the table.**
 
 ## Set-aside ideas, and how to bring them back
 
@@ -846,7 +846,7 @@ Taken together, the physics here permits a fast breach only as the last, small p
 3. **With receding Flood water added, it can work in years**, if rock is cut at close to Canyon Lake Gorge's rate. Example: 40,000 km3 over about 5 years reaches the lake in **4.0 years**.
 4. **Everything now rests on that rate.** No run succeeded below about 1/18 of Canyon Lake's rate. Niagara's is about 1/13,000.
 
-![Map of Hopi Lake and the canyon route](images/overview_3_map.svg)
+![Map of Hopi Lake and the canyon route](../images/overview_3_map.svg)
 
 *Map from `model/overview_map.py`: the lake is the 1,795 m shoreline of the canyon-filled terrain (24,100 km2, the same fill used for the lake volume); the canyon is today's river course; year marks are the 4.0-year example.*
 
@@ -1059,7 +1059,7 @@ Moved here word for word from the main document (its Sections 0 and 8). Code: `m
 
 Code: `model/water_ledger.py` (about 10 s). Results: `data/dem/water_ledger.json`. Figure: `model/water_ledger_figure.py`.
 
-![Worked example, and success against amount of water](outputs/phase2_years/water_ledger.png)
+![Worked example, and success against amount of water](../outputs/phase2_years/water_ledger.png)
 
 #### 8.1 The idea
 At Canyon Lake Gorge, the one bedrock canyon whose cutting was measured, the authors conclude that "bedrock strength did not limit the rate of erosion." They suggest the limit was the flood's ability to **carry** the plucked blocks (Lamb & Fonstad 2010, who word it cautiously). So:
@@ -1195,7 +1195,7 @@ Moved here word for word from the main document (its Sections 0 and 8). Code: `m
 
 Code: `model/one_drop.py` (about 20 s). Results: `data/dem/one_drop.json`. Figure: `model/one_drop_figure.py`. It reuses the transport formulas and gorge checks in `model/water_ledger.py`.
 
-![Worked example, and success against amount of water](outputs/phase2_years/one_drop.png)
+![Worked example, and success against amount of water](../outputs/phase2_years/one_drop.png)
 
 *Thick bars: the waterfall, 54 m high. Dotted lines: the rapids below it, sketched, not computed point by point.*
 
@@ -1346,7 +1346,7 @@ Moved here word for word from the main document (its Sections 0 and 8). Code: `m
 
 Code: `model/one_drop.py` (about 1 min) and `model/joints.py`. Results: `data/dem/one_drop.json`, `data/dem/joints.json`. Figure: `model/one_drop_figure.py`. Transport formulas and gorge checks come from `model/water_ledger.py`.
 
-![Worked example, and success against amount of water](outputs/phase2_years/one_drop.png)
+![Worked example, and success against amount of water](../outputs/phase2_years/one_drop.png)
 
 *Thick bars: the leading waterfall, 54 m high. Dotted lines: the rapids below it, sketched, not computed point by point. The small falls within the rapids are not drawn.*
 
@@ -1817,7 +1817,7 @@ Use documented rapid-incision events to calibrate rates and sanity-check paramet
 
 Code: `model/one_drop.py` (about 1 min) (as far as the lake), `model/marble.py` (Marble Canyon, about 2 min), `model/joints.py` and `model/lava_dams.py`. Results: files of the same names in `data/dem/`. Figure: `model/one_drop_figure.py`. Transport formulas and gorge checks come from `model/water_ledger.py`.
 
-![Worked example, and success against amount of water](outputs/phase2_years/one_drop.png)
+![Worked example, and success against amount of water](../outputs/phase2_years/one_drop.png)
 
 *Thick bars: the leading waterfall, 54 m high. Dotted lines: the rapids below it, sketched, not computed point by point. The small falls within the rapids are not drawn.*
 

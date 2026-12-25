@@ -14,7 +14,7 @@
 
 ## 0. Where things stand (2026-12-24, after the plug-breaking test)
 
-**Start here.** Section 8 is the current model. Dead ends and earlier versions are kept, word for word, in [Set-aside ideas and lab notebook](<Set-aside ideas and lab notebook.md>), with what would bring each one back.
+**Start here.** Section 8 is the current model. Dead ends and earlier versions are kept, word for word, in [Set-aside ideas and lab notebook](<notes/Set-aside ideas and lab notebook.md>), with what would bring each one back.
 
 **Working example:** 600,000 km3 of Flood water draining over about 5 years, cutting everything from the rim, limestone included. It reaches the lake in 5.4 years and Lees Ferry in 7.0. No valley cut beforehand is needed. **The water itself is granted, not explained.**
 

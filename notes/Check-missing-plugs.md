@@ -2,7 +2,7 @@
 
 > **Done 2026-12-24.** Claims 1, 3, 4 and 6 confirmed; 2 confirmed with a detail corrected; 5 corrected: a late break-out flood could carry off sand plugs. Results: Section 8.18 of the main document. **Still open:** flood scars outside the gaps, and finer maps. The text below is the original brief.
 
-**For a new session.** Test the findings in Sections 8.16 and 8.17 of the [main document](<Noah's Flood Carves Grand Canyon.md>). Try to overturn them; do not assume they are right.
+**For a new session.** Test the findings in Sections 8.16 and 8.17 of the [main document](<../Noah's Flood Carves Grand Canyon.md>). Try to overturn them; do not assume they are right.
 
 ## The issue in brief
 The plugged-reservoir scenario (8.15) holds Flood water at 2,700 m by blocking every low gap in the rim with sand and gravel, tied with logs and sealed with brush and mud. Wood would have rotted. Banks of sand and gravel should remain. The first search found none, and the map of the lowest gap, Telegraph Flat, counts against one there.

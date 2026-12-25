@@ -1,7 +1,7 @@
 PRE-1935 (PRE-HOOVER DAM) FLOOR OF LAKE MEAD
 =============================================
 Produced 2026-09-24 by model/lakemead_predam.py (previews: model/lakemead_predam_previews.py),
-following ComputeLakeMeadPre1935Dem.md in the project root. Whole lake, not cropped.
+following notes/ComputeLakeMeadPre1935Dem.md. Whole lake, not cropped.
 
 SOURCES
 -------

@@ -1,4 +1,4 @@
-"""Pre-1935 (pre-Hoover Dam) floor of Lake Mead, following ComputeLakeMeadPre1935Dem.md.
+"""Pre-1935 (pre-Hoover Dam) floor of Lake Mead, following notes/ComputeLakeMeadPre1935Dem.md.
 
 Pre-dam surface = present-day floor (USGS OFR 03-320 present30m) - post-impoundment sediment (isogrid isopach).
 Twichell, D.C., Cross, V.A., and Belew, S.D., 2003, Mapping the floor of Lake Mead (Nevada and Arizona): Preliminary
