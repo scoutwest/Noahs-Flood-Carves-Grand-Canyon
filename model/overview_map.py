@@ -39,7 +39,7 @@ if __name__ == "__main__":
     sx, sy = X0+20, Y0+H-14; k = 100*1.60934*SC; o.append(f'<path d="M{sx:.0f} {sy-6:.0f} V{sy:.0f} H{sx+k:.0f} V{sy-6:.0f}" fill="none" stroke="#222" stroke-width="2"/>'); T(sx+k/2, sy-9, "100 miles", 12)
     nx, ny = X0+480, Y0+20; o.append(f'<path d="M{nx} {ny+22:.0f} V{ny} M{nx-6} {ny+9} L{nx} {ny-2} L{nx+6} {ny+9}" fill="none" stroke="#222" stroke-width="2.5"/>'); T(nx, ny+38, "N", 14, bold=True)
     lx, y = X0+520, Y0+30
-    for i, t in ((1, ("The water falls over", "the cliffs here, and the", "waterfall starts backing", "up toward the east.")), (2, ("Brown marks: low gaps", "in the rim, plugged with", "sand, logs, brush", "and mud.")), (3, ("The one gap left open.", "The waterfall gets here", "after about 3½ years, and", "the reservoir drains out."))):
+    for i, t in ((1, ("The water falls over", "the cliffs here, and the", "waterfall starts backing", "up toward the east.")), (2, ("Brown marks: low gaps", "in the rim, plugged with", "sand, logs, brush and", "mud. They break after", "the waterfall reaches 3.")), (3, ("The one gap left open.", "The waterfall gets here", "after about 3½ years, and", "the reservoir drains out."))):
         num(lx+10, y-5, i)
         for l in t: T(lx+30, y, l, 14, "start", halo=False); y += 19
         y += 16

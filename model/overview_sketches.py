@@ -6,7 +6,7 @@ R='fill="#c79a63" stroke="#4a3318" stroke-width="1.5"'; WA='fill="url(#water)" s
 P=lambda d,s: f'<path d="{d}" {s}/>'
 # --- five panels
 b=[]
-for i,(top,bot) in enumerate((("Flood ending","Water drains away"),("Gaps plugged","Reservoir stays full"),("Year 1","Waterfall backs up"),("Year 3","Lakes burst in turn"),("After 4 years","Canyon cut"))):
+for i,(top,bot) in enumerate((("Flood ending","Water drains away"),("Gaps plugged","Reservoir stays full"),("Year 1","Waterfall backs up"),("Year 3","Lakes burst in turn"),("After 4 years","Canyon cut, plugs gone"))):
     x=8+158*i; p=lambda *q: "M"+" L".join(f"{x+u} {v}" for u,v in q)+" Z"
     b+=[t(x+76,18,top,15,1),f'<rect x="{x}" y="28" width="152" height="104" fill="#eef6fb"/>']
     if i==0: b.append(P(p((0,40),(152,46),(152,132),(0,132)),WA))
@@ -23,9 +23,9 @@ for i,(top,bot) in enumerate((("Flood ending","Water drains away"),("Gaps plugge
         if i in (2,3): b.append(P(p((fall-8,60),(fall+3,61),(fall+7,107),(137,113),(152,115),(152,118),(136,116),(fall+4,108),(fall,66),(fall-8,65)),WA))
     else:
         b.append(P(p((0,132),(0,78),(10,78),(18,104),(40,105),(130,117),(152,119),(152,132)),R)); b.append(P(p((18,102),(40,102),(130,114),(152,116),(152,119),(130,117),(40,105),(18,104)),WA))
-        b.append(P(p((0,78),(0,50),(3,46),(8,46),(14,84),(10,78)),'fill="#7a3b10" stroke="#3a1c08"'))
-    b.append(t(x+76,150,bot))
-svg("overview_1_at_a_glance.svg",800,160,"Five side views: the Flood drains, the gaps are plugged, a waterfall backs up as lakes burst one by one, and the reservoir drains through the new canyon",b)
+        b+=[P(f"M{x+u} 78 q{w/2} {-2*h} {w} 0 Z",'fill="#7a3b10" stroke="#3a1c08"') for u,w,h in ((0,4,5),(5.5,4,3))]   # only low scattered hills are left of the plug (8.18)
+    b.append(t(x+76,150,bot,13 if i==4 else 14))
+svg("overview_1_at_a_glance.svg",800,160,"Five side views: the Flood drains, the gaps are plugged, a waterfall backs up as lakes burst one by one, and the reservoir drains through the new canyon while the plugs wash away",b)
 # --- waterfall and chain
 b=[t(400,22,"The waterfall works its way backward, and the lakes burst one by one",16,1),'<rect x="10" y="34" width="780" height="246" fill="#eef6fb"/>',P("M20 74 L204 74 L204 214 L20 214 Z",WA)]
 b.append(P("M10 280 L10 120 L34 120 L66 210 L150 210 L192 84 L470 104 L474 128 L520 156 L523 168 L590 196 L593 208 L680 228 L683 237 L790 248 L790 280 Z",R))
@@ -40,6 +40,6 @@ svg("overview_2_waterfall_backs_up.svg",800,290,"A waterfall cuts backward from 
 b=[t(400,22,"Inside a plugged gap",17,1),'<rect x="10" y="34" width="780" height="256" fill="#eef6fb"/>',P("M10 78 L330 78 L330 250 L10 250 Z",WA),P("M150 250 L372 60 L412 60 L640 250 Z",'fill="url(#sand)" stroke="#4a3318" stroke-width="1.5"'),P("M124 250 L362 54 L384 54 L158 250 Z",'fill="#7a5a3a" stroke="#3a2510" stroke-width="1.5"'),'<rect x="10" y="250" width="780" height="40" fill="#c79a63" stroke="#4a3318" stroke-width="1.5"/>']
 for x,y,l in ((250,232,330),(270,206,270),(300,180,205),(330,154,145),(355,128,90),(375,102,58)): b.append(f'<line x1="{x}" y1="{y}" x2="{x+l}" y2="{y}" stroke="#5a3a1c" stroke-width="7" stroke-linecap="round"/>')
 for x,y in ((290,250),(350,250),(410,250),(470,250),(530,250),(350,180),(410,180),(460,180),(395,128)): b.append(f'<line x1="{x}" y1="{y}" x2="{x}" y2="{y-54}" stroke="#2f4d22" stroke-width="6" stroke-linecap="round"/><ellipse cx="{x}" cy="{y-3}" rx="9" ry="6" fill="#999" stroke="#333"/>')
-b+=[t(85,170,"Reservoir",15,1,h=1),t(205,120,"Brush and mud",14,1,h=1),t(205,138,"seal the face",14,h=1),t(560,92,"Sand and gravel",14,1,"start"),t(560,110,"hold the water back",14,0,"start"),t(620,150,"Logs lying across",14,1,"start"),t(620,168,"tie it together",14,0,"start"),t(660,208,"Upright trees, with",14,1,"start"),t(660,226,"rock in their roots",14,0,"start"),t(400,276,"Solid rock")]
+b+=[t(85,170,"Reservoir",15,1,h=1),t(205,120,"Brush and mud",14,1,h=1),t(205,138,"seal the face",14,h=1),t(560,92,"Mostly sand",14,1,"start"),t(560,110,"holds the water back",14,0,"start"),t(620,150,"Logs lying across",14,1,"start"),t(620,168,"tie it together",14,0,"start"),t(660,208,"Upright trees, with",14,1,"start"),t(660,226,"rock in their roots",14,0,"start"),t(400,276,"Solid rock")]
 b+=[f'<line x1="{a}" y1="{c}" x2="{d}" y2="{e}" stroke="#222" stroke-width="1.2"/>' for a,c,d,e in ((555,98,470,122),(615,155,500,180),(655,213,533,215))]
-svg("overview_4_plug.svg",800,300,"Side view of a plugged gap: sand and gravel tied with logs and upright trees, sealed on the water side with brush and mud",b)
+svg("overview_4_plug.svg",800,300,"Side view of a plugged gap: mostly sand, tied with logs and upright trees, sealed on the water side with brush and mud",b)

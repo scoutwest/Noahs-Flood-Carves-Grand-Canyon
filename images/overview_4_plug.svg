@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img">
-<title>Side view of a plugged gap: sand and gravel tied with logs and upright trees, sealed on the water side with brush and mud</title><defs><pattern id="water" width="14" height="8" patternUnits="userSpaceOnUse"><rect width="14" height="8" fill="#b9def2"/><path d="M0 4 Q3.5 1 7 4 T14 4" fill="none" stroke="#1f5f8b" stroke-width="1.3"/></pattern><pattern id="sand" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#e8d3a2"/><circle cx="2.5" cy="3" r="1" fill="#8a6a34"/><circle cx="7.5" cy="7.5" r="1" fill="#8a6a34"/></pattern></defs>
+<title>Side view of a plugged gap: mostly sand, tied with logs and upright trees, sealed on the water side with brush and mud</title><defs><pattern id="water" width="14" height="8" patternUnits="userSpaceOnUse"><rect width="14" height="8" fill="#b9def2"/><path d="M0 4 Q3.5 1 7 4 T14 4" fill="none" stroke="#1f5f8b" stroke-width="1.3"/></pattern><pattern id="sand" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#e8d3a2"/><circle cx="2.5" cy="3" r="1" fill="#8a6a34"/><circle cx="7.5" cy="7.5" r="1" fill="#8a6a34"/></pattern></defs>
 <rect x="0" y="0" width="800" height="300" fill="#ffffff"/>
 <text x="400" y="22" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Inside a plugged gap</text>
 <rect x="10" y="34" width="780" height="256" fill="#eef6fb"/>
@@ -25,8 +25,8 @@
 <text x="85" y="170" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Reservoir</text>
 <text x="205" y="120" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#222" font-weight="bold" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Brush and mud</text>
 <text x="205" y="138" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">seal the face</text>
-<text x="560" y="92" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222" font-weight="bold">Sand and gravel</text>
-<text x="560" y="110" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">hold the water back</text>
+<text x="560" y="92" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222" font-weight="bold">Mostly sand</text>
+<text x="560" y="110" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">holds the water back</text>
 <text x="620" y="150" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222" font-weight="bold">Logs lying across</text>
 <text x="620" y="168" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">tie it together</text>
 <text x="660" y="208" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222" font-weight="bold">Upright trees, with</text>

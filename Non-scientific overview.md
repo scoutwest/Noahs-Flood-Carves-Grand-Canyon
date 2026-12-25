@@ -30,7 +30,7 @@ Each part of the dam had a job:
 
 - **Upright trees**, held up by the rock in their roots, caught the first logs and slowed the water.
 - **Logs lying across** tied the pile together, like planks nailed to posts.
-- **Sand and gravel** made up most of the dam, and their weight held the water back.
+- **Sand**, with a little gravel, made up most of the dam, and its weight held the water back.
 - **Brush and mud** sealed the side facing the water, the way a beaver seals its dam.
 
 ![Inside a plugged gap](images/overview_4_plug.svg)

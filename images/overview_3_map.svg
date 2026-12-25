@@ -72,19 +72,20 @@
 <circle cx="540" cy="151" r="10" fill="#222" stroke="#fff" stroke-width="2"/><text x="540" y="156" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">2</text>
 <text x="560" y="156" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">Brown marks: low gaps</text>
 <text x="560" y="175" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">in the rim, plugged with</text>
-<text x="560" y="194" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">sand, logs, brush</text>
-<text x="560" y="213" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">and mud.</text>
-<circle cx="540" cy="243" r="10" fill="#222" stroke="#fff" stroke-width="2"/><text x="540" y="248" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">3</text>
-<text x="560" y="248" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">The one gap left open.</text>
-<text x="560" y="267" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">The waterfall gets here</text>
-<text x="560" y="286" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">after about 3½ years, and</text>
-<text x="560" y="305" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">the reservoir drains out.</text>
-<circle cx="540" cy="335" r="5" fill="#b9def2" stroke="#1f5f8b" stroke-width="1.5"/>
-<text x="560" y="340" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">Twenty lakes along the</text>
-<text x="560" y="359" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">canyon's path. They burst</text>
-<text x="560" y="378" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">one by one, west to east.</text>
-<text x="560" y="397" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">(Sketched, not to size.)</text>
-<circle cx="540" cy="427" r="6" fill="#fff" stroke="#222" stroke-width="2.5"/>
-<text x="560" y="432" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">How far the waterfall</text>
-<text x="560" y="451" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">had backed up by the</text>
-<text x="560" y="470" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">end of each year.</text></svg>
+<text x="560" y="194" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">sand, logs, brush and</text>
+<text x="560" y="213" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">mud. They break after</text>
+<text x="560" y="232" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">the waterfall reaches 3.</text>
+<circle cx="540" cy="262" r="10" fill="#222" stroke="#fff" stroke-width="2"/><text x="540" y="267" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#fff">3</text>
+<text x="560" y="267" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">The one gap left open.</text>
+<text x="560" y="286" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">The waterfall gets here</text>
+<text x="560" y="305" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">after about 3½ years, and</text>
+<text x="560" y="324" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">the reservoir drains out.</text>
+<circle cx="540" cy="354" r="5" fill="#b9def2" stroke="#1f5f8b" stroke-width="1.5"/>
+<text x="560" y="359" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">Twenty lakes along the</text>
+<text x="560" y="378" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">canyon's path. They burst</text>
+<text x="560" y="397" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">one by one, west to east.</text>
+<text x="560" y="416" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">(Sketched, not to size.)</text>
+<circle cx="540" cy="446" r="6" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="560" y="451" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">How far the waterfall</text>
+<text x="560" y="470" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">had backed up by the</text>
+<text x="560" y="489" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222">end of each year.</text></svg>
