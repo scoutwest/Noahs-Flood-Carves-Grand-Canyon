@@ -135,6 +135,7 @@ All of these are estimates or model results, not measurements.
 - **Rock removed:** about 3,400 cubic kilometers (810 cubic miles).
 - **Rock removed each day:** about 2.4 cubic kilometers (0.6 cubic miles), the size of 900 Great Pyramids.
 - **Noise near the falls:** roughly 110 to 115 decibels, as loud as a rock concert.
+- **Mist from the falls:** roughly 10 cubic kilometers (2.5 cubic miles) a year, or 11,000 Olympic pools every day.
 - **Rain:** about 10 meters (33 feet) a year.
 
 ## What could prove it wrong
@@ -151,7 +152,6 @@ All of these are estimates or model results, not measurements.
 - **Hard bottom rock:** a 119-kilometer (74-mile) ledge could be left; clearing it takes 30 more years of heavy rain.
 - **Mud:** the mud near the Gulf of California had to arrive in a very short time.
 - **Lava dams:** the river could clear 13 of them only if the lava broke into 15-centimeter (6-inch) pieces.
-- **Mist:** it adds only about 3 centimeters (1 inch) of rain a year; the 10 meters must come from elsewhere.
 
 ## In one sentence
 
