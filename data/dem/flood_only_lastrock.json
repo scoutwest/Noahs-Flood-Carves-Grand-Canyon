@@ -1,0 +1,178 @@
+{
+ "helpful + 20 lakes, 2700 m start, net rain 2.0, jam 20 m, gap 1200": {
+  "ends": "finished",
+  "crest_yr": 44.89,
+  "all_cut_yr": 45.2,
+  "miles": 290,
+  "jams": 18,
+  "water_km3": 234262
+ },
+ "helpful + 20 lakes, 2700 m start, net rain 3.0, jam 20 m, gap 1200": {
+  "ends": "finished",
+  "crest_yr": 30.38,
+  "all_cut_yr": 30.7,
+  "miles": 290,
+  "jams": 16,
+  "water_km3": 234472
+ },
+ "grinding + blocks, 2700 m start, net rain 2.0, jam 20 m, gap 1200": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 210,
+  "jams": 39,
+  "water_km3": 155221
+ },
+ "grinding + blocks, 2700 m start, net rain 3.0, jam 20 m, gap 1200": {
+  "ends": "finished",
+  "crest_yr": 71.06,
+  "all_cut_yr": 71.4,
+  "miles": 290,
+  "jams": 37,
+  "water_km3": 234004
+ },
+ "grinding only, 2700 m start, net rain 2.0, jam 20 m, gap 1200": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 176,
+  "jams": 39,
+  "water_km3": 155221
+ },
+ "grinding only, 2700 m start, net rain 3.0, jam 20 m, gap 1200": {
+  "ends": "finished",
+  "crest_yr": 90.66,
+  "all_cut_yr": 91.0,
+  "miles": 290,
+  "jams": 47,
+  "water_km3": 260431
+ },
+ "middle rock, 2700 m start, net rain 2.0, jam 20 m, gap 1200": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 66,
+  "jams": 39,
+  "water_km3": 155221
+ },
+ "middle rock, 2700 m start, net rain 3.0, jam 20 m, gap 1200": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 82,
+  "jams": 51,
+  "water_km3": 191138
+ },
+ "half pace, 2700 m start, net rain 2.0, jam 20 m, gap 1200": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 205,
+  "jams": 39,
+  "water_km3": 155174
+ },
+ "half pace, 2700 m start, net rain 3.0, jam 20 m, gap 1200": {
+  "ends": "time",
+  "crest_yr": 73.3,
+  "all_cut_yr": null,
+  "miles": 266,
+  "jams": 38,
+  "water_km3": 279568
+ },
+ "pace 0.1, 2700 m start, net rain 2.0, jam 20 m, gap 1200": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 73,
+  "jams": 39,
+  "water_km3": 155177
+ },
+ "pace 0.1, 2700 m start, net rain 3.0, jam 20 m, gap 1200": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 100,
+  "jams": 51,
+  "water_km3": 191132
+ },
+ "85 m/day, 2700 m start, net rain 2.0, jam 20 m, gap 1200": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 147,
+  "jams": 39,
+  "water_km3": 155211
+ },
+ "85 m/day, 2700 m start, net rain 3.0, jam 20 m, gap 1200": {
+  "ends": "time",
+  "crest_yr": 98.44,
+  "all_cut_yr": null,
+  "miles": 232,
+  "jams": 51,
+  "water_km3": 278599
+ },
+ "74 slow miles at 0.05, 2700 m start, net rain 2.0, jam 20 m, gap 1200": {
+  "ends": "time",
+  "crest_yr": 88.4,
+  "all_cut_yr": null,
+  "miles": 290,
+  "jams": 35,
+  "water_km3": 241812
+ },
+ "74 slow miles at 0.05, 2700 m start, net rain 3.0, jam 20 m, gap 1200": {
+  "ends": "time",
+  "crest_yr": 57.71,
+  "all_cut_yr": null,
+  "miles": 290,
+  "jams": 30,
+  "water_km3": 278544
+ },
+ "no limestone falls, 2700 m start, net rain 2.0, jam 20 m, gap 1200": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 204,
+  "jams": 39,
+  "water_km3": 155221
+ },
+ "no limestone falls, 2700 m start, net rain 3.0, jam 20 m, gap 1200": {
+  "ends": "finished",
+  "crest_yr": 74.86,
+  "all_cut_yr": 75.3,
+  "miles": 290,
+  "jams": 39,
+  "water_km3": 251060
+ },
+ "threshold 1,200, 2700 m start, net rain 2.0, jam 20 m, gap 1200": {
+  "ends": "finished",
+  "crest_yr": 83.26,
+  "all_cut_yr": 83.6,
+  "miles": 290,
+  "jams": 85,
+  "water_km3": 213713
+ },
+ "threshold 1,200, 2700 m start, net rain 3.0, jam 20 m, gap 1200": {
+  "ends": "finished",
+  "crest_yr": 56.8,
+  "all_cut_yr": 57.1,
+  "miles": 290,
+  "jams": 79,
+  "water_km3": 215095
+ },
+ "threshold 1,720, 2700 m start, net rain 2.0, jam 20 m, gap 1200": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 72,
+  "jams": 133051,
+  "water_km3": 153125
+ },
+ "threshold 1,720, 2700 m start, net rain 3.0, jam 20 m, gap 1200": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 73,
+  "jams": 127197,
+  "water_km3": 189717
+ }
+}

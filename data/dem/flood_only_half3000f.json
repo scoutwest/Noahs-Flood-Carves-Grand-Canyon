@@ -1,0 +1,50 @@
+{
+ "3000 m, gap 50, 0 lakes, half step": {
+  "ends": "finished",
+  "crest_yr": 7.12,
+  "all_cut_yr": 7.5,
+  "miles": 290,
+  "jams": 0,
+  "water_km3": 194396
+ },
+ "3000 m, gap 50, 20 lakes, half step": {
+  "ends": "finished",
+  "crest_yr": 4.66,
+  "all_cut_yr": 5.0,
+  "miles": 290,
+  "jams": 0,
+  "water_km3": 227055
+ },
+ "3000 m, gap 100, 0 lakes, half step": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 223,
+  "jams": 0,
+  "water_km3": 143181
+ },
+ "3000 m, gap 100, 20 lakes, half step": {
+  "ends": "finished",
+  "crest_yr": 3.94,
+  "all_cut_yr": 4.3,
+  "miles": 290,
+  "jams": 0,
+  "water_km3": 242272
+ },
+ "3000 m, gap 200, 0 lakes, half step": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 189,
+  "jams": 0,
+  "water_km3": 147547
+ },
+ "3000 m, gap 200, 20 lakes, half step": {
+  "ends": "wall stalled",
+  "crest_yr": 3.92,
+  "all_cut_yr": null,
+  "miles": 287,
+  "jams": 0,
+  "water_km3": 250599
+ }
+}

@@ -36,6 +36,9 @@ Companion to [Noah's Flood Carves Grand Canyon](<../Noah's Flood Carves Grand Ca
 | Logs without mud as plugs | 11AL | The wood runs out at 2,255-2,510 m, and logs float | Evidence of far more wood, or of log piles braced by rock |
 | 1-4 years with middle rock inputs | 11AL | Needs 515,000-660,000 km3, or 194 m of rain a year or more with water at 2,700 m | A source that size, or measured grinding near 5 percent per km |
 | Thousands of small lakes bursting, as extra power | 11AL; main document, 8.15 | The same total cuts the same amount, burst or steady | Proof that short surges cut more per km3 than steady flow |
+| Decades of rain on a brim-full basin | Main document, 8.21 | Works in the model, but takes 19 years or more; Ray wants 3-4 years (2026-12-25) | Failure of every short, high-power version |
+| Small jams in the outlet that burst and re-form | Main document, 8.22; 11AP | Works on 2-3 m of rain a year, but takes 44-97 years, and re-forming in fast water is unexplained | The same, plus a way for a jam to close an outlet carrying some 80,000 m3/s |
+| Small dams upstream as a brake on the outflow | Main document, 8.22 | They hold about 1,500 km3 at 30 m tall, against 214,000 | Remains of dams hundreds of metres tall |
 | Lava dams solved by fast waterfall retreat alone | Main document, 8.8 | The river cannot carry blocks larger than about 0.1 m | Measured block sizes in the dam remnants of 0.1 m or less |
 | A high rim whose outlet cuts its own way down, metering the water | 11AA, 11AB | Solved together with the lake and waterfall, the notch stalls or cuts too fast. 1 of 240 random runs reached the lake, none finished | A reason the notch would cut about 0.2-0.6 m/day while the main waterfall stays fast, plus proof of a closed rim above about 3,100 m, plus something to meter the water after the cut reaches the lake |
 | Waterfall landing at today's river level from the first day; 400,000 km3 example | 11AD | A limestone lake floor stood about 550 m higher at the foot of the cliffs | Proof that the floor was already cut when the flood came |
@@ -2620,6 +2623,40 @@ Of 34 separate low places on the rim, one was checked on the map itself and one 
 | **The plugs: forming, holding, and leaving no trace** | **Weakened, not solved** | *Lead version:* plugs up to 949 m tall along 1,630 km of rim must hold about 3.6 years. The tallest natural dam known is about 600 m. Sand that high is rated open, not passed, and nothing shows how currents would pile it (8.15). Late breaks can flush the sand (8.18). Still open: gravel would stay, no scar is mapped at Telegraph Flat, and no hill is shown to be plug material |
 | **Favorable rock** | Open | Three rock inputs must sit at their helpful ends together. With middle rock the lead version needs 194 m of rain a year. At 2,510 m, with 13 m of rain, only 1 of 120 random draws finished in 10 years (8.15) |
 | **Outflow at the open gap** | Open | An even release is assumed. At 2,510 m the gap must start only about 50 m wide and not widen too fast. The one test of a gap that cuts itself failed (8.11, 8.15) |
+
+## 11AP. Main document text replaced after the no-rain test (2026-12-25), word for word
+
+Why: Ray asked why heavy rain was needed at all, and then ruled out versions that take decades: "They lack power." Results are in the main document, 8.22. **How we drifted:** each step cut the plugs or the rain and paid for it in time, until 4 years had become 20 to 100.
+
+## 0. Where things stand (2026-12-24, after the brim-full test)
+
+**Lead version (chosen 2026-12-24): the plugged reservoir with rain.** Sand, logs, brush and mud plug the low gaps, and water stands at 2,700 m behind them. It spills west through one open gap, on 10 m of rain a year, through a chain of 20 lakes. Both canyons are cut in about 4 years; then the plugs break (8.15, 8.18). If a hard basement ledge is left, 15 m of rain a year clears it in 31-39 years (8.19). This is the version the plain-language overview tells. **It rests on four blockers, listed below.** The two older versions, the draining flood and the storm river, are kept for comparison.
+
+**Brim-full version: the easiest on the blockers so far (8.21).** The same plugs and rain, but the water stands only 10-45 m over the Kaibab gap instead of 400. Rain alone sets the outflow, so nothing has to meter it. The tallest plug drops from 949 m to about 560-600, the height of the tallest natural dam known. No lakes, no high store and no old valley are needed. **The price is time:** 19 years at 13 m of rain a year with helpful rock, 27 at 8.9; with ordinary rock, about 100 at 15.7. The plugs must hold for nearly all of it. The lead has not been changed; see Section 13.
+
+| **Source of the water: the rain** | **Weakened further, not solved** | *Brim-full:* no store above the crest is needed. It takes 8.9-13 m of rain a year over the whole basin, for 19-27 years with helpful rock, against 8-13 m in the wettest region today. No climate is shown to do that here (8.13, 8.21). *Lead:* 213,000 km3 behind plugs, 44,000 in lakes and 10 m of rain. *Draining pool:* still no source for 470,000 km3 (8.12) |
+
+| **The plugs: forming, holding, and leaving no trace** | **Weakened further, not solved** | *Brim-full:* tallest about 560-600 m, inside the natural record, along 684 km of rim instead of 1,630. There is sand enough to build them so wide that they need no seal. Only 11 km of rim, all at Telegraph Flat, needs a plug over 437 m, instead of 502. *Still open:* they must hold about 19-26 years, or 60-90 with ordinary rock; nothing shows how currents piled them; no scar is mapped at Telegraph Flat (8.18). *Lead:* up to 949 m tall, for 4 to about 15 years |
+
+| **Favorable rock** | **Weakened** | *Brim-full:* **one** helpful input is enough, not three: grinding of 3 percent a km, or blocks of 0.3 m. Middle rock needs 15.7 m of rain a year, not 194. 9 of 120 random draws finish, not 1. *Still open:* rock 30 percent harder to break than our middle value needs 15.7 m, and the hardest 31 (8.21). *Lead:* still needs all three |
+
+| **A long flood that keeps cutting fast** | **Weakened further** | *Brim-full, helpful rock:* it finishes at a tenth of our pace (75 years) and if falls never beat 85 m/day (32 years), both on 13 m of rain. At 0.06, the slowest reading of Ricobayo, it needs 17.3 m. With only one helpful input, a tenth of our pace needs 14-17 m. *Lead:* at half pace it needs 194 m to finish in 4 years. *Draining flood:* needs about half our pace (8.8) |
+
+- *Outflow at the open gap.* Nothing has to meter it. With the outflow worked out from the water level, both canyons are cut at every gap width tried, 300 m to 2.4 km for the brim-full version and 25 m to 5 km for the lead, whether or not the gap cuts itself down. Rain finishes what the first rush leaves. **What it costs the lead is its four-year clock:** 4.5-15 years, unless something does meter the water (8.21).
+
+Downgraded 2026-12-24, judged for the lead version. **Downgraded does not mean solved.** For the draining flood, the basement ledge would still be a blocker.
+
+| **Basement rock left standing as a ledge** | **Weakened further: cleared in the storm-river case and now in the plugged case** | Rain has time to clear it: all 74 miles at Ricobayo's rate in 73-78 years (storm river), or 31-44 if plugs cut the crest first (8.19). A total stall (0.004) still fails. For the draining flood it stays open: 600,000 km3 clears 12.5 slow miles, not 74 (8.8) |
+
+| The lead's four years | Open | Needs the outflow metered as well as 2,700 m of water. Left to itself the gap gives 4.5-15 years (8.21) |
+
+**What would make one a blocker again:** heavy rain that cannot last 30-40 years, or a total stall in the basement (ledge); plugs that cannot hold about 8 years (limestone falls); lava-dam blocks mostly larger than about 0.3 m; a proper field search below the cliffs that finds no boulder bed.
+
+For the lead version, step 7 comes first.
+
+| Should the brim-full version (8.21) replace the 2,700 m, four-year version as the lead? It eases every blocker, but takes about 20-30 years instead of 4, with water standing all that time | **Open.** The four-year version stays the lead, and the plain-language overview keeps it |
+
+| Which water case should lead: the draining flood, the storm river (8.13) or the plugged reservoir (8.15)? | **Decided 2026-12-24: the plugged reservoir leads.** The other two are kept for comparison |
 
 ## 14. Gate Log
 

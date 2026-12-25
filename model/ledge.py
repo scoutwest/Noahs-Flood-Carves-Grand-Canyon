@@ -47,6 +47,11 @@ def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., grind=None
     area = lambda i, l: float(np.interp(l, c.LEV, R["A"][i])); y = L.start(p["shape"], p["top"], p["end"]); y0 = y.copy(); ny = len(y); F = np.zeros(ny); dec = np.exp(-p["alpha"]*DX/1000); Sg = np.logspace(-6, 0, 240); X = Lc; t = rock = 0.; C, ZL = [0.], [y[0]]; lake = lees = ledge_t = crest_t = tele_t = None; up_ = np.maximum.accumulate(z); ic = x[np.argmax(z > 2200)]; it = x[np.argmax(up_ > 1759)]; why = "time"; Fc = 0.; seen = n; left3 = None; worn = np.zeros(n); tools = np.zeros(n); lead = []; buried = [0., 0.]; ground = 0.; below = True
     while True:
         Q = p["Qf"](t, crest_t)*(p["share"] if lake else 1) if p.get("Qf") else p["Qin"]+p["VF"]/p["tau"]*np.exp(-t/p["tau"])*(p["share"] if lake else 1); W = min(p["a"]*np.sqrt(Q), p["Wmax"]); q = Q/W; hc = (q*q/G)**(1/3); on = 9.81*q >= p["Pc"]; onb = 9.81*q >= Pcb; Rp = min(p["M"]*h.K*max(9810*hc-h.b.TAU_C, 0), p["Rcap"]/DAY); lim = float(w.sand(q, R["Sb"], p["d"]))/p["sandy"]*Q
+        if not on and p.get("wait"):                               # the flow comes in pulses (model/flood_only.py): nothing is cut between them, so step on to the next
+            t += p.get("dtm", 10.)*DAY
+            if track is not None: track.append((t/YR, X/MI, q, 0., []))
+            if t > p["tmax"]*YR: break
+            continue
         # --- below the cliffs: unchanged from model/limestone.py (small falls everywhere)
         if below and (not on or p["falls"] == "none" or not (y > D["bed"]+.01).any()): below = False; E = np.zeros(ny); rd = 0.       # nothing left to cut there, now or later: skip the sum
         if below:

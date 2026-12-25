@@ -1,0 +1,386 @@
+{
+ "helpful, net rain 2.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 153,
+  "jams": 26,
+  "water_km3": 70757
+ },
+ "helpful, net rain 2.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 141,
+  "jams": 15,
+  "water_km3": 70804
+ },
+ "helpful, net rain 3.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": 89.51,
+  "all_cut_yr": null,
+  "miles": 282,
+  "jams": 33,
+  "water_km3": 160548
+ },
+ "helpful, net rain 3.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": 96.29,
+  "all_cut_yr": null,
+  "miles": 282,
+  "jams": 21,
+  "water_km3": 160390
+ },
+ "grinding + blocks, net rain 2.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 104,
+  "jams": 26,
+  "water_km3": 70757
+ },
+ "grinding + blocks, net rain 2.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 99,
+  "jams": 15,
+  "water_km3": 70804
+ },
+ "grinding + blocks, net rain 3.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 185,
+  "jams": 36,
+  "water_km3": 106579
+ },
+ "grinding + blocks, net rain 3.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 170,
+  "jams": 21,
+  "water_km3": 105222
+ },
+ "grinding only, net rain 2.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 78,
+  "jams": 26,
+  "water_km3": 70757
+ },
+ "grinding only, net rain 2.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 79,
+  "jams": 15,
+  "water_km3": 70804
+ },
+ "grinding only, net rain 3.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 124,
+  "jams": 36,
+  "water_km3": 106579
+ },
+ "grinding only, net rain 3.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 124,
+  "jams": 21,
+  "water_km3": 105222
+ },
+ "blocks only, net rain 2.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 41,
+  "jams": 26,
+  "water_km3": 70757
+ },
+ "blocks only, net rain 2.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 39,
+  "jams": 15,
+  "water_km3": 70804
+ },
+ "blocks only, net rain 3.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 71,
+  "jams": 36,
+  "water_km3": 106579
+ },
+ "blocks only, net rain 3.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 68,
+  "jams": 21,
+  "water_km3": 105222
+ },
+ "middle rock, net rain 2.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 21,
+  "jams": 26,
+  "water_km3": 70757
+ },
+ "middle rock, net rain 2.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 24,
+  "jams": 15,
+  "water_km3": 70804
+ },
+ "middle rock, net rain 3.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 40,
+  "jams": 36,
+  "water_km3": 106579
+ },
+ "middle rock, net rain 3.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 44,
+  "jams": 21,
+  "water_km3": 105222
+ },
+ "half pace, net rain 2.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 112,
+  "jams": 26,
+  "water_km3": 70738
+ },
+ "half pace, net rain 2.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 99,
+  "jams": 15,
+  "water_km3": 70811
+ },
+ "half pace, net rain 3.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 192,
+  "jams": 36,
+  "water_km3": 106584
+ },
+ "half pace, net rain 3.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 165,
+  "jams": 21,
+  "water_km3": 105216
+ },
+ "pace 0.1, net rain 2.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 46,
+  "jams": 26,
+  "water_km3": 70765
+ },
+ "pace 0.1, net rain 2.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 39,
+  "jams": 15,
+  "water_km3": 70821
+ },
+ "pace 0.1, net rain 3.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 71,
+  "jams": 36,
+  "water_km3": 106538
+ },
+ "pace 0.1, net rain 3.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 60,
+  "jams": 21,
+  "water_km3": 105191
+ },
+ "85 m/day, net rain 2.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 94,
+  "jams": 26,
+  "water_km3": 70741
+ },
+ "85 m/day, net rain 2.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 78,
+  "jams": 15,
+  "water_km3": 70809
+ },
+ "85 m/day, net rain 3.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 156,
+  "jams": 36,
+  "water_km3": 106585
+ },
+ "85 m/day, net rain 3.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 121,
+  "jams": 21,
+  "water_km3": 105224
+ },
+ "74 slow miles at 0.05, net rain 2.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 139,
+  "jams": 26,
+  "water_km3": 70757
+ },
+ "74 slow miles at 0.05, net rain 2.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 125,
+  "jams": 15,
+  "water_km3": 70804
+ },
+ "74 slow miles at 0.05, net rain 3.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": 97.83,
+  "all_cut_yr": null,
+  "miles": 277,
+  "jams": 36,
+  "water_km3": 160551
+ },
+ "74 slow miles at 0.05, net rain 3.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 207,
+  "jams": 21,
+  "water_km3": 105222
+ },
+ "no limestone falls, net rain 2.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 109,
+  "jams": 26,
+  "water_km3": 70757
+ },
+ "no limestone falls, net rain 2.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 105,
+  "jams": 15,
+  "water_km3": 70804
+ },
+ "no limestone falls, net rain 3.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 181,
+  "jams": 36,
+  "water_km3": 106579
+ },
+ "no limestone falls, net rain 3.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 171,
+  "jams": 21,
+  "water_km3": 105222
+ },
+ "threshold 1,200, net rain 2.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 135,
+  "jams": 35,
+  "water_km3": 69743
+ },
+ "threshold 1,200, net rain 2.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 123,
+  "jams": 17,
+  "water_km3": 67835
+ },
+ "threshold 1,200, net rain 3.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": 93.64,
+  "all_cut_yr": null,
+  "miles": 282,
+  "jams": 48,
+  "water_km3": 160545
+ },
+ "threshold 1,200, net rain 3.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": 99.85,
+  "all_cut_yr": null,
+  "miles": 242,
+  "jams": 26,
+  "water_km3": 125735
+ },
+ "threshold 1,720, net rain 2.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 85,
+  "jams": 116,
+  "water_km3": 69962
+ },
+ "threshold 1,720, net rain 2.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 110,
+  "jams": 27,
+  "water_km3": 70224
+ },
+ "threshold 1,720, net rain 3.0, jam 20 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 170,
+  "jams": 171,
+  "water_km3": 106843
+ },
+ "threshold 1,720, net rain 3.0, jam 30 m, gap 2400": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "miles": 197,
+  "jams": 40,
+  "water_km3": 105786
+ }
+}

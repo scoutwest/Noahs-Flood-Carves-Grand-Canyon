@@ -1,0 +1,27 @@
+{
+ "2311": {
+  "speed_m_s": 10.8,
+  "flow kept with a 5 m dam": 0.61,
+  "flow kept with a 30 m dam": 0.0
+ },
+ "2330": {
+  "speed_m_s": 15.6,
+  "flow kept with a 5 m dam": 0.8,
+  "flow kept with a 30 m dam": 0.08
+ },
+ "2510": {
+  "speed_m_s": 37.7,
+  "flow kept with a 5 m dam": 0.97,
+  "flow kept with a 30 m dam": 0.8
+ },
+ "2700": {
+  "speed_m_s": 51.6,
+  "flow kept with a 5 m dam": 0.98,
+  "flow kept with a 30 m dam": 0.89
+ },
+ "3000": {
+  "speed_m_s": 68.0,
+  "flow kept with a 5 m dam": 0.99,
+  "flow kept with a 30 m dam": 0.94
+ }
+}

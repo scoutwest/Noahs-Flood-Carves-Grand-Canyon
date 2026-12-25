@@ -1,0 +1,974 @@
+{
+ "2700 m, gap 25.0, gap cutting none, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 144.8,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 0.35,
+  "water_out_km3": 54660
+ },
+ "2700 m, gap 25.0, gap cutting none, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 147.8,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 0.35,
+  "water_out_km3": 55982
+ },
+ "2700 m, gap 25.0, gap cutting fast, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 184.1,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 0.4,
+  "water_out_km3": 69292
+ },
+ "2700 m, gap 25.0, gap cutting fast, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 191.7,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 0.41,
+  "water_out_km3": 72318
+ },
+ "2700 m, gap 25.0, gap cutting all, dams 0 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 8.38,
+  "lees_yr": 9.68,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 1.44,
+  "water_out_km3": 111674
+ },
+ "2700 m, gap 25.0, gap cutting all, dams 30 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 8.29,
+  "lees_yr": 9.56,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 1.45,
+  "water_out_km3": 112121
+ },
+ "2700 m, gap 50.0, gap cutting none, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 158.4,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 0.7,
+  "water_out_km3": 66096
+ },
+ "2700 m, gap 50.0, gap cutting none, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 162.2,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 0.7,
+  "water_out_km3": 67354
+ },
+ "2700 m, gap 50.0, gap cutting fast, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 193.6,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 0.81,
+  "water_out_km3": 81926
+ },
+ "2700 m, gap 50.0, gap cutting fast, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 195.9,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 0.8,
+  "water_out_km3": 82735
+ },
+ "2700 m, gap 50.0, gap cutting all, dams 0 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 5.68,
+  "lees_yr": 6.74,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 2.32,
+  "water_out_km3": 130749
+ },
+ "2700 m, gap 50.0, gap cutting all, dams 30 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 5.61,
+  "lees_yr": 6.67,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 2.34,
+  "water_out_km3": 131298
+ },
+ "2700 m, gap 100.0, gap cutting none, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 152.2,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 1.4,
+  "water_out_km3": 73178
+ },
+ "2700 m, gap 100.0, gap cutting none, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 154.8,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 1.4,
+  "water_out_km3": 74225
+ },
+ "2700 m, gap 100.0, gap cutting fast, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 181.8,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 1.56,
+  "water_out_km3": 89804
+ },
+ "2700 m, gap 100.0, gap cutting fast, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 184.6,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 1.57,
+  "water_out_km3": 91196
+ },
+ "2700 m, gap 100.0, gap cutting all, dams 0 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 4.42,
+  "lees_yr": 5.47,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 3.16,
+  "water_out_km3": 150151
+ },
+ "2700 m, gap 100.0, gap cutting all, dams 30 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 4.38,
+  "lees_yr": 5.41,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 3.78,
+  "water_out_km3": 150731
+ },
+ "2700 m, gap 200.0, gap cutting none, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 136.6,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 2.79,
+  "water_out_km3": 77533
+ },
+ "2700 m, gap 200.0, gap cutting none, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 139.1,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 2.79,
+  "water_out_km3": 78428
+ },
+ "2700 m, gap 200.0, gap cutting fast, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 156.1,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 2.94,
+  "water_out_km3": 95449
+ },
+ "2700 m, gap 200.0, gap cutting fast, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 158.2,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 2.95,
+  "water_out_km3": 96321
+ },
+ "2700 m, gap 200.0, gap cutting all, dams 0 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 4.67,
+  "lees_yr": 6.23,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 3.28,
+  "water_out_km3": 161076
+ },
+ "2700 m, gap 200.0, gap cutting all, dams 30 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 4.55,
+  "lees_yr": 6.02,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 3.28,
+  "water_out_km3": 162081
+ },
+ "2700 m, gap 400.0, gap cutting none, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 112.8,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 5.58,
+  "water_out_km3": 80240
+ },
+ "2700 m, gap 400.0, gap cutting none, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 114.2,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 5.58,
+  "water_out_km3": 80903
+ },
+ "2700 m, gap 400.0, gap cutting fast, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 138.8,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 5.86,
+  "water_out_km3": 100702
+ },
+ "2700 m, gap 400.0, gap cutting fast, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 140.2,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 5.86,
+  "water_out_km3": 101387
+ },
+ "2700 m, gap 400.0, gap cutting all, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 190.2,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 6.27,
+  "water_out_km3": 133719
+ },
+ "2700 m, gap 400.0, gap cutting all, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 194.3,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 6.27,
+  "water_out_km3": 135405
+ },
+ "2700 m, gap 1000.0, gap cutting none, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 93.6,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 13.96,
+  "water_out_km3": 82316
+ },
+ "2700 m, gap 1000.0, gap cutting none, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 94.4,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 13.96,
+  "water_out_km3": 82790
+ },
+ "2700 m, gap 1000.0, gap cutting fast, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 114.0,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 13.96,
+  "water_out_km3": 106090
+ },
+ "2700 m, gap 1000.0, gap cutting fast, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 114.9,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 13.96,
+  "water_out_km3": 106639
+ },
+ "2700 m, gap 1000.0, gap cutting all, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 133.5,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 14.33,
+  "water_out_km3": 123855
+ },
+ "2700 m, gap 1000.0, gap cutting all, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 135.0,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 14.33,
+  "water_out_km3": 124455
+ },
+ "2700 m, gap 2400.0, gap cutting none, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 79.3,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 33.5,
+  "water_out_km3": 83390
+ },
+ "2700 m, gap 2400.0, gap cutting none, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 79.9,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 33.5,
+  "water_out_km3": 83708
+ },
+ "2700 m, gap 2400.0, gap cutting fast, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 94.1,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 33.5,
+  "water_out_km3": 108958
+ },
+ "2700 m, gap 2400.0, gap cutting fast, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 94.5,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 33.5,
+  "water_out_km3": 109220
+ },
+ "2700 m, gap 2400.0, gap cutting all, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 101.8,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 33.5,
+  "water_out_km3": 122396
+ },
+ "2700 m, gap 2400.0, gap cutting all, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 102.4,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 33.5,
+  "water_out_km3": 122649
+ },
+ "2700 m, gap 5000.0, gap cutting none, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 65.5,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 69.79,
+  "water_out_km3": 83920
+ },
+ "2700 m, gap 5000.0, gap cutting none, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 65.9,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 69.79,
+  "water_out_km3": 84109
+ },
+ "2700 m, gap 5000.0, gap cutting fast, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 77.5,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 69.79,
+  "water_out_km3": 111077
+ },
+ "2700 m, gap 5000.0, gap cutting fast, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 77.9,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 69.79,
+  "water_out_km3": 111241
+ },
+ "2700 m, gap 5000.0, gap cutting all, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 82.8,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 69.79,
+  "water_out_km3": 122737
+ },
+ "2700 m, gap 5000.0, gap cutting all, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 83.0,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 69.79,
+  "water_out_km3": 122877
+ },
+ "2700 m, gap free, gap cutting none, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 63.1,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 69.79,
+  "water_out_km3": 82015
+ },
+ "2700 m, gap free, gap cutting none, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 63.6,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 69.79,
+  "water_out_km3": 82234
+ },
+ "2700 m, gap free, gap cutting fast, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 75.6,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 69.79,
+  "water_out_km3": 109463
+ },
+ "2700 m, gap free, gap cutting fast, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 75.9,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 69.79,
+  "water_out_km3": 109618
+ },
+ "2700 m, gap free, gap cutting all, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 81.3,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 69.79,
+  "water_out_km3": 121251
+ },
+ "2700 m, gap free, gap cutting all, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 81.5,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 69.79,
+  "water_out_km3": 121418
+ },
+ "3000 m, gap 25.0, gap cutting none, dams 0 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 7.65,
+  "lees_yr": 8.5,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 1.96,
+  "water_out_km3": 127173
+ },
+ "3000 m, gap 25.0, gap cutting none, dams 30 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 7.59,
+  "lees_yr": 8.43,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 1.97,
+  "water_out_km3": 127502
+ },
+ "3000 m, gap 25.0, gap cutting fast, dams 0 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 6.44,
+  "lees_yr": 7.31,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 2.04,
+  "water_out_km3": 131638
+ },
+ "3000 m, gap 25.0, gap cutting fast, dams 30 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 6.39,
+  "lees_yr": 7.26,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 2.05,
+  "water_out_km3": 131949
+ },
+ "3000 m, gap 25.0, gap cutting all, dams 0 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 4.67,
+  "lees_yr": 5.58,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 1.94,
+  "water_out_km3": 140066
+ },
+ "3000 m, gap 25.0, gap cutting all, dams 30 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 4.65,
+  "lees_yr": 5.56,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 1.95,
+  "water_out_km3": 140346
+ },
+ "3000 m, gap 50.0, gap cutting none, dams 0 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 5.62,
+  "lees_yr": 6.29,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 3.31,
+  "water_out_km3": 152693
+ },
+ "3000 m, gap 50.0, gap cutting none, dams 30 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 5.57,
+  "lees_yr": 6.23,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 3.33,
+  "water_out_km3": 153085
+ },
+ "3000 m, gap 50.0, gap cutting fast, dams 0 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 4.71,
+  "lees_yr": 5.4,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 3.39,
+  "water_out_km3": 158751
+ },
+ "3000 m, gap 50.0, gap cutting fast, dams 30 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 4.69,
+  "lees_yr": 5.38,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 3.41,
+  "water_out_km3": 159132
+ },
+ "3000 m, gap 50.0, gap cutting all, dams 0 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 3.29,
+  "lees_yr": 4.04,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 3.1,
+  "water_out_km3": 171407
+ },
+ "3000 m, gap 50.0, gap cutting all, dams 30 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 3.28,
+  "lees_yr": 4.03,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 3.11,
+  "water_out_km3": 171704
+ },
+ "3000 m, gap 100.0, gap cutting none, dams 0 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 4.93,
+  "lees_yr": 5.47,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 5.25,
+  "water_out_km3": 179912
+ },
+ "3000 m, gap 100.0, gap cutting none, dams 30 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 4.87,
+  "lees_yr": 5.41,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 5.27,
+  "water_out_km3": 180372
+ },
+ "3000 m, gap 100.0, gap cutting fast, dams 0 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 3.86,
+  "lees_yr": 4.44,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 5.12,
+  "water_out_km3": 188985
+ },
+ "3000 m, gap 100.0, gap cutting fast, dams 30 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 3.82,
+  "lees_yr": 4.41,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 5.15,
+  "water_out_km3": 189322
+ },
+ "3000 m, gap 100.0, gap cutting all, dams 0 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 2.5,
+  "lees_yr": 3.19,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 4.29,
+  "water_out_km3": 203629
+ },
+ "3000 m, gap 100.0, gap cutting all, dams 30 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 2.49,
+  "lees_yr": 3.17,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 4.32,
+  "water_out_km3": 204083
+ },
+ "3000 m, gap 200.0, gap cutting none, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 211.4,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 6.39,
+  "water_out_km3": 147611
+ },
+ "3000 m, gap 200.0, gap cutting none, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 213.4,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 6.39,
+  "water_out_km3": 148532
+ },
+ "3000 m, gap 200.0, gap cutting fast, dams 0 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 3.58,
+  "lees_yr": 4.1,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 6.7,
+  "water_out_km3": 214054
+ },
+ "3000 m, gap 200.0, gap cutting fast, dams 30 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 3.61,
+  "lees_yr": 4.12,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 6.8,
+  "water_out_km3": 214237
+ },
+ "3000 m, gap 200.0, gap cutting all, dams 0 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 1.92,
+  "lees_yr": 2.65,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 6.92,
+  "water_out_km3": 227266
+ },
+ "3000 m, gap 200.0, gap cutting all, dams 30 m": {
+  "ends": "Lees Ferry",
+  "lake_yr": 1.92,
+  "lees_yr": 2.64,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 6.92,
+  "water_out_km3": 227686
+ },
+ "3000 m, gap 400.0, gap cutting none, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 181.9,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 12.78,
+  "water_out_km3": 150303
+ },
+ "3000 m, gap 400.0, gap cutting none, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 183.4,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 12.78,
+  "water_out_km3": 151049
+ },
+ "3000 m, gap 400.0, gap cutting fast, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 206.0,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 12.98,
+  "water_out_km3": 182266
+ },
+ "3000 m, gap 400.0, gap cutting fast, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 207.6,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 12.99,
+  "water_out_km3": 183254
+ },
+ "3000 m, gap 400.0, gap cutting all, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": 1.75,
+  "lees_yr": null,
+  "miles_main": 223.5,
+  "miles_marble": 59.1,
+  "peak_Mm3s": 13.31,
+  "water_out_km3": 231989
+ },
+ "3000 m, gap 400.0, gap cutting all, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": 1.74,
+  "lees_yr": null,
+  "miles_main": 223.5,
+  "miles_marble": 59.0,
+  "peak_Mm3s": 13.32,
+  "water_out_km3": 232643
+ },
+ "3000 m, gap 1000.0, gap cutting none, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 144.5,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 31.96,
+  "water_out_km3": 152415
+ },
+ "3000 m, gap 1000.0, gap cutting none, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 145.2,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 31.96,
+  "water_out_km3": 152848
+ },
+ "3000 m, gap 1000.0, gap cutting fast, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 171.5,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 31.96,
+  "water_out_km3": 188968
+ },
+ "3000 m, gap 1000.0, gap cutting fast, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 172.8,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 31.96,
+  "water_out_km3": 189626
+ },
+ "3000 m, gap 1000.0, gap cutting all, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 197.8,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 31.96,
+  "water_out_km3": 212549
+ },
+ "3000 m, gap 1000.0, gap cutting all, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 198.6,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 31.96,
+  "water_out_km3": 213076
+ },
+ "3000 m, gap 2400.0, gap cutting none, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 108.2,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 76.7,
+  "water_out_km3": 153464
+ },
+ "3000 m, gap 2400.0, gap cutting none, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 108.9,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 76.7,
+  "water_out_km3": 153790
+ },
+ "3000 m, gap 2400.0, gap cutting fast, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 128.6,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 76.7,
+  "water_out_km3": 183454
+ },
+ "3000 m, gap 2400.0, gap cutting fast, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 128.7,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 76.7,
+  "water_out_km3": 183557
+ },
+ "3000 m, gap 2400.0, gap cutting all, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 144.5,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 76.7,
+  "water_out_km3": 201412
+ },
+ "3000 m, gap 2400.0, gap cutting all, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 145.6,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 76.7,
+  "water_out_km3": 202109
+ },
+ "3000 m, gap 5000.0, gap cutting none, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 88.8,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 159.79,
+  "water_out_km3": 170813
+ },
+ "3000 m, gap 5000.0, gap cutting none, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 89.1,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 159.79,
+  "water_out_km3": 171003
+ },
+ "3000 m, gap 5000.0, gap cutting fast, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 93.8,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 159.79,
+  "water_out_km3": 182438
+ },
+ "3000 m, gap 5000.0, gap cutting fast, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 94.2,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 159.79,
+  "water_out_km3": 182743
+ },
+ "3000 m, gap 5000.0, gap cutting all, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 97.7,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 159.79,
+  "water_out_km3": 193692
+ },
+ "3000 m, gap 5000.0, gap cutting all, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 98.1,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 159.79,
+  "water_out_km3": 193875
+ },
+ "3000 m, gap free, gap cutting none, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 86.8,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 159.79,
+  "water_out_km3": 169069
+ },
+ "3000 m, gap free, gap cutting none, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 87.2,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 159.79,
+  "water_out_km3": 169258
+ },
+ "3000 m, gap free, gap cutting fast, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 91.6,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 159.79,
+  "water_out_km3": 180847
+ },
+ "3000 m, gap free, gap cutting fast, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 92.0,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 159.79,
+  "water_out_km3": 181137
+ },
+ "3000 m, gap free, gap cutting all, dams 0 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 95.4,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 159.79,
+  "water_out_km3": 192078
+ },
+ "3000 m, gap free, gap cutting all, dams 30 m": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 95.7,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 159.79,
+  "water_out_km3": 192240
+ }
+}

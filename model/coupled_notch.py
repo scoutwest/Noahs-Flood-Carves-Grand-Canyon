@@ -36,7 +36,7 @@ class Cap:
         u = min(max((np.log(q)-s.q[0])/(s.q[1]-s.q[0]), 0), 19.9999); v = min(max((np.log(H)-s.H[0])/(s.H[1]-s.H[0]), 0), 13.9999); i, j = int(u), int(v); u -= i; v -= j; f = s.f
         return float(np.exp((1-u)*((1-v)*f[i, j]+v*f[i, j+1])+u*((1-v)*f[i+1, j]+v*f[i+1, j+1])))
 
-BASE = dict(crest=3650., land="ramp", falls="all", head=20., M=1., a=3., Pc=930., alpha=.02, face=54., D=.65, d=3e-4, coarse=.36, sandy=.40, Qin=100., Wmax=5000., face_slope=.05, share=.8, imposed=None, typed=None, shape=1., route_rock=1., base=0., cfl=.5, tmax=60., gap=None, rain_share=1.)      # gap: fixed width of the opening, m (None: as wide as the river makes it); rain_share: share of Qin that passes Lees Ferry (model/brimful.py)
+BASE = dict(crest=3650., land="ramp", falls="all", head=20., M=1., a=3., Pc=930., alpha=.02, face=54., D=.65, d=3e-4, coarse=.36, sandy=.40, Qin=100., Wmax=5000., face_slope=.05, share=.8, imposed=None, typed=None, shape=1., route_rock=1., base=0., cfl=.5, tmax=60., gap=None, rain_share=1., feed=None)      # gap: fixed width of the opening, m (None: as wide as the river makes it); rain_share: share of Qin that passes Lees Ferry (model/brimful.py); feed: extra inflow, m3/s, as a function of time (model/flood_only.py)
 def surface(p):
     """Land along the route at the start. 'today': today's rim, hollows filled to their outlets. 'ramp': straight slope from the crest to the cliffs. 'wall': today's land with a high rim at the notch only."""
     x, rim = R["x"], R["rim"].copy(); i = NM-1; t = rim.copy(); t[i:] = np.maximum.accumulate(rim[i:][::-1])[::-1]
@@ -92,9 +92,9 @@ def run(keep=False, **k):
         # --- advance
         cel = float((E[:up]/np.maximum(S[:up], 1e-9)).max()) if up > 1 else 0.; dt = min(p["cfl"]*DX/max(r, cel, 1e-9), 5*DAY if t < YR else 10*DAY, .02*YR); dt = min(dt, max(X, 1.)/max(r, 1e-12)) if r > 0 else dt
         if not imp:
-            hh = max(lev-sill, 0); lo, hi = 0., v; 
-            for _ in range(40): mid = (lo+hi)/2; lo, hi = (lo, mid) if mid+dt*(flow(mid)-p["Qin"]) > v else (mid, hi)
-            qo = (v-hi)/dt+p["Qin"]; v = hi
+            qi = p["Qin"]+(p["feed"](t) if p["feed"] else 0.); lo, hi = 0., v+dt*(qi if p["feed"] else 0.)
+            for _ in range(40): mid = (lo+hi)/2; lo, hi = (lo, mid) if mid+dt*(flow(mid)-qi) > v else (mid, hi)
+            qo = (v-hi)/dt+qi; v = hi
         else: qo = Q
         z = z-E*dt; X = max(X-r*dt, 0.); t += dt; F = Fout; out += qo*dt; rock += (rr+r*Ar)*dt; lost += dep*dt
         H.append((t, Q, lev, sill, 0., X, r, rr, dt, q))

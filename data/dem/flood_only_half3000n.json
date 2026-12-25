@@ -1,0 +1,74 @@
+{
+ "3000 m, gap 50, gap cutting none, half step": {
+  "ends": "Lees Ferry",
+  "lake_yr": 5.62,
+  "lees_yr": 6.29,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 3.31,
+  "water_out_km3": 152850
+ },
+ "3000 m, gap 50, gap cutting all, half step": {
+  "ends": "Lees Ferry",
+  "lake_yr": 3.3,
+  "lees_yr": 4.05,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 3.54,
+  "water_out_km3": 171418
+ },
+ "3000 m, gap 100, gap cutting none, half step": {
+  "ends": "Lees Ferry",
+  "lake_yr": 4.95,
+  "lees_yr": 5.49,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 5.24,
+  "water_out_km3": 180015
+ },
+ "3000 m, gap 100, gap cutting all, half step": {
+  "ends": "Lees Ferry",
+  "lake_yr": 2.51,
+  "lees_yr": 3.2,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 4.29,
+  "water_out_km3": 203718
+ },
+ "3000 m, gap 200, gap cutting none, half step": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 210.9,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 6.39,
+  "water_out_km3": 147601
+ },
+ "3000 m, gap 200, gap cutting all, half step": {
+  "ends": "Lees Ferry",
+  "lake_yr": 1.94,
+  "lees_yr": 2.66,
+  "miles_main": 223.5,
+  "miles_marble": 66.6,
+  "peak_Mm3s": 6.88,
+  "water_out_km3": 227355
+ },
+ "3000 m, gap 400, gap cutting none, half step": {
+  "ends": "stalled",
+  "lake_yr": null,
+  "lees_yr": null,
+  "miles_main": 181.4,
+  "miles_marble": 0.0,
+  "peak_Mm3s": 12.78,
+  "water_out_km3": 150286
+ },
+ "3000 m, gap 400, gap cutting all, half step": {
+  "ends": "stalled",
+  "lake_yr": 1.77,
+  "lees_yr": null,
+  "miles_main": 223.5,
+  "miles_marble": 58.5,
+  "peak_Mm3s": 13.2,
+  "water_out_km3": 231997
+ }
+}
