@@ -1237,11 +1237,11 @@ Code: `model/flood_only.py`. Results: `data/dem/flood_only_*.json`.
 **Two models, both with the outflow worked out from the water level, helpful rock and a 100-year limit**
 - *Simple* (`model/coupled_notch.py`): the outlet may cut down. No limestone below the cliffs, no lakes.
 - *Full* (`model/ledge.py`): limestone included, lakes if wanted. The outlet does not cut down until the main fall reaches it.
-- **No run has yet had the limestone, the lakes and an outlet that cuts down all together.** In both, the outlet's width is typed in.
+- **No run has yet had the limestone, the lakes and an outlet that cuts down all together.** In both, the outlet's width is typed in and never changes.
 
 **No rain: years to cut both canyons, or miles cut of 290 (full) or of 223 below the lake (simple)**
 
-| Outlet width at first | 2,700 m, simple, cutting down | 2,700 m, full, 20 lakes | 3,000 m, simple, cutting down | 3,000 m, simple, not cutting down | 3,000 m, full, no lakes | **3,000 m, full, 20 lakes** |
+| Outlet width, fixed for the whole run | 2,700 m, simple, cutting down | 2,700 m, full, 20 lakes | 3,000 m, simple, cutting down | 3,000 m, simple, not cutting down | 3,000 m, full, no lakes | **3,000 m, full, 20 lakes** |
 |---:|---:|---:|---:|---:|---:|---:|
 | 25 m | 9.7 yr | 174 mi | 5.6 yr | 8.5 yr | 9.7 yr | 6.4 yr |
 | 50 m | 6.7 yr | 187 mi | 4.0 yr | 6.3 yr | 7.5 yr | 5.0 yr |
@@ -1253,7 +1253,7 @@ Code: `model/flood_only.py`. Results: `data/dem/flood_only_*.json`.
 - "Cutting down" lets small falls work everywhere in the outlet, the quickest case. If they work only where the slope is steep, 100 m takes 4.4 years at 3,000 m and 200 m takes 4.1.
 - The key 3,000 m cases, run again at half the step, agree to within 0.1 year or 1 mile.
 - With an even outflow and the lakes, 3,000 m takes 1.7 years and 3,500 m 0.6 (8.15). That is the gain on offer if something keeps the flow steady.
-- The full model counts only 50,000 of the 83,000 km3 or more stored below the crest. The 200 m case might finish if more of it left this way; not run.
+- The full model counts only 50,000 of the 83,000 km3 or more stored below the crest. **Now run: with all of it leaving through the outlet, the 200 m case finishes in 4.3 years** (8.23).
 
 **Verdicts, by rules fixed before running**
 
@@ -1282,7 +1282,29 @@ With 20 lakes: 31 and 45 years (one width). Rock 30 percent harder to break stil
 - **All three helpful rock inputs** are used throughout. Harder rock, slower paces and slow basement have not been run at 3,000 m.
 - **Standing water:** the basin stays high for 3-4 years.
 
+**Corrections to this section (2026-12-25, found by the outlet test, 8.23).** The runs above are left as they were.
+- **Less water than stated.** The runs hold 155,000 km3 above the crest at 3,000 m, not the 214,000 given in Section 0. They used a basin of 266,000 km2; the real drainage is 360,000. This made the results too harsh.
+- **The lakes cannot stand where they were put.** At 2,221 km3 each and 100 km wide, 20 lakes would stand at 2,650-3,530 m, above the 2,293 m outlet floor, and would drown it. At most about 12,700 of the 44,400 km3 fits below that floor. This made the "20 lakes" columns too kind. The same lakes are used in 8.15.
+- **The outlet has no rock walls.** No ground within 87 km of it reaches 3,000 m, so its sides would be plug.
+- **Plugs left out.** The 2,077 km of rim skips the ground within about 100 km of the outlet: up to 350 km more, averaging 690 m tall.
+- **The outlet floor** was cut with the 5 km wide river's flow per metre, not its own, and its walls stood vertical, where the rest of the model uses 50 degrees.
+- **"At first" was wrong.** The width never changed during a run. A "free" outlet has no starting width at all.
+
 **Correction.** The even-outflow figure of 4.4 years at 2,700 m without rain (8.15) does not hold once the outflow is worked out from the water level.
+
+### 8.23 Can the outlet stay narrow? Not with the walls it would have
+
+Code: `model/outlet.py`. Rules, fixed first, and full results: [Outlet test](<notes/Outlet test - rules and results.md>). First model with the limestone, the lakes and an outlet that cuts down and widens, all together.
+
+| Outlet walls at 3,000 m | Result | Verdict |
+|---|---|---|
+| Plug, which is what the terrain gives | Width doubles in minutes; the cut stops at 141 of 290 miles (156 with lakes) | **Fail** |
+| Rock, granted, middle or hard | 50 m finishes in 1.8 years; 100 m stops a mile short; both finish in 1.3 with lakes, which do not fit | **Weakened** |
+| Rock, granted, weak | Widens to 0.5-2.5 km; stops at 189-281 miles | **Fail** |
+
+- **Real flood outlets are at least 5 times wider for their flow.** The narrowest found is Wallula Gap.
+- **Bad cases:** half pace, 85 m/day, slow basement and no limestone falls all fail, even with the width held.
+- **Speed is not the obstacle.** If something held the outlet at 50-200 m, 3,250 m of water would do it in 1 year.
 
 ---
 ## 11. References

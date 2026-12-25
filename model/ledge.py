@@ -44,9 +44,9 @@ def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., grind=None
     lev = np.where(own, TOP, bed); own &= lev > bed+1; held = lev.copy()      # lev: rock standing now. held: what the main fall left, never cleared, so a step's height is not blended with rock it has already cut
     edge = np.flatnonzero(np.diff(np.r_[0, own.astype(int), 0])); ends = [(int(a), int(b)-1) for a, b in zip(edge[::2], edge[1::2])]; ends.sort(key=lambda e: -e[1])       # (upstream node, downstream node) of each ledge
     steps = [dict(X=min(e[1]*DX+DX, Lc), end=(ends[i+1][1]*DX+DX if i+1 < len(ends) else 0.), live=False, t=None) for i, e in enumerate(ends)]
-    area = lambda i, l: float(np.interp(l, c.LEV, R["A"][i])); y = L.start(p["shape"], p["top"], p["end"]); y0 = y.copy(); ny = len(y); F = np.zeros(ny); dec = np.exp(-p["alpha"]*DX/1000); Sg = np.logspace(-6, 0, 240); X = Lc; t = rock = 0.; C, ZL = [0.], [y[0]]; lake = lees = ledge_t = crest_t = tele_t = None; up_ = np.maximum.accumulate(z); ic = x[np.argmax(z > 2200)]; it = x[np.argmax(up_ > 1759)]; why = "time"; Fc = 0.; seen = n; left3 = None; worn = np.zeros(n); tools = np.zeros(n); lead = []; buried = [0., 0.]; ground = 0.; below = True
+    area = lambda i, l: float(np.interp(l, c.LEV, R["A"][i])); y = L.start(p["shape"], p["top"], p["end"]); y0 = y.copy(); ny = len(y); F = np.zeros(ny); dec = np.exp(-p["alpha"]*DX/1000); Sg = np.logspace(-6, 0, 240); X = Lc; t = rock = 0.; C, ZL = [0.], [y[0]]; lake = lees = ledge_t = crest_t = tele_t = None; up_ = np.maximum.accumulate(z); ic = x[np.argmax(z > 2200)]; it = x[np.argmax(up_ > 1759)]; why = "time"; Fc = 0.; seen = n; left3 = None; worn = np.zeros(n); tools = np.zeros(n); lead = []; buried = [0., 0.]; ground = 0.; below = True; O = p.get("outlet"); Fr = 0.          # O: outlet, pool and route above the main fall worked out together (model/outlet.py)
     while True:
-        Q = p["Qf"](t, crest_t)*(p["share"] if lake else 1) if p.get("Qf") else p["Qin"]+p["VF"]/p["tau"]*np.exp(-t/p["tau"])*(p["share"] if lake else 1); W = min(p["a"]*np.sqrt(Q), p["Wmax"]); q = Q/W; hc = (q*q/G)**(1/3); on = 9.81*q >= p["Pc"]; onb = 9.81*q >= Pcb; Rp = min(p["M"]*h.K*max(9810*hc-h.b.TAU_C, 0), p["Rcap"]/DAY); lim = float(w.sand(q, R["Sb"], p["d"]))/p["sandy"]*Q
+        Q = O.flow(z, X) if O else p["Qf"](t, crest_t)*(p["share"] if lake else 1) if p.get("Qf") else p["Qin"]+p["VF"]/p["tau"]*np.exp(-t/p["tau"])*(p["share"] if lake else 1); W = min(p["a"]*np.sqrt(Q), p["Wmax"]); q = Q/W; hc = (q*q/G)**(1/3); on = 9.81*q >= p["Pc"]; onb = 9.81*q >= Pcb; Rp = min(p["M"]*h.K*max(9810*hc-h.b.TAU_C, 0), p["Rcap"]/DAY); lim = float(w.sand(q, R["Sb"], p["d"]))/p["sandy"]*Q
         if not on and p.get("wait"):                               # the flow comes in pulses (model/flood_only.py): nothing is cut between them, so step on to the next
             t += p.get("dtm", 10.)*DAY
             if track is not None: track.append((t/YR, X/MI, q, 0., []))
@@ -67,6 +67,7 @@ def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., grind=None
             for _ in range(12):
                 m = (lo+hi)/2; Hc = max(HH*(1-m), 1.); g = min(max(cp(q, Hc)*min(Hc/60, 1)*W-bcap, 0)/p["coarse"], sand)/A; lo, hi = (m, hi) if g > m*v else (lo, m)
             return lo*v, A
+        if O: rr, Fr = O.route(z, X, Q, W, q, Rp, on, sand); sand = max(sand-rr, 0)
         # --- main fall: cuts down to the line the ledges downstream hold up, or to today's bed
         r = 0.
         if X > 0:
@@ -74,11 +75,12 @@ def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., grind=None
             if mode == "full": 
                 dist = np.cumsum(np.r_[0, grade[:-1]*DX]); up = np.where(lev > bed+1, lev+dist, -1e9); hold = np.maximum(bed, np.maximum.accumulate(up[::-1])[::-1]-dist)          # each point is at least as high as the river's grade up from any ledge still standing below it
             hold = np.maximum(hold, np.where(own, lev, bed)); hold = np.minimum(hold, z)
-            r, A = front(X, (z[i], z[i+1]), (hold[i], hold[i+1]), max(felt-D["bed"][0], 0), Rp if on else 0., 0.); sand = max(sand-r*A, 0); Fc += r*A*p["coarse"]*np.exp(-p["alpha"]*(Lc-X)/1000); rock_r = r*A; qb0 = rock_r*p["coarse"]/W
+            r, A = front(X, (z[i], z[i+1]), (hold[i], hold[i+1]), max(felt-D["bed"][0], 0), Rp if on else 0., Fr); sand = max(sand-r*A, 0); Fc += (r*A*p["coarse"]+Fr)*np.exp(-p["alpha"]*(Lc-X)/1000); rock_r = r*A; qb0 = rock_r*p["coarse"]/W
         else: rock_r = qb0 = 0.
         src = [(X, rock_r)]
         # --- the steps at the ledges
         dt = min(p["cfl"]*DX/max(Rp, 1e-9), p.get("dtm", 10.)*DAY); mv = []
+        if O: dt = min(dt, O.dtmax(p["cfl"]))
         for s in steps if mode == "full" else []:
             if not s["live"] and X < s["X"]-DX: s["live"] = True
             v = 0.
@@ -94,6 +96,7 @@ def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., grind=None
             mv.append((s, v, stop))
         if r > 0: dt_ = min(dt, max(X, 1.)/r)
         else: dt_ = dt
+        if O: z = O.advance(z, dt_)
         y = np.maximum(y-E*dt_, D["bed"]); Xn = max(X-r*dt_, 0.); t += dt_; rock += rock_r*dt_; C.append(C[-1]+(Rp if on else 0.)*dt_); ZL.append(y[0])
         if X > 0:
             a, b = int(np.ceil(Xn/DX)), seen
@@ -114,7 +117,9 @@ def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., grind=None
         if track is not None: track.append((t/YR, X/MI, q, Rp*DAY, [(s["X"]/MI, v*DAY) for s, v, _ in mv]))
         if crest_t is None and X <= ic: crest_t = t                # through the 2,293 m high ground; tele_t: no land left on the route above the lowest other way out (1,759 m on the rim map)
         if tele_t is None and X <= it: tele_t = t
-        if lake is None and X <= x[c.NM-1]: lake = t
+        if lake is None and X <= x[c.NM-1]: 
+            lake = t
+            if O: O.split(p["share"])
         if lees is None and X <= 0: lees = t; left3 = p["VF"]*np.exp(-t/p["tau"])/1e9
         done = mode == "counter" or all(s["t"] is not None for s in steps)
         if X <= 0 and done: ledge_t = t; why = "finished"; break
