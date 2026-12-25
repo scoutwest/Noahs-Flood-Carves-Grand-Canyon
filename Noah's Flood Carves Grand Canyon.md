@@ -1093,8 +1093,9 @@ Ray's question: how loud was it, and did the mist make its own rain? Code: `mode
 | Rock removed | 2.4 km3 a day | 3,372 km3 in 3.9 years |
 | Retreat, average | about 330 m (1,075 ft) a day | 467 km (290 miles) in 3.9 years |
 
-- **Local rain from spray: yes, by comparison.** Victoria Falls sends spray 400 m up or more, and it feeds a rainforest beside the falls. Our flow is hundreds of times larger, though the main fall is about half as high.
-- **It adds no water to the budget.** Spray is the river's own water falling back. Even if all the energy of the main fall went into evaporation, only about 0.02 percent of the flow would evaporate. The 10 m of rain a year must still come from somewhere else.
+- **Does the mist make its own rain? Yes, near the falls, by comparison.** Victoria Falls sends spray 400 m up or more, and it feeds a rainforest beside the falls. Our flow is hundreds of times larger, though the main fall is about half as high.
+- **Does that rain add to the water supply? No.** The mist is river water thrown into the air. When it rains back down, the river gets back only what it lost. It is like a fountain: the same water goes round, and the pool never gets fuller.
+- **Could it be used twice?** Only if the mist drifted upstream, rained there and went over the falls again. As a rough guide, if all the energy of the main fall went into evaporating water, that would be about 0.02 percent of the flow: some 10 km3 a year, against about 3,700 km3 a year of rain in this version. Too little to matter. The 10 m of rain a year must still come from outside, such as the ocean.
 - **Limits.** The noise may be overstated: a study of seven Swiss waterfalls found that beyond a certain flow, more water is hardly noticed. Wind, hills and canyon walls would shorten the distance heard. Boulders and bursting lakes are not counted.
 
 **Reservoir size at 2,700 m** (terrain of `model/catchment.py`): 306,600 km2, 0.72 km deep on average. Hopi Lake at 1,710 m covers about 16,700 km2, or 1/18 of that. The water over Hopi Lake's surface is 990 m deep.
