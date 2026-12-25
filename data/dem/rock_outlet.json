@@ -1,0 +1,2770 @@
+{
+ "gaps": [
+  {
+   "at": [
+    39.3989,
+    -106.319
+   ],
+   "floor": 3163,
+   "narrows": 2975,
+   "level": 3420,
+   "depth": 257,
+   "floor_width": 1697,
+   "mean_width": 3094,
+   "opening": 4770,
+   "bodies": [
+    1386,
+    1396
+   ],
+   "ends": [
+    [
+     39.4024,
+     -106.3523
+    ],
+    [
+     39.3965,
+     -106.2974
+    ]
+   ],
+   "section": [
+    [
+     -1,
+     0
+    ],
+    [
+     9,
+     103
+    ],
+    [
+     19,
+     177
+    ],
+    [
+     29,
+     266
+    ],
+    [
+     39,
+     354
+    ],
+    [
+     49,
+     413
+    ],
+    [
+     59,
+     473
+    ],
+    [
+     69,
+     561
+    ],
+    [
+     79,
+     620
+    ],
+    [
+     89,
+     724
+    ],
+    [
+     99,
+     812
+    ],
+    [
+     109,
+     901
+    ],
+    [
+     119,
+     1019
+    ],
+    [
+     129,
+     1167
+    ],
+    [
+     139,
+     1255
+    ],
+    [
+     149,
+     1314
+    ],
+    [
+     159,
+     1403
+    ],
+    [
+     169,
+     1462
+    ],
+    [
+     179,
+     1521
+    ],
+    [
+     189,
+     1565
+    ],
+    [
+     199,
+     1610
+    ],
+    [
+     209,
+     1669
+    ],
+    [
+     219,
+     1728
+    ],
+    [
+     229,
+     1787
+    ],
+    [
+     239,
+     1831
+    ],
+    [
+     249,
+     1905
+    ],
+    [
+     259,
+     1979
+    ],
+    [
+     269,
+     2067
+    ],
+    [
+     279,
+     2274
+    ],
+    [
+     289,
+     2658
+    ],
+    [
+     299,
+     2776
+    ],
+    [
+     309,
+     2998
+    ],
+    [
+     319,
+     3322
+    ],
+    [
+     329,
+     3692
+    ],
+    [
+     339,
+     3780
+    ],
+    [
+     349,
+     3839
+    ],
+    [
+     359,
+     3898
+    ],
+    [
+     369,
+     3957
+    ],
+    [
+     379,
+     4016
+    ],
+    [
+     389,
+     4090
+    ],
+    [
+     399,
+     4194
+    ],
+    [
+     409,
+     4327
+    ],
+    [
+     419,
+     4430
+    ],
+    [
+     429,
+     4578
+    ],
+    [
+     439,
+     4696
+    ]
+   ],
+   "coarse": [
+    39.4,
+    -106.317,
+    2978,
+    3340
+   ],
+   "rock": [
+    [
+     [
+      "Biotitic gneiss, schist, and migmatite",
+      "Major:{biotite gneiss,schist,migmatite}, Minor:{gneiss,calc ",
+      133
+     ],
+     [
+      "Biotite gneiss and migmatite",
+      "gneiss, migmatite, metasedimentary",
+      460
+     ]
+    ],
+    [
+     [
+      "Sawatch Quartzite",
+      "Major:{quartzite}, Minor:{sandstone,dolostone}",
+      133
+     ],
+     [
+      "Sawatch Quartzite",
+      "quartzite",
+      492
+     ]
+    ],
+    [
+     [
+      "Sawatch Quartzite",
+      "Major:{quartzite}, Minor:{sandstone,dolostone}",
+      133
+     ],
+     [
+      "Sawatch Quartzite",
+      "quartzite",
+      492
+     ]
+    ],
+    [
+     [
+      "Biotitic gneiss, schist, and migmatite",
+      "Major:{biotite gneiss,schist,migmatite}, Minor:{gneiss,calc ",
+      133
+     ],
+     [
+      "Biotite gneiss and migmatite",
+      "gneiss, migmatite, metasedimentary",
+      460
+     ]
+    ],
+    [
+     [
+      "Minturn and Belden Fms",
+      "Major:{sandstone,shale}, Minor:{limestone,conglomerate}",
+      133
+     ],
+     [
+      "Biotite gneiss and migmatite",
+      "gneiss, migmatite, metasedimentary",
+      460
+     ]
+    ],
+    [
+     [
+      "Minturn and Belden Fms",
+      "Major:{sandstone,shale}, Minor:{limestone,conglomerate}",
+      133
+     ],
+     [
+      "Biotite gneiss and migmatite",
+      "gneiss, migmatite, metasedimentary",
+      460
+     ]
+    ],
+    [
+     [
+      "Minturn and Belden Fms",
+      "Major:{sandstone,shale}, Minor:{limestone,conglomerate}",
+      133
+     ],
+     [
+      "Biotite gneiss and migmatite",
+      "gneiss, migmatite, metasedimentary",
+      460
+     ]
+    ]
+   ],
+   "water_goes": [
+    "arkansas"
+   ],
+   "km3_above_floor": 88927,
+   "plugs": {
+    "level": 3420,
+    "km": 3301,
+    "mean_m": 835,
+    "tallest_m": 1705
+   }
+  },
+  {
+   "at": [
+    37.6894,
+    -107.3146
+   ],
+   "floor": 3219,
+   "narrows": 3187,
+   "level": 3420,
+   "depth": 201,
+   "floor_width": 805,
+   "mean_width": 1246,
+   "opening": 1663,
+   "bodies": [
+    499,
+    1725
+   ],
+   "ends": [
+    [
+     37.6856,
+     -107.3071
+    ],
+    [
+     37.6937,
+     -107.3229
+    ]
+   ],
+   "section": [
+    [
+     0,
+     0
+    ],
+    [
+     10,
+     166
+    ],
+    [
+     20,
+     272
+    ],
+    [
+     30,
+     469
+    ],
+    [
+     40,
+     650
+    ],
+    [
+     50,
+     786
+    ],
+    [
+     60,
+     877
+    ],
+    [
+     70,
+     968
+    ],
+    [
+     80,
+     1043
+    ],
+    [
+     90,
+     1104
+    ],
+    [
+     100,
+     1164
+    ],
+    [
+     110,
+     1210
+    ],
+    [
+     120,
+     1255
+    ],
+    [
+     130,
+     1285
+    ],
+    [
+     140,
+     1331
+    ],
+    [
+     150,
+     1376
+    ],
+    [
+     160,
+     1406
+    ],
+    [
+     170,
+     1452
+    ],
+    [
+     180,
+     1482
+    ],
+    [
+     190,
+     1512
+    ],
+    [
+     200,
+     1558
+    ],
+    [
+     210,
+     1573
+    ],
+    [
+     220,
+     1603
+    ],
+    [
+     230,
+     1663
+    ]
+   ],
+   "coarse": [
+    37.686,
+    -107.317,
+    3204,
+    3420
+   ],
+   "rock": [
+    [
+     [
+      "Ash-flow tuff of main volcanic sequence",
+      "Major:{volcanic}",
+      133
+     ],
+     [
+      "San Juan Volcanic Field",
+      "volcanic",
+      460
+     ]
+    ],
+    [
+     [
+      "San Juan Volcanic Field",
+      "volcanic",
+      460
+     ],
+     [
+      "Ash-flow tuff of main volcanic sequence (age in San Juan mou",
+      "volcanic",
+      492
+     ]
+    ],
+    [
+     [
+      "San Juan Volcanic Field",
+      "volcanic",
+      460
+     ],
+     [
+      "Ash-flow tuff of main volcanic sequence (age in San Juan mou",
+      "volcanic",
+      492
+     ]
+    ],
+    [
+     [
+      "San Juan Volcanic Field",
+      "volcanic",
+      460
+     ],
+     [
+      "Ash-flow tuff of main volcanic sequence (age in San Juan mou",
+      "volcanic",
+      492
+     ]
+    ],
+    [
+     [
+      "Ash-flow tuff of main volcanic sequence",
+      "Major:{volcanic}",
+      133
+     ],
+     [
+      "San Juan Volcanic Field",
+      "volcanic",
+      460
+     ]
+    ],
+    [
+     [
+      "Ash-flow tuff of main volcanic sequence",
+      "Major:{volcanic}",
+      133
+     ],
+     [
+      "San Juan Volcanic Field",
+      "volcanic",
+      460
+     ]
+    ],
+    [
+     [
+      "Intra-ash flow andesitic lavas",
+      "",
+      492
+     ],
+     [
+      "San Juan Volcanic Field",
+      "volcanic",
+      460
+     ]
+    ]
+   ],
+   "water_goes": [
+    "riogrande"
+   ],
+   "km3_above_floor": 69772,
+   "plugs": {
+    "level": 3420,
+    "km": 3301,
+    "mean_m": 835,
+    "tallest_m": 1705
+   }
+  },
+  {
+   "at": [
+    40.4876,
+    -105.8102
+   ],
+   "floor": 3103,
+   "narrows": 3084,
+   "level": 3300,
+   "depth": 197,
+   "floor_width": 532,
+   "mean_width": 915,
+   "opening": 1366,
+   "bodies": [
+    129,
+    643
+   ],
+   "ends": [
+    [
+     40.492,
+     -105.8167
+    ],
+    [
+     40.4839,
+     -105.8043
+    ]
+   ],
+   "section": [
+    [
+     0,
+     0
+    ],
+    [
+     10,
+     291
+    ],
+    [
+     20,
+     422
+    ],
+    [
+     30,
+     480
+    ],
+    [
+     40,
+     538
+    ],
+    [
+     50,
+     596
+    ],
+    [
+     60,
+     640
+    ],
+    [
+     70,
+     698
+    ],
+    [
+     80,
+     741
+    ],
+    [
+     90,
+     799
+    ],
+    [
+     100,
+     829
+    ],
+    [
+     110,
+     872
+    ],
+    [
+     120,
+     930
+    ],
+    [
+     130,
+     974
+    ],
+    [
+     140,
+     1032
+    ],
+    [
+     150,
+     1090
+    ],
+    [
+     160,
+     1134
+    ],
+    [
+     170,
+     1177
+    ],
+    [
+     180,
+     1221
+    ],
+    [
+     190,
+     1265
+    ],
+    [
+     200,
+     1308
+    ],
+    [
+     210,
+     1337
+    ]
+   ],
+   "coarse": [
+    40.478,
+    -105.823,
+    3104,
+    3260
+   ],
+   "rock": [
+    [
+     [
+      "Alluvium",
+      "unconsolidated",
+      51
+     ]
+    ],
+    [
+     [
+      "Biotite schist",
+      "metamorphic",
+      51
+     ]
+    ],
+    [
+     [
+      "Biotite schist",
+      "metamorphic",
+      51
+     ]
+    ],
+    [
+     [
+      "Biotite schist",
+      "metamorphic",
+      51
+     ]
+    ],
+    [
+     [
+      "Talus",
+      "unconsolidated",
+      51
+     ]
+    ],
+    [
+     [
+      "Biotite schist",
+      "metamorphic",
+      51
+     ]
+    ],
+    [
+     [
+      "Biotite schist",
+      "metamorphic",
+      51
+     ]
+    ]
+   ],
+   "water_goes": [
+    "platte"
+   ],
+   "km3_above_floor": 67442,
+   "plugs": {
+    "level": 3300,
+    "km": 3170,
+    "mean_m": 746,
+    "tallest_m": 1585
+   }
+  },
+  {
+   "at": [
+    37.986,
+    -112.1785
+   ],
+   "floor": 2684,
+   "narrows": 2677,
+   "level": 2860,
+   "depth": 176,
+   "floor_width": 236,
+   "mean_width": 685,
+   "opening": 1160,
+   "bodies": [
+    108,
+    108
+   ],
+   "ends": [
+    [
+     37.982,
+     -112.1771
+    ],
+    [
+     37.9922,
+     -112.1805
+    ]
+   ],
+   "section": [
+    [
+     0,
+     0
+    ],
+    [
+     10,
+     90
+    ],
+    [
+     20,
+     120
+    ],
+    [
+     30,
+     286
+    ],
+    [
+     40,
+     422
+    ],
+    [
+     50,
+     482
+    ],
+    [
+     60,
+     542
+    ],
+    [
+     70,
+     587
+    ],
+    [
+     80,
+     633
+    ],
+    [
+     90,
+     678
+    ],
+    [
+     100,
+     708
+    ],
+    [
+     110,
+     768
+    ],
+    [
+     120,
+     828
+    ],
+    [
+     130,
+     889
+    ],
+    [
+     140,
+     964
+    ],
+    [
+     150,
+     1024
+    ],
+    [
+     160,
+     1054
+    ],
+    [
+     170,
+     1115
+    ],
+    [
+     180,
+     1145
+    ]
+   ],
+   "coarse": [
+    37.985,
+    -112.151,
+    2595,
+    2780
+   ],
+   "rock": [
+    [
+     [
+      "Mount Dutton Formation",
+      "volcanic mudflow breccia",
+      81
+     ]
+    ],
+    [
+     [
+      "Mount Dutton Formation",
+      "volcanic mudflow breccia",
+      81
+     ]
+    ],
+    [
+     [
+      "Mount Dutton Formation",
+      "volcanic mudflow breccia",
+      81
+     ]
+    ],
+    [
+     [
+      "Mount Dutton Formation",
+      "volcanic mudflow breccia",
+      81
+     ]
+    ],
+    [
+     [
+      "Mount Dutton Formation",
+      "volcanic mudflow breccia",
+      81
+     ]
+    ],
+    [
+     [
+      "Mount Dutton Formation",
+      "volcanic mudflow breccia",
+      81
+     ]
+    ],
+    [
+     [
+      "Mount Dutton Formation",
+      "volcanic mudflow breccia",
+      81
+     ]
+    ]
+   ],
+   "water_goes": [
+    "greatbasin"
+   ],
+   "km3_above_floor": 55901,
+   "plugs": {
+    "level": 2860,
+    "km": 2506,
+    "mean_m": 448,
+    "tallest_m": 1145
+   }
+  },
+  {
+   "at": [
+    37.9259,
+    -107.1862
+   ],
+   "floor": 3325,
+   "narrows": 3253,
+   "level": 3500,
+   "depth": 175,
+   "floor_width": 2087,
+   "mean_width": 3609,
+   "opening": 4625,
+   "bodies": [
+    1352,
+    516
+   ],
+   "ends": [
+    [
+     37.9259,
+     -107.2
+    ],
+    [
+     37.9259,
+     -107.1471
+    ]
+   ],
+   "section": [
+    [
+     -1,
+     0
+    ],
+    [
+     9,
+     196
+    ],
+    [
+     19,
+     271
+    ],
+    [
+     29,
+     557
+    ],
+    [
+     39,
+     723
+    ],
+    [
+     49,
+     1024
+    ],
+    [
+     59,
+     1371
+    ],
+    [
+     69,
+     1582
+    ],
+    [
+     79,
+     1793
+    ],
+    [
+     89,
+     2019
+    ],
+    [
+     99,
+     2245
+    ],
+    [
+     109,
+     2516
+    ],
+    [
+     119,
+     3149
+    ],
+    [
+     129,
+     3510
+    ],
+    [
+     139,
+     3826
+    ],
+    [
+     149,
+     3902
+    ],
+    [
+     159,
+     4022
+    ],
+    [
+     169,
+     4098
+    ],
+    [
+     179,
+     4173
+    ],
+    [
+     189,
+     4233
+    ],
+    [
+     199,
+     4293
+    ],
+    [
+     209,
+     4369
+    ],
+    [
+     219,
+     4429
+    ],
+    [
+     229,
+     4489
+    ],
+    [
+     239,
+     4565
+    ]
+   ],
+   "coarse": [
+    37.968,
+    -107.169,
+    3136,
+    3420
+   ],
+   "rock": [
+    [
+     [
+      "Basalt flows and associated tuff, breccia, and conglomerate ",
+      "Major:{basalt}, Minor:{volcanic,conglomerate}",
+      133
+     ],
+     [
+      "San Juan Volcanic Field",
+      "volcanic",
+      460
+     ]
+    ],
+    [
+     [
+      "Ash-flow tuff of late-volcanic bimodal suite",
+      "Major:{volcanic}",
+      133
+     ],
+     [
+      "San Juan Volcanic Field",
+      "volcanic",
+      460
+     ]
+    ],
+    [
+     [
+      "Basalt flows and associated tuff, breccia, and conglomerate ",
+      "Major:{basalt}, Minor:{volcanic,conglomerate}",
+      133
+     ],
+     [
+      "San Juan Volcanic Field",
+      "volcanic",
+      460
+     ]
+    ],
+    [
+     [
+      "Basalt flows and associated tuff, breccia, and conglomerate ",
+      "Major:{basalt}, Minor:{volcanic,conglomerate}",
+      133
+     ],
+     [
+      "San Juan Volcanic Field",
+      "volcanic",
+      460
+     ]
+    ],
+    [
+     [
+      "San Juan Volcanic Field",
+      "volcanic",
+      460
+     ],
+     [
+      "Glacial drift of Pinedale and Bull Lake glaciations",
+      "",
+      492
+     ]
+    ],
+    [
+     [
+      "San Juan Volcanic Field",
+      "volcanic",
+      460
+     ],
+     [
+      "Glacial drift of Pinedale and Bull Lake glaciations",
+      "",
+      492
+     ]
+    ],
+    [
+     [
+      "Ash-flow tuff of main volcanic sequence (age in San Juan mou",
+      "volcanic",
+      492
+     ],
+     [
+      "Ash-flow tuff of main volcanic sequence",
+      "Major:{volcanic}",
+      133
+     ]
+    ]
+   ],
+   "water_goes": [
+    "riogrande"
+   ],
+   "km3_above_floor": 61330,
+   "plugs": {
+    "level": 3500,
+    "km": 3386,
+    "mean_m": 893,
+    "tallest_m": 1785
+   }
+  },
+  {
+   "at": [
+    43.0454,
+    -110.5844
+   ],
+   "floor": 2533,
+   "narrows": 2458,
+   "level": 2700,
+   "depth": 167,
+   "floor_width": 444,
+   "mean_width": 676,
+   "opening": 1005,
+   "bodies": [
+    107,
+    101
+   ],
+   "ends": [
+    [
+     43.0404,
+     -110.5851
+    ],
+    [
+     43.0494,
+     -110.5837
+    ]
+   ],
+   "section": [
+    [
+     -1,
+     0
+    ],
+    [
+     9,
+     84
+    ],
+    [
+     19,
+     140
+    ],
+    [
+     29,
+     182
+    ],
+    [
+     39,
+     223
+    ],
+    [
+     49,
+     251
+    ],
+    [
+     59,
+     307
+    ],
+    [
+     69,
+     335
+    ],
+    [
+     79,
+     391
+    ],
+    [
+     89,
+     419
+    ],
+    [
+     99,
+     461
+    ],
+    [
+     109,
+     489
+    ],
+    [
+     119,
+     531
+    ],
+    [
+     129,
+     545
+    ],
+    [
+     139,
+     573
+    ],
+    [
+     149,
+     614
+    ],
+    [
+     159,
+     656
+    ],
+    [
+     169,
+     698
+    ],
+    [
+     179,
+     740
+    ],
+    [
+     189,
+     782
+    ],
+    [
+     199,
+     838
+    ],
+    [
+     209,
+     894
+    ],
+    [
+     219,
+     936
+    ],
+    [
+     229,
+     964
+    ],
+    [
+     239,
+     1005
+    ]
+   ],
+   "coarse": [
+    43.047,
+    -110.58,
+    2468,
+    2660
+   ],
+   "rock": [
+    [
+     [
+      "Unidentified gneiss",
+      "gneiss",
+      489
+     ],
+     [
+      "Alluvium and colluvium",
+      "clay, gravel, sand, silt",
+      471
+     ]
+    ],
+    [
+     [
+      "Unidentified gneiss",
+      "gneiss",
+      489
+     ],
+     [
+      "Stump Formation, Preuss Sandstone or Redbeds, and Twin Creek",
+      "limestone, sandstone, claystone, siltstone, minor gypsum, mi",
+      471
+     ]
+    ],
+    [
+     [
+      "Unidentified gneiss",
+      "gneiss",
+      489
+     ],
+     [
+      "Stump Formation, Preuss Sandstone or Redbeds, and Twin Creek",
+      "limestone, sandstone, claystone, siltstone, minor gypsum, mi",
+      471
+     ]
+    ],
+    [
+     [
+      "Unidentified gneiss",
+      "gneiss",
+      489
+     ],
+     [
+      "Stump Formation, Preuss Sandstone or Redbeds, and Twin Creek",
+      "limestone, sandstone, claystone, siltstone, minor gypsum, mi",
+      471
+     ]
+    ],
+    [
+     [
+      "Nugget Sandstone, Ankareh Formation, Thaynes Limestone, Wood",
+      "limestone, sandstone, shale, quartzite, minor gypsum, minor ",
+      471
+     ],
+     [
+      "Unidentified gneiss",
+      "gneiss",
+      489
+     ]
+    ],
+    [
+     [
+      "Nugget Sandstone, Ankareh Formation, Thaynes Limestone, Wood",
+      "limestone, sandstone, shale, quartzite, minor gypsum, minor ",
+      471
+     ],
+     [
+      "Unidentified gneiss",
+      "gneiss",
+      489
+     ]
+    ],
+    [
+     [
+      "Nugget Sandstone, Ankareh Formation, Thaynes Limestone, Wood",
+      "limestone, sandstone, shale, quartzite, minor gypsum, minor ",
+      471
+     ],
+     [
+      "Unidentified gneiss",
+      "gneiss",
+      489
+     ]
+    ]
+   ],
+   "water_goes": [
+    "snake"
+   ],
+   "km3_above_floor": 50756,
+   "plugs": {
+    "level": 2700,
+    "km": 2129,
+    "mean_m": 353,
+    "tallest_m": 985
+   }
+  },
+  {
+   "at": [
+    39.9333,
+    -111.1107
+   ],
+   "floor": 2273,
+   "narrows": 2188,
+   "level": 2420,
+   "depth": 147,
+   "floor_width": 1172,
+   "mean_width": 1568,
+   "opening": 2095,
+   "bodies": [
+    2153,
+    1425
+   ],
+   "ends": [
+    [
+     39.9412,
+     -111.1104
+    ],
+    [
+     39.9222,
+     -111.1114
+    ]
+   ],
+   "section": [
+    [
+     0,
+     0
+    ],
+    [
+     10,
+     103
+    ],
+    [
+     20,
+     161
+    ],
+    [
+     30,
+     396
+    ],
+    [
+     40,
+     528
+    ],
+    [
+     50,
+     615
+    ],
+    [
+     60,
+     806
+    ],
+    [
+     70,
+     865
+    ],
+    [
+     80,
+     938
+    ],
+    [
+     90,
+     1011
+    ],
+    [
+     100,
+     1128
+    ],
+    [
+     110,
+     1216
+    ],
+    [
+     120,
+     1289
+    ],
+    [
+     130,
+     1363
+    ],
+    [
+     140,
+     1451
+    ],
+    [
+     150,
+     1524
+    ],
+    [
+     160,
+     1597
+    ],
+    [
+     170,
+     1670
+    ],
+    [
+     180,
+     1729
+    ],
+    [
+     190,
+     1802
+    ],
+    [
+     200,
+     1861
+    ],
+    [
+     210,
+     1949
+    ],
+    [
+     220,
+     2007
+    ],
+    [
+     230,
+     2095
+    ]
+   ],
+   "coarse": [
+    39.933,
+    -111.096,
+    2238,
+    2380
+   ],
+   "rock": [
+    [
+     [
+      "Colton Formation",
+      "",
+      67
+     ]
+    ],
+    [
+     [
+      "Lower member of Green River Formation",
+      "",
+      67
+     ]
+    ],
+    [
+     [
+      "Lower member of Green River Formation",
+      "",
+      67
+     ]
+    ],
+    [
+     [
+      "Lower member of Green River Formation",
+      "",
+      67
+     ]
+    ],
+    [
+     [
+      "Flagstaff Limestone and North Horn Formation, undivided",
+      "",
+      67
+     ]
+    ],
+    [
+     [
+      "Flagstaff Limestone and North Horn Formation, undivided",
+      "",
+      67
+     ]
+    ],
+    [
+     [
+      "Flagstaff Limestone and North Horn Formation, undivided",
+      "",
+      67
+     ]
+    ]
+   ],
+   "water_goes": [
+    "greatbasin"
+   ],
+   "km3_above_floor": 39370,
+   "plugs": {
+    "level": 2420,
+    "km": 1410,
+    "mean_m": 178,
+    "tallest_m": 705
+   }
+  },
+  {
+   "at": [
+    39.7986,
+    -105.7769
+   ],
+   "floor": 3440,
+   "narrows": 3440,
+   "level": 3560,
+   "depth": 120,
+   "floor_width": 323,
+   "mean_width": 512,
+   "opening": 837,
+   "bodies": [
+    153,
+    343
+   ],
+   "ends": [
+    [
+     39.7973,
+     -105.7721
+    ],
+    [
+     39.8,
+     -105.7817
+    ]
+   ],
+   "section": [
+    [
+     0,
+     0
+    ],
+    [
+     10,
+     191
+    ],
+    [
+     20,
+     323
+    ],
+    [
+     30,
+     382
+    ],
+    [
+     40,
+     455
+    ],
+    [
+     50,
+     499
+    ],
+    [
+     60,
+     543
+    ],
+    [
+     70,
+     573
+    ],
+    [
+     80,
+     617
+    ],
+    [
+     90,
+     661
+    ],
+    [
+     100,
+     719
+    ],
+    [
+     110,
+     778
+    ],
+    [
+     120,
+     837
+    ]
+   ],
+   "coarse": [
+    39.799,
+    -105.778,
+    3447,
+    3560
+   ],
+   "rock": [
+    [
+     [
+      "breccia zone",
+      "",
+      35
+     ]
+    ],
+    [
+     [
+      "Colluvium",
+      "colluvium",
+      35
+     ]
+    ],
+    [
+     [
+      "Colluvium",
+      "colluvium",
+      35
+     ]
+    ],
+    [
+     [
+      "Silver Plume Granite",
+      "",
+      35
+     ]
+    ],
+    [
+     [
+      "Silver Plume Granite",
+      "",
+      35
+     ]
+    ],
+    [
+     [
+      "Silver Plume Granite",
+      "",
+      35
+     ]
+    ],
+    [
+     [
+      "Silver Plume Granite",
+      "",
+      35
+     ]
+    ]
+   ],
+   "water_goes": [
+    "platte"
+   ],
+   "km3_above_floor": 42368,
+   "plugs": {
+    "level": 3560,
+    "km": 3459,
+    "mean_m": 933,
+    "tallest_m": 1845
+   }
+  },
+  {
+   "at": [
+    36.2109,
+    -106.7808
+   ],
+   "floor": 2399,
+   "narrows": 2368,
+   "level": 2500,
+   "depth": 101,
+   "floor_width": 1540,
+   "mean_width": 1779,
+   "opening": 2158,
+   "bodies": [
+    119,
+    1791
+   ],
+   "ends": [
+    [
+     36.2198,
+     -106.7735
+    ],
+    [
+     36.2034,
+     -106.7869
+    ]
+   ],
+   "section": [
+    [
+     0,
+     0
+    ],
+    [
+     10,
+     432
+    ],
+    [
+     20,
+     786
+    ],
+    [
+     30,
+     1172
+    ],
+    [
+     40,
+     1357
+    ],
+    [
+     50,
+     1526
+    ],
+    [
+     60,
+     1665
+    ],
+    [
+     70,
+     1727
+    ],
+    [
+     80,
+     1804
+    ],
+    [
+     90,
+     1881
+    ],
+    [
+     100,
+     1958
+    ],
+    [
+     110,
+     2020
+    ],
+    [
+     120,
+     2081
+    ],
+    [
+     130,
+     2143
+    ]
+   ],
+   "coarse": [
+    36.215,
+    -106.784,
+    2354,
+    2460
+   ],
+   "rock": [
+    [
+     [
+      "Chinle Group",
+      "",
+      467
+     ],
+     [
+      "Chinle Group",
+      "Major:{sandstone,mudstone,conglomerate}, Minor:{limestone}",
+      133
+     ]
+    ],
+    [
+     [
+      "Upper and Middle Jurassic rocks, undivided",
+      "Major:{sandstone,shale,limestone}, Minor:{siltstone}, Incide",
+      133
+     ],
+     [
+      "Chinle Group",
+      "",
+      467
+     ]
+    ],
+    [
+     [
+      "Upper and Middle Jurassic rocks, undivided",
+      "Major:{sandstone,shale,limestone}, Minor:{siltstone}, Incide",
+      133
+     ],
+     [
+      "Upper and Middle Jurassic rocks, undivided",
+      "basalt",
+      467
+     ]
+    ],
+    [
+     [
+      "Upper and Middle Jurassic rocks, undivided",
+      "Major:{sandstone,shale,limestone}, Minor:{siltstone}, Incide",
+      133
+     ],
+     [
+      "Upper and Middle Jurassic rocks, undivided",
+      "basalt",
+      467
+     ]
+    ],
+    [
+     [
+      "Chinle Group",
+      "",
+      467
+     ],
+     [
+      "Chinle Group",
+      "Major:{sandstone,mudstone,conglomerate}, Minor:{limestone}",
+      133
+     ]
+    ],
+    [
+     [
+      "Chinle Group",
+      "",
+      467
+     ],
+     [
+      "Chinle Group",
+      "Major:{sandstone,mudstone,conglomerate}, Minor:{limestone}",
+      133
+     ]
+    ],
+    [
+     [
+      "Chinle Group",
+      "",
+      467
+     ],
+     [
+      "Chinle Group",
+      "Major:{sandstone,mudstone,conglomerate}, Minor:{limestone}",
+      133
+     ]
+    ]
+   ],
+   "water_goes": [
+    "riogrande"
+   ],
+   "km3_above_floor": 28710,
+   "plugs": {
+    "level": 2500,
+    "km": 1643,
+    "mean_m": 227,
+    "tallest_m": 785
+   }
+  },
+  {
+   "at": [
+    43.4341,
+    -110.5501
+   ],
+   "floor": 2805,
+   "narrows": 2682,
+   "level": 2900,
+   "depth": 95,
+   "floor_width": 982,
+   "mean_width": 1030,
+   "opening": 1138,
+   "bodies": [
+    432,
+    432
+   ],
+   "ends": [
+    [
+     43.4306,
+     -110.5467
+    ],
+    [
+     43.4388,
+     -110.5552
+    ]
+   ],
+   "section": [
+    [
+     -1,
+     0
+    ],
+    [
+     9,
+     180
+    ],
+    [
+     19,
+     291
+    ],
+    [
+     29,
+     361
+    ],
+    [
+     39,
+     458
+    ],
+    [
+     49,
+     499
+    ],
+    [
+     59,
+     541
+    ],
+    [
+     69,
+     610
+    ],
+    [
+     79,
+     777
+    ],
+    [
+     89,
+     805
+    ],
+    [
+     99,
+     846
+    ],
+    [
+     109,
+     888
+    ],
+    [
+     119,
+     930
+    ],
+    [
+     129,
+     957
+    ],
+    [
+     139,
+     971
+    ],
+    [
+     149,
+     999
+    ],
+    [
+     159,
+     1013
+    ],
+    [
+     169,
+     1027
+    ],
+    [
+     179,
+     1054
+    ],
+    [
+     189,
+     1054
+    ],
+    [
+     199,
+     1082
+    ],
+    [
+     209,
+     1096
+    ]
+   ],
+   "coarse": [
+    43.443,
+    -110.487,
+    2397,
+    2820
+   ],
+   "rock": [
+    [
+     [
+      "Bighorn Dolomite, Gallatin Group,  Gros Ventre Formation, Sn",
+      "limestone, sandstone, shale, siltstone",
+      471
+     ],
+     [
+      "Bighorn Dolomite, Gallatin Group,  Gros Ventre Formation, Sn",
+      "Major:{dolostone,limestone}, Minor:{shale,sandstone}, Incide",
+      133
+     ]
+    ],
+    [
+     [
+      "Bighorn Dolomite, Gallatin Group,  Gros Ventre Formation, Sn",
+      "limestone, sandstone, shale, siltstone",
+      471
+     ],
+     [
+      "Bighorn Dolomite, Gallatin Group,  Gros Ventre Formation, Sn",
+      "Major:{dolostone,limestone}, Minor:{shale,sandstone}, Incide",
+      133
+     ]
+    ],
+    [
+     [
+      "Bighorn Dolomite, Gallatin Group,  Gros Ventre Formation, Sn",
+      "limestone, sandstone, shale, siltstone",
+      471
+     ],
+     [
+      "Bighorn Dolomite, Gallatin Group,  Gros Ventre Formation, Sn",
+      "Major:{dolostone,limestone}, Minor:{shale,sandstone}, Incide",
+      133
+     ]
+    ],
+    [
+     [
+      "Bighorn Dolomite, Gallatin Group,  Gros Ventre Formation, Sn",
+      "limestone, sandstone, shale, siltstone",
+      471
+     ],
+     [
+      "Bighorn Dolomite, Gallatin Group,  Gros Ventre Formation, Sn",
+      "Major:{dolostone,limestone}, Minor:{shale,sandstone}, Incide",
+      133
+     ]
+    ],
+    [
+     [
+      "Bighorn Dolomite, Gallatin Group,  Gros Ventre Formation, Sn",
+      "limestone, sandstone, shale, siltstone",
+      471
+     ],
+     [
+      "Bighorn Dolomite, Gallatin Group,  Gros Ventre Formation, Sn",
+      "Major:{dolostone,limestone}, Minor:{shale,sandstone}, Incide",
+      133
+     ]
+    ],
+    [
+     [
+      "Madison Group, Darby Formation, Three Forks and Jefferson Fo",
+      "Major:{limestone,dolostone}, Minor:{shale,siltstone}",
+      133
+     ],
+     [
+      "Madison Group, Darby Formation, Three Forks and Jefferson Fo",
+      "limestone, shale, siltstone",
+      471
+     ]
+    ],
+    [
+     [
+      "Madison Group, Darby Formation, Three Forks and Jefferson Fo",
+      "Major:{limestone,dolostone}, Minor:{shale,siltstone}",
+      133
+     ],
+     [
+      "Madison Group, Darby Formation, Three Forks and Jefferson Fo",
+      "limestone, shale, siltstone",
+      471
+     ]
+    ]
+   ],
+   "water_goes": [
+    "snake"
+   ],
+   "km3_above_floor": 30741,
+   "plugs": {
+    "level": 2900,
+    "km": 2560,
+    "mean_m": 478,
+    "tallest_m": 1185
+   }
+  },
+  {
+   "at": [
+    35.9479,
+    -106.8426
+   ],
+   "floor": 2533,
+   "narrows": 2533,
+   "level": 2620,
+   "depth": 87,
+   "floor_width": 367,
+   "mean_width": 523,
+   "opening": 851,
+   "bodies": [
+    1278,
+    1278
+   ],
+   "ends": [
+    [
+     35.9509,
+     -106.8419
+    ],
+    [
+     35.9431,
+     -106.8432
+    ]
+   ],
+   "section": [
+    [
+     -1,
+     0
+    ],
+    [
+     9,
+     170
+    ],
+    [
+     19,
+     356
+    ],
+    [
+     29,
+     464
+    ],
+    [
+     39,
+     541
+    ],
+    [
+     49,
+     603
+    ],
+    [
+     59,
+     665
+    ],
+    [
+     69,
+     727
+    ],
+    [
+     79,
+     804
+    ]
+   ],
+   "coarse": [
+    35.954,
+    -106.861,
+    2436,
+    2580
+   ],
+   "rock": [
+    [
+     [
+      "Abo Formation",
+      "limestone",
+      467
+     ],
+     [
+      "Abo Formation",
+      "Major:{sandstone}, Minor:{limestone,shale,conglomerate}",
+      133
+     ]
+    ],
+    [
+     [
+      "Abo Formation",
+      "limestone",
+      467
+     ],
+     [
+      "Yeso Formation",
+      "Major:{sandstone,carbonate,evaporite}, Minor:{mixed clastic}",
+      133
+     ]
+    ],
+    [
+     [
+      "Yeso Formation",
+      "anhydrite, gypsum",
+      467
+     ],
+     [
+      "Yeso Formation",
+      "Major:{sandstone,carbonate,evaporite}, Minor:{mixed clastic}",
+      133
+     ]
+    ],
+    [
+     [
+      "Yeso Formation",
+      "anhydrite, gypsum",
+      467
+     ],
+     [
+      "Yeso Formation",
+      "Major:{sandstone,carbonate,evaporite}, Minor:{mixed clastic}",
+      133
+     ]
+    ],
+    [
+     [
+      "Abo Formation",
+      "limestone",
+      467
+     ],
+     [
+      "Abo Formation",
+      "Major:{sandstone}, Minor:{limestone,shale,conglomerate}",
+      133
+     ]
+    ],
+    [
+     [
+      "Yeso Formation",
+      "anhydrite, gypsum",
+      467
+     ],
+     [
+      "Yeso Formation",
+      "Major:{sandstone,carbonate,evaporite}, Minor:{mixed clastic}",
+      133
+     ]
+    ],
+    [
+     [
+      "Chinle Group",
+      "",
+      467
+     ],
+     [
+      "Chinle Group",
+      "Major:{sandstone,mudstone,conglomerate}, Minor:{limestone}",
+      133
+     ]
+    ]
+   ],
+   "water_goes": [
+    "riogrande"
+   ],
+   "km3_above_floor": 26096,
+   "plugs": {
+    "level": 2620,
+    "km": 1935,
+    "mean_m": 304,
+    "tallest_m": 905
+   }
+  },
+  {
+   "at": [
+    37.7293,
+    -112.2763
+   ],
+   "floor": 2383,
+   "narrows": 2306,
+   "level": 2460,
+   "depth": 77,
+   "floor_width": 2717,
+   "mean_width": 3665,
+   "opening": 4972,
+   "bodies": [
+    377,
+    608
+   ],
+   "ends": [
+    [
+     37.7079,
+     -112.2794
+    ],
+    [
+     37.7524,
+     -112.2729
+    ]
+   ],
+   "section": [
+    [
+     -1,
+     0
+    ],
+    [
+     9,
+     196
+    ],
+    [
+     19,
+     332
+    ],
+    [
+     29,
+     408
+    ],
+    [
+     39,
+     559
+    ],
+    [
+     49,
+     877
+    ],
+    [
+     59,
+     1194
+    ],
+    [
+     69,
+     1587
+    ],
+    [
+     79,
+     1965
+    ],
+    [
+     89,
+     2463
+    ],
+    [
+     99,
+     2781
+    ],
+    [
+     109,
+     3189
+    ],
+    [
+     119,
+     4080
+    ],
+    [
+     129,
+     4700
+    ],
+    [
+     139,
+     4776
+    ],
+    [
+     149,
+     4897
+    ]
+   ],
+   "coarse": [
+    37.734,
+    -112.283,
+    2294,
+    2420
+   ],
+   "rock": [
+    [
+     [
+      "Claron Formation, pink member",
+      "calcareous mudstone, siltstone, FG sandstone, micritic limes",
+      81
+     ]
+    ],
+    [
+     [
+      "Claron Formation, pink member",
+      "calcareous mudstone, siltstone, FG sandstone, micritic limes",
+      81
+     ]
+    ],
+    [
+     [
+      "Claron Formation, pink member",
+      "calcareous mudstone, siltstone, FG sandstone, micritic limes",
+      81
+     ]
+    ],
+    [
+     [
+      "Claron Formation, pink member",
+      "calcareous mudstone, siltstone, FG sandstone, micritic limes",
+      81
+     ]
+    ],
+    [
+     [
+      "Pediment alluvium",
+      "clay to boulder sized clasts",
+      81
+     ]
+    ],
+    [
+     [
+      "Claron Formation, pink member",
+      "calcareous mudstone, siltstone, FG sandstone, micritic limes",
+      81
+     ]
+    ],
+    [
+     [
+      "Claron Formation, pink member",
+      "calcareous mudstone, siltstone, FG sandstone, micritic limes",
+      81
+     ]
+    ]
+   ],
+   "water_goes": [
+    "greatbasin"
+   ],
+   "km3_above_floor": 21589,
+   "plugs": {
+    "level": 2460,
+    "km": 1519,
+    "mean_m": 204,
+    "tallest_m": 745
+   }
+  },
+  {
+   "at": [
+    42.8388,
+    -110.6033
+   ],
+   "floor": 2554,
+   "narrows": 2359,
+   "level": 2620,
+   "depth": 66,
+   "floor_width": 792,
+   "mean_width": 819,
+   "opening": 883,
+   "bodies": [
+    1215,
+    274
+   ],
+   "ends": [
+    [
+     42.8358,
+     -110.603
+    ],
+    [
+     42.8439,
+     -110.604
+    ]
+   ],
+   "section": [
+    [
+     0,
+     0
+    ],
+    [
+     10,
+     98
+    ],
+    [
+     20,
+     168
+    ],
+    [
+     30,
+     336
+    ],
+    [
+     40,
+     392
+    ],
+    [
+     50,
+     434
+    ],
+    [
+     60,
+     448
+    ],
+    [
+     70,
+     490
+    ],
+    [
+     80,
+     504
+    ],
+    [
+     90,
+     532
+    ],
+    [
+     100,
+     546
+    ],
+    [
+     110,
+     575
+    ],
+    [
+     120,
+     589
+    ],
+    [
+     130,
+     617
+    ],
+    [
+     140,
+     617
+    ],
+    [
+     150,
+     645
+    ],
+    [
+     160,
+     673
+    ],
+    [
+     170,
+     687
+    ],
+    [
+     180,
+     715
+    ],
+    [
+     190,
+     729
+    ],
+    [
+     200,
+     757
+    ],
+    [
+     210,
+     785
+    ],
+    [
+     220,
+     799
+    ],
+    [
+     230,
+     827
+    ],
+    [
+     240,
+     841
+    ],
+    [
+     250,
+     869
+    ],
+    [
+     260,
+     883
+    ]
+   ],
+   "coarse": [
+    42.838,
+    -110.602,
+    2387,
+    2620
+   ],
+   "rock": [
+    [
+     [
+      "Unidentified gneiss",
+      "gneiss",
+      489
+     ],
+     [
+      "Alluvium and Colluvium",
+      "Major:{clay,silt,sand}, Minor:{gravel}",
+      133
+     ]
+    ],
+    [
+     [
+      "Unidentified gneiss",
+      "gneiss",
+      489
+     ],
+     [
+      "Madison Group, Darby Formation, Three Forks and Jefferson Fo",
+      "Major:{limestone,dolostone}, Minor:{shale,siltstone}",
+      133
+     ]
+    ],
+    [
+     [
+      "Unidentified gneiss",
+      "gneiss",
+      489
+     ],
+     [
+      "Madison Group, Darby Formation, Three Forks and Jefferson Fo",
+      "Major:{limestone,dolostone}, Minor:{shale,siltstone}",
+      133
+     ]
+    ],
+    [
+     [
+      "Unidentified gneiss",
+      "gneiss",
+      489
+     ],
+     [
+      "Wells and Amsden Formations, Casper Formation, and Madison L",
+      "Major:{limestone}, Minor:{shale,conglomerate,dolostone}",
+      133
+     ]
+    ],
+    [
+     [
+      "Unidentified gneiss",
+      "gneiss",
+      489
+     ],
+     [
+      "Alluvium and Colluvium",
+      "Major:{clay,silt,sand}, Minor:{gravel}",
+      133
+     ]
+    ],
+    [
+     [
+      "Wells and Amsden Formations, Casper Formation, and Madison L",
+      "limestone, conglomerate, sandstone, shale",
+      471
+     ],
+     [
+      "Unidentified gneiss",
+      "gneiss",
+      489
+     ]
+    ],
+    [
+     [
+      "Wells and Amsden Formations, Casper Formation, and Madison L",
+      "limestone, conglomerate, sandstone, shale",
+      471
+     ],
+     [
+      "Unidentified gneiss",
+      "gneiss",
+      489
+     ]
+    ]
+   ],
+   "water_goes": [
+    "snake"
+   ],
+   "km3_above_floor": 19872,
+   "plugs": {
+    "level": 2620,
+    "km": 1935,
+    "mean_m": 304,
+    "tallest_m": 905
+   }
+  }
+ ],
+ "other_rock": {
+  "Kaibab, south wall": [
+   [
+    [
+     "Permian to Pennsylvanian sedimentary rocks",
+     "sedimentary, limestone, sandstone, shale",
+     490
+    ],
+    [
+     "Permian to Pennsylvanian sedimentary rocks",
+     "Major:{sandstone,shale,limestone}",
+     133
+    ]
+   ],
+   [
+    [
+     "Permian sedimentary rocks",
+     "Major:{sandstone,limestone}, Minor:{chert}",
+     133
+    ],
+    [
+     "Permian sedimentary rocks",
+     "sedimentary, limestone, sandstone",
+     490
+    ]
+   ],
+   [
+    [
+     "Permian sedimentary rocks",
+     "Major:{sandstone,limestone}, Minor:{chert}",
+     133
+    ],
+    [
+     "Permian sedimentary rocks",
+     "sedimentary, limestone, sandstone",
+     490
+    ]
+   ],
+   [
+    [
+     "Permian to Pennsylvanian sedimentary rocks",
+     "Major:{sandstone,shale,limestone}",
+     133
+    ],
+    [
+     "Permian to Pennsylvanian sedimentary rocks",
+     "sedimentary, limestone, sandstone, shale",
+     490
+    ]
+   ]
+  ],
+  "Kaibab, north wall": [
+   [
+    [
+     "Wescogame Formation, Manakacha Formation, Watahomigi Formati",
+     "",
+     34
+    ]
+   ],
+   [
+    [
+     "Kaibab Formation",
+     "",
+     34
+    ]
+   ],
+   [
+    [
+     "Coconino Sandstone",
+     "",
+     34
+    ]
+   ]
+  ],
+  "Telegraph Flat": [
+   [
+    [
+     "Alluvium",
+     "",
+     27
+    ]
+   ],
+   [
+    [
+     "Kaibab Formation",
+     "",
+     27
+    ]
+   ],
+   [
+    [
+     "Moenkopi Formation, Shnabkaib Member",
+     "",
+     27
+    ]
+   ]
+  ]
+ }
+}

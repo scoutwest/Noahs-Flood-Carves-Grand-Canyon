@@ -11,7 +11,11 @@ The canyon below is model/ledge.py. This class gives it the flow and lowers the 
            'rock'   each wall is worn at K (shear - tau_c), as the bed law of model/phase2_headcut.py, where stream power on it passes Pc. Shear = 0.75 rho g n^2 U^2 / h^(1/3)
            'plug'   loose plug, base 4 x height: worn at the Engelund-Hansen rate the outlet's flow can carry (0.25 at most), times 'wear'
            'regime' never narrower than reg x (flow)^0.5
-  width is capped at 5 km, the river's own cap."""
+  width is capped at 5 km, the river's own cap.
+Added for model/rock_outlet_runs.py (all off by default, so earlier results are unchanged)
+  floor     another starting floor for the outlet: the route is lowered to it
+  shape     the gap's measured cross-section above its floor, [(height, extra width), ...]
+  own_water the storage above a gap whose real floor is at this level, moved to the Kaibab"""
 import json, sys, numpy as np, model.plugged as pl, model.ledge as g, model.limestone as L, model.coupled_notch as c, model.water_ledger as w
 G, YR, DAY, TAN, HELP = 9.81, c.YR, c.DAY, c.TAN, pl.HELP; CREST = 2293.
 def storage(basin):
@@ -22,13 +26,18 @@ def storage(basin):
         z, a, _, _ = B(); c.R[basin] = store(z, a, c.R["g"])
     return c.R["g"], c.R[basin]
 class Outlet:
-    def __init__(s, level=3000., b=100., walls="fixed", cutting="all", own=True, collapse=True, vertical=True, slot_m=0., n=.04, wear=1., reg=.4, lakes=0, basin="doc", p=None):
-        s.__dict__.update({k: v for k, v in locals().items() if k != "s"}); s.p = p = {**L.BASE, **p}; R = c.R; s.g, s.V = storage(basin); s.v = float(np.interp(level, s.g, s.V)); s.part = 1.; s.t = 0.; s.b0 = b
-        s.z0 = c.surface({**c.BASE, "land": "today"}); s.high = np.arange(len(s.z0)) >= c.NM-1; s.high &= s.z0 > 2200; s.F = np.zeros(len(s.z0)); s.E = np.zeros(len(s.z0)); s.out = 0.; s.burst = []; s.log = []; s.Lc = R["x"][-1]; s.H0 = level-CREST; s.Sg = np.logspace(-6, 0, 240); s.db = 0.; s.top = b
+    def __init__(s, level=3000., b=100., walls="fixed", cutting="all", own=True, collapse=True, vertical=True, slot_m=0., n=.04, wear=1., reg=.4, lakes=0, basin="doc", floor=None, shape=None, own_water=None, p=None):
+        s.__dict__.update({k: v for k, v in locals().items() if k != "s"}); s.p = p = {**L.BASE, **p}; R = c.R; s.g, s.V = storage(basin)
+        if own_water: s.g = s.g-(own_water-CREST)          # the storage of a gap whose floor stands at own_water, moved to the Kaibab
+        s.v = float(np.interp(level, s.g, s.V)); s.part = 1.; s.t = 0.; s.b0 = b
+        s.z0 = c.surface({**c.BASE, "land": "today"}); s.high = np.arange(len(s.z0)) >= c.NM-1; s.high &= s.z0 > 2200
+        if floor: s.z0 = np.minimum(s.z0, floor); s.high = (np.arange(len(s.z0)) >= c.NM-1) & (R["x"] <= R["x"][c.NM-1]+30*c.MI) & (s.z0 > floor-93)          # granted: an older notch through the high ground, down to 'floor'
+        s.F = np.zeros(len(s.z0)); s.E = np.zeros(len(s.z0)); s.out = 0.; s.burst = []; s.log = []; s.Lc = R["x"][-1]; s.H0 = level-(floor or CREST); s.Sg = np.logspace(-6, 0, 240); s.db = 0.; s.top = b
     def rating(s, sill):
         """Flow, depth and speed against head, critical at the control; walls as described."""
         cut = max(s.z0.max()-sill, 0); y = np.r_[0, np.geomspace(.5, 2500, 60)]; cot = 1/TAN; d = np.minimum(y, cut) if s.collapse else 0*y
         T = s.b+2*cot*(d if s.vertical else y); A = s.b*y+(2*cot*(d*y-d*d/2) if s.vertical else cot*y*y); Q = np.sqrt(G*A**3/T); H = y+A/(2*T)
+        if s.shape: hy, hw = np.array(s.shape).T; e = np.interp(y-cut, hy, hw, left=0.); T = T+e; A = A+np.r_[0, np.cumsum((e[1:]+e[:-1])/2*np.diff(y))]; Q = np.sqrt(G*A**3/T); H = y+A/(2*T)          # measured ground above the starting floor: extra width against height
         if s.slot_m: P = s.b+2*y; U = Q/np.maximum(A, 1e-9); H = H+s.slot_m*s.n**2*U**2/np.maximum(A/P, 1e-3)**(4/3)
         if s.slot_m: H = np.minimum.accumulate(H[::-1])[::-1]+1e-9*np.arange(len(H))          # friction makes very thin flow need more head than deeper flow: keep the deepest flow each head can drive
         s.H, s.Q, s.y, s.A, s.T = H, Q, y, A, T; s.top = s.b+2*cot*cut*s.collapse
@@ -65,7 +74,7 @@ class Outlet:
         hi = min(s.v, float(np.interp(s.v, vol+dt*np.interp(lv-s.sill, s.H, s.Q), vol))) if s.v > vol[0] else s.v
         s.out += s.v-hi; s.v = hi; s.log.append((s.t/YR, s.b, s.q, s.sill, float(np.interp(s.v/s.part, s.V, s.g)), s.U, s.pw, s.h)); s.t += dt; s.b = min(s.b+s.db*dt, max(5000., s.b)); return z-s.E*dt
     def split(s, share): s.v *= share; s.part = share
-OK = "level b walls cutting own collapse vertical slot_m n wear reg lakes basin".split()
+OK = "level b walls cutting own collapse vertical slot_m n wear reg lakes basin floor shape own_water".split()
 def run(fine=1., keep=False, tmax=20., **k):
     o = {a: k.pop(a) for a in OK if a in k}; O = Outlet(p=k, **o); tr = []
     r = g.run(**{**dict(land="today", outlet=O, tmax=tmax, dtm=(2. if O.lakes else 5.)*fine, cfl=.5*fine, track=tr), **k}); H = np.array(O.log); X = np.array([v[1] for v in tr])*c.MI; pre = X[:len(H)] > c.R["x"][c.NM-1]; P = H[pre] if pre.any() else H[:1]

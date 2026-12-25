@@ -46,10 +46,17 @@ Any of these could stop the canyon from being carved, or speaks directly against
 | Blocker | Now | Why |
 |---|---|---|
 | **The outlet: staying narrow** | **Back on the list; the main question** | Finishing at 3,000 m needs an outlet about 50-200 m wide at first. At 400 m and wider the water leaves too soon and the cut stops short. Water would pass at some 70 m/s, which should tear the outlet wider. How fast it widens has not been worked out (8.22) |
-| **The plugs: forming, holding, and leaving no trace** | **Not solved; harder than for lower water** | Up to about 1,250 m tall, twice the tallest natural dam known, along 2,077 km of rim. Sand for them is a layer of 4.2 m over the basin, rated open (8.15). They need hold only 3-4 years. Nothing shows how currents piled them, and no scar is mapped at Telegraph Flat (8.18) |
+| **The plugs: height and strength** | **Not solved; harder than for lower water** | Up to about 1,250 m tall, twice the tallest natural dam known, along 2,077 km of rim. Not yet shown: that a log-and-sand dam can grow that high and hold 3-4 years, until the crest is cut. Sand for them is a layer of 4.2 m over the basin, rated open (8.15) |
 | **Favorable rock** | **Not solved** | All runs at 3,000 m use all three helpful inputs together. In the even-outflow model, middle rock at 3,000 m would need 119 m of rain a year to finish in 4 years (8.15). One helpful input is enough only for the slow brim-full version (8.21) |
 | **A long flood that keeps cutting fast** | **Weakened, not solved** | A 4-year job averages about 320 m of canyon a day. If falls never beat 85 m/day it cannot finish. The slower paces have not been run at 3,000 m (8.8) |
 | **Basement rock left standing as a ledge** | **Back on the list** | It was downgraded because decades of rain cleared it (8.19). This version has no such rain. If all 74 basement miles cut slowly, a ledge would remain (8.8, 8.15). Untested at 3,000 m |
+
+**Answered: do not raise these again without new evidence**
+
+| Question | Answer (Ray) | Where |
+|---|---|---|
+| How did currents pile logs, sand and mud in the low gaps? | As in a beaver dam. Water running off carries the debris downhill to the low gaps. Logs jam, the water behind them slows and drops its sand, and brush and mud seal the face. *How high such a dam can grow is a separate question, and stays in the blocker above* | 8.15 |
+| Why are no great sand banks left at the gaps? | The plugs broke after the crest was cut and the escaping water carried the sand away, leaving at most scattered hills. Tested for sand at 2,700 m: 99-100 percent gone in 7-16 weeks. *Gravel would mostly stay; the missing flood scar is listed under Concerns* | 8.18 |
 
 **Taken off the list:**
 - *Rain, 2026-12-25.* The target version uses none. The Flood had water enough; what counts is how much was trapped high on the plateau, about 214,000 km3 above the Kaibab crest at 3,000 m, plus 44,000 in the lakes and part of the 83,000-95,000 below the crest (8.22). It comes back only if a rain-fed version leads.
@@ -66,6 +73,7 @@ Downgraded 2026-12-24, judged for the earlier lead with rain. **Downgraded does 
 | Lava dams | **Weakened** | An error made our sum too harsh: the limit is blocks of 0.15 m, not 0.1. If the river ran 3 times today's flow for some 1,300 years, 0.2 m blocks clear (0.3 m if the channel stays narrow) (8.8) |
 | Gulf sediment timing | Open, no progress | The volume passes; the timing does not. The deposit matches erosion of the whole plateau, so this is mostly a question for the wider Flood model (G4) |
 | Missing boulders | **Weakened** | A river gravel of the right size and position exists downstream (8.7). Decades of rain help little with the missing bed near the cliffs (8.19) |
+| No flood scar at Telegraph Flat | Open | The water that carried the plug away should have cut a channel or left a sand fan. The two maps checked show neither (8.18) |
 | Quiet river beds on the limestone | Open | Siltstone with early Colorado River gravel lies on it without a break, which looks like a modest river arriving, not a flood (8.9) |
 
 **What would make one a blocker again:** plugs that cannot hold about 8 years (limestone falls, in the slower versions); lava-dam blocks mostly larger than about 0.3 m; a proper field search below the cliffs that finds no boulder bed.
@@ -947,7 +955,7 @@ Shorter means higher water and taller plugs. It does not mean more carving per k
 - **Why sand and gravel can stand:** water drains out of it, so friction holds it. Brush and mud then do what they do best, sealing the face. This is how engineers build tall earth dams.
 - **Ribs and planks** (Ray's idea: trees held upright by rock in their roots, logs lying across). They work on low plugs. Logs tied through the sand let a plug stand twice as steep, which halves the sand. With 3 billion trees that holds to 27 m at the usual allowance and 109 m at breaking strength; with the basin's full 12 billion, 109-436 m. At 2,510 m, 19 percent of the rim needs plugs under 110 m. A wall of upright trees alone holds back about 7 m of water.
 - **Their best use may be starting the plug.** Upright trees act as a comb: they catch logs and brush, slow the water and make it drop its sand. But rooted trees are swept away at about 1-4 m/s (11Z), so this works only where the current is still gentle.
-- **Still not shown:** how currents would pile sand 760 m high at each exit, and that no water ever ran over the top. Strengths are textbook values from memory, to verify.
+- **How the material gets there is answered** (Ray): currents carry it to the low gaps, logs jam, the water slows and drops its sand, as in a beaver dam. **Still not shown:** that the pile can reach 760 m, and that no water ever ran over the top. Strengths are textbook values from memory, to verify.
 
 **Do the lakes help?**
 
@@ -990,7 +998,7 @@ Shorter means higher water and taller plugs. It does not mean more carving per k
 - **Size, OUT-OF-RANGE.** The tallest natural dam known, Usoi in Tajikistan, is about 570-600 m, and is a rockslide, not mud. The tallest earth dam is 300 m. Beaver dams reach about 4-5 m. This needs up to 760 m, along 1,266 km of rim, with no failure for about 9 years.
 - **Natural dams rarely last.** Of 73 landslide dams that failed, 27 percent went within a day and about half within 10 days, mostly by water going over the top.
 - **One early break ends it.** The water would leave by that exit instead. In the 4-year version a break even at 3.55 years stops the cut; after the crest is cut, at 3.58, it does no harm (8.18).
-- **The sand and gravel must arrive.** Currents do drop sand where a log jam slows them, but nothing shows piles this high.
+- **Height.** Currents do drop sand where a log jam slows them, but nothing shows piles this high.
 - **The funnel is assumed here.** 8.21 drops this assumption, at a cost in time. The release is taken as even. At 2,510 m the gap must be only about 50 m wide at first, with water leaving at some 38 m/s, and must not widen too fast. The one test of a gap that cuts itself failed (8.11).
 - **Standing water:** the reservoir stays high for about 9 of the 10 years.
 

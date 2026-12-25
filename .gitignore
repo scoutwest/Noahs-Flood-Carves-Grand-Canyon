@@ -15,6 +15,7 @@ data/dem/dem_6as_southwestext.tif
 data/dem/dem_6as_westext.tif
 data/dem/_tiles/
 data/dem/dem_z6_continent.tif
+data/dem/dem_z9_basin.tif
 
 # USGS map that model/check_plugs.py downloads
 outputs/plug_check/*.pdf
