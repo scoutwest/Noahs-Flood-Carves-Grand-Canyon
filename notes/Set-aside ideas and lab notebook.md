@@ -2609,6 +2609,18 @@ Of 34 separate low places on the rim, one was checked on the map itself and one 
 
 **The result against a plug at Telegraph Flat stands.**
 
+## 11AO. Main document text replaced after the brim-full test (2026-12-24), word for word
+
+**It rests on five blockers, listed below.**
+
+| Blocker | Now | Why |
+|---|---|---|
+| **Source of the water** | **Weakened: one lead, not solved** | *Lead version:* 213,000 km3 held behind plugs, 44,000 in lakes and 10 m of rain a year over the whole basin, with helpful rock. The wettest region today gets 8-13 m. *Draining pool:* still no source for 470,000 km3 or more (8.12). *Storm river:* the store, the rim and the brake all drop out. What is left is a climate question: 26 m of rain a year with middle inputs, 9 with the most helpful ones, against 8-13 in the wettest region today (8.13) |
+| **A long flood that keeps cutting fast** | **Weakened further** | *Lead version:* at half pace it needs 194 m of rain a year to finish in 4 years, or 9.5 m if the plugs hold 9 years. Never faster than 85 m/day, the plugs must hold about 15 years, on 46 m (8.15, 8.19). *Others:* At a tenth of our law's pace the storm river still finishes, in 96 years. At 0.06, the slowest reading of Ricobayo, it takes 130, past our 100-year limit, unless the flow is larger. Capped at Canyon Lake's peak speed it takes 62. The draining flood needs about half our pace (8.8) |
+| **The plugs: forming, holding, and leaving no trace** | **Weakened, not solved** | *Lead version:* plugs up to 949 m tall along 1,630 km of rim must hold about 3.6 years. The tallest natural dam known is about 600 m. Sand that high is rated open, not passed, and nothing shows how currents would pile it (8.15). Late breaks can flush the sand (8.18). Still open: gravel would stay, no scar is mapped at Telegraph Flat, and no hill is shown to be plug material |
+| **Favorable rock** | Open | Three rock inputs must sit at their helpful ends together. With middle rock the lead version needs 194 m of rain a year. At 2,510 m, with 13 m of rain, only 1 of 120 random draws finished in 10 years (8.15) |
+| **Outflow at the open gap** | Open | An even release is assumed. At 2,510 m the gap must start only about 50 m wide and not widen too fast. The one test of a gap that cuts itself failed (8.11, 8.15) |
+
 ## 14. Gate Log
 
 > **Corrected in Section 11S:** this log tests only ways to raise the outlets or drop the crest by tectonics. A pre-cut valley at or below 1,798 m needs none of them. See the revised gate table in 11S.

@@ -12,11 +12,11 @@
 
 ---
 
-## 0. Where things stand (2026-12-24, after the plug-breaking test)
+## 0. Where things stand (2026-12-24, after the brim-full test)
 
 **Start here.** Section 8 is the current model. Dead ends and earlier versions are kept, word for word, in [Set-aside ideas and lab notebook](<notes/Set-aside ideas and lab notebook.md>), with what would bring each one back.
 
-**Lead version (chosen 2026-12-24): the plugged reservoir with rain.** Sand, logs, brush and mud plug the low gaps, and water stands at 2,700 m behind them. It spills west through one open gap, on 10 m of rain a year, through a chain of 20 lakes. Both canyons are cut in about 4 years; then the plugs break (8.15, 8.18). If a hard basement ledge is left, 15 m of rain a year clears it in 31-39 years (8.19). This is the version the plain-language overview tells. **It rests on five blockers, listed below.** The two older versions, the draining flood and the storm river, are kept for comparison.
+**Lead version (chosen 2026-12-24): the plugged reservoir with rain.** Sand, logs, brush and mud plug the low gaps, and water stands at 2,700 m behind them. It spills west through one open gap, on 10 m of rain a year, through a chain of 20 lakes. Both canyons are cut in about 4 years; then the plugs break (8.15, 8.18). If a hard basement ledge is left, 15 m of rain a year clears it in 31-39 years (8.19). This is the version the plain-language overview tells. **It rests on four blockers, listed below.** The two older versions, the draining flood and the storm river, are kept for comparison.
 
 **Draining flood, the earlier working example** (still the "working example" in Sections 8.3-8.8): 600,000 km3 of Flood water draining over about 5 years, cutting everything from the rim, limestone included. It reaches the lake in 5.4 years and Lees Ferry in 7.0. No valley cut beforehand is needed. **The water itself is granted, not explained.**
 
@@ -28,19 +28,21 @@
 
 **Plugs first, rain after (8.19).** If the rain goes on for decades after the plugs break, the hard basement ledge is cleared too, all 74 miles, and no old Kaibab valley is needed. With helpful rock: 15 m of rain a year with 4-year plugs, or about 10 with plugs that hold 7 years.
 
+**Brim-full version: the easiest on the blockers so far (8.21).** The same plugs and rain, but the water stands only 10-45 m over the Kaibab gap instead of 400. Rain alone sets the outflow, so nothing has to meter it. The tallest plug drops from 949 m to about 560-600, the height of the tallest natural dam known. No lakes, no high store and no old valley are needed. **The price is time:** 19 years at 13 m of rain a year with helpful rock, 27 at 8.9; with ordinary rock, about 100 at 15.7. The plugs must hold for nearly all of it. The lead has not been changed; see Section 13.
+
 ### Blockers
 
 Any of these could stop the canyon from being carved, or speaks directly against the scenario.
 
 | Blocker | Now | Why |
 |---|---|---|
-| **Source of the water** | **Weakened: one lead, not solved** | *Lead version:* 213,000 km3 held behind plugs, 44,000 in lakes and 10 m of rain a year over the whole basin, with helpful rock. The wettest region today gets 8-13 m. *Draining pool:* still no source for 470,000 km3 or more (8.12). *Storm river:* the store, the rim and the brake all drop out. What is left is a climate question: 26 m of rain a year with middle inputs, 9 with the most helpful ones, against 8-13 in the wettest region today (8.13) |
-| **A long flood that keeps cutting fast** | **Weakened further** | *Lead version:* at half pace it needs 194 m of rain a year to finish in 4 years, or 9.5 m if the plugs hold 9 years. Never faster than 85 m/day, the plugs must hold about 15 years, on 46 m (8.15, 8.19). *Others:* At a tenth of our law's pace the storm river still finishes, in 96 years. At 0.06, the slowest reading of Ricobayo, it takes 130, past our 100-year limit, unless the flow is larger. Capped at Canyon Lake's peak speed it takes 62. The draining flood needs about half our pace (8.8) |
-| **The plugs: forming, holding, and leaving no trace** | **Weakened, not solved** | *Lead version:* plugs up to 949 m tall along 1,630 km of rim must hold about 3.6 years. The tallest natural dam known is about 600 m. Sand that high is rated open, not passed, and nothing shows how currents would pile it (8.15). Late breaks can flush the sand (8.18). Still open: gravel would stay, no scar is mapped at Telegraph Flat, and no hill is shown to be plug material |
-| **Favorable rock** | Open | Three rock inputs must sit at their helpful ends together. With middle rock the lead version needs 194 m of rain a year. At 2,510 m, with 13 m of rain, only 1 of 120 random draws finished in 10 years (8.15) |
-| **Outflow at the open gap** | Open | An even release is assumed. At 2,510 m the gap must start only about 50 m wide and not widen too fast. The one test of a gap that cuts itself failed (8.11, 8.15) |
+| **Source of the water: the rain** | **Weakened further, not solved** | *Brim-full:* no store above the crest is needed. It takes 8.9-13 m of rain a year over the whole basin, for 19-27 years with helpful rock, against 8-13 m in the wettest region today. No climate is shown to do that here (8.13, 8.21). *Lead:* 213,000 km3 behind plugs, 44,000 in lakes and 10 m of rain. *Draining pool:* still no source for 470,000 km3 (8.12) |
+| **The plugs: forming, holding, and leaving no trace** | **Weakened further, not solved** | *Brim-full:* tallest about 560-600 m, inside the natural record, along 684 km of rim instead of 1,630. There is sand enough to build them so wide that they need no seal. Only 11 km of rim, all at Telegraph Flat, needs a plug over 437 m, instead of 502. *Still open:* they must hold about 19-26 years, or 60-90 with ordinary rock; nothing shows how currents piled them; no scar is mapped at Telegraph Flat (8.18). *Lead:* up to 949 m tall, for 4 to about 15 years |
+| **Favorable rock** | **Weakened** | *Brim-full:* **one** helpful input is enough, not three: grinding of 3 percent a km, or blocks of 0.3 m. Middle rock needs 15.7 m of rain a year, not 194. 9 of 120 random draws finish, not 1. *Still open:* rock 30 percent harder to break than our middle value needs 15.7 m, and the hardest 31 (8.21). *Lead:* still needs all three |
+| **A long flood that keeps cutting fast** | **Weakened further** | *Brim-full, helpful rock:* it finishes at a tenth of our pace (75 years) and if falls never beat 85 m/day (32 years), both on 13 m of rain. At 0.06, the slowest reading of Ricobayo, it needs 17.3 m. With only one helpful input, a tenth of our pace needs 14-17 m. *Lead:* at half pace it needs 194 m to finish in 4 years. *Draining flood:* needs about half our pace (8.8) |
 
 **Taken off the list 2026-12-24:**
+- *Outflow at the open gap.* Nothing has to meter it. With the outflow worked out from the water level, both canyons are cut at every gap width tried, 300 m to 2.4 km for the brim-full version and 25 m to 5 km for the lead, whether or not the gap cuts itself down. Rain finishes what the first rush leaves. **What it costs the lead is its four-year clock:** 4.5-15 years, unless something does meter the water (8.21).
 - *Low valley across the Kaibab.* The lead version does not need one, even when decades of rain follow, if the plugs hold until the crest is cut (8.19). It would return if the storm river led: that needs a floor below about 1,690-1,705 m. Tested twice: there is room for one, but neither the land nor the side canyons record one (8.14).
 - *Thick beds, Marble Canyon, rapids past the cliffs.* Solved in the model (8.4, 8.5, 8.6).
 
@@ -53,6 +55,7 @@ Downgraded 2026-12-24, judged for the lead version. **Downgraded does not mean s
 | **Basement rock left standing as a ledge** | **Weakened further: cleared in the storm-river case and now in the plugged case** | Rain has time to clear it: all 74 miles at Ricobayo's rate in 73-78 years (storm river), or 31-44 if plugs cut the crest first (8.19). A total stall (0.004) still fails. For the draining flood it stays open: 600,000 km3 clears 12.5 slow miles, not 74 (8.8) |
 | Small falls in the limestone | **Weakened** | Not needed by the storm river: 81 years without them. The draining flood then needs about 670,000 km3 (8.6) |
 | Lava dams | **Weakened** | An error made our sum too harsh: the limit is blocks of 0.15 m, not 0.1. If the river ran 3 times today's flow for some 1,300 years, 0.2 m blocks clear (0.3 m if the channel stays narrow) (8.8) |
+| The lead's four years | Open | Needs the outflow metered as well as 2,700 m of water. Left to itself the gap gives 4.5-15 years (8.21) |
 | Gulf sediment timing | Open, no progress | The volume passes; the timing does not. The deposit matches erosion of the whole plateau, so this is mostly a question for the wider Flood model (G4) |
 | Missing boulders | **Weakened** | A river gravel of the right size and position exists downstream (8.7). Decades of rain help little with the missing bed near the cliffs (8.19) |
 | Quiet river beds on the limestone | Open | Siltstone with early Colorado River gravel lies on it without a break, which looks like a modest river arriving, not a flood (8.9) |
@@ -63,8 +66,8 @@ Downgraded 2026-12-24, judged for the lead version. **Downgraded does not mean s
 
 | Gate | Status | Why |
 |---|---|---|
-| G1 lake level and route | **Conditional** | Either the water stands above the 2,300 m crest until the cut is through (draining flood), or a valley already crossed the Kaibab below about 1,690-1,705 m (storm river). Or logs and mud plug every exit below the water (8.15). Otherwise it leaves by Telegraph Flat, 1,715 m |
-| G2 water | **Fails for the lake; no source for a draining flood; conditional for a storm river** | 470,000 km3 from the rim, all at once; or about 456,000 km3 as rain over 48 years (8.13); or about 217,000 km3 in the plugged reservoir, with helpful rock only (8.15) |
+| G1 lake level and route | **Conditional** | Either the water stands above the 2,300 m crest until the cut is through (draining flood), or a valley already crossed the Kaibab below about 1,690-1,705 m (storm river). Or logs and mud plug every exit below the water (8.15); brim-full, that is every exit below about 2,310 m (8.21). Otherwise it leaves by Telegraph Flat, 1,715 m |
+| G2 water | **Fails for the lake; no source for a draining flood; conditional for a storm river** | 470,000 km3 from the rim, all at once; or about 456,000 km3 as rain over 48 years (8.13); or about 217,000 km3 in the plugged reservoir, with helpful rock only (8.15); or 8.9-13 m of rain a year on a brim-full basin (8.21) |
 | G3 erosion | **Conditional** | The rock breaks at falls. A years-long flood must keep up at least about half the rate of a few-day flood, and must also cut through any basement ledge before the water runs out |
 | G4 sediment sink | **Volume passes; timing conflict** | The Gulf deposit matches erosion of the whole plateau, not just the canyon |
 | G5 dam failure | **Not needed** | A brim-full rock sill simply overflows |
@@ -225,7 +228,7 @@ The model reports these regardless of outcome:
 
 ## 8. The model today
 
-Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 6 min), `model/grind.py` (grinding, rubble and Ricobayo's pace), `model/fast_drain.py` (drain time, bad cases combined), `model/catchment.py` (bigger catchments, brake; terrain from `model/fetch_dem_continent.py`), `model/storm_river.py` (steady rain-fed river; run its parts side by side, about 10 min in all), `model/log_plugs.py` and `model/plugged.py` (plugged reservoir; its parts run side by side, 1-3.5 min each), `model/plug_break.py` (plugs breaking and washing out), `model/gap_maps.py` (published maps at all 34 gaps, about 6 min), `model/plug_then_rain.py` (rain after the plugs; 4 parts), `model/plug_checks.py` (stress tests), `model/roar.py` (noise and spray), `model/least_water.py`, `model/lava_dams.py`, `model/lava_wet.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
+Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 6 min), `model/grind.py` (grinding, rubble and Ricobayo's pace), `model/fast_drain.py` (drain time, bad cases combined), `model/catchment.py` (bigger catchments, brake; terrain from `model/fetch_dem_continent.py`), `model/storm_river.py` (steady rain-fed river; run its parts side by side, about 10 min in all), `model/log_plugs.py` and `model/plugged.py` (plugged reservoir; its parts run side by side, 1-3.5 min each), `model/plug_break.py` (plugs breaking and washing out), `model/gap_maps.py` (published maps at all 34 gaps, about 6 min), `model/plug_then_rain.py` (rain after the plugs; 4 parts), `model/plug_checks.py` (stress tests), `model/roar.py` (noise and spray), `model/brimful.py` (brim-full basin; 8 parts, each about 1 min or less), `model/least_water.py`, `model/lava_dams.py`, `model/lava_wet.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
 
 ### 8.1 The idea
 
@@ -662,7 +665,8 @@ For the lead version, step 7 comes first.
 4. **Look for a boulder bed** between the Grand Wash Cliffs and Hoover Dam, and get stone counts from the Bullhead Alluvium.
 5. **Block sizes in the lava-dam remnants.**
 6. Grinding rates for metre-size and cherty limestone.
-7. **Settle the plugs (8.18).** (a) Look for a flood scar or sand fan just outside the low gaps, Telegraph Flat and Show Low first: this is now the deciding test. (b) Ask of any scattered hill of loose gravel near a gap: do its stones come from inside the basin? (c) Could currents pile sand that high? (d) Why would the plugs wait until the crest was cut? (e) What meters the outflow at the Kaibab?
+7. **Settle the plugs (8.18).** (a) Look for a flood scar or sand fan just outside the low gaps, Telegraph Flat and Show Low first: this is now the deciding test. (b) Ask of any scattered hill of loose gravel near a gap: do its stones come from inside the basin? (c) Could currents pile sand that high? (d) Why would the plugs wait until the crest was cut? (e) Done: nothing has to meter the outflow (8.21). (f) Would the crests of loose plugs survive 20 years or more of heavy rain falling on them?
+8. **Strength of the rock at falls.** The brim-full river has little power to spare over our 930 kW/m2 threshold, so that number now matters more than any other rock input (8.21).
 
 ### 8.11 Tried and closed
 
@@ -670,7 +674,7 @@ Do not reopen these without new evidence. Details are in the notebook sections s
 
 | Idea | Result | Notebook |
 |---|---|---|
-| High rim with a self-cutting notch, to meter the water | Stalls or cuts too fast; 1 of 240 runs reached the lake, none finished | 11AB, 11AE |
+| High rim with a self-cutting notch, to meter the water | Stalls or cuts too fast; 1 of 240 runs reached the lake, none finished. **With rain refilling the basin it no longer has to meter anything: 8.21** | 11AB, 11AE |
 | Logs **alone**, or a slowly falling sea, as the brake | Logs must slow the water about 280 times for a 5-year drain, 57 for 1 year, 29 for 6 months, with every other exit sealed; the sea drowns the waterfall. **Reopened with mud plugs, lakes and rain: 8.15** | 11Z, 8.12 |
 | A bigger catchment behind the same outlet | Water leaves by other exits in minutes to hours. With 5,000 km or more of rim sealed, about 1 km high or more, it works only at 8 times Missoula's flow or more | 8.12 |
 | Water squeezed from fresh sediment | 50-500 times too slow | 11AE |
@@ -976,7 +980,7 @@ Shorter means higher water and taller plugs. It does not mean more carving per k
 - **Natural dams rarely last.** Of 73 landslide dams that failed, 27 percent went within a day and about half within 10 days, mostly by water going over the top.
 - **One early break ends it.** The water would leave by that exit instead. In the 4-year version a break even at 3.55 years stops the cut; after the crest is cut, at 3.58, it does no harm (8.18).
 - **The sand and gravel must arrive.** Currents do drop sand where a log jam slows them, but nothing shows piles this high.
-- **The funnel is assumed.** The release is taken as even. At 2,510 m the gap must be only about 50 m wide at first, with water leaving at some 38 m/s, and must not widen too fast. The one test of a gap that cuts itself failed (8.11).
+- **The funnel is assumed here.** 8.21 drops this assumption, at a cost in time. The release is taken as even. At 2,510 m the gap must be only about 50 m wide at first, with water leaving at some 38 m/s, and must not widen too fast. The one test of a gap that cuts itself failed (8.11).
 - **Standing water:** the reservoir stays high for about 9 of the 10 years.
 
 **Verdict: a scenario, not a solution.** It needs less water than any other version and no old valley. It moves the burden from the water's source to the plugs. Mud plugs fail; sand and gravel plugs sealed with brush and mud could stand at 2,510 m. **Those would leave remains, so it can be checked:** great banks of sand and gravel, with mud and plant debris on the basin side, at Telegraph Flat and the other low exits.
@@ -1128,6 +1132,87 @@ Ray's question: how loud was it, and did the mist make its own rain? Code: `mode
 
 **Reservoir size at 2,700 m** (terrain of `model/catchment.py`): 306,600 km2, 0.72 km deep on average. Hopi Lake at 1,710 m covers about 16,700 km2, or 1/18 of that. The water over Hopi Lake's surface is 990 m deep.
 
+### 8.21 Brim-full: let the rain meter the water
+
+Code: `model/brimful.py`. Results: `data/dem/brimful_*.json`.
+
+**The idea.** The lead version stands 400 m of water over the Kaibab gap, so it needs very tall plugs and something to let the water out slowly. Suppose the plugs stood only a little higher than the gap. The basin would then be full to the brim, and what spills out equals what rains in. A full rain barrel under a steady rain needs no tap.
+
+**Rules, fixed before running.** Rain limit 13 m a year, the top of the wettest region today. Time limit 100 years (P7).
+
+| Test | Rule | Result | Verdict |
+|---|---|---|---|
+| **Outflow** | Both canyons cut with the outflow worked out from the water level, over at least a factor of 4 in gap width, whether or not the gap cuts itself down | All 30 runs finish, 300 m to 2.4 km wide and free, in 9-21 years | **Pass** |
+| **Outflow, lead version** | Same at 2,700 m, over a factor of 2 | All 21 runs finish, 25 m to 5 km wide, in 4.5-15 years, not 4 | **Pass, but slower** |
+| **Rock** | Rain limit met without all three helpful inputs | Met with one: blocks 0.3 m, or grinding of 3 percent a km | **Weakened** |
+| **Pace** | 0.1 of our law and the 85 m/day ceiling both finish; solved only if 0.06 does too | 75 and 32 years at 13 m; 0.06 needs 17.3 m | **Weakened** |
+| **Plug height** | 600 m or less | 560 m on the 2 km grid, about 600 on finer terrain | **Just passes** |
+| **Sand for plugs with no seal** | A layer of 1 m or less over the basin | 0.4-0.6 m | **Pass** |
+
+(The outflow runs use helpful rock and leave out the limestone below the cliffs. The runs below include it and take about 3 years longer.)
+
+**Rain and time.** Least rain that finishes in 100 years, and what 13 m a year gives
+
+| Rock | Least rain, m a year | At 13 m: crest cut / all cut, years |
+|---|---:|---:|
+| All three inputs helpful | 8.9 (27 years) | 19 / 19 |
+| Grinding 5 percent and blocks 0.3 m | 8.9 | 25 / 26 |
+| Grinding 5 percent only | 8.9 | 35 / 41 |
+| Blocks 0.3 m only | 8.9 | 61 / 63 |
+| Grinding 3 percent only | 11.8 | 63 / 79 |
+| A quarter of the rock making boulders, only | 14.3 | 75 / not finished |
+| Middle rock | 15.7 | not finished |
+
+The plugs must hold until the crest is cut. In the usual 120 random draws at 13 m a year, **9 finish and 16 cut the crest**, against 1 before in 10 or 20 years. These are shares of the swept ranges, not probabilities.
+
+**Bad cases**
+
+| Case | Least rain, m a year | At 13 m: all cut, years |
+|---|---:|---:|
+| *Helpful rock:* half our pace | 8.9 | 26 |
+| A tenth of our pace | 8.9 | 75 |
+| 0.06 of our pace | **17.3** | not finished |
+| Never faster than 85 m/day | 8.9 | 32 |
+| All 74 basement miles at 0.05 / 0.04 | 8.9 | 42 / 50 |
+| No falls in the limestone | 8.9 | 28 |
+| Rock threshold 1,200 kW/m2 instead of 930 | **15.7** | not finished |
+| Rock threshold 1,720 | **31** | never starts |
+| *Several at once:* helpful rock, a tenth of our pace, ledge at half of that | 10.7 | 88 |
+| Grinding and blocks helpful, a tenth of our pace | 9.7 | 82 |
+| Grinding only, a tenth of our pace | **14.3** | not finished |
+| Blocks only, a tenth of our pace | **17.3** | not finished |
+| Grinding and blocks, 85 m/day, no limestone falls, slow basement | **17.3** | wall cut, ledge left |
+| Middle rock at half our pace, or at 85 m/day | **17.3** | not finished |
+
+**Why the gap no longer matters.** In the older test (8.11) the gap failed because the water behind it could not be replaced. Here rain replaces it. If the gap washes wide open, the stored water rushes out early, and then the rain carries on. A gap that cuts itself down even helps: 9-13 years instead of 17-21. The rain still leaves the same way, because the gap is then lower still beside every other exit.
+
+**What it does for the plugs**
+
+| Water stands at | Tallest plug, m | Rim to plug, km | Rim with plugs over 437 m, km | Sand for plugs 4 / 18 / 25 times as wide as high, layer over the basin, m |
+|---|---:|---:|---:|---:|
+| **2,311 m, brim-full** | **560** | **684** | **11** | 0.1 / 0.4 / 0.6 |
+| 2,350 m | 599 | 856 | 11 | 0.1 / 0.6 / 0.9 |
+| 2,510 m | 759 | 1,266 | 59 | 0.5 / 2.2 / 3.1 |
+| 2,700 m | 949 | 1,630 | 502 | 1.4 / 6.2 / 8.8 |
+
+- **Height.** Usoi, a landslide dam in Tajikistan, is given as 567 to 620 m and has held since 1911, longer than our plugs would have to.
+- **No seal needed.** Water creeping under a sand dam can wash it out from below. Old rules for fine sand ask for a base 18 to 25 times the height. There is sand enough for that. Such a plug is a broad, gentle bank, not a wall.
+- **Water over the top** is how most natural dams fail. Here a rock gap sets the level, so the water would rise only some 10-45 m above it.
+- **Remains.** If the plugs break once the crest is cut, 95-100 percent of the sand goes even from plugs 18 times as wide as high. At 25 times, with only 20 m of water, 76 percent goes at Telegraph Flat. Gravel mostly stays, as before.
+
+**What counts against it**
+- **Time.** The plugs must hold 19-26 years with helpful rock and up to about 90 without. Water stands on the plateau all that while. Natural dams rarely last that long (8.15).
+- **The rain is still not explained.** 8.9 m a year is the floor, set by the power needed to break rock. If the rain fades below that, the cut stops (8.13).
+- **It runs close to the threshold.** That floor rises quickly with harder rock. 930 kW/m2 is our middle value, in a range of 270 to 1,720.
+- **Rain on the plugs.** Fresh loose deposits wore 1-4 m a year at first at Pinatubo (8.18). Not modelled; plug tops would need tens of metres to spare.
+- **The last rush.** When the crest goes, what is stored below it leaves at 3-17 million m3/s for a gap of 300 m to 1.2 km, but up to 66 for the widest, **beyond** Missoula.
+- **Telegraph Flat** still needs a plug of nearly 600 m, and still shows no scar (8.18).
+- All rain is counted as running off, so losses to the air must be added.
+
+**Corrections on the way.** The first run used 8.5 as the base ratio for one of the seepage rules. That rule counts level paths at only a third, so the right figure is about 25; it still passes. The combined bad cases and the 1 and 5 km gaps in the lead version were added after the first results.
+
+**Verdict: the outflow blocker goes, and the other four ease. None of the four is solved.** The burden moves to time: a wet climate and sound plugs for about 20 years at best.
+
 ---
 
 ## 11. References
@@ -1225,6 +1310,8 @@ Ray's question: how loud was it, and did the mist make its own rain? Code: `mode
 - Sound and flow at seven Swiss waterfalls, IAHR. **Search summary only.** https://www.iahr.org/library/info?pid=14810
 - Crowther et al. 2015, 3.04 trillion trees today, down about 46 percent since civilization began, *Nature* 525:201-205. That implies about 5.6 trillion before, close to the 5 trillion used here. **Search summary only.** https://www.nature.com/articles/nature14967
 - World tree count (5 trillion) and brush (0.2 km3): from the user. Wood per tree (0.18 m3), density and friction of mud: assumed.
+- Usoi dam: about 50 m between lake and lowest crest, never overtopped, water leaving by springs (USGS); height 620 m in a University of Rome paper, 567 m in Wikipedia. Its long-term stability is debated. **Search summaries only.** https://pubs.usgs.gov/publication/70206242
+- Creep ratios for seepage under dams (Bligh 1910, Lane 1935): formulas from a US Army Corps of Engineers manual, **search summary only,** https://usace-rmc.github.io/RMC-Software-Documentation/docs/toolbox-technical-manuals/internal-erosion-suite/backward-erosion-piping-progression/v1.0/creep-ratios The values 18 and 8.5 for fine sand are **from memory, to verify.**
 
 **Earlier list, to be verified before use:**
 
@@ -1245,6 +1332,7 @@ Ray's question: how loud was it, and did the mist make its own rain? Code: `mode
 | Amount and drain time of the Flood water `[F]` | Everything |
 | Storm river: steady rain for decades, OUT-OF-RANGE in area and duration; a valley across the Kaibab below about 1,700 m `[F]`, looked for and not found | 8.13, 8.14 |
 | Plugged reservoir: sand and gravel plugs, sealed with brush and mud, up to 760 m tall holding about 9 years, OUT-OF-RANGE; an evenly metered outflow; 20 lakes of Hopi Lake's size along the canyon; three rock inputs at their helpful ends together `[F]` | 8.15 |
+| Brim-full version: 8.9-13 m of net rain a year over the basin for 19-100 years; plugs up to about 600 m holding for nearly all of it, with their tops not worn down by that rain `[F]` | 8.21 |
 | Plugs mostly of sand, all holding until the crest is cut and breaking soon after; heavy rain going on for 30-40 years `[F]` | 8.18, 8.19 |
 | Plucking rate from one short flood, held for years `[D]`, OUT-OF-RANGE in duration | 8.8 |
 | Grinding of 2 percent per km for 0.65 m boulders `[D]`, extrapolated from pebbles | 8.3 |
@@ -1264,6 +1352,7 @@ Sources cited in Sections 8.7 and 8.8 give radiometric or exposure ages. Only th
 | May Flood water keep draining across the plateau for years after Day 371 (Genesis 8:14)? | **Decided 2026-12-23: yes** `[A]`. Genesis 8:14 is read as describing the land around Ararat, not the whole earth |
 | Lake source: Scenario A (Flood runoff), B (Ice Age meltwater), or both as comparison runs? | Both, run separately |
 | Which water case should lead: the draining flood, the storm river (8.13) or the plugged reservoir (8.15)? | **Decided 2026-12-24: the plugged reservoir leads.** The other two are kept for comparison |
+| Should the brim-full version (8.21) replace the 2,700 m, four-year version as the lead? It eases every blocker, but takes about 20-30 years instead of 4, with water standing all that time | **Open.** The four-year version stays the lead, and the plain-language overview keeps it |
 | Include Grand Lake as a second, upstream lake? | Yes, optional toggle, off by default |
 | Length of the intense-flow phase? | **Decided 2026-12-23: years to decades** (success measured at 100 years) |
 | If a Gate 0 check fails, should the model still run and illustrate the scenario, with the failure shown prominently on every output? | Yes, run it, with the FAIL and OUT-OF-RANGE labels on all outputs |

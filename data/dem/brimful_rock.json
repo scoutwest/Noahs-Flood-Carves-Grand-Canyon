@@ -1,0 +1,162 @@
+{
+ "all three helpful": {
+  "least_rain": 8.9,
+  "at_13": {
+   "ends": "finished",
+   "crest_yr": 18.64,
+   "all_cut_yr": 19.4,
+   "wall_miles": 290
+  },
+  "at_least": {
+   "ends": "finished",
+   "crest_yr": 26.06,
+   "all_cut_yr": 27.0,
+   "wall_miles": 290
+  },
+  "half_step": "finished"
+ },
+ "grinding + blocks": {
+  "least_rain": 8.9,
+  "at_13": {
+   "ends": "finished",
+   "crest_yr": 24.72,
+   "all_cut_yr": 25.7,
+   "wall_miles": 290
+  },
+  "at_least": {
+   "ends": "finished",
+   "crest_yr": 35.06,
+   "all_cut_yr": 36.3,
+   "wall_miles": 290
+  },
+  "half_step": "finished"
+ },
+ "grinding + share": {
+  "least_rain": 8.9,
+  "at_13": {
+   "ends": "finished",
+   "crest_yr": 26.22,
+   "all_cut_yr": 29.9,
+   "wall_miles": 290
+  },
+  "at_least": {
+   "ends": "finished",
+   "crest_yr": 42.58,
+   "all_cut_yr": 54.8,
+   "wall_miles": 290
+  },
+  "half_step": "finished"
+ },
+ "blocks + share": {
+  "least_rain": 8.9,
+  "at_13": {
+   "ends": "finished",
+   "crest_yr": 43.48,
+   "all_cut_yr": 44.8,
+   "wall_miles": 290
+  },
+  "at_least": {
+   "ends": "finished",
+   "crest_yr": 64.63,
+   "all_cut_yr": 66.5,
+   "wall_miles": 290
+  },
+  "half_step": "finished"
+ },
+ "grinding only": {
+  "least_rain": 8.9,
+  "at_13": {
+   "ends": "finished",
+   "crest_yr": 35.48,
+   "all_cut_yr": 40.9,
+   "wall_miles": 290
+  },
+  "at_least": {
+   "ends": "finished",
+   "crest_yr": 58.69,
+   "all_cut_yr": 74.2,
+   "wall_miles": 290
+  },
+  "half_step": "finished"
+ },
+ "blocks only": {
+  "least_rain": 8.9,
+  "at_13": {
+   "ends": "finished",
+   "crest_yr": 60.53,
+   "all_cut_yr": 62.6,
+   "wall_miles": 290
+  },
+  "at_least": {
+   "ends": "finished",
+   "crest_yr": 90.68,
+   "all_cut_yr": 93.6,
+   "wall_miles": 290
+  },
+  "half_step": "finished"
+ },
+ "share only": {
+  "least_rain": 14.3,
+  "at_13": {
+   "ends": "time",
+   "crest_yr": 75.15,
+   "all_cut_yr": null,
+   "wall_miles": 283
+  },
+  "at_least": {
+   "ends": "finished",
+   "crest_yr": 65.53,
+   "all_cut_yr": 97.7,
+   "wall_miles": 290
+  },
+  "half_step": "finished"
+ },
+ "none (middle rock)": {
+  "least_rain": 15.7,
+  "at_13": {
+   "ends": "time",
+   "crest_yr": null,
+   "all_cut_yr": null,
+   "wall_miles": 206
+  },
+  "at_least": {
+   "ends": "finished",
+   "crest_yr": 81.2,
+   "all_cut_yr": 99.5,
+   "wall_miles": 290
+  },
+  "half_step": "finished"
+ },
+ "grinding 3% only": {
+  "least_rain": 11.8,
+  "at_13": {
+   "ends": "finished",
+   "crest_yr": 63.46,
+   "all_cut_yr": 78.8,
+   "wall_miles": 290
+  },
+  "at_least": {
+   "ends": "finished",
+   "crest_yr": 72.73,
+   "all_cut_yr": 95.6,
+   "wall_miles": 290
+  },
+  "half_step": "finished"
+ },
+ "grinding 3% + blocks 0.5 m": {
+  "least_rain": 8.9,
+  "at_13": {
+   "ends": "finished",
+   "crest_yr": 49.61,
+   "all_cut_yr": 52.7,
+   "wall_miles": 290
+  },
+  "at_least": {
+   "ends": "finished",
+   "crest_yr": 78.43,
+   "all_cut_yr": 85.1,
+   "wall_miles": 290
+  },
+  "half_step": "finished"
+ }
+}

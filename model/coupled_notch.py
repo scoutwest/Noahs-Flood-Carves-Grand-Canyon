@@ -36,7 +36,7 @@ class Cap:
         u = min(max((np.log(q)-s.q[0])/(s.q[1]-s.q[0]), 0), 19.9999); v = min(max((np.log(H)-s.H[0])/(s.H[1]-s.H[0]), 0), 13.9999); i, j = int(u), int(v); u -= i; v -= j; f = s.f
         return float(np.exp((1-u)*((1-v)*f[i, j]+v*f[i, j+1])+u*((1-v)*f[i+1, j]+v*f[i+1, j+1])))
 
-BASE = dict(crest=3650., land="ramp", falls="all", head=20., M=1., a=3., Pc=930., alpha=.02, face=54., D=.65, d=3e-4, coarse=.36, sandy=.40, Qin=100., Wmax=5000., face_slope=.05, share=.8, imposed=None, typed=None, shape=1., route_rock=1., base=0., cfl=.5, tmax=60.)
+BASE = dict(crest=3650., land="ramp", falls="all", head=20., M=1., a=3., Pc=930., alpha=.02, face=54., D=.65, d=3e-4, coarse=.36, sandy=.40, Qin=100., Wmax=5000., face_slope=.05, share=.8, imposed=None, typed=None, shape=1., route_rock=1., base=0., cfl=.5, tmax=60., gap=None, rain_share=1.)      # gap: fixed width of the opening, m (None: as wide as the river makes it); rain_share: share of Qin that passes Lees Ferry (model/brimful.py)
 def surface(p):
     """Land along the route at the start. 'today': today's rim, hollows filled to their outlets. 'ramp': straight slope from the crest to the cliffs. 'wall': today's land with a high rim at the notch only."""
     x, rim = R["x"], R["rim"].copy(); i = NM-1; t = rim.copy(); t[i:] = np.maximum.accumulate(rim[i:][::-1])[::-1]
@@ -59,7 +59,9 @@ def run(keep=False, **k):
         if imp: Q = p["Qin"]+imp[0]/imp[1]*np.exp(-t/imp[1])*(p["share"] if split else 1); lev = np.nan
         else:
             def flow(vv):
-                hh = max(float(np.interp(vv/part, R["V"], R["g"]))-sill, 0.); q1 = (1.7*p["a"]*hh**1.5)**2; return q1 if p["a"]*np.sqrt(q1) < p["Wmax"] else 1.7*p["Wmax"]*hh**1.5
+                hh = max(float(np.interp(vv/part, R["V"], R["g"]))-sill, 0.); q1 = (1.7*p["a"]*hh**1.5)**2
+                if p["gap"]: return 1.7*p["gap"]*hh**1.5
+                return q1 if p["a"]*np.sqrt(q1) < p["Wmax"] else 1.7*p["Wmax"]*hh**1.5
             lev = float(np.interp(v/part, R["V"], R["g"])); Q = flow(v)
         Q = max(Q, 1.); W = min(p["a"]*np.sqrt(Q), p["Wmax"]); q = Q/W; hc = (q*q/G)**(1/3); on = 9.81*q >= p["Pc"]; Rp = p["M"]*h.K*max(9810*hc-h.b.TAU_C, 0) if on else 0.
         # --- route above the main fall
@@ -98,7 +100,7 @@ def run(keep=False, **k):
         H.append((t, Q, lev, sill, 0., X, r, rr, dt, q))
         if not split and X <= x[NM-1]:
             split = True; arr = dict(yr=t/YR, level=lev, left=v, sill=sill)
-            if not imp: v *= p["share"]; part = p["share"]          # the Little Colorado side drains away; the level stays
+            if not imp: v *= p["share"]; part = p["share"]; p["Qin"] *= p["rain_share"]          # the Little Colorado side drains away; the level stays
         if X <= 0: why = "Lees Ferry"; break
         if t > p["tmax"]*YR: break
         if not on and 9.81*np.sqrt(max(Q, p["Qin"]))/p["a"] < p["Pc"] and (imp is None or t > imp[1]): why = "stalled"; break

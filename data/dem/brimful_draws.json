@@ -1,0 +1,722 @@
+{
+ "0": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "1": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 71
+ },
+ "2": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "3": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "4": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "5": {
+  "ends": "finished",
+  "crest_yr": 67.79,
+  "all_cut_yr": 91.1,
+  "wall_miles": 290
+ },
+ "6": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "7": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "8": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 63
+ },
+ "9": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 26
+ },
+ "10": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 33
+ },
+ "11": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "12": {
+  "ends": "finished",
+  "crest_yr": 54.47,
+  "all_cut_yr": 64.9,
+  "wall_miles": 290
+ },
+ "13": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 73
+ },
+ "14": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "15": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 6
+ },
+ "16": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 80
+ },
+ "17": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "18": {
+  "ends": "finished",
+  "crest_yr": 52.71,
+  "all_cut_yr": 56.4,
+  "wall_miles": 290
+ },
+ "19": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "20": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "21": {
+  "ends": "finished",
+  "crest_yr": 44.76,
+  "all_cut_yr": 51.8,
+  "wall_miles": 290
+ },
+ "22": {
+  "ends": "time",
+  "crest_yr": 92.35,
+  "all_cut_yr": null,
+  "wall_miles": 285
+ },
+ "23": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 174
+ },
+ "24": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 81
+ },
+ "25": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "26": {
+  "ends": "finished",
+  "crest_yr": 94.23,
+  "all_cut_yr": 99.8,
+  "wall_miles": 290
+ },
+ "27": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 142
+ },
+ "28": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 97
+ },
+ "29": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "30": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 153
+ },
+ "31": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 132
+ },
+ "32": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "33": {
+  "ends": "time",
+  "crest_yr": 98.07,
+  "all_cut_yr": null,
+  "wall_miles": 260
+ },
+ "34": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "35": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 178
+ },
+ "36": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "37": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "38": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 98
+ },
+ "39": {
+  "ends": "finished",
+  "crest_yr": 76.87,
+  "all_cut_yr": 81.5,
+  "wall_miles": 290
+ },
+ "40": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "41": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "42": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "43": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "44": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 83
+ },
+ "45": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "46": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "47": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "48": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "49": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 57
+ },
+ "50": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "51": {
+  "ends": "finished",
+  "crest_yr": 24.11,
+  "all_cut_yr": 25.5,
+  "wall_miles": 290
+ },
+ "52": {
+  "ends": "time",
+  "crest_yr": 75.53,
+  "all_cut_yr": null,
+  "wall_miles": 281
+ },
+ "53": {
+  "ends": "wall stalled",
+  "crest_yr": 55.14,
+  "all_cut_yr": null,
+  "wall_miles": 245
+ },
+ "54": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "55": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 49
+ },
+ "56": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 77
+ },
+ "57": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "58": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 56
+ },
+ "59": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "60": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 84
+ },
+ "61": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 10
+ },
+ "62": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "63": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "64": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "65": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 47
+ },
+ "66": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "67": {
+  "ends": "time",
+  "crest_yr": 80.77,
+  "all_cut_yr": null,
+  "wall_miles": 260
+ },
+ "68": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "69": {
+  "ends": "finished",
+  "crest_yr": 60.23,
+  "all_cut_yr": 69.6,
+  "wall_miles": 290
+ },
+ "70": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 57
+ },
+ "71": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 99
+ },
+ "72": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "73": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "74": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "75": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 76
+ },
+ "76": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 69
+ },
+ "77": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "78": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "79": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 8
+ },
+ "80": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 83
+ },
+ "81": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "82": {
+  "ends": "finished",
+  "crest_yr": 62.53,
+  "all_cut_yr": 72.5,
+  "wall_miles": 290
+ },
+ "83": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "84": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "85": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 153
+ },
+ "86": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 66
+ },
+ "87": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 68
+ },
+ "88": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 76
+ },
+ "89": {
+  "ends": "time",
+  "crest_yr": 85.48,
+  "all_cut_yr": null,
+  "wall_miles": 288
+ },
+ "90": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "91": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 83
+ },
+ "92": {
+  "ends": "time",
+  "crest_yr": 95.67,
+  "all_cut_yr": null,
+  "wall_miles": 248
+ },
+ "93": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 2
+ },
+ "94": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 35
+ },
+ "95": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "96": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "97": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "98": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 63
+ },
+ "99": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 39
+ },
+ "100": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "101": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "102": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "103": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "104": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 207
+ },
+ "105": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "106": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 9
+ },
+ "107": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 82
+ },
+ "108": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "109": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "110": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "111": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "112": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "113": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "114": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 187
+ },
+ "115": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 189
+ },
+ "116": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 201
+ },
+ "117": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 4
+ },
+ "118": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ },
+ "119": {
+  "ends": "time",
+  "crest_yr": null,
+  "all_cut_yr": null,
+  "wall_miles": 0
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "rim_km": {
+  "over 0 m": 684,
+  "over 116 m": 345,
+  "over 437 m": 11
+ },
+ "of_437_at_telegraph_km": 11,
+ "50 m": {
+  "days": 72.4,
+  "by_canyon_km3": 50036,
+  "by_gaps_km3": 42205,
+  "end_level_m": 1752,
+  "peak_Mm3s": 38,
+  "base 4, over 437 m": {
+   "sand": 1.0,
+   "gravel": 0.377,
+   "km3": 6.3
+  },
+  "base 4, 116-437 m": {
+   "sand": 1.0,
+   "gravel": 0.89,
+   "km3": 24.8
+  },
+  "base 18, over 437 m": {
+   "sand": 1.0,
+   "gravel": 0.084,
+   "km3": 28.2
+  },
+  "base 18, 116-437 m": {
+   "sand": 1.0,
+   "gravel": 0.394,
+   "km3": 111.5
+  },
+  "base 25.5, over 437 m": {
+   "sand": 1.0,
+   "gravel": 0.059,
+   "km3": 39.9
+  },
+  "base 25.5, 116-437 m": {
+   "sand": 1.0,
+   "gravel": 0.284,
+   "km3": 158.0
+  }
+ },
+ "20 m": {
+  "days": 113.5,
+  "by_canyon_km3": 78430,
+  "by_gaps_km3": 13812,
+  "end_level_m": 1752,
+  "peak_Mm3s": 5,
+  "base 4, over 437 m": {
+   "sand": 1.0,
+   "gravel": 0.045,
+   "km3": 6.3
+  },
+  "base 4, 116-437 m": {
+   "sand": 1.0,
+   "gravel": 0.469,
+   "km3": 24.8
+  },
+  "base 18, over 437 m": {
+   "sand": 0.952,
+   "gravel": 0.01,
+   "km3": 28.2
+  },
+  "base 18, 116-437 m": {
+   "sand": 0.986,
+   "gravel": 0.12,
+   "km3": 111.5
+  },
+  "base 25.5, over 437 m": {
+   "sand": 0.763,
+   "gravel": 0.007,
+   "km3": 39.9
+  },
+  "base 25.5, 116-437 m": {
+   "sand": 0.981,
+   "gravel": 0.085,
+   "km3": 158.0
+  }
+ }
+}

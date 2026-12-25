@@ -1,0 +1,130 @@
+{
+ "blocks only, pace 0.1": {
+  "least_rain": 17.3,
+  "at_13": {
+   "ends": "time",
+   "crest_yr": null,
+   "all_cut_yr": null,
+   "wall_miles": 219
+  },
+  "at_least": {
+   "ends": "finished",
+   "crest_yr": 82.03,
+   "all_cut_yr": 96.9,
+   "wall_miles": 290
+  },
+  "half_step": "finished"
+ },
+ "grinding only, pace 0.1": {
+  "least_rain": 14.3,
+  "at_13": {
+   "ends": "time",
+   "crest_yr": 80.11,
+   "all_cut_yr": null,
+   "wall_miles": 281
+  },
+  "at_least": {
+   "ends": "finished",
+   "crest_yr": 74.52,
+   "all_cut_yr": 97.6,
+   "wall_miles": 290
+  },
+  "half_step": "finished"
+ },
+ "grinding + blocks, pace 0.1": {
+  "least_rain": 9.7,
+  "at_13": {
+   "ends": "finished",
+   "crest_yr": 67.02,
+   "all_cut_yr": 81.8,
+   "wall_miles": 290
+  },
+  "at_least": {
+   "ends": "finished",
+   "crest_yr": 79.67,
+   "all_cut_yr": 96.4,
+   "wall_miles": 290
+  },
+  "half_step": "finished"
+ },
+ "grinding + blocks, 85 m/day, no limestone falls, 74 slow miles": {
+  "least_rain": 17.3,
+  "at_13": {
+   "ends": "time",
+   "crest_yr": 52.88,
+   "all_cut_yr": null,
+   "wall_miles": 290
+  },
+  "at_least": {
+   "ends": "finished",
+   "crest_yr": 42.21,
+   "all_cut_yr": 99.9,
+   "wall_miles": 290
+  },
+  "half_step": "finished"
+ },
+ "helpful, pace 0.1, 74 slow miles": {
+  "least_rain": 10.7,
+  "at_13": {
+   "ends": "finished",
+   "crest_yr": 63.41,
+   "all_cut_yr": 88.0,
+   "wall_miles": 290
+  },
+  "at_least": {
+   "ends": "finished",
+   "crest_yr": 70.69,
+   "all_cut_yr": 97.5,
+   "wall_miles": 290
+  },
+  "half_step": "finished"
+ },
+ "middle rock, half pace": {
+  "least_rain": 17.3,
+  "at_13": {
+   "ends": "time",
+   "crest_yr": null,
+   "all_cut_yr": null,
+   "wall_miles": 195
+  },
+  "at_least": {
+   "ends": "finished",
+   "crest_yr": 76.26,
+   "all_cut_yr": 89.8,
+   "wall_miles": 290
+  },
+  "half_step": "finished"
+ },
+ "middle rock, 85 m/day": {
+  "least_rain": 17.3,
+  "at_13": {
+   "ends": "time",
+   "crest_yr": null,
+   "all_cut_yr": null,
+   "wall_miles": 186
+  },
+  "at_least": {
+   "ends": "finished",
+   "crest_yr": 81.3,
+   "all_cut_yr": 99.4,
+   "wall_miles": 290
+  },
+  "half_step": "finished"
+ },
+ "helpful, threshold 1,200": {
+  "least_rain": 15.7,
+  "at_13": {
+   "ends": "wall stalled",
+   "crest_yr": 18.64,
+   "all_cut_yr": null,
+   "wall_miles": 281
+  },
+  "at_least": {
+   "ends": "finished",
+   "crest_yr": 15.9,
+   "all_cut_yr": 16.6,
+   "wall_miles": 290
+  },
+  "half_step": "finished"
+ }
+}

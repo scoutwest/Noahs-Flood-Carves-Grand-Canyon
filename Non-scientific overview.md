@@ -143,7 +143,6 @@ All of these are estimates or model results, not measurements.
 - **Plug height:** some were 950 meters (3,100 feet) tall; the tallest natural dam known is about 600 (2,000).
 - **Plug life:** 1,630 kilometers (1,000 miles) of plugs had to hold about 3½ years without one break.
 - **Plug remains:** the bursting plugs should have left flood scars; none is mapped at the lowest gap.
-- **The open gap:** it had to let the water out slowly, not wash wide open all at once.
 - **Kinder rock:** with average rock, this version needs over 190 meters (620 feet) of rain a year.
 - **Rain:** 10 meters (33 feet) a year had to fall over the whole high country, not just in one spot.
 - **Cutting speed:** small floods in Spain and Kansas cut about ten times slower than our model.
@@ -153,6 +152,7 @@ All of these are estimates or model results, not measurements.
 These are still open questions, but the idea could survive them.
 
 - **Hard bottom rock:** a 119-kilometer (74-mile) ledge could be left; clearing it takes 30 more years of heavy rain.
+- **The open gap:** if it washed wide open, the carving would take about 5 to 15 years, not four.
 - **Stone floor:** a limestone lake bed at the western cliffs had to be cut through as well.
 - **Boulder trail:** many cubic kilometers (cubic miles) of boulders should lie near the canyon; none are reported.
 - **Mud:** the mud near the Gulf of California had to arrive in a very short time.
