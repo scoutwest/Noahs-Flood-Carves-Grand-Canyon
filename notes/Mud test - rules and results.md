@@ -159,3 +159,50 @@ Mud does ease it: in clear water ordinary rock stops at 145 miles even with the 
 **Is 10-20 percent mud a real concentration? Yes. For years? No.**
 - The main Yellow River has carried 911-933 kg/m3, about 34-35 percent by volume (Zeng & Zhou 1989). Our 10-20 percent is 265-530 kg/m3.
 - Over its muddiest five days in a year it averages at most about 9 percent (our estimate from their yearly shares), and about 1.3 percent over the whole year. **The OUT-OF-RANGE flag stays, for duration only.**
+
+## How fast do big limestone boulders grind? (2026-12-26)
+
+**Rule, fixed before running.** Rock ordinary in every other way (0.65 m blocks, 36 percent making boulders), 20 percent mud, 30 m small dams holding clear water. Only the grinding rate changes.
+
+| Outcome | Needs |
+|---|---|
+| **Blocker 3 becomes a concern** | The cut finishes at every outlet up to 800 m wide, at a grinding rate **measured** on limestone stones of 0.3 m or larger |
+| **Eased, stays a weakened blocker** | It finishes at some or all of those widths, but only at a rate extended from smaller stones |
+| **No change** | The evidence does not support more than 2 percent per km |
+
+The model's middle rate stays 2 percent per km unless Ray decides otherwise.
+
+**Result: eased, stays a weakened blocker.** No measured rate was found for limestone stones of 0.3 m or larger.
+
+**How fast must it grind?** Miles cut of 290, or years to finish. The 2 percent row is the ordinary rock of the earlier test.
+
+| Grinding per km | Held 200 m | Held 400 m | Held 800 m | Loose walls |
+|---|---:|---:|---:|---:|
+| 2% (middle) | 290, just short | 283 mi | 223 mi | 128 mi |
+| 3% | 1.0 yr | 289 mi | 288 mi | 151 mi |
+| 4% | 0.8 yr | 0.8 yr | 289 mi | 176 mi |
+| 5% (helpful) | 0.7 yr | 0.7 yr | 289 mi | 197 mi |
+| **7%** | 0.6 yr | 0.6 yr | **3.2 yr** | 223 mi |
+| 9% | 0.6 yr | 0.5 yr | 2.7 yr | 247 mi |
+
+With 10 percent mud, 7 percent finishes at 400 m (3.1 years) and 800 m (3.8 years); 5 percent stops just short at both. Two cases rerun at half the time step finish too. Run: `python -m model.muddy grind`.
+
+**What the evidence says**
+
+| Evidence | Stones | Rate per km | Weight |
+|---|---|---|---|
+| Bray et al. 2024, tumbling drum | Broken limestone gravel, turned gently at 0.23 m/s | 1.8-2.4%; 1.5-2.5% once rounded | Measured. Supports 2 percent as a low-energy rate |
+| Attal & Lave 2009, flume | Limestone pebbles, 1-8 cm | 0.3-0.5% among limestone; 1.15% among harder stones; up to 4% worn to fines and 10% with breakage, extended to strong flow | Measured, except the strong-flow figures |
+| Same law stretched to our flood | 0.65 m boulders | **About 4-30%, middle about 10%** | **Our estimate.** 8 times larger than any stone tested, and faster |
+| Bonneville flood (Malde 1968) | Basalt boulders over 1.5 m, "well rounded" within a few miles of their source | About 1-7% if rounding took 10-30 percent of the mass over 3-5 miles | **Our estimate** from a description. The best real case for big boulders |
+
+**Why big boulders may grind faster.** In the flume, wear grew with the square of a stone's speed. At the same relative flow strength, Attal & Lave expect it to grow in step with stone size.
+
+**What stands against it**
+- The size rule is untested above 8 cm. In mixed sizes, the larger stones wore more slowly than the small ones.
+- Bray et al. found wear slowed as limestone became round.
+- Malde saw no steady shrinking of boulders downstream, only rounding.
+- Mud softens impacts. The low end of our estimate falls from 7 percent in clear water to 4 at 20 percent mud.
+- Chert in the Kaibab and Redwall resists wear.
+
+**What would settle it:** limestone blocks of 0.3 m or more, tumbled or followed down a flood and weighed.

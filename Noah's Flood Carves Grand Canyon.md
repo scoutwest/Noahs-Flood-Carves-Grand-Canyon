@@ -38,7 +38,7 @@ One answer has been tested in full, a narrow outlet at the Kaibab with water at 
 |---|---|---|
 | **1. Slow release** (main) | What let the water out slowly enough? | **Eased, still open.** Small dams that let go from Year 2 finish the cut with an outlet up to 400 m wide, but only if something holds that width (8.22). With the plug walls the terrain gives, it still fails (8.23, 8.24). A high rock sill does not help (8.25), nor do many outlets (8.26), nor a second reservoir at Lees Ferry (8.11). **Mud eases it further:** with 10-20 percent mud and the small dams, the held outlet may be 800-1,600 m wide. Loose walls finish too, but only under generous terms (8.28) |
 | **2. The dams** | How high can they grow, and would they hold 3-4 years? | **Open.** Water at 3,000 m needs dams up to about 1,250 m, twice the tallest natural dam known (8.15) |
-| **3. Easily broken rock** | Does it work without all three helpful rock inputs? | **Weakened.** Fast grinding alone is enough with the outlet held at 50 m in clear water (8.23), or up to 400 m with 20 percent mud (8.28). Ordinary rock finishes only if the outlet is held at 200-400 m and the small dams are muddy too. Tested 2026-12-26 for a downgrade to a concern: **not met,** since at 800 m ordinary rock stops at 223 of 290 miles. Limestone still soft from the Flood would also do it, at 50-100 m, but the evidence found leans against that (notebook, 11AT) |
+| **3. Easily broken rock** | Does it work without all three helpful rock inputs? | **Weakened.** Fast grinding alone is enough with the outlet held at 50 m in clear water (8.23), or up to 400 m with 20 percent mud (8.28). Ordinary rock finishes only if the outlet is held at 200-400 m and the small dams are muddy too. **Eased further 2026-12-26:** with 20 percent mud, otherwise ordinary rock finishes at up to 800 m if its boulders grind at 7 percent per km (3.2 years). That rate is plausible for big boulders in a fast flood, but nobody has measured it (8.28). At our middle 2 percent it stops at 223 of 290 miles, so this is **not yet a concern.** Limestone still soft from the Flood would also do it, at 50-100 m, but the evidence found leans against that (notebook, 11AT) |
 | **4. Cutting pace** | Would the falls keep up their speed for years? | **Weakened, not solved.** At half our pace it fails (8.8, 8.23) |
 | **5. Hard bottom rock** | Would the flood clear the basement ledge in time? | **Open.** If all 74 miles cut slowly, a ledge is left (8.8, 8.23) |
 
@@ -348,7 +348,7 @@ So even the best corner needs about 12 times the largest lake in the literature 
 | Boulder-forming share | 0.25 / 0.36 / 0.6 | 210,000 / 280,000 / 420,000 |
 | Rock threshold, kW/m2 | 270 / 930 / 1,720 | 270,000 / 280,000 / 320,000 |
 
-**Is 2 percent per km realistic?** Attal & Lave (2009) measured 0.5 percent for limestone among limestone, 1.15 among harder pebbles, quote 2 as typical, and extrapolate up to 10 in very strong flow. **About 1-5 percent** is a fair range. Their pebbles were 1-8 cm, not 0.65 m, and chert in the Kaibab and Redwall resists wear.
+**Is 2 percent per km realistic?** Attal & Lave (2009) measured 0.5 percent for limestone among limestone, 1.15 among harder pebbles, quote 2 as typical, and extrapolate up to 10 in very strong flow. Broken limestone gravel tumbled gently lost 1.8-2.4 percent (Bray et al. 2024). **About 1-5 percent** is the range measurements support. All these stones were pebbles or gravel, not 0.65 m boulders, and chert in the Kaibab and Redwall resists wear. Stretched to our flood, the flume law gives about 4-30 percent for our boulders; that is an estimate, not a measurement (8.28).
 
 ![The 300,000 km3 run, and success against amount of water](outputs/phase2_years/one_drop.png)
 
@@ -511,7 +511,7 @@ Two smaller points:
 4. **Look for falls in the limestone:** dry waterfalls, plunge pools or stepped channels on Grapevine Mesa.
 5. **Look for a boulder bed** between the Grand Wash Cliffs and Hoover Dam, and get stone counts from the Bullhead Alluvium.
 6. **Block sizes in the lava-dam remnants.**
-7. **Grinding rates** for metre-size and cherty limestone, and the **strength of the rock at falls.**
+7. **Grinding rates** for large and cherty limestone: **searched 2026-12-26, no measurement found above pebble size.** Needed: blocks of 0.3 m or more, tumbled or followed down a flood and weighed. 7 percent per km would settle most of blocker 3 (8.28). Also the **strength of the rock at falls.**
 8. **Look for a flood scar or sand fan** just outside the low gaps, Telegraph Flat and Show Low first. For any scattered hill of loose gravel near a gap, ask whether its stones come from inside the basin (8.18).
 
 ### 8.11 Tried and closed
@@ -998,7 +998,7 @@ Rules, fixed first, and full results: [Mud test](<notes/Mud test - rules and res
 | Held at 1,600 m, granted, + small dams holding clear water | 222 mi | just short | 3.2 yr |
 
 - **Why the loose-wall finish is fragile.** It needs small dams that hold equally thick mud and let go over two years. With clear water in them it stops at 250 miles; over one year, at 285. It fails all five bad cases.
-- **Other blockers.** Blocker 3 is eased but stays. With 20 percent mud, ordinary rock finishes at outlets held at 200 and 400 m (2.2 and 3.2 years), if the small dams are muddy too. With clear water in them it stops at 290 (just short) and 283 miles, and at 800 m it fails either way. Fast grinding alone finishes up to 400 m. Blockers 4 and 5 stay. Blocker 2 is slightly worse, since mud pushes harder on the dams.
+- **Other blockers.** Blocker 3 is eased but stays. With 20 percent mud, ordinary rock finishes at outlets held at 200 and 400 m (2.2 and 3.2 years), if the small dams are muddy too. With clear water in them it stops at 290 (just short) and 283 miles, and at 800 m it fails either way. Fast grinding alone finishes up to 400 m at 5 percent per km, and up to 800 m at 7 percent ([details](<notes/Mud test - rules and results.md>)). Blockers 4 and 5 stay. Blocker 2 is slightly worse, since mud pushes harder on the dams.
 - **What it asks for.** About 31,000-62,000 km3 of fine grains, 85-170 m over the whole basin, kept mixed for months to years. **OUT-OF-RANGE:** flows this muddy are known for hours to days (11E).
 - **Limit.** The formulas were made for clear water, and no gorge cut by muddy water has been checked against them.
 - **Real cases** ([details](<notes/Mud test - rules and results.md>)). In the Höllental gorge a one-hour muddy flood broke blocks off hard limestone walls, at a small fraction of our power threshold, but took only 3.4 mm on average. The Toutle canyon of 1982 was cut in loose debris, not rock. Loowit Canyon at Mount St. Helens does have lava walls, but how much of it mudflows cut is unknown. The older domes there are shattered into blocks under 0.1 m, far finer than the canyon limestone's usual 0.3-1 m, so the dome is a weak match. No spacing was found for its lava flows. The Yellow River has carried 34-35 percent mud, so 10-20 percent is a real concentration; holding it for months or years is not.
@@ -1120,6 +1120,8 @@ Rules, fixed first, and full results: [Mud test](<notes/Mud test - rules and res
 - Stammberger, Jacobs & Krautblatter 2024, "Hyperconcentrated flows shape bedrock channels". **Read.** https://doi.org/10.1038/s43247-024-01353-3
 - Cook, Hovius & Suppe 2010, Da'an River gorge. **Abstract read.** https://meetingorganizer.copernicus.org/EGU2010/EGU2010-6546-1.pdf Rock strength from a 2024 paper on the same rivers: https://esurf.copernicus.org/articles/12/1329/2024/
 - Zeng & Zhou 1989, Yellow River sediment. **First pages read.** https://iahs.info/uploads/dms/iahs_184_0123.pdf
+- Bray, Litwin-Miller, Cardona, Pettyjohn & Sklar 2024, wear of limestone and tuff gravel. **Relevant passages read.** https://doi.org/10.1002/esp.6007
+- Malde 1968, Bonneville Flood, USGS Professional Paper 596. **Boulder passages read.** https://pubs.usgs.gov/pp/0596/report.pdf
 - Reid, Keith, Kayen, Iverson, Iverson & Brien 2010, shattered dome rock at Mount St. Helens. **Relevant passages read.** https://doi.org/10.1007/s00445-010-0377-4
 - Hausback 1992 and 2000, geologic map of the Sasquatch Steps, Mount St. Helens. **Text and map read.** https://pubs.usgs.gov/of/1992/0563/report.pdf and https://pubs.usgs.gov/imap/2463/pdf/i2463.pdf
 - USGS SIR 2020-5027, Spirit Lake blockage. **Relevant sections and maps read.** https://pubs.usgs.gov/sir/2020/5027/sir20205027.pdf
@@ -1163,7 +1165,7 @@ Sources cited in Sections 8.7 and 8.8 give radiometric or exposure ages. Only th
 | Should the brim-full version (8.21) lead? | **Decided 2026-12-25: no.** Versions that take decades are for comparison only |
 | Should the plain-language overview be rewritten? | **Decided 2026-12-25: yes,** around the one model |
 | Should mud be part of the one model? | **Decided 2026-12-26: yes** (8.28) |
-| May blocker 3 (easily broken rock) become a concern? | **Tested 2026-12-26: no.** Ray asked for a downgrade only if the results allow it, and they do not (8.28) |
+| May blocker 3 (easily broken rock) become a concern? | **Tested 2026-12-26, twice: no.** Ray asked for a downgrade only if the results allow it. It would need a measured grinding rate near 7 percent per km for large limestone boulders (8.28) |
 | Should the limestone falls become a blocker? | **Decided 2026-12-25: no.** They stay a concern (8.9) |
 | Include Grand Lake as a second, upstream lake? | Yes, optional toggle, off by default |
 | Length of the intense-flow phase? | **Decided 2026-12-25: about 3-4 years.** Before that, 2026-12-23: years to decades (success measured at 100 years) |
