@@ -392,3 +392,27 @@ The rate was measured on gravel, not on 0.3 m blocks, so even a pass would not s
 - **Loose walls fail in every case tried.** That is blocker 1.
 - **What is still assumed:** 0.3 m blocks (the tight edge of the canyon's usual 0.3-1 m), only a quarter of the rock making boulders, the gravel rate holding for 0.3 m blocks, and mud not slowing it. If mud slows it as our estimate says, the cut fails (previous section).
 - **Checks.** 2.4 percent at 400 m, rerun at half the time step with 10 and 20 percent mud, gives the same finish times.
+
+## Does mud thicken far from the outlet and leave slowly? (Ray, 2026-12-26)
+
+**The idea.** Mud settles where water is slow. Far from the outlet it therefore gets thicker and stickier, and that could hold the flow back.
+
+**Rule, fixed before running.** Help: 54,000 km3 (what loose walls need, main document 8.22) takes a year or more for half to leave, at a stickiness measured in real mud. Hand estimate: `python -m model.thick_mud`.
+
+**Result: fail as a brake. The amount is right, the stickiness is not.**
+
+| 20 percent mud, settled to | Layer above the crest, km3 | Stickiness needed for half to leave in 1-3 years, Pa s | Measured |
+|---|---:|---:|---:|
+| 30% solids | 107,000 | 9-27 million | up to about 5 |
+| 40% solids | 54,000 | 1.5-4.4 million | up to about 5 |
+| 50% solids | 22,000 | 120,000-350,000 | not measured in these sources |
+
+- **What is right in the idea.** Mud does settle and thicken in still water. The settled layer would hold 64,000-150,000 km3 of water, in a layer of the size needed.
+- **Why it fails.** The layer is hundreds of metres deep, so its own weight drives it. At measured stickiness, half is gone in about 1-2 weeks.
+- **Very stiff mud does not help.** Mud has a strength below which it does not move at all. At 700 Pa, 30,000 km3 or more stays put for good. It goes from running to stuck, with little in between.
+- **It needs 20 percent mud.** At 10 percent the settled layer lies below the crest.
+- **It costs cutting power.** Mud that settles far away is not in the water at the falls. The first water out would be clearer.
+- **Measured values.** Silt slurry at 40 percent: strength 8 Pa, stickiness 0.035 Pa s (Govier et al., in Julien & Lan 1991). Fine debris-flow mud at 30-42 percent: 1-150 Pa, 0.3-4.7 (Pellegrino & Schippa 2018). Clay-and-sand mixes: 70-700 Pa (Ancey & Jorrot, cited there).
+- **Limits.** The clear water on top is taken as gone, the drain path (300 km) and front (200 km) are assumed, and shear-thinning is ignored.
+
+**A gain found on the way: clay mud may stay mixed for long.** Clay settles more slowly the thicker it is: 0.13 mm/s at 35 kg/m3 but 0.028 at 100, in lab columns of kaolin (Dankers 2006). At that speed, 700 m takes about 9 months. By about 60-120 kg/m3 the flakes touch and lock into a weak gel, and it then only squeezes out water, slowly. Our 10-20 percent mud is 265-530 kg/m3, well past that. **So mud made mostly of clay might stay spread through the water for years without stirring.** Silt would not: 20-micron grains fall 700 m in about 2 months. This eases "a way to keep it mixed" but does not settle it. The tests used small columns, and the Flood mud's clay share is unknown.
