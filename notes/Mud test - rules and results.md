@@ -416,3 +416,33 @@ The rate was measured on gravel, not on 0.3 m blocks, so even a pass would not s
 - **Limits.** The clear water on top is taken as gone, the drain path (300 km) and front (200 km) are assumed, and shear-thinning is ignored.
 
 **A gain found on the way: clay mud may stay mixed for long.** Clay settles more slowly the thicker it is: 0.13 mm/s at 35 kg/m3 but 0.028 at 100, in lab columns of kaolin (Dankers 2006). At that speed, 700 m takes about 9 months. By about 60-120 kg/m3 the flakes touch and lock into a weak gel, and it then only squeezes out water, slowly. Our 10-20 percent mud is 265-530 kg/m3, well past that. **So mud made mostly of clay might stay spread through the water for years without stirring.** Silt would not: 20-micron grains fall 700 m in about 2 months. This eases "a way to keep it mixed" but does not settle it. The tests used small columns, and the Flood mud's clay share is unknown.
+
+## Four older grinding papers (Ray's list, 2026-12-26)
+
+**Blocker 3 does not change.** All four papers are real and support faster wear for bigger, faster or more angular stones. None is known to have tested a limestone block of 0.3 m or more. **None was read in full:** their sites refused or are behind a paywall. Ray supplied Kuenen's full abstract. The rest comes from search summaries of abstracts, from Attal & Lave 2009, and from Parker's Chapter 3 of ASCE Manual 54, whose abrasion section was read.
+
+| Paper | Claim in the list | What we could check |
+|---|---|---|
+| Kuenen 1956, circular flume | Angular limestone lost 3-6 percent per km or more at first | **Number not confirmed;** the abstract gives no limestone rate. Its findings are below |
+| Lewin & Brewer 2002, tank and barrel | Limestone wears much faster than igneous rock | No rates per km found. Attal & Lave agree limestone is weaker than granite or quartzite |
+| Kodama 1994, violent drum | Limestone and volcanic rock, 0.04-0.08 per km, "4-8 percent mass" | **Two problems.** The stones reported are andesite and chert; no limestone found. His figures are for stone **size**. Loss of mass is about 3 times that (Parker), so 0.04-0.08 would be about 11-21 percent. His full range is 0.002-0.2 per km |
+| Mikos, ETH (dated 1993), mill and Alpine Rhine | Limestone wears down exponentially | Mixed Rhine gravel, 2-128 mm: about 0.5-1.8 percent of weight per km (search summary). No separate limestone figure found. Parker lists 0.003-0.02 per km for size, which would be about 1-6 percent of mass; the two do not fully agree |
+
+- **For faster grinding:** Kuenen's size effect is the most useful (below). Kodama also held that gentle tests understate wear in severe floods.
+- **Against:** freshly broken stones wear up to 5 times faster, but only at first: the first few km (Attal & Lave 2009), or 2-10 km (Kuenen). In mixed sizes, large stones wore more slowly than in even-sized gravel (Kodama, in the same paper). Mikos's rates are below the 4 percent needed.
+
+### What Kuenen's abstract says (read 2026-12-26)
+
+| Finding | For our boulders |
+|---|---|
+| On a pebbly floor, the percentage lost per km rises in step with stone diameter, at low speeds | **Supports our size rule.** Until now it rested on Attal & Lave's expectation. Still pebbles only |
+| On a pebbly floor, loss rises with the square of speed | **Supports our speed rule.** Attal & Lave measured the same |
+| Speed, size and floor together can raise loss 25 times | Supports a wide range, not a number |
+| On a sandy floor, loss is up to 4-5 times less for medium pebbles, and size and speed hardly matter | **Against us, if sand covers the bed.** The size and speed rules would then not apply |
+| Adding sand to a pebbly floor cuts loss by only 10-15 percent | Sand passing among boulders matters little |
+| Loss on the pebbly floor was about 4 times that seen in natural streams | **Against us.** Kuenen blames sand on those stream beds |
+| Sound rock rarely splits on impact; chipping, then surface cracking, do the work | Against counting on boulders breaking up |
+
+- **Net effect: the size rule is better supported, and there is a new condition.** The 3-5 percent estimate needs boulders rolling on rock or other boulders, not on sand. That seems likely in steep rapids, less so on the gentler stretches. Not modelled.
+- **Blocker 3 stays weakened.** No limestone rate is given, and no stone was near boulder size.
+- **Still worth getting:** the paper's tables, for limestone loss by stone size. A library loan (*Journal of Geology* 64:336-368) would do.
