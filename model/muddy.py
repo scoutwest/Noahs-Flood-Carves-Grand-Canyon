@@ -1,5 +1,5 @@
 """Would a muddy flow ease blocker 1?  (rules, fixed first, and results: notes/Mud test - rules and results.md)
-python -m model.muddy [main | half | bad1 | bad2 | extra | wide1 | wide2 | rock | grind | grind4] [processes]   main about 2 min with 6; the others about 1 min each with 2, side by side
+python -m model.muddy [main | half | bad1 | bad2 | extra | wide1 | wide2 | rock | grind | grind4 | tied] [processes]   main about 2 min with 6; the others about 1 min each with 2, side by side
   Each part writes data/dem/muddy_PART.json; the published data/dem/muddy.json is those parts merged.
 
 model/late_dams.py (outlet model, small dams optional) with a share c of the flow taken up by fine mud. rho = 1000 + 1650 c.
@@ -12,7 +12,7 @@ model/late_dams.py (outlet model, small dams optional) with a share c of the flo
   late       mud only once the pool has fallen to the outlet's starting floor, 2,293 m. The breaking threshold uses the muddy value throughout (favourable)."""
 import json, sys, numpy as np
 import model.outlet as o, model.coupled_notch as c, model.ledge as g, model.plugged as pl, model.late_dams as ld, model.water_ledger as w, model.one_drop as od, model.phase2_headcut as h, model.limestone as L
-YR, G = c.YR, 9.81; K0 = h.K; B0, S0, RAMP0, CAP0 = w.boulders, w.sand, od.ramp, c.Cap; NOW = dict(c=0.)
+YR, G = c.YR, 9.81; K0 = h.K; B0, S0, RAMP0, CAP0 = w.boulders, w.sand, od.ramp, c.Cap; NOW = dict(c=0.); WEAR = {}          # WEAR: grinding rate by mud share, when it is tied to mud (model/knocks.py)
 def rel(m): return (1000+1650*m)/1000
 def sub(m): return 2.65/rel(m)-1          # submerged weight of rock against the fluid; 1.65 in clear water
 def ramp(q, al, H, D, Sb, n=100, it=6, bis=24, split=0., R=1.65):
@@ -33,7 +33,7 @@ def make(R, a):
     finally: od.ramp = RAMP0
 class Cap:
     """Clear and muddy tables side by side; the one in use follows NOW."""
-    def __init__(s, *a): s.t = {m: make(sub(m), a) for m in {0., MUD}}
+    def __init__(s, *a): s.t = {m: make(sub(m), (WEAR.get(m, a[0]), *a[1:])) for m in {0., MUD}}
     def __call__(s, q, H): return s.t[NOW["c"]](q, H)
 def setmud(m): NOW["c"] = m; h.K = K0*rel(m)
 class Muddy(ld.Late):
@@ -52,7 +52,7 @@ def patch(m):
     MUD = m; g.table.cache_clear(); c.Cap = Cap; setmud(m)
     w.boulders = lambda q, S, D, R=None, H=None, tc=None: B0(q, S, D, sub(NOW["c"]) if R is None else R, H, tc); w.sand = lambda q, S, d, R=None: S0(q, S, d, sub(NOW["c"]) if R is None else R)
 def one(a):
-    n, k = a; k = dict(k); patch(k.pop("mud", 0.)); fine = k.pop("fine", 1.)
+    n, k = a; k = dict(k); WEAR.clear(); WEAR.update(k.pop("wear", {})); patch(k.pop("mud", 0.)); k.update(alpha=WEAR[MUD]) if WEAR else None; fine = k.pop("fine", 1.)
     kw = {q: k.pop(q) for q in ("level", "b", "walls", "vol", "t0", "dur", "late", "wallmud", "cleardams") if q in k}; k["Pc"] = k.get("Pc", 930.)/(1 if kw.get("cleardams") else rel(MUD))
     O = Muddy(p=dict(k), lakes=0, basin="doc", **kw); r = g.run(land="today", outlet=O, tmax=20., dtm=5.*fine, cfl=.5*fine, **k); H = np.array(O.log); 
     lost = lambda s: round(float(np.interp(s*O.out, np.cumsum(H[:, 2]*np.diff(H[:, 0], append=H[-1, 0]))*YR, H[:, 0])), 2)
@@ -86,6 +86,11 @@ def again(kind):
         BAD = {"half pace": dict(M=.5), "85 m/day": dict(Rcap=85.), "74 slow miles at 0.05": dict(slow=al, pace=.05), "no limestone falls": dict(falls="none")}
         J = {f"{b} | {r} | mud 10%": f(b, r, .1) for b in B for r in RK if not (b == "held 400 m" and r in ("grinding 5% per km", "grinding 7% per km"))}
         return J | {f"{b} | {r} | mud 20% | {n}": f(b, r, .2, **v) for b in B for n, v in BAD.items() for r in ("grinding 4% per km", "grinding 7% per km", "helpful")}
+    if kind == "tied":          # grinding tied to mud. At the main fall it follows the mud of the moment; elsewhere it stays at the muddy rate
+        bare = {a: b for a, b in H.items() if a not in HP}; big, small = {0.: .05, .1: .03, .2: .02}, {0.: .023, .1: .013, .2: .008}; RK = {"A helpful": dict(H, wear=big), "B helpful, own block size": dict(H, wear=small), "C ordinary": dict(bare, wear=big)}
+        J = {f"{b} | {n} | mud {m:.0%}": dict(k, **OUTLETS[b], mud=m, cleardams=True, **D) for b in ("held 200 m", "held 400 m", "held 800 m", "loose") for n, k in RK.items() for m in (0., .1, .2)}
+        J |= {f"loose | {n} | mud {m:.0%}, dams muddy too": dict(RK[n], **OUTLETS["loose"], mud=m, **D) for n in list(RK)[:2] for m in (.1, .2)}
+        return J | {f"held 400 m | {n} | mud {m:.0%} | half step": dict(RK[n], **OUTLETS["held 400 m"], mud=m, cleardams=True, fine=.5, **D) for n in list(RK)[:2] for m in (.1, .2)}
     if kind == "wide1": return {f"held {b} m | mud {m:.0%} + 30 m dams, their water clear": dict(hd(b), mud=m, cleardams=True, **D) for b in (800, 1600) for m in (.1, .2)}
     if kind == "wide2": return {"loose | mud 20%, late + 30 m dams, their water clear (switch fixed)": dict(lo, mud=.2, late=True, cleardams=True, **D), "loose | mud 20%, late + 30 m dams (switch fixed)": dict(lo, mud=.2, late=True, **D), "held 1600 m | mud 10% + 30 m dams | half step": dict(hd(1600), mud=.1, fine=.5, **D), "held 800 m | mud 20% + 30 m dams, their water clear | half step": dict(hd(800), mud=.2, cleardams=True, fine=.5, **D)}
     if kind == "extra":

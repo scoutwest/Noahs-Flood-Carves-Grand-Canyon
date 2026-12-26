@@ -296,3 +296,66 @@ Run: `python -m model.muddy grind4`.
 - **Why mud matters:** boulders weigh less in mud and land more softly. The blocker 3 tests held the grinding rate fixed as mud was added, so they do not include this cost.
 - **Against the need:** about 4 percent is the minimum and 7 the safe number. Both are above the middle estimate with mud. 4 is inside the range for 10 and 20 percent mud; 7 is inside it only for 10 percent.
 - **Limits:** the drop height (0.7-1 m) is assumed. The hop formulas come from small grains, and the fall-speed one is from memory. The range covers drop height, flow strength and limestone among limestone or harder stones. Left out: breakage along cracks, which would add loss, and any cushioning by thick mud, which would cut it.
+
+## Is mud still a gain when grinding slows with mud? (approved by Ray, 2026-12-26)
+
+**Rules, fixed before running.** Same setting as before: water at 3,000 m, 30 m small dams holding clear water. The grinding rate now depends on how muddy the flow is at that moment.
+
+| Rock | Clear | 10% mud | 20% mud |
+|---|---:|---:|---:|
+| **A.** Helpful rock (0.3 m blocks, a quarter making boulders), rates for 0.65 m boulders | 5% | 3% | 2% |
+| **B.** Same rock, rates for its own 0.3 m blocks | 2.3% | 1.3% | 0.8% |
+| **C.** Ordinary rock (0.65 m, 36 percent), rates for 0.65 m boulders | 5% | 3% | 2% |
+
+A is the easier case and B the stricter one. B is the consistent one, because block size and rate match.
+
+| Question | Rule |
+|---|---|
+| **Is mud a net gain?** | Yes, if 10 or 20 percent mud beats clear water at three or more of the four outlets (200, 400, 800 m, loose) and loses at none. Beats: finishes where clear water does not, finishes at least 10 percent sooner, or gets 5 or more miles further. Mixed: beats at some, loses at others. Otherwise no |
+| **Is that firm?** | Only if A and B agree |
+| **Do the blocker 1 results stand?** | Yes, if the outlets that finished before (200, 400 and 800 m with 20 percent mud) still finish in both A and B |
+| **Does the timeline stand?** | Yes, if it finishes within 4 years at 10 percent mud in both A and B |
+| **Blocker 3** | Stays weakened whatever happens; C only shows how far it is from passing |
+
+**Results.** Miles cut of 290, or years to finish. Run: `python -m model.muddy tied`.
+
+| Outlet | Rock | Clear | 10% mud | 20% mud |
+|---|---|---:|---:|---:|
+| Held 200 m | A | 2.3 yr | 2.1 yr | 1.0 yr |
+| | B | 223 mi | 217 mi | 215 mi |
+| | C | 289 mi | 290, just short | 2.6 yr |
+| Held 400 m | A | 2.5 yr | 2.4 yr | 2.2 yr |
+| | B | 208 mi | 204 mi | 204 mi |
+| | C | 237 mi | 285 mi | 290, just short |
+| Held 800 m | A | 289 mi | 3.4 yr | 2.5 yr |
+| | B | 184 mi | 182 mi | 184 mi |
+| | C | 211 mi | 221 mi | 232 mi |
+| Loose walls | A | 165 mi | 163 mi | 167 mi |
+| | B | 101 mi | 101 mi | 105 mi |
+| | C | 118 mi | 130 mi | 137 mi |
+
+With the small dams muddy too, loose walls reach 164 and 169 miles in A (10 and 20 percent mud), 101 and 104 in B.
+
+| Timeline (even release granted) | Clear | 10% mud | 20% mud |
+|---|---:|---:|---:|
+| A | 3.4 yr | **3.3 yr** | 3.2 yr |
+| B | 184 mi | **165 mi** | 154 mi |
+
+**Verdicts by the rules**
+
+| Question | Answer |
+|---|---|
+| **Is mud a net gain?** | **A: yes, at 20 percent** (better at 200, 400 and 800 m, no worse with loose walls). At 10 percent it clearly helps only at 800 m. **B: no.** It makes almost no difference, and is up to 8 miles worse |
+| **Is that firm?** | **No.** A and B disagree |
+| **Do the blocker 1 results stand?** | **Not firmly.** Held outlets up to 800 m still finish in A. None finishes in B, with or without mud |
+| **Does the timeline stand?** | **Not firmly.** 3.3 years in A; it stops at 165 miles in B |
+| **Blocker 3** | Stays weakened. Mud helps ordinary rock (C) at all four outlets, but it finishes only at 200 m with 20 percent mud |
+
+- **The loose-wall finish is lost.** It took 3.6 years with 20 percent mud and muddy small dams. It now stops at 169 miles, about what clear water does.
+- **20 percent mud beats 10** nearly everywhere in A and C, even though it grinds more slowly.
+- **The larger problem is not mud.** "Helpful rock" pairs small blocks with fast grinding, but small blocks land more softly. If wear follows size as in B, that pairing fails in clear water too. Ordinary 0.65 m blocks then do better than small ones.
+- **B may be too strict.** Its muddy rates, 0.8-1.3 percent, are below the 1.8-2.4 measured on gently tumbled broken limestone gravel (Bray et al. 2024). Its size rule is our estimate, from two test points.
+- **Checks.** Four cases at 400 m rerun at half the time step give the same results.
+- **Limits.** At the main fall, grinding follows the mud of the moment. Along the route and downstream it stays at the muddy rate throughout, which is slightly strict.
+
+**What would settle it:** how fast limestone blocks of 0.3 m and 0.65 m really wear, and whether wear rises with size.
