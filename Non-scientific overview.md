@@ -60,7 +60,7 @@ How fast can a waterfall move? It depends on the flood. In ordinary times a big 
 
 Then the flood has to carry those blocks away. **That is what sets the speed.** The blocks bang together as they roll, and grind down to sand and mud. The steep rapids do most of this work.
 
-**Mud gives the flood a helping hand.** Mud is heavier than water, so boulders weigh less in it and are easier to push. With one-tenth mud, the model's flood moves about 1.4 times as many boulders. With one-fifth, it moves about twice as many. The mud does not slow the water down. It makes the same water do more work, so the canyon is finished about seven months sooner than with clear water.
+**Mud gives the flood a helping hand.** Mud is heavier than water, so boulders weigh less in it and are easier to push. With one-tenth mud, the model's flood moves about 1.4 times as many boulders. With one-fifth, it moves about twice as many. The mud does not slow the water down. It makes the same water do more work. In our model, that finishes the canyon about seven months sooner than clear water would. The real gain may be smaller, because mud also softens the blows when boulders collide.
 
 To finish in under three years, the waterfall had to carve an average of **about 450 meters (1,480 feet) of new canyon every day**.
 
@@ -156,7 +156,7 @@ All of these are estimates or model results, not measurements.
 - **Slow release:** mud eases this, but something must still keep the gap from washing open too wide.
 - **Mud:** it had to stay mixed in for years; known floods this muddy last hours to days.
 - **The plugs:** some were twice as tall as any natural dam known, and all had to hold for about two and a half years.
-- **Boulder grinding:** big limestone boulders must wear down by about 4 percent every kilometer, and no one has measured that.
+- **Boulder grinding:** boulders must lose about 2 percent of their weight every kilometer if small, or 4 if large, and no one has measured that.
 - **Cutting speed:** small floods in Spain and Kansas cut about ten times slower than our model.
 - **Hard bottom rock:** if it cut slowly, a 119-kilometer (74-mile) ledge would be left behind.
 
