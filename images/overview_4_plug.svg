@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300" role="img">
-<title>Side view of a plugged gap: mostly sand, tied with logs and upright trees, sealed on the water side with brush and mud</title><defs><pattern id="water" width="14" height="8" patternUnits="userSpaceOnUse"><rect width="14" height="8" fill="#b9def2"/><path d="M0 4 Q3.5 1 7 4 T14 4" fill="none" stroke="#1f5f8b" stroke-width="1.3"/></pattern><pattern id="sand" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#e8d3a2"/><circle cx="2.5" cy="3" r="1" fill="#8a6a34"/><circle cx="7.5" cy="7.5" r="1" fill="#8a6a34"/></pattern></defs>
+<title>Side view of a plugged gap holding back muddy water: mostly sand, tied with logs and upright trees, sealed on the water side with brush and mud</title><defs><pattern id="muddy" width="14" height="8" patternUnits="userSpaceOnUse"><rect width="14" height="8" fill="#d6cfaa"/><path d="M0 4 Q3.5 1 7 4 T14 4" fill="none" stroke="#5f5a3a" stroke-width="1.2"/><circle cx="3.5" cy="6.3" r=".8" fill="#6b4a22"/><circle cx="10.5" cy="1.6" r=".8" fill="#6b4a22"/></pattern><pattern id="water" width="14" height="8" patternUnits="userSpaceOnUse"><rect width="14" height="8" fill="#b9def2"/><path d="M0 4 Q3.5 1 7 4 T14 4" fill="none" stroke="#1f5f8b" stroke-width="1.3"/></pattern><pattern id="sand" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#e8d3a2"/><circle cx="2.5" cy="3" r="1" fill="#8a6a34"/><circle cx="7.5" cy="7.5" r="1" fill="#8a6a34"/></pattern></defs>
 <rect x="0" y="0" width="800" height="300" fill="#ffffff"/>
 <text x="400" y="22" font-family="Arial, Helvetica, sans-serif" font-size="17" text-anchor="middle" fill="#222" font-weight="bold">Inside a plugged gap, made by logs, mud and brush, not man-made</text>
 <rect x="10" y="34" width="780" height="256" fill="#eef6fb"/>
-<path d="M10 78 L330 78 L330 250 L10 250 Z" fill="url(#water)" stroke="#1f5f8b" stroke-width="0.9"/>
+<path d="M10 78 L330 78 L330 250 L10 250 Z" fill="url(#muddy)" stroke="#4d4a2c" stroke-width="0.9"/>
 <path d="M150 250 L372 60 L412 60 L640 250 Z" fill="url(#sand)" stroke="#4a3318" stroke-width="1.5"/>
 <path d="M124 250 L362 54 L384 54 L158 250 Z" fill="#7a5a3a" stroke="#3a2510" stroke-width="1.5"/>
 <rect x="10" y="250" width="780" height="40" fill="#c79a63" stroke="#4a3318" stroke-width="1.5"/>
@@ -22,7 +22,8 @@
 <line x1="410" y1="180" x2="410" y2="126" stroke="#2f4d22" stroke-width="6" stroke-linecap="round"/><ellipse cx="410" cy="177" rx="9" ry="6" fill="#999" stroke="#333"/>
 <line x1="460" y1="180" x2="460" y2="126" stroke="#2f4d22" stroke-width="6" stroke-linecap="round"/><ellipse cx="460" cy="177" rx="9" ry="6" fill="#999" stroke="#333"/>
 <line x1="395" y1="128" x2="395" y2="74" stroke="#2f4d22" stroke-width="6" stroke-linecap="round"/><ellipse cx="395" cy="125" rx="9" ry="6" fill="#999" stroke="#333"/>
-<text x="85" y="170" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Reservoir</text>
+<text x="85" y="166" font-family="Arial, Helvetica, sans-serif" font-size="15" text-anchor="middle" fill="#222" font-weight="bold" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Reservoir</text>
+<text x="85" y="185" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">of muddy water</text>
 <text x="205" y="120" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#222" font-weight="bold" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">Brush and mud</text>
 <text x="205" y="138" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="middle" fill="#222" stroke="#fff" stroke-width="4" stroke-linejoin="round" paint-order="stroke">seal the face</text>
 <text x="560" y="92" font-family="Arial, Helvetica, sans-serif" font-size="14" text-anchor="start" fill="#222" font-weight="bold">Mostly sand</text>

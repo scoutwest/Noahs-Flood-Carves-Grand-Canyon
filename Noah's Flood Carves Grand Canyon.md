@@ -12,17 +12,18 @@
 
 ---
 
-## 0. Where things stand (2026-12-25)
+## 0. Where things stand (2026-12-26)
 
 **Start here.** Section 8 has the detail.
 
-**The model. There is one.** Noah's Flood supplied all the water. Dams of logs, brush, sand and mud plugged the low gaps and held that water on the high plateau. It drained west over the Kaibab. A waterfall starting at the Grand Wash Cliffs worked upstream and cut Grand Canyon and Marble Canyon in about 3-4 years. Rain is a bonus, not a requirement.
+**The model. There is one.** Noah's Flood supplied all the water. Dams of logs, brush, sand and mud plugged the low gaps and held that water on the high plateau. **The water was muddy, 10-20 percent fine mud by volume** (added 2026-12-26, Ray). It drained west over the Kaibab. A waterfall starting at the Grand Wash Cliffs worked upstream and cut Grand Canyon and Marble Canyon in about 3-4 years. Rain is a bonus, not a requirement.
 
 **The main open question: what let the water out slowly enough for the cutting to finish?**
-One answer has been tested in full, a narrow outlet at the Kaibab with water at 3,000 m. **It failed.** The outlet's sides would be loose plug, so it washes open and the cut stops at 141 of 290 miles (8.23). No gap on the rim has rock walls high enough and drains through Grand Canyon (8.24). A higher rock sill at the Kaibab, cut down by the water itself, **also failed** (8.25). So did many outlets opening one after another (8.26).
+One answer has been tested in full, a narrow outlet at the Kaibab with water at 3,000 m. **It failed.** The outlet's sides would be loose plug, so it washes open and the cut stops at 141 of 290 miles (8.23). No gap on the rim has rock walls high enough and drains through Grand Canyon (8.24). A higher rock sill at the Kaibab, cut down by the water itself, **also failed** (8.25). So did many outlets opening one after another (8.26). **Mud eases the question but does not settle it** (8.28).
 
 **What works in the model**
 - Enough water, let out over a year or more, cuts both canyons: 800,000 km3 over 2 years reaches Lees Ferry in 2.2 years (8.3). That water is granted; the plateau holds about 300,000 km3 at 3,000 m.
+- **Mud makes the same water cut more.** Boulders weigh less in it. With the small dams, an outlet held at 800-1,600 m now finishes; clear water managed 400 m (8.28). The mud's amount and its staying mixed are granted.
 - The thick rock beds and Marble Canyon are not obstacles (8.4, 8.5).
 - There is material enough for the dams. Sand and gravel sealed with brush and mud could stand with water at 2,510 m. Mud alone fails (8.15).
 
@@ -35,9 +36,9 @@ One answer has been tested in full, a narrow outlet at the Kaibab with water at 
 
 | Blocker | Question | Now |
 |---|---|---|
-| **1. Slow release** (main) | What let the water out slowly enough? | **Eased, still open.** Small dams that let go from Year 2 finish the cut with an outlet up to 400 m wide, but only if something holds that width (8.22). With the plug walls the terrain gives, it still fails (8.23, 8.24). A high rock sill does not help (8.25), nor do many outlets (8.26), nor a second reservoir at Lees Ferry (8.11) |
+| **1. Slow release** (main) | What let the water out slowly enough? | **Eased, still open.** Small dams that let go from Year 2 finish the cut with an outlet up to 400 m wide, but only if something holds that width (8.22). With the plug walls the terrain gives, it still fails (8.23, 8.24). A high rock sill does not help (8.25), nor do many outlets (8.26), nor a second reservoir at Lees Ferry (8.11). **Mud eases it further:** with 10-20 percent mud and the small dams, the held outlet may be 800-1,600 m wide. Loose walls finish too, but only under generous terms (8.28) |
 | **2. The dams** | How high can they grow, and would they hold 3-4 years? | **Open.** Water at 3,000 m needs dams up to about 1,250 m, twice the tallest natural dam known (8.15) |
-| **3. Easily broken rock** | Does it work without all three helpful rock inputs? | **Weakened.** Fast grinding alone is enough, but only with the outlet held at 50 m (8.23). Limestone still soft from the Flood would also do it, at 50-100 m, but the evidence found leans against that (notebook, 11AT) |
+| **3. Easily broken rock** | Does it work without all three helpful rock inputs? | **Weakened.** Fast grinding alone is enough with the outlet held at 50 m in clear water (8.23), or up to 400 m with 20 percent mud (8.28). Ordinary rock finishes only if the outlet is held at 200-400 m and the small dams are muddy too. Tested 2026-12-26 for a downgrade to a concern: **not met,** since at 800 m ordinary rock stops at 223 of 290 miles. Limestone still soft from the Flood would also do it, at 50-100 m, but the evidence found leans against that (notebook, 11AT) |
 | **4. Cutting pace** | Would the falls keep up their speed for years? | **Weakened, not solved.** At half our pace it fails (8.8, 8.23) |
 | **5. Hard bottom rock** | Would the flood clear the basement ledge in time? | **Open.** If all 74 miles cut slowly, a ledge is left (8.8, 8.23) |
 
@@ -49,6 +50,7 @@ One answer has been tested in full, a narrow outlet at the Kaibab with water at 
 | Why are no great sand banks left? | The dams broke after the crest was cut, and the escaping water carried the sand away | 8.18 |
 | Could the Flood water keep draining for years? | Yes. Genesis 8:14 describes the land around Ararat, not the whole earth | Section 13 |
 | Why not depend on heavy rain? | The Flood had all the water needed | 8.22 |
+| Is mud part of the model? | Yes, since 2026-12-26. The Flood water carried it | 8.28 |
 | Why not take decades? | Such versions lack power | Notebook 11AP |
 | How did the dams start? | Trees held upright by rock in their roots, with logs lying across | 8.15 |
 | Can mainstream dates be used against the model? | No. They are excluded by premise P1 | Notebook, Section 14 |
@@ -208,12 +210,12 @@ The model reports these regardless of outcome:
 9. **OUT-OF-RANGE list:** every parameter that had to leave its observed range for a run to succeed, and by how much.
 10. **Ensemble summary:** share of sweep runs reaching the modern form, and the parameters that drive the outcome most.
 
-### 7.3 Where the gates stand (2026-12-25)
+### 7.3 Where the gates stand (2026-12-26)
 
 | Gate | Status | Why |
 |---|---|---|
 | G1 lake level and route | **Conditional** | The water must stand above the 2,300 m crest until the cut is through, so every other exit below the water must be plugged (8.15). Otherwise it leaves by Telegraph Flat, 1,715 m |
-| G2 water | **Fails for the lake. Not met for Flood water at 3,000 m** | The Flood had the water. Letting it out slowly is what fails (8.23) |
+| G2 water | **Fails for the lake. Not met for Flood water at 3,000 m** | The Flood had the water. Letting it out slowly is what fails (8.23). Mud lowers what is needed (8.28), at a concentration **OUT-OF-RANGE** in duration |
 | G3 erosion | **Conditional** | The rock breaks at falls. A years-long flood must keep up at least about half the rate of a few-day flood, and must also cut through any basement ledge before the water runs out |
 | G4 sediment sink | **Volume passes; timing conflict** | The Gulf deposit matches erosion of the whole plateau, not just the canyon |
 | G5 dam failure | **Not needed** | A brim-full rock sill simply overflows |
@@ -223,7 +225,7 @@ The model reports these regardless of outcome:
 
 ## 8. The model today
 
-Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 6 min), `model/grind.py` (grinding, rubble and Ricobayo's pace), `model/fast_drain.py` (drain time, bad cases combined), `model/catchment.py` (bigger catchments, brake; terrain from `model/fetch_dem_continent.py`), `model/storm_river.py` (steady rain-fed river; run its parts side by side, about 10 min in all), `model/log_plugs.py` and `model/plugged.py` (plugged reservoir; its parts run side by side, 1-3.5 min each), `model/plug_break.py` (plugs breaking and washing out), `model/gap_maps.py` (published maps at all 34 gaps, about 6 min), `model/plug_then_rain.py` (rain after the plugs; 4 parts), `model/plug_checks.py` (stress tests), `model/roar.py` (noise and spray), `model/brimful.py` (brim-full basin; 8 parts, each about 1 min or less), `model/flood_only.py` (no rain, small dams, moderate rain, repeating jams; 12 parts, mostly 2 min or less), `model/late_dams.py` (small dams that let go late), `model/outlet.py` (an outlet that widens), `model/rock_outlet*.py` (search for a rock-walled outlet), `model/second_reservoir/` (second reservoir above Lees Ferry), `model/least_water.py`, `model/lava_dams.py`, `model/lava_wet.py`, `model/overview_timeline.py` (the overview's year-by-year tables, 8.27). Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
+Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 6 min), `model/grind.py` (grinding, rubble and Ricobayo's pace), `model/fast_drain.py` (drain time, bad cases combined), `model/catchment.py` (bigger catchments, brake; terrain from `model/fetch_dem_continent.py`), `model/storm_river.py` (steady rain-fed river; run its parts side by side, about 10 min in all), `model/log_plugs.py` and `model/plugged.py` (plugged reservoir; its parts run side by side, 1-3.5 min each), `model/plug_break.py` (plugs breaking and washing out), `model/gap_maps.py` (published maps at all 34 gaps, about 6 min), `model/plug_then_rain.py` (rain after the plugs; 4 parts), `model/plug_checks.py` (stress tests), `model/roar.py` (noise and spray), `model/brimful.py` (brim-full basin; 8 parts, each about 1 min or less), `model/flood_only.py` (no rain, small dams, moderate rain, repeating jams; 12 parts, mostly 2 min or less), `model/late_dams.py` (small dams that let go late), `model/outlet.py` (an outlet that widens), `model/rock_outlet*.py` (search for a rock-walled outlet), `model/second_reservoir/` (second reservoir above Lees Ferry), `model/least_water.py`, `model/lava_dams.py`, `model/lava_wet.py`, `model/muddy.py` (mud in the flow, 8.28), `model/overview_timeline.py` (the overview's year-by-year tables, 8.27). Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
 
 ### 8.1 The idea
 
@@ -502,12 +504,13 @@ Two smaller points:
 ### 8.10 Next steps
 
 1. **Look for another answer to blocker 1: what let the water out slowly enough?** The rock sill (8.25) and many outlets (8.26) have both failed for one reason: water running over rock cuts its own way down in months. Both work if the Kaibab's crest is cut about ten times slower than the canyon's rock. **Is the crest much less cracked than the canyon's route? Leaning no, not measured (2026-12-26).** Cracks are "abundant" in the Kaibab Limestone at Palisades Creek, about 16 km from the crest's highest ground (Reches 1978). Three "prominent" crack sets cut Gray Mountain (USGS Cameron map), and the Kaibab is "highly fractured" over much of the Coconino Plateau (USGS SIR 2005-5222). Bursztyn's outcrops show the same spacing as the Redwall (8.4). No source gives spacing at the crest itself. In our model cracks decide only whether rock breaks, not how fast, so a solid crest would still need a reason to cut ten times slower. *What would reopen it:* cracks measured mostly more than 3 m apart on the high ground near Grandview Point. **So look for a release that does not depend on the crest rock.** Fix the pass/fail rules before running any new idea.
-2. **Get the crack dips at river miles 236-240.** Reclamation's 1943 dam-site reports by J.N. Murdock (National Archives) are the best lead. Also: the USGS Lower Granite Gorge map database (doi 10.5066/P145YKQB) and the University of New Mexico theses by Bailey (2024) and Boryszewski. These three need a person to click through a web check.
-3. **Look for falls in the limestone:** dry waterfalls, plunge pools or stepped channels on Grapevine Mesa.
-4. **Look for a boulder bed** between the Grand Wash Cliffs and Hoover Dam, and get stone counts from the Bullhead Alluvium.
-5. **Block sizes in the lava-dam remnants.**
-6. **Grinding rates** for metre-size and cherty limestone, and the **strength of the rock at falls.**
-7. **Look for a flood scar or sand fan** just outside the low gaps, Telegraph Flat and Show Low first. For any scattered hill of loose gravel near a gap, ask whether its stones come from inside the basin (8.18).
+2. **Test the mud (8.28).** (a) Find a rock gorge known to be cut by a muddy flood, and check the faster cutting against it. (b) Look for evidence of how much fine mud the reservoir held, and what kept it mixed. (c) Find a reason for the small dams to let go over about two years.
+3. **Get the crack dips at river miles 236-240.** Reclamation's 1943 dam-site reports by J.N. Murdock (National Archives) are the best lead. Also: the USGS Lower Granite Gorge map database (doi 10.5066/P145YKQB) and the University of New Mexico theses by Bailey (2024) and Boryszewski. These three need a person to click through a web check.
+4. **Look for falls in the limestone:** dry waterfalls, plunge pools or stepped channels on Grapevine Mesa.
+5. **Look for a boulder bed** between the Grand Wash Cliffs and Hoover Dam, and get stone counts from the Bullhead Alluvium.
+6. **Block sizes in the lava-dam remnants.**
+7. **Grinding rates** for metre-size and cherty limestone, and the **strength of the rock at falls.**
+8. **Look for a flood scar or sand fan** just outside the low gaps, Telegraph Flat and Show Low first. For any scattered hill of loose gravel near a gap, ask whether its stones come from inside the basin (8.18).
 
 ### 8.11 Tried and closed
 
@@ -546,7 +549,7 @@ Do not reopen these without new evidence. Details are in the notebook sections s
 | Rubble grinding the basement ledge away | 0.03-8 m of wear where 141-182 m is needed; adds nothing to the runs | 11AQ, 11Q |
 | The plateau rising out of the sea, letting the water off slowly | Same as a falling sea seen from the land: under 20,000 km3 is useful | 8.12, 11Z |
 | Ocean water spilling into a dry basin to the west | A Nevada-sized hole would fill 1.6 km deep and drown the waterfall; no such hole is known | 8.12 |
-| Muddy water carrying more boulders | Real but small: the canyon's own rock is only 0.6 percent of the flow, which adds 2 percent (10 percent at 150,000 km3). Thick mud for years is closed in 11E | `model/least_water.py` |
+| Muddy water carrying more boulders | Real but small: the canyon's own rock is only 0.6 percent of the flow, which adds 2 percent (10 percent at 150,000 km3). Thick mud for years is out of range in 11E. **Reopened 2026-12-26 with mud from the reservoir: 8.28** | `model/least_water.py` |
 | Many small lakes bursting, as extra cutting power | Bursts and a steady flow of the same total cut the same amount; what counts is the total | 8.15, 11AL |
 | Draining 500,000 km3 or more in 1-4 years through one gap | Cuts the canyon, but the gap must be only 40-100 m wide under 1,700 m of water | 11AL |
 | Small log-and-mud dams upstream (5-30 m), as a brake or a supply | Released from the start: almost no effect at any outlet width. **Released from Year 2: a helper.** Finishes a nearly finished cut, but does not rescue an outlet with plug walls | 8.22 |
@@ -935,15 +938,16 @@ Rules, fixed first, and full results: [Many outlets test](<notes/Many outlets te
 
 ### 8.27 The timeline told in the overview
 
-Code: `python -m model.overview_timeline` (about 80 s). Results: `data/dem/overview_timeline.json`. This is the source of the tables under "The carving, step by step" in [the overview](<Non-scientific overview.md>).
+Code: `python -m model.overview_timeline` (about 1.5 min). Rerun 2026-12-26 with mud. Results: `data/dem/overview_timeline.json`. This is the source of the tables under "The carving, step by step" in [the overview](<Non-scientific overview.md>).
 
-**Status: an illustration of the one model, not a new version and not a pass.** The steady release is **granted**. Nothing found so far provides it, so blocker 1 is unchanged (8.22-8.26).
+**Status: an illustration of the one model, not a new version and not a pass.** The steady release and the mud are **granted**. Nothing found so far provides an even release, so blocker 1 is not solved (8.22-8.28).
 
-> **If the model's water level, lakes, rain or rock inputs change, rerun this and update the overview's tables.** Do not delete the tables. The earlier timeline was lost on 2026-12-25 because its run (2,700 m, 10 m of rain a year, twenty lakes) no longer matched the model and no new run was made.
+> **If the model's water level, lakes, mud, rain or rock inputs change, rerun this and update the overview's tables.** Do not delete the tables. The earlier timeline was lost on 2026-12-25 because its run (2,700 m, 10 m of rain a year, twenty lakes) no longer matched the model and no new run was made.
 
 | Setting | Value |
 |---|---|
 | Water stands at | 3,000 m; no rain, no small dams upstream |
+| Mud | 10 percent of the flow by volume, the lakes included. This is the low end of 8.28, and an even release does not need more |
 | Water above the 2,293 m crest | 214,484 km3, let out evenly over 3.6 years (90 percent of 4) |
 | Water below the crest | 95,406 km3, let out evenly from the time the crest is cut to the end of Year 4 |
 | Lakes along the route | Six, evenly spaced over 223.5 miles, 12,700 km3 in all, the most that fits (8.15). Each bursts when the waterfall reaches its dam, and empties with an 11-day time constant |
@@ -952,25 +956,49 @@ Code: `python -m model.overview_timeline` (about 80 s). Results: `data/dem/overv
 
 | Time since the cut began | Canyon, km | Miles | Rock removed, percent | Reservoir level, m | Lakes burst |
 |---|---:|---:|---:|---:|---:|
-| Day 7 | 0.9 | 0.5 | 0.6 | 2,997 | 0 |
-| Day 30 | 5.7 | 3.6 | 2.1 | 2,985 | 1 |
-| Day 90 | 22.0 | 13.6 | 5.0 | 2,956 | 1 |
-| Day 180 | 49.4 | 30.7 | 10.6 | 2,911 | 1 |
-| Year 1 | 109.8 | 68.2 | 23.7 | 2,818 | 2 |
-| Year 1.5 | 162.5 | 101.0 | 45.1 | 2,724 | 3 |
-| Year 2 | 229.3 | 142.5 | 61.7 | 2,628 | 4 |
-| Year 2.5 | 296.6 | 184.3 | 77.8 | 2,529 | 5 |
-| **2.97 years: reaches the reservoir** | 359.7 | 223.5 | 94.3 | about 2,430, then falls fast | 6 |
-| Year 3 | 366.2 | 227.5 | 95.7 | falling fast | 6 |
-| **3.39 years: Lees Ferry, finished** | 467 | 290 | 100 | - | 6 |
+| Day 7 | 1.1 | 0.7 | 0.7 | 2,997 | 0 |
+| Day 30 | 8.1 | 5.0 | 2.7 | 2,985 | 1 |
+| Day 90 | 30.5 | 18.9 | 6.8 | 2,956 | 1 |
+| Day 180 | 65.6 | 40.8 | 14.1 | 2,911 | 2 |
+| Year 1 | 138.2 | 85.9 | 35.0 | 2,818 | 3 |
+| Year 1.5 | 212.0 | 131.7 | 57.7 | 2,724 | 4 |
+| Year 2 | 294.7 | 183.1 | 77.3 | 2,628 | 5 |
+| **2.40 years: reaches the reservoir** | 359.7 | 223.5 | 94.3 | about 2,550, then falls fast | 6 |
+| Year 2.5 | 382.7 | 237.8 | 97.6 | falling fast | 6 |
+| **2.83 years: Lees Ferry, finished** | 467 | 290 | 100 | - | 6 |
 
 - **Rock removed** is the share of all the rock, both canyons, that the waterfall has passed. The run removes 3,372 km3.
 - **Reservoir level** follows from the water left above the crest. It is not solved with an outlet.
-- **Lakes burst on days** 14, 220, 405, 608, 771, 927. Their number and spacing are assumed.
+- **Lakes burst on days** 11, 173, 323, 486, 619, 747. Their number and spacing are assumed.
 - **Share of the carving:** the lakes hold 4 percent of the water in all, or 6 percent of the water above the crest. Bursts cut no more than steady flow (8.15), so their share is about 5 percent. This is an estimate from the water, not a model output.
-- **Checks.** Half the time step gives the same finish and burst days within a day. With no lakes it finishes in 3.49 years, about five weeks later.
+- **Checks.** Half the time step gives the same finish and burst days within a day. With no lakes it finishes in 2.93 years, about five weeks later. In clear water it takes 3.39 years, and with 20 percent mud 2.38. **In ordinary rock it stops at 162 of 290 miles.**
+- **Water used:** about 181,000 km3 by the finish, or 2.0 million m3/s on average.
 
 ---
+
+### 8.28 Mud in the flow: it cuts more, but does not slow the release
+
+Rules, fixed first, and full results: [Mud test](<notes/Mud test - rules and results.md>). Code: `model/muddy.py`.
+
+**The idea (Ray).** Mud flows from the main reservoir to the outlet, holds back the flow, and still cuts rock.
+
+**Verdict: "Help" by the rule, but fragile. Blocker 1 is eased further, not solved.** The mud itself is granted. **Part of the one model since 2026-12-26 (Ray).**
+
+- **It is no brake.** The flow is about 470 m deep, so only something as sticky as lava would slow it.
+- **It cuts more with the same water.** Boulders weigh less in mud, so the flow carries about twice as many at 20 percent.
+
+| Outlet, water at 3,000 m, helpful rock | Clear | Mud 10% | Mud 20% |
+|---|---:|---:|---:|
+| Loose walls | 141 mi | 168 mi | 220 mi |
+| Loose walls + 30 m small dams | 165 mi | 224 mi | **3.6 yr** |
+| Held at 400 m, granted | 282 mi | 286 mi | 0.6 yr |
+| Held at 800 m, granted, + small dams holding clear water | 289 mi | 2.8 yr | 2.4 yr |
+| Held at 1,600 m, granted, + small dams holding clear water | 222 mi | just short | 3.2 yr |
+
+- **Why the loose-wall finish is fragile.** It needs small dams that hold equally thick mud and let go over two years. With clear water in them it stops at 250 miles; over one year, at 285. It fails all five bad cases.
+- **Other blockers.** Blocker 3 is eased but stays. With 20 percent mud, ordinary rock finishes at outlets held at 200 and 400 m (2.2 and 3.2 years), if the small dams are muddy too. With clear water in them it stops at 290 (just short) and 283 miles, and at 800 m it fails either way. Fast grinding alone finishes up to 400 m. Blockers 4 and 5 stay. Blocker 2 is slightly worse, since mud pushes harder on the dams.
+- **What it asks for.** About 31,000-62,000 km3 of fine grains, 85-170 m over the whole basin, kept mixed for months to years. **OUT-OF-RANGE:** flows this muddy are known for hours to days (11E).
+- **Limit.** The formulas were made for clear water, and no gorge cut by muddy water has been checked against them.
 
 ## 11. References
 
@@ -1099,6 +1127,7 @@ Code: `python -m model.overview_timeline` (about 80 s). Results: `data/dem/overv
 |---|---|
 | Amount and drain time of the Flood water `[F]` | Everything |
 | Plugged reservoir: Flood water standing high on the plateau; plugs of sand and gravel, sealed with brush and mud, up to about 1,250 m tall at 3,000 m, holding 3-4 years, OUT-OF-RANGE `[F]` | 8.15 |
+| Mud: 10-20 percent of the flow by volume, fine, evenly mixed for months to years, OUT-OF-RANGE in duration `[F]` | 8.27, 8.28 |
 | An outlet that stays about 50-100 m wide `[F]`: **tested, fails** | 8.23, 8.24 |
 | Three rock inputs at their helpful ends together `[F]` | 8.15, 8.23 |
 | Lakes along the route `[F]`: at most about 12,700 km3 fits, not the 44,400 used in early runs | 8.15, 8.22 |
@@ -1123,6 +1152,8 @@ Sources cited in Sections 8.7 and 8.8 give radiometric or exposure ages. Only th
 | Which version should lead? | **Decided 2026-12-25: there is one model, not competing versions** (Section 0). The 3,000 m version with a narrow outlet has failed (8.23, 8.24). Earlier leads, now set aside: the plugged reservoir with rain (2026-12-24), then Flood water only at 3,000 m (2026-12-25) |
 | Should the brim-full version (8.21) lead? | **Decided 2026-12-25: no.** Versions that take decades are for comparison only |
 | Should the plain-language overview be rewritten? | **Decided 2026-12-25: yes,** around the one model |
+| Should mud be part of the one model? | **Decided 2026-12-26: yes** (8.28) |
+| May blocker 3 (easily broken rock) become a concern? | **Tested 2026-12-26: no.** Ray asked for a downgrade only if the results allow it, and they do not (8.28) |
 | Should the limestone falls become a blocker? | **Decided 2026-12-25: no.** They stay a concern (8.9) |
 | Include Grand Lake as a second, upstream lake? | Yes, optional toggle, off by default |
 | Length of the intense-flow phase? | **Decided 2026-12-25: about 3-4 years.** Before that, 2026-12-23: years to decades (success measured at 100 years) |

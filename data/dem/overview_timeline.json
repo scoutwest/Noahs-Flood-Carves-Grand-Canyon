@@ -1,9 +1,246 @@
 {
  "main": {
   "ends": "finished",
+  "crest_yr": 2.4,
+  "reservoir_yr": 2.4,
+  "finished_yr": 2.83,
+  "miles": 290.1,
+  "rock_km3": 3372,
+  "rock_percent_at_reservoir": 94.3,
+  "burst_times_settled": true,
+  "burst_day": [
+   11,
+   173,
+   323,
+   486,
+   619,
+   747
+  ],
+  "water_km3": [
+   214484,
+   95406
+  ],
+  "days": {
+   "7": {
+    "miles": 0.7,
+    "km": 1.1,
+    "rock_percent": 0.7,
+    "lakes_burst": 0,
+    "level_m": 2997
+   },
+   "30": {
+    "miles": 5.0,
+    "km": 8.1,
+    "rock_percent": 2.7,
+    "lakes_burst": 1,
+    "level_m": 2985
+   },
+   "90": {
+    "miles": 18.9,
+    "km": 30.5,
+    "rock_percent": 6.8,
+    "lakes_burst": 1,
+    "level_m": 2956
+   },
+   "180": {
+    "miles": 40.8,
+    "km": 65.6,
+    "rock_percent": 14.1,
+    "lakes_burst": 2,
+    "level_m": 2911
+   },
+   "365": {
+    "miles": 85.9,
+    "km": 138.2,
+    "rock_percent": 35.0,
+    "lakes_burst": 3,
+    "level_m": 2818
+   },
+   "548": {
+    "miles": 131.7,
+    "km": 212.0,
+    "rock_percent": 57.7,
+    "lakes_burst": 4,
+    "level_m": 2724
+   },
+   "731": {
+    "miles": 183.1,
+    "km": 294.7,
+    "rock_percent": 77.3,
+    "lakes_burst": 5,
+    "level_m": 2628
+   },
+   "913": {
+    "miles": 237.8,
+    "km": 382.7,
+    "rock_percent": 97.6,
+    "lakes_burst": 6,
+    "level_m": 2529
+   },
+   "1096": {
+    "miles": 290.1,
+    "km": 466.9,
+    "rock_percent": 100.0,
+    "lakes_burst": 6,
+    "level_m": 2425
+   }
+  }
+ },
+ "half step": {
+  "ends": "finished",
+  "crest_yr": 2.4,
+  "reservoir_yr": 2.4,
+  "finished_yr": 2.83,
+  "miles": 290.1,
+  "rock_km3": 3371,
+  "rock_percent_at_reservoir": 94.3,
+  "burst_times_settled": true,
+  "burst_day": [
+   11,
+   173,
+   323,
+   486,
+   619,
+   747
+  ],
+  "water_km3": [
+   214484,
+   95406
+  ],
+  "days": {
+   "7": {
+    "miles": 0.7,
+    "km": 1.1,
+    "rock_percent": 0.7,
+    "lakes_burst": 0
+   },
+   "30": {
+    "miles": 5.0,
+    "km": 8.1,
+    "rock_percent": 2.7,
+    "lakes_burst": 1
+   },
+   "90": {
+    "miles": 18.9,
+    "km": 30.4,
+    "rock_percent": 6.8,
+    "lakes_burst": 1
+   },
+   "180": {
+    "miles": 40.8,
+    "km": 65.6,
+    "rock_percent": 14.1,
+    "lakes_burst": 2
+   },
+   "365": {
+    "miles": 85.8,
+    "km": 138.1,
+    "rock_percent": 35.0,
+    "lakes_burst": 3
+   },
+   "548": {
+    "miles": 131.7,
+    "km": 212.0,
+    "rock_percent": 57.7,
+    "lakes_burst": 4
+   },
+   "731": {
+    "miles": 183.1,
+    "km": 294.7,
+    "rock_percent": 77.3,
+    "lakes_burst": 5
+   },
+   "913": {
+    "miles": 237.9,
+    "km": 382.8,
+    "rock_percent": 97.6,
+    "lakes_burst": 6
+   },
+   "1096": {
+    "miles": 290.1,
+    "km": 466.9,
+    "rock_percent": 100.0,
+    "lakes_burst": 6
+   }
+  }
+ },
+ "no lakes": {
+  "ends": "finished",
+  "crest_yr": 2.51,
+  "reservoir_yr": 2.51,
+  "finished_yr": 2.93,
+  "miles": 290.1,
+  "rock_km3": 3371,
+  "rock_percent_at_reservoir": 94.3,
+  "burst_times_settled": true,
+  "burst_day": [],
+  "water_km3": [
+   214484,
+   95406
+  ],
+  "days": {
+   "7": {
+    "miles": 0.7,
+    "km": 1.1,
+    "rock_percent": 0.7,
+    "lakes_burst": 0
+   },
+   "30": {
+    "miles": 3.8,
+    "km": 6.1,
+    "rock_percent": 2.2,
+    "lakes_burst": 0
+   },
+   "90": {
+    "miles": 16.6,
+    "km": 26.8,
+    "rock_percent": 5.9,
+    "lakes_burst": 0
+   },
+   "180": {
+    "miles": 37.8,
+    "km": 60.8,
+    "rock_percent": 13.0,
+    "lakes_burst": 0
+   },
+   "365": {
+    "miles": 81.2,
+    "km": 130.7,
+    "rock_percent": 31.7,
+    "lakes_burst": 0
+   },
+   "548": {
+    "miles": 123.3,
+    "km": 198.4,
+    "rock_percent": 55.0,
+    "lakes_burst": 0
+   },
+   "731": {
+    "miles": 173.4,
+    "km": 279.1,
+    "rock_percent": 73.5,
+    "lakes_burst": 0
+   },
+   "913": {
+    "miles": 222.4,
+    "km": 357.9,
+    "rock_percent": 93.8,
+    "lakes_burst": 0
+   },
+   "1096": {
+    "miles": 290.1,
+    "km": 466.9,
+    "rock_percent": 100.0,
+    "lakes_burst": 0
+   }
+  }
+ },
+ "clear water": {
+  "ends": "finished",
   "crest_yr": 2.97,
   "reservoir_yr": 2.97,
   "finished_yr": 3.39,
+  "miles": 290.1,
   "rock_km3": 3372,
   "rock_percent_at_reservoir": 94.3,
   "burst_times_settled": true,
@@ -24,211 +261,211 @@
     "miles": 0.5,
     "km": 0.9,
     "rock_percent": 0.6,
-    "lakes_burst": 0,
-    "level_m": 2997
+    "lakes_burst": 0
    },
    "30": {
     "miles": 3.6,
     "km": 5.7,
     "rock_percent": 2.1,
-    "lakes_burst": 1,
-    "level_m": 2985
+    "lakes_burst": 1
    },
    "90": {
     "miles": 13.6,
     "km": 22.0,
     "rock_percent": 5.0,
-    "lakes_burst": 1,
-    "level_m": 2956
+    "lakes_burst": 1
    },
    "180": {
     "miles": 30.7,
     "km": 49.4,
     "rock_percent": 10.6,
-    "lakes_burst": 1,
-    "level_m": 2911
+    "lakes_burst": 1
    },
    "365": {
     "miles": 68.2,
     "km": 109.8,
     "rock_percent": 23.7,
-    "lakes_burst": 2,
-    "level_m": 2818
+    "lakes_burst": 2
    },
    "548": {
     "miles": 101.0,
     "km": 162.5,
     "rock_percent": 45.1,
-    "lakes_burst": 3,
-    "level_m": 2724
+    "lakes_burst": 3
    },
    "731": {
     "miles": 142.5,
     "km": 229.3,
     "rock_percent": 61.7,
-    "lakes_burst": 4,
-    "level_m": 2628
+    "lakes_burst": 4
    },
    "913": {
     "miles": 184.3,
     "km": 296.6,
     "rock_percent": 77.8,
-    "lakes_burst": 5,
-    "level_m": 2529
+    "lakes_burst": 5
    },
    "1096": {
     "miles": 227.5,
     "km": 366.2,
     "rock_percent": 95.7,
-    "lakes_burst": 6,
-    "level_m": 2425
-   }
-  }
- },
- "half step": {
-  "ends": "finished",
-  "crest_yr": 2.97,
-  "reservoir_yr": 2.97,
-  "finished_yr": 3.39,
-  "rock_km3": 3371,
-  "rock_percent_at_reservoir": 94.3,
-  "burst_times_settled": true,
-  "burst_day": [
-   14,
-   219,
-   405,
-   608,
-   770,
-   927
-  ],
-  "water_km3": [
-   214484,
-   95406
-  ],
-  "days": {
-   "7": {
-    "miles": 0.5,
-    "km": 0.9,
-    "rock_percent": 0.6,
-    "lakes_burst": 0
-   },
-   "30": {
-    "miles": 3.6,
-    "km": 5.9,
-    "rock_percent": 2.2,
-    "lakes_burst": 1
-   },
-   "90": {
-    "miles": 13.8,
-    "km": 22.2,
-    "rock_percent": 5.0,
-    "lakes_burst": 1
-   },
-   "180": {
-    "miles": 30.8,
-    "km": 49.5,
-    "rock_percent": 10.7,
-    "lakes_burst": 1
-   },
-   "365": {
-    "miles": 68.3,
-    "km": 109.9,
-    "rock_percent": 23.8,
-    "lakes_burst": 2
-   },
-   "548": {
-    "miles": 101.1,
-    "km": 162.7,
-    "rock_percent": 45.1,
-    "lakes_burst": 3
-   },
-   "731": {
-    "miles": 142.6,
-    "km": 229.5,
-    "rock_percent": 61.8,
-    "lakes_burst": 4
-   },
-   "913": {
-    "miles": 184.4,
-    "km": 296.8,
-    "rock_percent": 77.8,
-    "lakes_burst": 5
-   },
-   "1096": {
-    "miles": 227.8,
-    "km": 366.6,
-    "rock_percent": 95.7,
     "lakes_burst": 6
    }
   }
  },
- "no lakes": {
+ "mud 20 percent": {
   "ends": "finished",
-  "crest_yr": 3.09,
-  "reservoir_yr": 3.09,
-  "finished_yr": 3.49,
-  "rock_km3": 3371,
+  "crest_yr": 1.98,
+  "reservoir_yr": 1.98,
+  "finished_yr": 2.38,
+  "miles": 290.1,
+  "rock_km3": 3372,
   "rock_percent_at_reservoir": 94.3,
   "burst_times_settled": true,
-  "burst_day": [],
+  "burst_day": [
+   8,
+   140,
+   264,
+   399,
+   510,
+   617
+  ],
   "water_km3": [
    214484,
    95406
   ],
   "days": {
    "7": {
-    "miles": 0.5,
-    "km": 0.9,
-    "rock_percent": 0.6,
+    "miles": 0.9,
+    "km": 1.5,
+    "rock_percent": 0.8,
     "lakes_burst": 0
    },
    "30": {
-    "miles": 2.7,
-    "km": 4.4,
-    "rock_percent": 1.8,
-    "lakes_burst": 0
+    "miles": 6.6,
+    "km": 10.7,
+    "rock_percent": 3.4,
+    "lakes_burst": 1
    },
    "90": {
-    "miles": 11.6,
-    "km": 18.6,
-    "rock_percent": 4.5,
-    "lakes_burst": 0
+    "miles": 23.9,
+    "km": 38.5,
+    "rock_percent": 8.5,
+    "lakes_burst": 1
    },
    "180": {
-    "miles": 28.8,
-    "km": 46.3,
-    "rock_percent": 10.1,
-    "lakes_burst": 0
+    "miles": 52.5,
+    "km": 84.5,
+    "rock_percent": 17.4,
+    "lakes_burst": 2
    },
    "365": {
-    "miles": 65.1,
-    "km": 104.7,
-    "rock_percent": 22.2,
-    "lakes_burst": 0
+    "miles": 103.0,
+    "km": 165.8,
+    "rock_percent": 46.2,
+    "lakes_burst": 3
    },
    "548": {
-    "miles": 97.0,
-    "km": 156.2,
-    "rock_percent": 42.1,
-    "lakes_burst": 0
+    "miles": 165.0,
+    "km": 265.5,
+    "rock_percent": 70.9,
+    "lakes_burst": 5
    },
    "731": {
-    "miles": 135.8,
-    "km": 218.5,
-    "rock_percent": 58.9,
-    "lakes_burst": 0
+    "miles": 226.2,
+    "km": 364.0,
+    "rock_percent": 95.3,
+    "lakes_burst": 6
    },
    "913": {
-    "miles": 176.2,
-    "km": 283.6,
-    "rock_percent": 74.5,
-    "lakes_burst": 0
+    "miles": 290.1,
+    "km": 466.9,
+    "rock_percent": 100.0,
+    "lakes_burst": 6
    },
    "1096": {
-    "miles": 216.2,
-    "km": 348.0,
-    "rock_percent": 91.7,
+    "miles": 290.1,
+    "km": 466.9,
+    "rock_percent": 100.0,
+    "lakes_burst": 6
+   }
+  }
+ },
+ "ordinary rock": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "reservoir_yr": null,
+  "finished_yr": null,
+  "miles": 161.5,
+  "rock_km3": 2359,
+  "rock_percent_at_reservoir": 94.3,
+  "burst_times_settled": true,
+  "burst_day": [
+   29,
+   383,
+   678,
+   1016,
+   1253,
+   1317
+  ],
+  "water_km3": [
+   214484,
+   95406
+  ],
+  "days": {
+   "7": {
+    "miles": 0.2,
+    "km": 0.4,
+    "rock_percent": 0.4,
     "lakes_burst": 0
+   },
+   "30": {
+    "miles": 1.2,
+    "km": 1.9,
+    "rock_percent": 1.0,
+    "lakes_burst": 1
+   },
+   "90": {
+    "miles": 5.3,
+    "km": 8.5,
+    "rock_percent": 2.9,
+    "lakes_burst": 1
+   },
+   "180": {
+    "miles": 14.7,
+    "km": 23.6,
+    "rock_percent": 5.3,
+    "lakes_burst": 1
+   },
+   "365": {
+    "miles": 36.2,
+    "km": 58.3,
+    "rock_percent": 12.5,
+    "lakes_burst": 1
+   },
+   "548": {
+    "miles": 60.5,
+    "km": 97.3,
+    "rock_percent": 20.3,
+    "lakes_burst": 2
+   },
+   "731": {
+    "miles": 82.0,
+    "km": 132.0,
+    "rock_percent": 32.3,
+    "lakes_burst": 3
+   },
+   "913": {
+    "miles": 100.2,
+    "km": 161.2,
+    "rock_percent": 44.5,
+    "lakes_burst": 3
+   },
+   "1096": {
+    "miles": 127.1,
+    "km": 204.6,
+    "rock_percent": 56.2,
+    "lakes_burst": 4
    }
   }
  }

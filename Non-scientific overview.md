@@ -1,6 +1,6 @@
 # Noah's Flood: How It Could Have Carved the Grand Canyon
 
-**A plain-language overview: a plugged reservoir, a backward waterfall and a flood of three to four years**
+**A plain-language overview: a plugged reservoir, a backward waterfall and a muddy flood of about three years**
 
 **Author:** Ray White  
 **Contact:** strdtime@outlook.com  
@@ -14,7 +14,7 @@
 
 The Grand Canyon is about 446 kilometers (277 miles) long and 1.6 kilometers (1 mile) deep. Most geologists say the Colorado River took millions of years to carve it.
 
-**Could it have happened in about three to four years?** This idea starts with the Bible's account of the Flood. When the Flood ended, a huge amount of water had to run off the land. **Sand, logs, brush and mud plugged the low gaps around the high country and trapped that water in a giant reservoir. It had one way out, and it carved the canyon as it left.** The reservoir covered about 329,000 square kilometers (127,000 square miles) and averaged about 0.9 kilometers deep (3,000 feet).
+**Could it have happened in about three years?** This idea starts with the Bible's account of the Flood. When the Flood ended, a huge amount of water had to run off the land. **Sand, logs, brush and mud plugged the low gaps around the high country and trapped that water in a giant reservoir. It had one way out, and it carved the canyon as it left.** That water was thick with mud, and the mud helped it cut. The reservoir covered about 329,000 square kilometers (127,000 square miles) and averaged about 0.9 kilometers deep (3,000 feet).
 
 Think of a bathtub with several drains. Plug all but one, and all the water has to go down that one drain.
 
@@ -43,6 +43,8 @@ With the gaps plugged, the water could not run off. It stood about 3,000 meters 
 
 The only way out was over the high ground in northern Arizona, where the canyon is today. Water spilled west through that one gap, ran down the path of the future canyon and poured over the cliffs at the far end. **This steady spill from the reservoir is what drove the carving, from the very first day.**
 
+**The water was muddy.** The Flood had ground up rock and soil on a huge scale, and much of it was still in the water. In our model, about one-tenth of what poured out was fine mud. That matters, because muddy water cuts faster than clear water, as Part 3 explains.
+
 **All of this was Flood water. No unusual rain was needed.** There was about 300,000 cubic kilometers (72,000 cubic miles) of it, enough to fill Lake Superior about 25 times. Two things may have added a little:
 
 - **Small dams upstream.** Thousands of little log-and-mud dams held back water of their own, and let it go as they leaked and broke.
@@ -58,7 +60,9 @@ How fast can a waterfall move? It depends on the flood. In ordinary times a big 
 
 Then the flood has to carry those blocks away. **That is what sets the speed.** The blocks bang together as they roll, and grind down to sand and mud. The steep rapids do most of this work.
 
-To finish in four years, the waterfall had to carve an average of **about 320 meters (1,050 feet) of new canyon every day**.
+**Mud gives the flood a helping hand.** Mud is heavier than water, so boulders weigh less in it and are easier to push. With one-tenth mud, the model's flood moves about 1.4 times as many boulders. With one-fifth, it moves about twice as many. The mud does not slow the water down. It makes the same water do more work, so the canyon is finished about seven months sooner than with clear water.
+
+To finish in under three years, the waterfall had to carve an average of **about 450 meters (1,480 feet) of new canyon every day**.
 
 What about the thickest layers of rock, the ones that make the canyon's tallest cliffs? They look solid, but they are full of cracks, mostly 0.3 to 1 meter (1 to 3 feet) apart. The rapids alone could not pull them apart. **The smaller falls could**, because falling water hits much harder. The flood in Texas in 2002 broke its rock the same way.
 
@@ -88,7 +92,7 @@ Here is the same chain from above, halfway through the carving. The waterfall un
 
 ## The carving, step by step
 
-The Flood dates come from Genesis 7 and 8. The times after that come from one run of our computer model, with six lakes in the chain, rock that breaks into small blocks, and a reservoir that drains at a steady rate.
+The Flood dates come from Genesis 7 and 8. The times after that come from one run of our computer model, with one-tenth mud in the water, six lakes in the chain, rock that breaks into small blocks, and a reservoir that drains at a steady rate.
 
 **Who did the carving?**
 
@@ -103,18 +107,17 @@ The Flood dates come from Genesis 7 and 8. The times after that come from one ru
 |---|---|---:|---|
 | **Flood Days 1-150** | None | 0% | Water covers the land. There is no canyon and no reservoir yet. |
 | **Flood Days 151-371** | None | 0% | The water runs off to the west. Trees, sand, brush and mud plug the low gaps, and the reservoir is trapped. |
-| **Day 1 of the cut** | None yet | 0% | The reservoir is full, about 3,000 meters (9,800 feet) above the sea. It spills west through its one open gap, and water pours over the western cliffs. |
-| **Day 7** | 0.9 km (half a mile) | Under 1% | The waterfall starts to back up. The reservoir's level has hardly changed. |
-| **Day 30** | 6 km (4 miles) | 2% | The first lake has burst, about two weeks in. |
-| **Day 90** (3 months) | 22 km (14 miles) | 5% | The reservoir keeps the falls running. It has dropped about 45 meters (150 feet). |
-| **Day 180** (6 months) | 49 km (31 miles) | 11% | The waterfall is closing in on the second lake. |
-| **Year 1** | 110 km (68 miles) | 24% | Two lakes have burst. The reservoir has dropped about 180 meters (600 feet). The plugs must hold. |
-| **Year 1½** | 163 km (101 miles) | 45% | Three lakes have burst. The waterfall is cutting through some of the biggest parts of the canyon. |
-| **Year 2** | 229 km (142 miles) | 62% | Four lakes have burst. The reservoir has dropped about 370 meters (1,200 feet). |
-| **Year 2½** | 297 km (184 miles) | 78% | Five lakes have burst. |
-| **Just before Year 3** | 360 km (223 miles) | 94% | The last lake in the chain has burst. The waterfall cuts through the high ground, and the reservoir breaks out. Its level drops fast. The plugs break too, and the rushing water carries their sand away. |
-| **About Year 3½** | 467 km (290 miles) | 100% | The last of the reservoir cuts Marble Canyon up to Lees Ferry. **The carving is done.** Hopi Lake, the last low pool, drains away. |
-| **The years that follow** | 467 km (290 miles) | The main cut is done | The flow shrinks to an ordinary river, the Colorado. Rocks fall, walls crumble and side canyons grow. Only scattered hills are left of the plugs. The Little Colorado River crosses the old lake bed. |
+| **Day 1 of the cut** | None yet | 0% | The reservoir is full of muddy water, about 3,000 meters (9,800 feet) above the sea. It spills west through its one open gap, and pours over the western cliffs. |
+| **Day 7** | 1.1 km (0.7 miles) | Under 1% | The waterfall starts to back up. The reservoir's level has hardly changed. |
+| **Day 30** | 8 km (5 miles) | 3% | The first lake has burst, about 11 days in. |
+| **Day 90** (3 months) | 31 km (19 miles) | 7% | The reservoir keeps the falls running. It has dropped about 45 meters (150 feet). |
+| **Day 180** (6 months) | 66 km (41 miles) | 14% | The second lake has just burst. |
+| **Year 1** | 138 km (86 miles) | 35% | Three lakes have burst. The reservoir has dropped about 180 meters (600 feet). The plugs must hold. |
+| **Year 1½** | 212 km (132 miles) | 58% | Four lakes have burst. The waterfall has cut through some of the biggest parts of the canyon. |
+| **Year 2** | 295 km (183 miles) | 77% | Five lakes have burst. The reservoir has dropped about 370 meters (1,200 feet). |
+| **About Year 2½** | 360 km (223 miles) | 94% | The last lake in the chain has burst. The waterfall cuts through the high ground, and the reservoir breaks out. Its level drops fast. The plugs break too, and the rushing water carries their sand away. |
+| **Just before Year 3** | 467 km (290 miles) | 100% | The last of the reservoir cuts Marble Canyon up to Lees Ferry. **The carving is done.** Hopi Lake, the last low pool, drains away. |
+| **The years that follow** | 467 km (290 miles) | The main cut is done | The mud settles out, and the flow shrinks to an ordinary river, the Colorado. Rocks fall, walls crumble and side canyons grow. Only scattered hills are left of the plugs. The Little Colorado River crosses the old lake bed. |
 | **Today** | 467 km (290 miles) | The main cut is done | The river is still at work, but very slowly. The land is high desert. |
 
 ## Has anything like this ever happened?
@@ -139,25 +142,27 @@ All of these are estimates or model results, not measurements.
 - **Plugged rim:** about 2,700 kilometers (1,700 miles), with the tallest plug about 1,250 meters (4,100 feet) high.
 - **Reservoir:** about 329,000 square kilometers (127,000 square miles).
 - **Water in all:** about 300,000 cubic kilometers (72,000 cubic miles).
+- **Mud in the water:** about 31,000 cubic kilometers (7,400 cubic miles) of fine grains, enough to cover the whole basin 85 meters (280 feet) deep.
 - **Deepest water:** more than 1 kilometer (over 3,200 feet).
-- **Flow:** about 2.4 million cubic meters (84 million cubic feet) every second over four years, roughly eleven Amazon Rivers.
+- **Flow:** about 2 million cubic meters (72 million cubic feet) every second, on average, roughly nine Amazon Rivers.
 - **Length of the canyon:** 446 kilometers (277 miles), or 467 (290) with the cut up to Lees Ferry.
-- **Canyon carved each day:** about 320 meters (1,050 feet) of new length, on average, to finish in four years.
+- **Canyon carved each day:** about 450 meters (1,480 feet) of new length, on average.
 - **Rock removed:** about 3,400 cubic kilometers (810 cubic miles).
-- **Rock removed each day:** about 2.3 cubic kilometers (0.6 cubic miles), the size of about 900 Great Pyramids.
+- **Rock removed each day:** about 3.3 cubic kilometers (0.8 cubic miles), the size of about 1,250 Great Pyramids.
 - **Noise near the falls:** 110 decibels or more, as loud as a rock concert.
 
 ## What could prove it wrong
 
-- **Slow release:** nothing found so far lets the water out slowly enough.
-- **The plugs:** some were twice as tall as any natural dam known, and all had to hold for about three years.
-- **Easily broken rock:** the rock must break up and grind down quickly; with average rock, the carving stops about halfway.
+- **Slow release:** mud eases this, but something must still keep the gap from washing open too wide.
+- **Mud:** it had to stay mixed in for years; known floods this muddy last hours to days.
+- **The plugs:** some were twice as tall as any natural dam known, and all had to hold for about two and a half years.
+- **Easily broken rock:** the rock must break up and grind down quickly; with average rock, the carving stops a little past halfway.
 - **Cutting speed:** small floods in Spain and Kansas cut about ten times slower than our model.
 - **Hard bottom rock:** if it cut slowly, a 119-kilometer (74-mile) ledge would be left behind.
 
 ## In one sentence
 
-Sand, logs, brush and mud trapped the Flood's water in a giant reservoir; it spilled west over the cliffs, and in about three to four years that water drove a waterfall back through a chain of bursting lakes, until it reached the reservoir and let the last of the water go.
+Sand, logs, brush and mud trapped the Flood's muddy water in a giant reservoir; it spilled west over the cliffs, and in about three years that water drove a waterfall back through a chain of bursting lakes, until it reached the reservoir and let the last of the water go.
 
 *Again, this idea is speculative and unverified. It is offered as an idea to explore, not as established fact.*
 
