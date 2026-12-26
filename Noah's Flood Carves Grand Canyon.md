@@ -37,7 +37,7 @@ One answer has been tested in full, a narrow outlet at the Kaibab with water at 
 |---|---|---|
 | **1. Slow release** (main) | What let the water out slowly enough? | **Eased, still open.** Small dams that let go from Year 2 finish the cut with an outlet up to 400 m wide, but only if something holds that width (8.22). With the plug walls the terrain gives, it still fails (8.23, 8.24). A high rock sill does not help (8.25), nor do many outlets (8.26) |
 | **2. The dams** | How high can they grow, and would they hold 3-4 years? | **Open.** Water at 3,000 m needs dams up to about 1,250 m, twice the tallest natural dam known (8.15) |
-| **3. Easily broken rock** | Does it work without all three helpful rock inputs? | **Weakened.** Fast grinding alone is enough, but only with the outlet held at 50 m (8.23) |
+| **3. Easily broken rock** | Does it work without all three helpful rock inputs? | **Weakened.** Fast grinding alone is enough, but only with the outlet held at 50 m (8.23). Limestone still soft from the Flood would also do it, at 50-100 m, but the evidence found leans against that (notebook, 11AT) |
 | **4. Cutting pace** | Would the falls keep up their speed for years? | **Weakened, not solved.** At half our pace it fails (8.8, 8.23) |
 | **5. Hard bottom rock** | Would the flood clear the basement ledge in time? | **Open.** If all 74 miles cut slowly, a ledge is left (8.8, 8.23) |
 
@@ -1070,6 +1070,13 @@ Code: `python -m model.overview_timeline` (about 80 s). Results: `data/dem/overv
 - World tree count (5 trillion) and brush (0.2 km3): from the user. Wood per tree (0.18 m3), density and friction of mud: assumed.
 - Usoi dam: about 50 m between lake and lowest crest, never overtopped, water leaving by springs (USGS); height 620 m in a University of Rome paper, 567 m in Wikipedia. Its long-term stability is debated. **Search summaries only.** https://pubs.usgs.gov/publication/70206242
 - Creep ratios for seepage under dams (Bligh 1910, Lane 1935): formulas from a US Army Corps of Engineers manual, **search summary only,** https://usace-rmc.github.io/RMC-Software-Documentation/docs/toolbox-technical-manuals/internal-erosion-suite/backward-erosion-piping-progression/v1.0/creep-ratios The values 18 and 8.5 for fine sand are **from memory, to verify.**
+
+- Reches 1978, structure of the Palisades Creek branch of the East Kaibab Monocline, GSA Memoir 151. **Limestone passages read.** http://earthquakes.ou.edu/reches/Publications/Reches_monoclines_part%20I.PDF
+- Fractures in the Redwall and Supai, Hualapai Reservation, USGS Open-File Report 89-463. **Key passages read.** https://pubs.usgs.gov/of/1989/0463/report.pdf
+- "Folded, not fractured," Answers in Genesis. **Fold passages read.** https://answersingenesis.org/articles/am/v4/n2/folded-not-fractured
+- Calcite cement grown in loose sand, *PLOS ONE*, 2024. **Abstract and methods read in part.** https://doi.org/10.1371/journal.pone.0312479
+- "How to Make a Rock in 150 Days," Turks and Caicos beach sand. **Abstract read.** https://par.nsf.gov/servlets/purl/10584949
+- Grammer et al. 1993, cement growth in the Bahamas and Belize, *J. Sedimentary Petrology* 63:5. **Abstract read.** https://www.osti.gov/biblio/5950146
 
 **Earlier list, to be verified before use:**
 

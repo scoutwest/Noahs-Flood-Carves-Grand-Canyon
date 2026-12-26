@@ -20,6 +20,7 @@ Companion to [Noah's Flood Carves Grand Canyon](<../Noah's Flood Carves Grand Ca
 | Canyonlands lake cascade | 11H | Cannot lift Hopi Lake above its own outlet | A higher outlet for the Canyonlands basin |
 | Southern col to Havasu route | 14, 11S | Skips the eastern canyon | Telegraph Flat closed above about 1,978 m |
 | Soft or gouge-weak rock | 11D, 11F, 11J | Not needed; weak rock could not hold a lake | Formation tests showing the rock was unlithified |
+| Limestone still soft when the canyon was cut | 11AT | Would ease blocker 3, but the evidence found leans against it | Thin sections from the Kaibab or Redwall bends showing the cement formed after the folding |
 | Cavitation | 11Q | Suppressed in deep flow | Field signs of cavitation in the canyon |
 | Debris abrasion | 11Q | Minor beside plucking in jointed rock. The debris idea itself survives: **grinding of boulders** is now central | Fluted, potholed walls through the full height |
 | Cutting downstream from the lake | 11B-11P | Waterfalls retreat upstream | None known. Code: `model/phase2_knickpoint.py` |
@@ -3606,6 +3607,68 @@ Ray's answers were saved deep in Section 8 while the blocker list kept its old w
 - Each open question appears in one list, once.
 - Every link and section reference works (check them with a script).
 - Ray gets a short summary: what moved, what was corrected, the buried answers found, and anything that needs a decision.
+
+## 11AT. Was the limestone still soft when the canyon was cut? (Ray's question, 2026-12-26)
+
+**The idea (Ray).** The layers were only months old, so they were still somewhat soft. Would that ease blocker 3, easily broken rock?
+
+**Sandstone is already counted.** About 64 percent of the rock in the model breaks down to sand and mud. The other 36 percent, mostly limestone, makes boulders. So the question is whether the *limestone* was soft.
+
+### The test
+
+Code: `model/soft_rock.py`. Results: `data/dem/soft_rock.json`. It is 8.23's model, unchanged: water at 3,000 m, no lakes. Only the share of rock that makes boulders is changed; block size and grinding stay at their middle values. No pass/fail rules were fixed beforehand, so this is a what-if, not a verdict. A distance means the cut stopped there; the full job is 290 miles.
+
+| Rock that makes boulders | Outlet held at 50 m | 100 m | 200 m | 400 m | Loose plug walls, which the terrain gives |
+|---|---|---|---|---|---|
+| 36 percent (used now) | 143 mi | 143 mi | 141 mi | 136 mi | 62 mi |
+| 25 percent | 192 mi | 190 mi | 185 mi | 174 mi | not run |
+| 10 percent | 1.6 yr | 1.5 yr | 286 mi | 280 mi | 142 mi |
+| 5 percent | 1.1 yr | 1.1 yr | 288 mi | 281 mi | 171 mi |
+| 2 percent | 0.9 yr | 0.9 yr | just short of 290 mi | 282 mi | 191 mi |
+| *All three helpful inputs (comparison)* | 1.8 yr | 289 mi | 285 mi | 282 mi | 141 mi |
+
+| With 5 percent boulders, and | Outlet held at 50-400 m | Loose plug walls |
+|---|---|---|
+| Grinding of 5 percent per km | 1.0 yr at 50 and 100 m; 288 and 281 mi at 200 and 400 | 188 mi |
+| Half our pace | 178-219 mi | not run |
+| Double our pace (no evidence for it) | 0.3-0.4 yr | 249 mi |
+| 74 slow basement miles at 0.05 | 242-289 mi | not run |
+
+- **Blocker 3:** if only about 10 percent of the rock made boulders, that alone would replace all three helpful inputs.
+- **Blocker 1 is not helped.** Every case with loose plug walls fails. The Kaibab crest is also cut sooner: 0.7 years at 5 percent, against 1.1 with helpful rock (100 m outlet).
+- **Blockers 4 and 5 remain.** Half our pace fails, and so does a slow basement.
+- **Not checked:** whether soft walls could stand as cliffs.
+
+### The evidence
+
+**For soft layers**
+- Snelling's thin sections (samples collected August 2017; papers 2023 and 2024) lead him to conclude that the Tapeats, Bright Angel and Muav were folded before they were cemented. He gives no time for how long they stayed soft after that. "Not metamorphosed" is not the argument: ordinary hard sandstone is not metamorphosed either.
+- Answers in Genesis says the Muav and Redwall bend along Kwagunt Creek without breaking. Photos, not thin sections.
+
+**Against**
+
+| Limestone | Reches 1978, East Kaibab Monocline (mostly its Palisades Creek branch) | Reading |
+|---|---|---|
+| Redwall | Many close fractures, some with slip marks. It deformed "mainly by slip along small faults and fractures, rather than by buckling and bending" | Acted like hard rock |
+| Muav | Strain marks (twins) in the calcite, cement included, and more of them near the bend | The cement was probably there before the bending. **Our reading, not his words.** It conflicts with Snelling's result at another fold, Matkatamiba |
+| Kaibab | 10 samples from nearby bends: 5 with only a few twinned grains, 3 usable, 2 with no calcite | Unclear. The bend is gentle (18 degrees at most), so few marks are expected either way |
+
+- A USGS report (Open-File Report 89-463) found two fracture sets in the Redwall that do not continue into the Supai above. It puts the Redwall's hardening, cracking and caves before or during the time the Surprise Canyon beds were laid down, under the Supai.
+- **No thin-section study was found that shows the Kaibab or Redwall was soft when bent.**
+
+**How fast does limestone harden?**
+
+| Setting | Time |
+|---|---|
+| Lab sand, water pumped through (PLOS ONE, 2024) | 35-58 days for 10-23 percent calcite cement |
+| Beach sand, Turks and Caicos | 5 months to begin turning to rock |
+| Steep reef slopes, Bahamas and Belize (Grammer et al. 1993) | Cement grew 8-10 mm per 100 years |
+
+These are thin or well-flushed deposits; no rate was found for a bed 180 m thick. It cuts both ways: cement can form within months, so the limestone could have been hard before the cutting began.
+
+**Conclusion.** Soft limestone would ease blocker 3, but the evidence found leans against it. **Blocker 3 stays at "Weakened".** What would change this: thin sections from the Kaibab or Redwall bends showing the cement formed after the folding.
+
+---
 
 ## 14. Gate Log
 
