@@ -138,9 +138,18 @@ Mud does ease it: in clear water ordinary rock stops at 145 miles even with the 
 **Loowit and Step canyons** (updated 2026-12-26 with the USGS geologic map, OFR 92-563 text and I-2463 map)
 - **The claim.** Answers in Genesis: a mudflow on 19 May 1982 cut Loowit Canyon more than 100 feet deep through "hard basalt bedrock". A creationist visitor packet: both canyons were cut in the five months after the 1980 eruption, through 100 feet of solid rock. The two dates disagree.
 - **Confirmed: Loowit Canyon has solid rock walls.** At Loowit Falls the map shows basalt and basaltic andesite lava (up to 60 m thick) over a dacite dome (115 m exposed). The base map is from 1986. The cliff at the falls is roughly 50 m or more (our reading of the contours by eye).
-- **The rock is cracked, which makes it a closer match, not a worse one** (Ray's point). USGS calls the dome "highly fractured". That is likely the same thing as part of our "easily broken rock", in another observer's words. USGS also calls the Kaibab Limestone "highly fractured" over much of the Coconino Plateau (SIR 2005-5222).
-  - **What it matches:** small blocks (0.3 m), one of our three helpful rock inputs. It says nothing about the other two: fast grinding (5 percent per km) and less boulder-forming rock (a quarter).
-  - **What is not known:** crack spacing at Loowit. The words alone do not give a block size, and the volcano's older units are also "highly shattered", which may be more broken than the canyon's limestone.
+- **The rock is cracked, but much more finely than the canyon's limestone** (crack spacing looked up 2026-12-26, after Ray suggested "highly fractured" and "easily broken rock" are the same thing). Same kind of property, different size:
+
+| Rock | Crack spacing | Source |
+|---|---|---|
+| Kaibab-Toroweap, Redwall and Muav, 19 outcrops | 15 at 0.3-1 m; 2 tighter (both Muav); 2 wider | Bursztyn 2015, Table 1C (spacing classes) |
+| Redwall, western canyon, main crack sets | About 0.1-0.7 m where well developed; up to several meters where not | Roller 1987, 1989 |
+| Mount St. Helens older domes | "typically shattered into sub-decimeter blocks": **under 0.1 m** | Reid et al. 2010, citing Hausback 2000 |
+| Lava flows at Loowit Falls | **None found** | |
+
+  - **For the model:** the canyon numbers fit our middle block size (0.65 m) best. The helpful 0.3 m is at the tight edge: possible in places, not typical. That input is not confirmed.
+  - **For Loowit:** its dome rock is probably at least 3 times more finely broken than typical canyon limestone, so fast cutting there would say little about limestone. The lava flows are the better comparison, if their spacing is ever measured.
+  - **Limits:** the "sub-decimeter" sentence covers the older domes as a group, "mostly of Pine Creek age". Loowit dome is mapped as older (Smith Creek?) and described only as "highly fractured". Much of the shattering came before 1980. Canyon outcrops are weathered, so buried rock may be less cracked.
 - **Step Canyon is mixed.** Its lower walls are lava and breccia over old avalanche debris the report calls "unconsolidated".
 - **Not shown: that mudflows cut the rock.** USGS gives two causes for the exposures: the 1980 landslide and blast, and later stream erosion. It does not say how much each did.
 - **An older valley was there.** Old mudflow and stream deposits up to 30 m thick fill "paleovalleys incised into lavas" around Loowit Creek, so part of the canyon may be an old valley cleaned out.

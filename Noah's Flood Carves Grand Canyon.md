@@ -365,6 +365,8 @@ So even the best corner needs about 12 times the largest lake in the literature 
 | Kaibab-Toroweap | 5 of 6 (one over 3 m) | |
 | Supai, Tapeats, basement | 38 of 39 | |
 
+**What this says about block size.** Of 19 limestone outcrops, 15 have cracks 0.3-1 m apart, 2 are tighter and 2 wider. In the western canyon the Redwall's main crack sets are about 0.1-0.7 m apart where well developed, and up to several meters where not (Roller 1987, 1989). This supports our middle block (0.65 m). The helpful 0.3 m is at the tight edge, so that part of blocker 3 is not confirmed.
+
 **It breaks at falls, where the power is concentrated**, as at Canyon Lake Gorge, whose average slope was also too weak:
 
 | | Power on the average slope | Power at a fall | Threshold |
@@ -999,7 +1001,7 @@ Rules, fixed first, and full results: [Mud test](<notes/Mud test - rules and res
 - **Other blockers.** Blocker 3 is eased but stays. With 20 percent mud, ordinary rock finishes at outlets held at 200 and 400 m (2.2 and 3.2 years), if the small dams are muddy too. With clear water in them it stops at 290 (just short) and 283 miles, and at 800 m it fails either way. Fast grinding alone finishes up to 400 m. Blockers 4 and 5 stay. Blocker 2 is slightly worse, since mud pushes harder on the dams.
 - **What it asks for.** About 31,000-62,000 km3 of fine grains, 85-170 m over the whole basin, kept mixed for months to years. **OUT-OF-RANGE:** flows this muddy are known for hours to days (11E).
 - **Limit.** The formulas were made for clear water, and no gorge cut by muddy water has been checked against them.
-- **Real cases** ([details](<notes/Mud test - rules and results.md>)). In the Höllental gorge a one-hour muddy flood broke blocks off hard limestone walls, at a small fraction of our power threshold, but took only 3.4 mm on average. The Toutle canyon of 1982 was cut in loose debris, not rock. Loowit Canyon at Mount St. Helens does have lava walls, but how much of it mudflows cut is unknown. USGS calls its dome rock "highly fractured", likely the same thing as the small-block part of our "easily broken rock" (blocker 3); crack spacing there is not measured. The Yellow River has carried 34-35 percent mud, so 10-20 percent is a real concentration; holding it for months or years is not.
+- **Real cases** ([details](<notes/Mud test - rules and results.md>)). In the Höllental gorge a one-hour muddy flood broke blocks off hard limestone walls, at a small fraction of our power threshold, but took only 3.4 mm on average. The Toutle canyon of 1982 was cut in loose debris, not rock. Loowit Canyon at Mount St. Helens does have lava walls, but how much of it mudflows cut is unknown. The older domes there are shattered into blocks under 0.1 m, far finer than the canyon limestone's usual 0.3-1 m, so the dome is a weak match. No spacing was found for its lava flows. The Yellow River has carried 34-35 percent mud, so 10-20 percent is a real concentration; holding it for months or years is not.
 
 ## 11. References
 
@@ -1118,6 +1120,7 @@ Rules, fixed first, and full results: [Mud test](<notes/Mud test - rules and res
 - Stammberger, Jacobs & Krautblatter 2024, "Hyperconcentrated flows shape bedrock channels". **Read.** https://doi.org/10.1038/s43247-024-01353-3
 - Cook, Hovius & Suppe 2010, Da'an River gorge. **Abstract read.** https://meetingorganizer.copernicus.org/EGU2010/EGU2010-6546-1.pdf Rock strength from a 2024 paper on the same rivers: https://esurf.copernicus.org/articles/12/1329/2024/
 - Zeng & Zhou 1989, Yellow River sediment. **First pages read.** https://iahs.info/uploads/dms/iahs_184_0123.pdf
+- Reid, Keith, Kayen, Iverson, Iverson & Brien 2010, shattered dome rock at Mount St. Helens. **Relevant passages read.** https://doi.org/10.1007/s00445-010-0377-4
 - Hausback 1992 and 2000, geologic map of the Sasquatch Steps, Mount St. Helens. **Text and map read.** https://pubs.usgs.gov/of/1992/0563/report.pdf and https://pubs.usgs.gov/imap/2463/pdf/i2463.pdf
 - USGS SIR 2020-5027, Spirit Lake blockage. **Relevant sections and maps read.** https://pubs.usgs.gov/sir/2020/5027/sir20205027.pdf
 - Loowit and Step canyon claims: https://answersingenesis.org/geology/four-lessons-mount-st-helens-eruption/ and https://www.creationism.org/sthelens/MSH1b_7wonders.htm **Relevant passages read. Rock walls confirmed at Loowit; cutting by mudflow not confirmed.**

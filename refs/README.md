@@ -17,7 +17,7 @@
 | circ850b.pdf | USGS Circular 850-B, Mount St. Helens mudflows |
 | toutle_wri83_4197.pdf | USGS WRI 83-4197, Toutle River |
 | The Colorado Plateau as a Virtual Laboratory for Mobile Games for.pdf | Bursztyn 2015, Utah State University dissertation, rock strength (App. D); https://digitalcommons.usu.edu/etd/4449/ |
-| (not kept; public at pubs.usgs.gov/of/1989/0463) | Roller 1989, USGS Open-File Report 89-463, joints in the Redwall |
+| roller1989_ofr89-463.pdf, roller1987_ofr87-359.pdf | Roller 1989 and 1987, USGS Open-File Reports 89-463 and 87-359, joints in the Redwall |
 | (not kept; links in the main document, Section 11) | Gili et al. 2016; House et al. 2008; Howard et al. 2013; Crow et al., Lava Dams |
 | review_dec2026/ | Anton et al. 2015 (Ricobayo gorge); Lamb & Fonstad 2010; Lamb et al. 2008, 2014; Dorsey 2010; Dorsey & Lazear 2011 poster; Pells et al. (Copeton Dam spillway); UC Davis chapter on Grand Canyon lava dams. Links in the main document, Section 11 |
 | basement/ | USGS joint data release (2025) and digital maps I-2688, I-2766, SIM 2900; Water-Supply Paper 556; Professional Papers 98-I and 1909; Bulletin 549; NASA report 19690023421 (Hodgson's joint diagram); Middle Granite Gorge map (2026). Links in the main document, Section 11 |
@@ -25,4 +25,4 @@
 | floods/ | Lehnigk et al. 2024 (two papers); Waitt et al. 2021 field guide; Balbas et al. 2017; Lapotre et al. 2016 |
 | abrasion/ | Lamb et al. 2008 (suspended load); Mueller-Hagmann et al. 2020 (sediment tunnels); Hartshorn et al. 2002 (LiWu River); Lamb & Dietrich 2009; Scheingross et al. 2014, 2017; Turowski et al. 2023; Beer & Lamb 2021; Parker's bedrock incision notes. Links in the main document, Section 11 |
 | Journal of Geophysical Research ... Attal ... .pdf | Attal & Lave 2009, pebble abrasion during fluvial transport; https://doi.org/10.1029/2009JF001328 |
-| muddy/ | Stammberger et al. 2024 (Höllental); Cook et al. 2010 abstract (Da'an); Zeng & Zhou 1989 (Yellow River); USGS SIR 2020-5027; Hausback 1992 (OFR 92-563) and 2000 (map I-2463). Links in the main document, Section 11 |
+| muddy/ | Stammberger et al. 2024 (Höllental); Cook et al. 2010 abstract (Da'an); Zeng & Zhou 1989 (Yellow River); USGS SIR 2020-5027; Hausback 1992 (OFR 92-563) and 2000 (map I-2463); Reid et al. 2010 (shattered dome rock). Links in the main document, Section 11 |
