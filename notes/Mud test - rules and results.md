@@ -479,3 +479,21 @@ The rate was measured on gravel, not on 0.3 m blocks, so even a pass would not s
 - **So the estimate does not need a size effect of its own.** It needs boulders moving at about 2.4-3.8 m/s (our figure for clear water), and wear still rising with the square of speed there. Attal & Lave's data fit the square. Kuenen's 20 mm cubes rose more slowly, but only up to 1.5 m/s.
 - **For us: breaking.** Stones over 40 mm shed fragments much faster, and more so at high speed or with cracks. The canyon's blocks are cracked.
 - **Against us: mixed sizes.** Among smaller gravel, larger stones wore more slowly.
+
+## Search for faster tests (2026-12-26)
+
+**Question:** does limestone wear keep rising with the square of speed at 2.4-3.8 m/s? **Not settled. No test found measured limestone wear per km at those speeds. Blocker 3 stays weakened.**
+
+| Study | What was done | What it shows | Limit |
+|---|---|---|---|
+| Miller & Jerolmack 2021, *Earth Surface Dynamics* (accepted manuscript searched, key passages read) | Single hits between two stones under water, about 1 m/s | Loss is in proportion to impact energy, which supports the square rule | Energy was varied by stone mass, not speed. Brick, diorite, sandstone, schist, volcaniclastic; no limestone |
+| Bodek & Jerolmack 2021, *Earth Surface Dynamics* 9:1531 (main sections read) | 6 cm concrete cubes dropped in a steel drum, about 3.35 m/s | The strongest cubes chipped steadily, about 0.03 percent per hit (our figure, from their fit over 4,400 drops). They did not shatter | One speed only. Concrete of 3-12 MPa, much weaker than most limestone, though the authors call the strongest "comparable to limestone" |
+| Gili et al. 2016, rockfall tests (first part of paper read) | 56 limestone blocks of 0.2-4.8 m3 dropped 16.5-27.5 m | 43 percent broke, landing at 12.5-16.9 m/s | 3-7 times our speed, so 11-50 times the energy per kg. No weight loss by chipping given |
+| Domokos et al. 2014 (parts read) | 5-7 cm limestone blocks in a 1 m drum | Steady loss with each turn | Porous limestone; no speed or distance found |
+
+- **For us:** the energy rule has direct support from single hits, and 3.35 m/s still gives steady chipping in weak concrete. Nothing found shows wear levelling off at our speeds.
+- **Against us:** nothing shows the limestone rate either. Turning loss per hit into loss per km needs the number of hits per km, which we do not know, so it was not done.
+- **Blocks splitting:** more than half of the limestone blocks survived landings far harder than ours. Do not count on sound blocks splitting. Cracked ones may.
+- **Could not be read:** the 4 m drum tests with boulders (Arabnia & Sklar 2016, *International Journal of Erosion Control Engineering* 9(3):122-129). By abstract, the closest to our sizes; the rock type was not confirmed.
+
+**What would settle it:** the same limestone hit at 1, 2, 3 and 4 m/s under water, weighed before and after. A lab could do this with a pendulum like Miller & Jerolmack's.
