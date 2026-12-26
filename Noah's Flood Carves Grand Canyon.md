@@ -1204,6 +1204,7 @@ Sources cited in Sections 8.7 and 8.8 give radiometric or exposure ages. Only th
 | Should mud be part of the one model? | **Decided 2026-12-26: yes** (8.28) |
 | Does rapid uplift after the Flood belong in the model? | **Decided 2026-12-26: yes** `[A]`. The amount and place still need evidence (8.11) |
 | May blocker 3 (easily broken rock) become a concern? | **Tested 2026-12-26, three times: no.** Ray asked for a downgrade only if the results allow it. **Narrowed instead (Ray, 2026-12-26)** to one question, boulder grinding, with two routes to a concern (8.28) |
+| May blocker 1 (slow release) become a concern? | **Checked 2026-12-26 against the runs already made: no.** It still decides the result: with the loose walls the terrain gives, the cut fails in every run at measured or mud-slowed grinding rates, and nothing found holds the outlet. **Either would make it a concern:** (a) evidence of something that held the outlet to about 800 m or less with 20 percent mud, or 400 m with 10 percent; (b) loose walls finishing at a measured grinding rate, with small dams holding clear water (8.28) |
 | Should the limestone falls become a blocker? | **Decided 2026-12-25: no.** They stay a concern (8.9) |
 | Include Grand Lake as a second, upstream lake? | Yes, optional toggle, off by default |
 | Length of the intense-flow phase? | **About 2-3 years, updated 2026-12-26** after Ray asked whether 3-4 was too long and a check agreed (8.27). Decided 2026-12-25: about 3-4 years. Before that, 2026-12-23: years to decades (success measured at 100 years) |
