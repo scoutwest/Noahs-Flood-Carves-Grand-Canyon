@@ -116,7 +116,7 @@ This is the first idea that finishes with loose walls washed open to 5 km and no
 
 | Evidence | What it shows | Use here |
 |---|---|---|
-| **Paleomagnetic discordance** (Ray) | The Colorado Plateau is turned clockwise against the rest of North America: about 5 degrees (Bryan & Gordon), or 13.5 +/- 3.5 (Kent & Witte 1993) | **Supports plate-driven movement of the plateau as a block. Does not show the rise.** It records turning and north-south shift, not height. The Kaibab is on the same block, so it would have turned with the basin |
+| **Paleomagnetic discordance** (Ray) | The Colorado Plateau is turned clockwise against the rest of North America: about 5 degrees (Bryan & Gordon), or 13.5 +/- 3.5 (Kent & Witte 1993) | **Supports plate-driven movement of the plateau as a block. Does not measure the rise,** though turning this far implies some (Ray; see "Can a block turn without rising?" below). The Kaibab is on the same block, so it would have turned with the basin |
 | **East Kaibab Monocline** | The Kaibab side stands up to about 3,500 feet (1,070 m) higher (USGS Bulletin 1081-D) | **Mixed.** The two sides did move separately. But the basin side went **down**, or the Kaibab up. The idea needs the opposite, at least in part, afterwards |
 | **Creationist plate model** (Petersen & Baumgardner 2023) | Says the plateau rose to several km right after the inland sea formed | **Supports fast uplift in general,** not a basin rising against the Kaibab. **Search summary only** |
 | **Lake Bonneville rebound** | A lake basin did rise when its water left | **The best real example** of the mechanism |
@@ -124,3 +124,44 @@ This is the first idea that finishes with loose walls washed open to 5 km and no
 **What would count as real evidence:** old lake beds or shorelines inside the basin that are bowed up in the middle or tilted away from the Kaibab. The Bidahochi and Uinta Basin lake beds are the first places to look.
 
 Sources: Kent & Witte 1993, https://www.ldeo.columbia.edu/~polsen/cpcp/kent_witte_93.pdf (abstract read); Bryan & Gordon, https://www.osti.gov/biblio/5980840 (search summary); USGS Bulletin 1081-D, https://pubs.usgs.gov/bul/1081d/report.pdf (key passages read); Bills & May 1987, https://ui.adsabs.harvard.edu/abs/1987JGR....9211493B/abstract , and 2017 EGU abstract, https://meetingorganizer.copernicus.org/EGU2017/EGU2017-13459-1.pdf (search summaries); Petersen & Baumgardner 2023, https://digitalcommons.cedarville.edu/icc_proceedings/vol9/iss1/33 (search summary).
+
+## Can a block turn without rising? (Ray, 2026-12-26)
+
+**Ray is right in practice.** Rock magnetism does not measure height. But the plateau did not turn in empty space. It pushed into the land on its north and east sides, and squeezed crust thickens and rises.
+
+**Hand estimate.** Turning point at 36 N, 105 W (Kent & Witte). The Uinta Mountains are 680 km from it. The squeeze is spread over 600 km of crust 40 km thick, which then floats higher (densities 2.8 and 3.3). Those spreads and thicknesses are assumed.
+
+| Turn | Uinta side moves | Average uplift |
+|---:|---:|---:|
+| 2 degrees | 24 km | 240 m |
+| 5 degrees | 59 km | 600 m |
+| 13.5 degrees | 160 km | 1,600 m |
+
+- **So the turn that was measured could supply uplift of the size needed.**
+- **Limits.** Much of the squeeze went into narrow ranges such as the Uintas, not the basin evenly. Part of the turn opened the Rio Grande Rift, which stretches crust and lowers it. The Kaibab is on the same block, so this does not explain why it would stay behind.
+
+## Are old lake beds tilted or bowed? Yes, one in the right direction (2026-12-26)
+
+| Lake beds | What was measured | Reading |
+|---|---|---|
+| **Bidahochi clays, Hopi Buttes, just east of the Kaibab** (Hack 1942, surveyed heights) | Lake or swamp clays now slope **down to the south** by about 20 feet a mile (3.8 m/km) near White Cone. A water-laid ash bed slopes south 10 feet a mile, though its source lay to the south. Hack: "tilted to the south at least 10 feet per mile" (1.9 m/km) **after** the beds were laid | **Supports the idea.** The basin's inner, northern side rose compared with its southern edge |
+| **Mahogany bed, an ancient lake bed across the Uinta Basin** (USGS, Mercier 2010) | Now stands from about 1,000 feet **below** sea level to over 8,000 feet above it, some 3 km of relief | **Mixed.** It proves lake beds there moved up and down by km. But the bed sags in the middle and rises to the south, so it is not a simple rise to the north |
+
+**What the Bidahochi tilt would do if it reached across the whole basin** (hand estimate; a stiff tilt hinged at the Kaibab outlet):
+
+| Tilt | Average rise of the basin over the Kaibab |
+|---|---:|
+| 1.9 m/km (Hack's least), up to the north through northeast | **430-610 m** |
+| 3.8 m/km | 870-1,220 m |
+
+**The rising basin test needs about 700 m, or about 200-350 m on top of a half rebound. So the measured tilt is the right size and the right direction.** This is the first field evidence for the rise.
+
+**Why it is not yet proof**
+- **The tilt was measured over a small area** around Hopi Buttes. Stretching it over 600 km or more is a big step, and the Uinta Basin does not fit a simple tilt.
+- **It has no speed.** The tilt could be fast or slow.
+- **Its timing against the canyon is not shown.** It must have happened while the canyon was being cut.
+- **The dams.** Before a tilt like this, the northern rim gaps stood lower, so dams there would have to be taller, not shorter.
+
+**Next:** (1) other lake or river beds between Hopi Buttes and the Uinta Basin, to see whether the tilt carries on. (2) Run the model with a tilt instead of an even rise, dams included.
+
+Sources: Hack 1942, *GSA Bulletin* 53:335-372, https://www.geo.vu.nl/~smit/georeis_USA_2025/files/BUL53_2-0335.pdf (deformation section read); Mercier 2010, USGS DDS-69-BB ch. 6, https://pubs.usgs.gov/dds/dds-069/dds-069-bb/REPORTS/69_BB_CH_6.pdf (key passages and map legend read).
