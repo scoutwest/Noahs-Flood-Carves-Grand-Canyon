@@ -192,17 +192,21 @@ With 10 percent mud, 7 percent finishes at 400 m (3.1 years) and 800 m (3.8 year
 | Evidence | Stones | Rate per km | Weight |
 |---|---|---|---|
 | Bray et al. 2024, tumbling drum | Broken limestone gravel, turned gently at 0.23 m/s | 1.8-2.4%; 1.5-2.5% once rounded | Measured. Supports 2 percent as a low-energy rate |
-| Attal & Lave 2009, flume | Limestone pebbles, 1-8 cm | 0.3-0.5% among limestone; 1.15% among harder stones; up to 4% worn to fines and 10% with breakage, extended to strong flow | Measured, except the strong-flow figures |
-| Same law stretched to our flood | 0.65 m boulders | **About 4-30%, middle about 10%** | **Our estimate.** 8 times larger than any stone tested, and faster |
+| Attal & Lave 2009, flume | Limestone pebbles, 1-8 cm | 0.3-0.5% among limestone; 1.15% among harder stones; up to 4% worn to fines and 10% with breakage, extended to strong flow **and for limestone among harder stones** | Measured, except the strong-flow figures |
+| Same law stretched to our flood | 0.65 m boulders | **Among limestone: about 1-15%, middle about 3-5%.** Among harder stones: about 4-30%, middle about 10% | **Our estimate.** 8 times larger than any stone tested, and faster |
 | Bonneville flood (Malde 1968) | Basalt boulders over 1.5 m, "well rounded" within a few miles of their source | About 1-7% if rounding took 10-30 percent of the mass over 3-5 miles | **Our estimate** from a description. The best real case for big boulders |
 
 **Why big boulders may grind faster.** In the flume, wear grew with the square of a stone's speed. At the same relative flow strength, Attal & Lave expect it to grow in step with stone size.
+
+**Correction (2026-12-26, after Ray pointed back to the paper).** The first version gave only 4-30 percent. That used the paper's strong-flow rates, which are for limestone mixed with harder igneous stones. Limestone hitting limestone wears 2-3 times slower. Most of the canyon's boulder-forming rock is limestone, so the lower figures fit better, except where basement rock or chert is mixed in.
+
+**Also for faster grinding, from the same paper:** with little sediment moving, a rough rock floor raised wear up to 3.5 times. Large limestone pebbles broke more, and the authors expect cracked rock to wear much faster as size grows.
 
 **What stands against it**
 - The size rule is untested above 8 cm. In mixed sizes, the larger stones wore more slowly than the small ones.
 - Bray et al. found wear slowed as limestone became round.
 - Malde saw no steady shrinking of boulders downstream, only rounding.
-- Mud softens impacts. The low end of our estimate falls from 7 percent in clear water to 4 at 20 percent mud.
+- Mud softens impacts. The low end of our estimate falls by about 40 percent at 20 percent mud.
 - Chert in the Kaibab and Redwall resists wear.
 
 **What would settle it:** limestone blocks of 0.3 m or more, tumbled or followed down a flood and weighed.
