@@ -97,40 +97,25 @@ The Flood dates come from Genesis 7 and 8. The times after that come from one ru
 | **The big reservoir** | From the first day to the last | About 95 percent |
 | **The chain of lakes** | In bursts, as the waterfall reached each one | About 5 percent |
 
-**Before the cut**
-
-| When | In the Grand Canyon | At the reservoir |
-|---|---|---|
-| **Flood Days 1-150** | There is no canyon. Water covers the land. | There is no reservoir yet. |
-| **Flood Days 151-371** | The water runs off to the west. | Trees, sand, brush and mud plug the low gaps. The reservoir is trapped. |
-
-**The first months**
+**From the Flood to today**
 
 | When | Length of new canyon | Rock removed so far | What is happening |
 |---|---|---:|---|
-| **Day 1** | None yet | 0% | The reservoir is full, about 3,000 meters (9,800 feet) above the sea. It spills west through its one open gap, and water pours over the western cliffs. |
+| **Flood Days 1-150** | None | 0% | Water covers the land. There is no canyon and no reservoir yet. |
+| **Flood Days 151-371** | None | 0% | The water runs off to the west. Trees, sand, brush and mud plug the low gaps, and the reservoir is trapped. |
+| **Day 1 of the cut** | None yet | 0% | The reservoir is full, about 3,000 meters (9,800 feet) above the sea. It spills west through its one open gap, and water pours over the western cliffs. |
 | **Day 7** | 0.9 km (half a mile) | Under 1% | The waterfall starts to back up. The reservoir's level has hardly changed. |
 | **Day 30** | 6 km (4 miles) | 2% | The first lake has burst, about two weeks in. |
 | **Day 90** (3 months) | 22 km (14 miles) | 5% | The reservoir keeps the falls running. It has dropped about 45 meters (150 feet). |
 | **Day 180** (6 months) | 49 km (31 miles) | 11% | The waterfall is closing in on the second lake. |
-
-**The years**
-
-| When | Length of new canyon | Rock removed so far | What is happening |
-|---|---|---:|---|
 | **Year 1** | 110 km (68 miles) | 24% | Two lakes have burst. The reservoir has dropped about 180 meters (600 feet). The plugs must hold. |
 | **Year 1½** | 163 km (101 miles) | 45% | Three lakes have burst. The waterfall is cutting through some of the biggest parts of the canyon. |
 | **Year 2** | 229 km (142 miles) | 62% | Four lakes have burst. The reservoir has dropped about 370 meters (1,200 feet). |
 | **Year 2½** | 297 km (184 miles) | 78% | Five lakes have burst. |
 | **Just before Year 3** | 360 km (223 miles) | 94% | The last lake in the chain has burst. The waterfall cuts through the high ground, and the reservoir breaks out. Its level drops fast. The plugs break too, and the rushing water carries their sand away. |
 | **About Year 3½** | 467 km (290 miles) | 100% | The last of the reservoir cuts Marble Canyon up to Lees Ferry. **The carving is done.** Hopi Lake, the last low pool, drains away. |
-
-**Afterward**
-
-| When | In the Grand Canyon | At the old reservoir |
-|---|---|---|
-| **The years that follow** | The flow shrinks to an ordinary river, the Colorado. Rocks fall, walls crumble and side canyons grow. | Only scattered hills are left of the plugs. The Little Colorado River crosses the old lake bed. |
-| **Today** | The river is still at work, but very slowly. | The land is high desert. |
+| **The years that follow** | 467 km (290 miles) | The main cut is done | The flow shrinks to an ordinary river, the Colorado. Rocks fall, walls crumble and side canyons grow. Only scattered hills are left of the plugs. The Little Colorado River crosses the old lake bed. |
+| **Today** | 467 km (290 miles) | The main cut is done | The river is still at work, but very slowly. The land is high desert. |
 
 ## Has anything like this ever happened?
 
