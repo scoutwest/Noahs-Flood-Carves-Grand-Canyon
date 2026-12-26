@@ -117,3 +117,36 @@ The table gives the small dams' water as much mud as the reservoir's. That was n
 Mud does ease it: in clear water ordinary rock stops at 145 miles even with the outlet held at 200 m. What would settle it: a measured grinding rate for metre-size limestone near 5 percent per km (main document, 8.10), with the outlet held at 400 m or less.
 
 **Decision (Ray, 2026-12-26):** mud is now part of the one model. The overview's timeline was rerun with 10 percent (main document, 8.27).
+
+## Is there a real rock gorge cut by a muddy flood? (searched 2026-12-26)
+
+**One measured case in hard rock, but it only widened the gorge slightly. No case found of a muddy flood cutting a new gorge through hard rock.**
+
+| Site | Rock? | Muddy? | Measured | Use to us |
+|---|---|---|---|---|
+| **Höllental gorge, Germany, 13 June 2020** (Stammberger et al. 2024) | Yes, hard limestone, 91 MPa | Yes, but sand, gravel and boulders, not fine mud. Concentration not given | Laser scans before and after. In 1 hour, 60,000 m3 took 3.4 mm off the walls on average, up to 1 m at one block. Bed not measured. A 20 m3 boulder moved 16 m | **Best match.** Supports the direction, not the pace |
+| **Da'an River gorge, Taiwan, from 2004** (Cook et al. 2010) | Yes, but soft (0.5-25 MPa for the region) | Sediment-rich; concentration not found | 1 km long, up to 20 m deep; up to 10 m a year down, 100-200 m a year upstream | Shows a real gorge and fall in fast retreat. Cutting began when coarse gravel arrived; suspended load was "significantly less efficient" |
+| **Toutle "Little Grand Canyon", 19 March 1982** | **No.** Loose debris | Yes, a mudflow | Up to about 43 m deep in a day | Analog for speed in loose material only (P8) |
+| **Loowit and Step canyons, Mount St. Helens** | **Loowit: yes, lava.** Step: lava over loose layers | Mudflows did run through them | Rock walls confirmed. Depth cut by the flows is not (below) | Best lead for a new cut in rock, still unproven |
+| **Hukou Falls, Yellow River** | Yes | Yes, among the muddiest large rivers | A fall backing up a rock gorge; no usable flood-by-flood rate found | Right shape. Its published long-term rate rests on dates excluded by P1 |
+
+**Höllental against our model**
+- **For the mud idea:** rock came off mostly by blocks breaking out, the way our model cuts, and boulders moved easily. The authors found more wall erosion in this one hour (3.4 mm) than in an average year of ordinary flows in another gorge (0.4 mm).
+- **It broke rock far below our threshold.** The mean flow was about 17 m3/s in a gorge 2-11 m wide. By our measure that is about 15-80 kW/m2, against our 930. (Our estimate from their volume and time. The peak was higher and is not given.)
+- **Against using it as proof:** millimetres in an hour is not a gorge. It does not test the 1.4-2 times faster cutting in 8.28.
+
+**Loowit and Step canyons** (updated 2026-12-26 with the USGS geologic map, OFR 92-563 text and I-2463 map)
+- **The claim.** Answers in Genesis: a mudflow on 19 May 1982 cut Loowit Canyon more than 100 feet deep through "hard basalt bedrock". A creationist visitor packet: both canyons were cut in the five months after the 1980 eruption, through 100 feet of solid rock. The two dates disagree.
+- **Confirmed: Loowit Canyon has solid rock walls.** At Loowit Falls the map shows basalt and basaltic andesite lava (up to 60 m thick) over a dacite dome (115 m exposed). The base map is from 1986. The cliff at the falls is roughly 50 m or more (our reading of the contours by eye).
+- **The rock is cracked, which makes it a closer match, not a worse one** (Ray's point). USGS calls the dome "highly fractured". That is likely the same thing as part of our "easily broken rock", in another observer's words. USGS also calls the Kaibab Limestone "highly fractured" over much of the Coconino Plateau (SIR 2005-5222).
+  - **What it matches:** small blocks (0.3 m), one of our three helpful rock inputs. It says nothing about the other two: fast grinding (5 percent per km) and less boulder-forming rock (a quarter).
+  - **What is not known:** crack spacing at Loowit. The words alone do not give a block size, and the volcano's older units are also "highly shattered", which may be more broken than the canyon's limestone.
+- **Step Canyon is mixed.** Its lower walls are lava and breccia over old avalanche debris the report calls "unconsolidated".
+- **Not shown: that mudflows cut the rock.** USGS gives two causes for the exposures: the 1980 landslide and blast, and later stream erosion. It does not say how much each did.
+- **An older valley was there.** Old mudflow and stream deposits up to 30 m thick fill "paleovalleys incised into lavas" around Loowit Creek, so part of the canyon may be an old valley cleaned out.
+- **Timing (USGS SIR 2020-5027, terrain compared between surveys).** Lower Step Canyon was already eroding between September 1980 and July 1981, and went on to September 1982. Lower Loowit Canyon shows little change from July 1981 to September 1982, which covers May 1982. Loowit Falls appears to lie outside the area compared, so the May 1982 claim is not ruled out there.
+- **What would settle it:** ground heights at Loowit Falls just after May 1980, compared with the 1986 map. Try the summer 1980 USGS topographic map or air photos of the crater.
+
+**Is 10-20 percent mud a real concentration? Yes. For years? No.**
+- The main Yellow River has carried 911-933 kg/m3, about 34-35 percent by volume (Zeng & Zhou 1989). Our 10-20 percent is 265-530 kg/m3.
+- Over its muddiest five days in a year it averages at most about 9 percent (our estimate from their yearly shares), and about 1.3 percent over the whole year. **The OUT-OF-RANGE flag stays, for duration only.**

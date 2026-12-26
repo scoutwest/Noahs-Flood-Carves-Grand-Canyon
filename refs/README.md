@@ -25,3 +25,4 @@
 | floods/ | Lehnigk et al. 2024 (two papers); Waitt et al. 2021 field guide; Balbas et al. 2017; Lapotre et al. 2016 |
 | abrasion/ | Lamb et al. 2008 (suspended load); Mueller-Hagmann et al. 2020 (sediment tunnels); Hartshorn et al. 2002 (LiWu River); Lamb & Dietrich 2009; Scheingross et al. 2014, 2017; Turowski et al. 2023; Beer & Lamb 2021; Parker's bedrock incision notes. Links in the main document, Section 11 |
 | Journal of Geophysical Research ... Attal ... .pdf | Attal & Lave 2009, pebble abrasion during fluvial transport; https://doi.org/10.1029/2009JF001328 |
+| muddy/ | Stammberger et al. 2024 (Höllental); Cook et al. 2010 abstract (Da'an); Zeng & Zhou 1989 (Yellow River); USGS SIR 2020-5027; Hausback 1992 (OFR 92-563) and 2000 (map I-2463). Links in the main document, Section 11 |
