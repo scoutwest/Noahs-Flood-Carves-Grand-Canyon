@@ -1,0 +1,1129 @@
+{
+ "today | Green River Basin, Wyoming": {
+  "water_above_crest_km3": 23881,
+  "levels": {
+   "2300": {
+    "flow_Mm3s": 73.025,
+    "behind_km3": 190,
+    "narrows_km": 81.8,
+    "at": [
+     41.21,
+     -108.82
+    ]
+   },
+   "2400": {
+    "flow_Mm3s": 164.958,
+    "behind_km3": 7668,
+    "narrows_km": 117.8,
+    "at": [
+     39.53,
+     -109.4
+    ]
+   },
+   "2500": {
+    "flow_Mm3s": 318.453,
+    "behind_km3": 15469,
+    "narrows_km": 230.6,
+    "at": [
+     39.56,
+     -109.2
+    ]
+   },
+   "2600": {
+    "flow_Mm3s": 692.53,
+    "behind_km3": 23730,
+    "narrows_km": 297.7,
+    "at": [
+     39.57,
+     -109.24
+    ]
+   },
+   "2700": {
+    "flow_Mm3s": 1128.11,
+    "behind_km3": 13051,
+    "narrows_km": 116.1,
+    "at": [
+     41.09,
+     -108.94
+    ]
+   },
+   "2800": {
+    "flow_Mm3s": 1572.364,
+    "behind_km3": 16584,
+    "narrows_km": 124.3,
+    "at": [
+     41.08,
+     -108.96
+    ]
+   },
+   "2900": {
+    "flow_Mm3s": 2094.35,
+    "behind_km3": 20192,
+    "narrows_km": 125.9,
+    "at": [
+     41.08,
+     -108.97
+    ]
+   },
+   "3000": {
+    "flow_Mm3s": 2686.777,
+    "behind_km3": 23881,
+    "narrows_km": 135.8,
+    "at": [
+     41.06,
+     -109.03
+    ]
+   }
+  },
+  "shut_below_m": null,
+  "flows_freely_km3": 23691,
+  "trapped_behind_sill_km3": 0,
+  "days_to_let_out_half": 0.4,
+  "days_for_90_percent": 1.1
+ },
+ "today | Uinta Basin": {
+  "water_above_crest_km3": 59684,
+  "levels": {
+   "2300": {
+    "flow_Mm3s": 108.515,
+    "behind_km3": 475,
+    "narrows_km": 34.3,
+    "at": [
+     39.61,
+     -109.57
+    ]
+   },
+   "2400": {
+    "flow_Mm3s": 164.958,
+    "behind_km3": 7668,
+    "narrows_km": 117.8,
+    "at": [
+     39.53,
+     -109.4
+    ]
+   },
+   "2500": {
+    "flow_Mm3s": 318.453,
+    "behind_km3": 15469,
+    "narrows_km": 230.6,
+    "at": [
+     39.56,
+     -109.2
+    ]
+   },
+   "2600": {
+    "flow_Mm3s": 692.53,
+    "behind_km3": 23730,
+    "narrows_km": 297.7,
+    "at": [
+     39.57,
+     -109.24
+    ]
+   },
+   "2700": {
+    "flow_Mm3s": 1344.089,
+    "behind_km3": 32463,
+    "narrows_km": 325.5,
+    "at": [
+     39.6,
+     -109.35
+    ]
+   },
+   "2800": {
+    "flow_Mm3s": 2243.081,
+    "behind_km3": 41329,
+    "narrows_km": 364.7,
+    "at": [
+     39.65,
+     -109.26
+    ]
+   },
+   "2900": {
+    "flow_Mm3s": 3431.432,
+    "behind_km3": 50425,
+    "narrows_km": 397.4,
+    "at": [
+     39.67,
+     -109.13
+    ]
+   },
+   "3000": {
+    "flow_Mm3s": 4927.899,
+    "behind_km3": 59684,
+    "narrows_km": 420.3,
+    "at": [
+     39.7,
+     -108.99
+    ]
+   }
+  },
+  "shut_below_m": null,
+  "flows_freely_km3": 59209,
+  "trapped_behind_sill_km3": 0,
+  "days_to_let_out_half": 0.2,
+  "days_for_90_percent": 0.9
+ },
+ "today | Grand Valley": {
+  "water_above_crest_km3": 9331,
+  "levels": {
+   "2300": {
+    "flow_Mm3s": 729.155,
+    "behind_km3": 79,
+    "narrows_km": 57.2,
+    "at": [
+     39.22,
+     -108.63
+    ]
+   },
+   "2400": {
+    "flow_Mm3s": 933.011,
+    "behind_km3": 1326,
+    "narrows_km": 73.6,
+    "at": [
+     39.28,
+     -108.58
+    ]
+   },
+   "2500": {
+    "flow_Mm3s": 1183.477,
+    "behind_km3": 2841,
+    "narrows_km": 139.0,
+    "at": [
+     39.42,
+     -108.44
+    ]
+   },
+   "2600": {
+    "flow_Mm3s": 1542.099,
+    "behind_km3": 4679,
+    "narrows_km": 163.6,
+    "at": [
+     39.45,
+     -108.39
+    ]
+   },
+   "2700": {
+    "flow_Mm3s": 2063.976,
+    "behind_km3": 6841,
+    "narrows_km": 201.2,
+    "at": [
+     39.35,
+     -108.41
+    ]
+   },
+   "2800": {
+    "flow_Mm3s": 2756.786,
+    "behind_km3": 9331,
+    "narrows_km": 269.9,
+    "at": [
+     39.25,
+     -108.27
+    ]
+   },
+   "2900": {
+    "flow_Mm3s": 3577.143,
+    "behind_km3": 6133,
+    "narrows_km": 204.4,
+    "at": [
+     38.78,
+     -108.34
+    ]
+   },
+   "3000": {
+    "flow_Mm3s": 4383.935,
+    "behind_km3": 7654,
+    "narrows_km": 227.3,
+    "at": [
+     38.78,
+     -108.27
+    ]
+   }
+  },
+  "shut_below_m": null,
+  "flows_freely_km3": 9252,
+  "trapped_behind_sill_km3": 0,
+  "days_to_let_out_half": 0.0,
+  "days_for_90_percent": 0.1
+ },
+ "today | Middle Park": {
+  "water_above_crest_km3": 1308,
+  "levels": {
+   "2300": {
+    "flow_Mm3s": 0.994,
+    "behind_km3": 1,
+    "narrows_km": 3.3,
+    "at": [
+     39.97,
+     -106.53
+    ]
+   },
+   "2400": {
+    "flow_Mm3s": 5.696,
+    "behind_km3": 37,
+    "narrows_km": 4.9,
+    "at": [
+     39.9,
+     -106.64
+    ]
+   },
+   "2500": {
+    "flow_Mm3s": 12.488,
+    "behind_km3": 116,
+    "narrows_km": 9.8,
+    "at": [
+     39.9,
+     -106.63
+    ]
+   },
+   "2600": {
+    "flow_Mm3s": 25.74,
+    "behind_km3": 639,
+    "narrows_km": 14.7,
+    "at": [
+     39.7,
+     -107.02
+    ]
+   },
+   "2700": {
+    "flow_Mm3s": 48.577,
+    "behind_km3": 445,
+    "narrows_km": 13.1,
+    "at": [
+     39.9,
+     -106.62
+    ]
+   },
+   "2800": {
+    "flow_Mm3s": 82.115,
+    "behind_km3": 706,
+    "narrows_km": 22.9,
+    "at": [
+     40.0,
+     -106.62
+    ]
+   },
+   "2900": {
+    "flow_Mm3s": 128.614,
+    "behind_km3": 943,
+    "narrows_km": 27.8,
+    "at": [
+     40.08,
+     -106.54
+    ]
+   },
+   "3000": {
+    "flow_Mm3s": 197.581,
+    "behind_km3": 1308,
+    "narrows_km": 42.5,
+    "at": [
+     40.16,
+     -106.58
+    ]
+   }
+  },
+  "shut_below_m": null,
+  "flows_freely_km3": 1307,
+  "trapped_behind_sill_km3": 0,
+  "days_to_let_out_half": 0.1,
+  "days_for_90_percent": 0.4
+ },
+ "today | Gunnison and Uncompahgre": {
+  "water_above_crest_km3": 5976,
+  "levels": {
+   "2300": {
+    "flow_Mm3s": 303.234,
+    "behind_km3": 30,
+    "narrows_km": 22.9,
+    "at": [
+     38.78,
+     -108.32
+    ]
+   },
+   "2400": {
+    "flow_Mm3s": 403.2,
+    "behind_km3": 507,
+    "narrows_km": 27.8,
+    "at": [
+     38.76,
+     -108.34
+    ]
+   },
+   "2500": {
+    "flow_Mm3s": 522.715,
+    "behind_km3": 1086,
+    "narrows_km": 29.4,
+    "at": [
+     38.75,
+     -108.35
+    ]
+   },
+   "2600": {
+    "flow_Mm3s": 663.952,
+    "behind_km3": 1791,
+    "narrows_km": 40.9,
+    "at": [
+     38.74,
+     -108.36
+    ]
+   },
+   "2700": {
+    "flow_Mm3s": 833.574,
+    "behind_km3": 2634,
+    "narrows_km": 60.5,
+    "at": [
+     38.68,
+     -108.34
+    ]
+   },
+   "2800": {
+    "flow_Mm3s": 1055.401,
+    "behind_km3": 3624,
+    "narrows_km": 109.6,
+    "at": [
+     38.61,
+     -108.22
+    ]
+   },
+   "2900": {
+    "flow_Mm3s": 1377.942,
+    "behind_km3": 4750,
+    "narrows_km": 145.6,
+    "at": [
+     38.6,
+     -108.16
+    ]
+   },
+   "3000": {
+    "flow_Mm3s": 1820.484,
+    "behind_km3": 5976,
+    "narrows_km": 161.9,
+    "at": [
+     38.63,
+     -108.06
+    ]
+   }
+  },
+  "shut_below_m": null,
+  "flows_freely_km3": 5945,
+  "trapped_behind_sill_km3": 0,
+  "days_to_let_out_half": 0.0,
+  "days_for_90_percent": 0.1
+ },
+ "today | San Juan Basin": {
+  "water_above_crest_km3": 409,
+  "levels": {
+   "2300": {
+    "flow_Mm3s": 1245.981,
+    "behind_km3": 206,
+    "narrows_km": 178.3,
+    "at": [
+     36.45,
+     -108.72
+    ]
+   },
+   "2400": {
+    "flow_Mm3s": 1729.177,
+    "behind_km3": 62,
+    "narrows_km": 65.4,
+    "at": [
+     36.7,
+     -108.2
+    ]
+   },
+   "2500": {
+    "flow_Mm3s": 2133.918,
+    "behind_km3": 120,
+    "narrows_km": 65.4,
+    "at": [
+     36.7,
+     -108.2
+    ]
+   },
+   "2600": {
+    "flow_Mm3s": 2566.292,
+    "behind_km3": 178,
+    "narrows_km": 65.4,
+    "at": [
+     36.7,
+     -108.2
+    ]
+   },
+   "2700": {
+    "flow_Mm3s": 3024.623,
+    "behind_km3": 235,
+    "narrows_km": 65.4,
+    "at": [
+     36.7,
+     -108.2
+    ]
+   },
+   "2800": {
+    "flow_Mm3s": 3507.51,
+    "behind_km3": 293,
+    "narrows_km": 65.4,
+    "at": [
+     36.7,
+     -108.2
+    ]
+   },
+   "2900": {
+    "flow_Mm3s": 4013.758,
+    "behind_km3": 351,
+    "narrows_km": 65.4,
+    "at": [
+     36.7,
+     -108.2
+    ]
+   },
+   "3000": {
+    "flow_Mm3s": 4542.331,
+    "behind_km3": 409,
+    "narrows_km": 65.4,
+    "at": [
+     36.7,
+     -108.2
+    ]
+   }
+  },
+  "shut_below_m": null,
+  "flows_freely_km3": 202,
+  "trapped_behind_sill_km3": 0,
+  "days_to_let_out_half": 0.0,
+  "days_for_90_percent": 0.0
+ },
+ "today | Little Colorado": {
+  "water_above_crest_km3": 392,
+  "levels": {
+   "2300": {
+    "flow_Mm3s": 1916.671,
+    "behind_km3": 4,
+    "narrows_km": 65.4,
+    "at": [
+     34.94,
+     -110.3
+    ]
+   },
+   "2400": {
+    "flow_Mm3s": 2341.261,
+    "behind_km3": 59,
+    "narrows_km": 65.4,
+    "at": [
+     34.94,
+     -110.3
+    ]
+   },
+   "2500": {
+    "flow_Mm3s": 2793.413,
+    "behind_km3": 115,
+    "narrows_km": 65.4,
+    "at": [
+     34.94,
+     -110.3
+    ]
+   },
+   "2600": {
+    "flow_Mm3s": 3271.534,
+    "behind_km3": 170,
+    "narrows_km": 65.4,
+    "at": [
+     34.94,
+     -110.3
+    ]
+   },
+   "2700": {
+    "flow_Mm3s": 3774.276,
+    "behind_km3": 226,
+    "narrows_km": 65.4,
+    "at": [
+     34.94,
+     -110.3
+    ]
+   },
+   "2800": {
+    "flow_Mm3s": 4300.486,
+    "behind_km3": 281,
+    "narrows_km": 65.4,
+    "at": [
+     34.94,
+     -110.3
+    ]
+   },
+   "2900": {
+    "flow_Mm3s": 4849.158,
+    "behind_km3": 337,
+    "narrows_km": 65.4,
+    "at": [
+     34.94,
+     -110.3
+    ]
+   },
+   "3000": {
+    "flow_Mm3s": 5419.405,
+    "behind_km3": 392,
+    "narrows_km": 65.4,
+    "at": [
+     34.94,
+     -110.3
+    ]
+   }
+  },
+  "shut_below_m": null,
+  "flows_freely_km3": 388,
+  "trapped_behind_sill_km3": 0,
+  "days_to_let_out_half": 0.0,
+  "days_for_90_percent": 0.0
+ },
+ "uncut | Green River Basin, Wyoming": {
+  "water_above_crest_km3": 38668,
+  "levels": {
+   "2300": {
+    "flow_Mm3s": 0.0,
+    "behind_km3": 428,
+    "narrows_km": 0.0,
+    "at": null
+   },
+   "2400": {
+    "flow_Mm3s": 1.809,
+    "behind_km3": 6959,
+    "narrows_km": 29.4,
+    "at": [
+     39.46,
+     -109.64
+    ]
+   },
+   "2500": {
+    "flow_Mm3s": 47.51,
+    "behind_km3": 14170,
+    "narrows_km": 85.0,
+    "at": [
+     39.49,
+     -109.24
+    ]
+   },
+   "2600": {
+    "flow_Mm3s": 196.982,
+    "behind_km3": 21960,
+    "narrows_km": 155.4,
+    "at": [
+     39.51,
+     -109.04
+    ]
+   },
+   "2700": {
+    "flow_Mm3s": 556.489,
+    "behind_km3": 30146,
+    "narrows_km": 238.8,
+    "at": [
+     39.55,
+     -109.11
+    ]
+   },
+   "2800": {
+    "flow_Mm3s": 1193.03,
+    "behind_km3": 38668,
+    "narrows_km": 320.6,
+    "at": [
+     39.59,
+     -109.27
+    ]
+   },
+   "2900": {
+    "flow_Mm3s": 1647.582,
+    "behind_km3": 19412,
+    "narrows_km": 112.9,
+    "at": [
+     41.11,
+     -108.91
+    ]
+   },
+   "3000": {
+    "flow_Mm3s": 2171.851,
+    "behind_km3": 23036,
+    "narrows_km": 122.7,
+    "at": [
+     41.09,
+     -108.96
+    ]
+   }
+  },
+  "shut_below_m": 2400,
+  "flows_freely_km3": 31709,
+  "trapped_behind_sill_km3": 6959,
+  "days_to_let_out_half": 0.4,
+  "days_for_90_percent": 6.4
+ },
+ "uncut | Uinta Basin": {
+  "water_above_crest_km3": 59741,
+  "levels": {
+   "2300": {
+    "flow_Mm3s": 0.0,
+    "behind_km3": 428,
+    "narrows_km": 0.0,
+    "at": null
+   },
+   "2400": {
+    "flow_Mm3s": 1.809,
+    "behind_km3": 6959,
+    "narrows_km": 29.4,
+    "at": [
+     39.46,
+     -109.64
+    ]
+   },
+   "2500": {
+    "flow_Mm3s": 47.51,
+    "behind_km3": 14170,
+    "narrows_km": 85.0,
+    "at": [
+     39.49,
+     -109.24
+    ]
+   },
+   "2600": {
+    "flow_Mm3s": 196.982,
+    "behind_km3": 21960,
+    "narrows_km": 155.4,
+    "at": [
+     39.51,
+     -109.04
+    ]
+   },
+   "2700": {
+    "flow_Mm3s": 556.489,
+    "behind_km3": 30146,
+    "narrows_km": 238.8,
+    "at": [
+     39.55,
+     -109.11
+    ]
+   },
+   "2800": {
+    "flow_Mm3s": 1193.03,
+    "behind_km3": 38668,
+    "narrows_km": 320.6,
+    "at": [
+     39.59,
+     -109.27
+    ]
+   },
+   "2900": {
+    "flow_Mm3s": 2147.04,
+    "behind_km3": 47481,
+    "narrows_km": 377.8,
+    "at": [
+     39.64,
+     -109.25
+    ]
+   },
+   "3000": {
+    "flow_Mm3s": 3330.811,
+    "behind_km3": 59741,
+    "narrows_km": 335.3,
+    "at": [
+     39.57,
+     -109.41
+    ]
+   }
+  },
+  "shut_below_m": 2400,
+  "flows_freely_km3": 52782,
+  "trapped_behind_sill_km3": 6959,
+  "days_to_let_out_half": 0.2,
+  "days_for_90_percent": 3.9
+ },
+ "uncut | Grand Valley": {
+  "water_above_crest_km3": 8573,
+  "levels": {
+   "2300": {
+    "flow_Mm3s": 687.489,
+    "behind_km3": 46,
+    "narrows_km": 40.9,
+    "at": [
+     39.16,
+     -108.68
+    ]
+   },
+   "2400": {
+    "flow_Mm3s": 873.27,
+    "behind_km3": 739,
+    "narrows_km": 44.2,
+    "at": [
+     39.16,
+     -108.67
+    ]
+   },
+   "2500": {
+    "flow_Mm3s": 1088.422,
+    "behind_km3": 1758,
+    "narrows_km": 68.7,
+    "at": [
+     39.3,
+     -108.58
+    ]
+   },
+   "2600": {
+    "flow_Mm3s": 1355.31,
+    "behind_km3": 2966,
+    "narrows_km": 117.8,
+    "at": [
+     39.41,
+     -108.47
+    ]
+   },
+   "2700": {
+    "flow_Mm3s": 1753.459,
+    "behind_km3": 4410,
+    "narrows_km": 134.1,
+    "at": [
+     39.29,
+     -108.4
+    ]
+   },
+   "2800": {
+    "flow_Mm3s": 2244.345,
+    "behind_km3": 6398,
+    "narrows_km": 206.1,
+    "at": [
+     39.12,
+     -108.35
+    ]
+   },
+   "2900": {
+    "flow_Mm3s": 2919.557,
+    "behind_km3": 8573,
+    "narrows_km": 268.2,
+    "at": [
+     39.09,
+     -108.22
+    ]
+   },
+   "3000": {
+    "flow_Mm3s": 3775.096,
+    "behind_km3": 7662,
+    "narrows_km": 237.2,
+    "at": [
+     38.89,
+     -108.33
+    ]
+   }
+  },
+  "shut_below_m": null,
+  "flows_freely_km3": 8528,
+  "trapped_behind_sill_km3": 0,
+  "days_to_let_out_half": 0.0,
+  "days_for_90_percent": 0.1
+ },
+ "uncut | Middle Park": {
+  "water_above_crest_km3": 707,
+  "levels": {
+   "2300": {
+    "flow_Mm3s": 0.0,
+    "behind_km3": 0,
+    "narrows_km": null,
+    "at": null
+   },
+   "2400": {
+    "flow_Mm3s": 0.0,
+    "behind_km3": 0,
+    "narrows_km": null,
+    "at": null
+   },
+   "2500": {
+    "flow_Mm3s": 0.0,
+    "behind_km3": 1,
+    "narrows_km": null,
+    "at": null
+   },
+   "2600": {
+    "flow_Mm3s": 0.0,
+    "behind_km3": 36,
+    "narrows_km": null,
+    "at": null
+   },
+   "2700": {
+    "flow_Mm3s": 0.0,
+    "behind_km3": 108,
+    "narrows_km": null,
+    "at": null
+   },
+   "2800": {
+    "flow_Mm3s": 0.003,
+    "behind_km3": 214,
+    "narrows_km": 1.6,
+    "at": [
+     39.96,
+     -106.61
+    ]
+   },
+   "2900": {
+    "flow_Mm3s": 7.344,
+    "behind_km3": 440,
+    "narrows_km": 22.9,
+    "at": [
+     39.97,
+     -106.62
+    ]
+   },
+   "3000": {
+    "flow_Mm3s": 43.02,
+    "behind_km3": 707,
+    "narrows_km": 37.6,
+    "at": [
+     40.09,
+     -106.63
+    ]
+   }
+  },
+  "shut_below_m": 2800,
+  "flows_freely_km3": 492,
+  "trapped_behind_sill_km3": 214,
+  "days_to_let_out_half": 0.2,
+  "days_for_90_percent": 14.6
+ },
+ "uncut | Gunnison and Uncompahgre": {
+  "water_above_crest_km3": 4623,
+  "levels": {
+   "2300": {
+    "flow_Mm3s": 212.506,
+    "behind_km3": 24,
+    "narrows_km": 22.9,
+    "at": [
+     38.78,
+     -108.32
+    ]
+   },
+   "2400": {
+    "flow_Mm3s": 305.14,
+    "behind_km3": 396,
+    "narrows_km": 27.8,
+    "at": [
+     38.76,
+     -108.34
+    ]
+   },
+   "2500": {
+    "flow_Mm3s": 417.252,
+    "behind_km3": 824,
+    "narrows_km": 27.8,
+    "at": [
+     38.76,
+     -108.34
+    ]
+   },
+   "2600": {
+    "flow_Mm3s": 549.071,
+    "behind_km3": 1316,
+    "narrows_km": 31.1,
+    "at": [
+     38.74,
+     -108.36
+    ]
+   },
+   "2700": {
+    "flow_Mm3s": 702.186,
+    "behind_km3": 1888,
+    "narrows_km": 44.2,
+    "at": [
+     38.7,
+     -108.4
+    ]
+   },
+   "2800": {
+    "flow_Mm3s": 885.393,
+    "behind_km3": 2732,
+    "narrows_km": 75.2,
+    "at": [
+     38.55,
+     -108.35
+    ]
+   },
+   "2900": {
+    "flow_Mm3s": 1134.643,
+    "behind_km3": 3630,
+    "narrows_km": 109.6,
+    "at": [
+     38.46,
+     -108.28
+    ]
+   },
+   "3000": {
+    "flow_Mm3s": 1493.502,
+    "behind_km3": 4623,
+    "narrows_km": 124.3,
+    "at": [
+     38.5,
+     -108.23
+    ]
+   }
+  },
+  "shut_below_m": null,
+  "flows_freely_km3": 4598,
+  "trapped_behind_sill_km3": 0,
+  "days_to_let_out_half": 0.0,
+  "days_for_90_percent": 0.1
+ },
+ "uncut | San Juan Basin": {
+  "water_above_crest_km3": 3101,
+  "levels": {
+   "2300": {
+    "flow_Mm3s": 1001.458,
+    "behind_km3": 754,
+    "narrows_km": 350.0,
+    "at": [
+     36.43,
+     -110.13
+    ]
+   },
+   "2400": {
+    "flow_Mm3s": 1495.417,
+    "behind_km3": 3101,
+    "narrows_km": 173.4,
+    "at": [
+     36.5,
+     -108.75
+    ]
+   },
+   "2500": {
+    "flow_Mm3s": 2031.323,
+    "behind_km3": 120,
+    "narrows_km": 65.4,
+    "at": [
+     36.7,
+     -108.2
+    ]
+   },
+   "2600": {
+    "flow_Mm3s": 2457.162,
+    "behind_km3": 178,
+    "narrows_km": 65.4,
+    "at": [
+     36.7,
+     -108.2
+    ]
+   },
+   "2700": {
+    "flow_Mm3s": 2909.328,
+    "behind_km3": 235,
+    "narrows_km": 65.4,
+    "at": [
+     36.7,
+     -108.2
+    ]
+   },
+   "2800": {
+    "flow_Mm3s": 3386.365,
+    "behind_km3": 293,
+    "narrows_km": 65.4,
+    "at": [
+     36.7,
+     -108.2
+    ]
+   },
+   "2900": {
+    "flow_Mm3s": 3887.032,
+    "behind_km3": 351,
+    "narrows_km": 65.4,
+    "at": [
+     36.7,
+     -108.2
+    ]
+   },
+   "3000": {
+    "flow_Mm3s": 4410.26,
+    "behind_km3": 409,
+    "narrows_km": 65.4,
+    "at": [
+     36.7,
+     -108.2
+    ]
+   }
+  },
+  "shut_below_m": null,
+  "flows_freely_km3": 2347,
+  "trapped_behind_sill_km3": 0,
+  "days_to_let_out_half": 0.0,
+  "days_for_90_percent": 0.0
+ },
+ "uncut | Little Colorado": {
+  "water_above_crest_km3": 453,
+  "levels": {
+   "2300": {
+    "flow_Mm3s": 1619.406,
+    "behind_km3": 453,
+    "narrows_km": 368.0,
+    "at": [
+     36.25,
+     -110.22
+    ]
+   },
+   "2400": {
+    "flow_Mm3s": 2341.261,
+    "behind_km3": 59,
+    "narrows_km": 65.4,
+    "at": [
+     34.94,
+     -110.3
+    ]
+   },
+   "2500": {
+    "flow_Mm3s": 2793.413,
+    "behind_km3": 115,
+    "narrows_km": 65.4,
+    "at": [
+     34.94,
+     -110.3
+    ]
+   },
+   "2600": {
+    "flow_Mm3s": 3271.534,
+    "behind_km3": 170,
+    "narrows_km": 65.4,
+    "at": [
+     34.94,
+     -110.3
+    ]
+   },
+   "2700": {
+    "flow_Mm3s": 3774.276,
+    "behind_km3": 226,
+    "narrows_km": 65.4,
+    "at": [
+     34.94,
+     -110.3
+    ]
+   },
+   "2800": {
+    "flow_Mm3s": 4300.486,
+    "behind_km3": 281,
+    "narrows_km": 65.4,
+    "at": [
+     34.94,
+     -110.3
+    ]
+   },
+   "2900": {
+    "flow_Mm3s": 4849.158,
+    "behind_km3": 337,
+    "narrows_km": 65.4,
+    "at": [
+     34.94,
+     -110.3
+    ]
+   },
+   "3000": {
+    "flow_Mm3s": 5419.405,
+    "behind_km3": 392,
+    "narrows_km": 65.4,
+    "at": [
+     34.94,
+     -110.3
+    ]
+   }
+  },
+  "shut_below_m": null,
+  "flows_freely_km3": 0,
+  "trapped_behind_sill_km3": 0,
+  "days_to_let_out_half": 0.0,
+  "days_for_90_percent": 0.0
+ }
+}
