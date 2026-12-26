@@ -1,0 +1,398 @@
+{
+ "2510 m | mud 10% | grinding 5.0% | release over 2 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 106.5,
+  "burst_times_settled": true,
+  "water_km3": [
+   60035,
+   95406
+  ]
+ },
+ "2510 m | mud 10% | grinding 5.0% | release over 3 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 130.3,
+  "burst_times_settled": true,
+  "water_km3": [
+   60035,
+   95406
+  ]
+ },
+ "2510 m | mud 10% | grinding 5.0% | release over 4 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 146.5,
+  "burst_times_settled": true,
+  "water_km3": [
+   60035,
+   95406
+  ]
+ },
+ "2510 m | mud 10% | grinding 2.4% | release over 2 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 71.1,
+  "burst_times_settled": true,
+  "water_km3": [
+   60035,
+   95406
+  ]
+ },
+ "2510 m | mud 10% | grinding 2.4% | release over 3 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 79.7,
+  "burst_times_settled": true,
+  "water_km3": [
+   60035,
+   95406
+  ]
+ },
+ "2510 m | mud 10% | grinding 2.4% | release over 4 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 83.4,
+  "burst_times_settled": true,
+  "water_km3": [
+   60035,
+   95406
+  ]
+ },
+ "2510 m | mud 20% | grinding 5.0% | release over 2 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 139.9,
+  "burst_times_settled": true,
+  "water_km3": [
+   60035,
+   95406
+  ]
+ },
+ "2510 m | mud 20% | grinding 5.0% | release over 3 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 171.0,
+  "burst_times_settled": true,
+  "water_km3": [
+   60035,
+   95406
+  ]
+ },
+ "2510 m | mud 20% | grinding 5.0% | release over 4 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 197.1,
+  "burst_times_settled": true,
+  "water_km3": [
+   60035,
+   95406
+  ]
+ },
+ "2510 m | mud 20% | grinding 2.4% | release over 2 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 90.7,
+  "burst_times_settled": true,
+  "water_km3": [
+   60035,
+   95406
+  ]
+ },
+ "2510 m | mud 20% | grinding 2.4% | release over 3 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 100.1,
+  "burst_times_settled": true,
+  "water_km3": [
+   60035,
+   95406
+  ]
+ },
+ "2510 m | mud 20% | grinding 2.4% | release over 4 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 107.1,
+  "burst_times_settled": true,
+  "water_km3": [
+   60035,
+   95406
+  ]
+ },
+ "2700 m | mud 10% | grinding 5.0% | release over 2 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 172.6,
+  "burst_times_settled": true,
+  "water_km3": [
+   117544,
+   95406
+  ]
+ },
+ "2700 m | mud 10% | grinding 5.0% | release over 3 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 210.4,
+  "burst_times_settled": true,
+  "water_km3": [
+   117544,
+   95406
+  ]
+ },
+ "2700 m | mud 10% | grinding 5.0% | release over 4 yr": {
+  "ends": "finished",
+  "crest_yr": 3.37,
+  "finished_yr": 3.69,
+  "miles": 290.1,
+  "burst_times_settled": true,
+  "water_km3": [
+   117544,
+   95406
+  ]
+ },
+ "2700 m | mud 10% | grinding 2.4% | release over 2 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 118.0,
+  "burst_times_settled": true,
+  "water_km3": [
+   117544,
+   95406
+  ]
+ },
+ "2700 m | mud 10% | grinding 2.4% | release over 3 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 138.4,
+  "burst_times_settled": true,
+  "water_km3": [
+   117544,
+   95406
+  ]
+ },
+ "2700 m | mud 10% | grinding 2.4% | release over 4 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 153.5,
+  "burst_times_settled": true,
+  "water_km3": [
+   117544,
+   95406
+  ]
+ },
+ "2700 m | mud 20% | grinding 5.0% | release over 2 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 212.6,
+  "burst_times_settled": true,
+  "water_km3": [
+   117544,
+   95406
+  ]
+ },
+ "2700 m | mud 20% | grinding 5.0% | release over 3 yr": {
+  "ends": "finished",
+  "crest_yr": 2.34,
+  "finished_yr": 2.61,
+  "miles": 290.1,
+  "burst_times_settled": true,
+  "water_km3": [
+   117544,
+   95406
+  ]
+ },
+ "2700 m | mud 20% | grinding 5.0% | release over 4 yr": {
+  "ends": "finished",
+  "crest_yr": 2.74,
+  "finished_yr": 3.13,
+  "miles": 290.1,
+  "burst_times_settled": true,
+  "water_km3": [
+   117544,
+   95406
+  ]
+ },
+ "2700 m | mud 20% | grinding 2.4% | release over 2 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 156.3,
+  "burst_times_settled": true,
+  "water_km3": [
+   117544,
+   95406
+  ]
+ },
+ "2700 m | mud 20% | grinding 2.4% | release over 3 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 183.4,
+  "burst_times_settled": true,
+  "water_km3": [
+   117544,
+   95406
+  ]
+ },
+ "2700 m | mud 20% | grinding 2.4% | release over 4 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 205.3,
+  "burst_times_settled": true,
+  "water_km3": [
+   117544,
+   95406
+  ]
+ },
+ "2850 m | mud 10% | grinding 5.0% | release over 2 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 215.4,
+  "burst_times_settled": true,
+  "water_km3": [
+   165231,
+   95406
+  ]
+ },
+ "2850 m | mud 10% | grinding 5.0% | release over 3 yr": {
+  "ends": "finished",
+  "crest_yr": 2.36,
+  "finished_yr": 2.65,
+  "miles": 290.1,
+  "burst_times_settled": true,
+  "water_km3": [
+   165231,
+   95406
+  ]
+ },
+ "2850 m | mud 10% | grinding 5.0% | release over 4 yr": {
+  "ends": "finished",
+  "crest_yr": 2.77,
+  "finished_yr": 3.18,
+  "miles": 290.1,
+  "burst_times_settled": true,
+  "water_km3": [
+   165231,
+   95406
+  ]
+ },
+ "2850 m | mud 10% | grinding 2.4% | release over 2 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 158.5,
+  "burst_times_settled": true,
+  "water_km3": [
+   165231,
+   95406
+  ]
+ },
+ "2850 m | mud 10% | grinding 2.4% | release over 3 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 184.2,
+  "burst_times_settled": true,
+  "water_km3": [
+   165231,
+   95406
+  ]
+ },
+ "2850 m | mud 10% | grinding 2.4% | release over 4 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 205.6,
+  "burst_times_settled": true,
+  "water_km3": [
+   165231,
+   95406
+  ]
+ },
+ "2850 m | mud 20% | grinding 5.0% | release over 2 yr": {
+  "ends": "finished",
+  "crest_yr": 1.55,
+  "finished_yr": 1.75,
+  "miles": 290.1,
+  "burst_times_settled": true,
+  "water_km3": [
+   165231,
+   95406
+  ]
+ },
+ "2850 m | mud 20% | grinding 5.0% | release over 3 yr": {
+  "ends": "finished",
+  "crest_yr": 1.95,
+  "finished_yr": 2.27,
+  "miles": 290.1,
+  "burst_times_settled": true,
+  "water_km3": [
+   165231,
+   95406
+  ]
+ },
+ "2850 m | mud 20% | grinding 5.0% | release over 4 yr": {
+  "ends": "finished",
+  "crest_yr": 2.28,
+  "finished_yr": 2.68,
+  "miles": 290.1,
+  "burst_times_settled": true,
+  "water_km3": [
+   165231,
+   95406
+  ]
+ },
+ "2850 m | mud 20% | grinding 2.4% | release over 2 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "finished_yr": null,
+  "miles": 203.1,
+  "burst_times_settled": true,
+  "water_km3": [
+   165231,
+   95406
+  ]
+ },
+ "2850 m | mud 20% | grinding 2.4% | release over 3 yr": {
+  "ends": "finished",
+  "crest_yr": 2.57,
+  "finished_yr": 2.8,
+  "miles": 290.1,
+  "burst_times_settled": true,
+  "water_km3": [
+   165231,
+   95406
+  ]
+ },
+ "2850 m | mud 20% | grinding 2.4% | release over 4 yr": {
+  "ends": "finished",
+  "crest_yr": 3.09,
+  "finished_yr": 3.42,
+  "miles": 290.1,
+  "burst_times_settled": true,
+  "water_km3": [
+   165231,
+   95406
+  ]
+ }
+}

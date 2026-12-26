@@ -1,0 +1,38 @@
+{
+ "2510": {
+  "tallest_m": 759,
+  "rim_km": 1266,
+  "sand_layer_m": 0.49,
+  "water_km3": [
+   60035,
+   95406
+  ]
+ },
+ "2700": {
+  "tallest_m": 949,
+  "rim_km": 1630,
+  "sand_layer_m": 1.38,
+  "water_km3": [
+   117544,
+   95406
+  ]
+ },
+ "2850": {
+  "tallest_m": 1099,
+  "rim_km": 1861,
+  "sand_layer_m": 2.54,
+  "water_km3": [
+   165231,
+   95406
+  ]
+ },
+ "3000": {
+  "tallest_m": 1249,
+  "rim_km": 2077,
+  "sand_layer_m": 4.16,
+  "water_km3": [
+   214484,
+   95406
+  ]
+ }
+}
