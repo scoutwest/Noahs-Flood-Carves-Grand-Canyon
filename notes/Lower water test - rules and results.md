@@ -56,3 +56,14 @@ The rim lengths leave out some ground near the outlet (main document, 8.15).
 - **20 percent mud is needed.** With 10 percent, no level passes all four.
 - **Half the time step,** 20 percent mud, 3-year release and 400 m outlet: the same verdicts at all three levels.
 - **Granted:** the even release, the held outlet, the mud, helpful rock and the small dams. Not tested: ordinary rock, the bad cases and grinding slowed below 2.4 percent.
+
+## Would 15 percent mud do? Nearly (Ray, 2026-12-26)
+Same rule. Years to finish, or miles cut of 290, for a steady release over 3 years / an outlet held at 400 m. Run: `python -m model.lower_water mud15`. Grinding of 3 percent was added to see where it starts to work; it is not part of the rule.
+
+| Water starts at | Tallest dam | 5% per km | 3% | 2.4% | Verdict |
+|---|---:|---:|---:|---:|---|
+| 2,700 m | 949 m | 2.8 / 2.4 yr | 184 mi / 3.7 yr | 160 / 234 mi | Works in part: 2 of 4 |
+| 2,850 m | 1,099 m | 2.5 / 2.3 yr | 2.8 / 2.5 yr | **210 mi** / 3.1 yr | Works in part: 3 of 4 |
+| 3,000 m | 1,249 m | 2.2 / 0.7 yr | 2.5 / 2.4 yr | 2.7 / 2.4 yr | **Works** |
+
+At 2,850 m, 15 percent mud needs boulders to lose about 3 percent per km; 20 percent mud needs 2.4 or less. The 2.4 percent cases at 2,850 and 3,000 m, rerun at half the time step, give the same verdicts.

@@ -1047,9 +1047,10 @@ Rules, fixed first, and full results: [Lower water test](<notes/Lower water test
 - **Blocker 2 is eased,** by the rule fixed first. It is not a concern: that needs a level that works with no dam over about 600 m.
 - **Blocker 1 is not helped.** Loose walls fail at every level.
 - **It leans on 20 percent mud.** With 10 percent, no level works fully.
+- **Likely compromise: 2,850 m with 15 percent mud,** if boulders are ever shown to lose about 3 percent per km or more (Ray's question, 2026-12-26). It then finishes in 2.5-2.8 years, with dams of about 1,100 m. At 2.4 percent the 3-year steady release stops at 210 miles, so by the rule it works only in part. At 3,000 m, 15 percent mud passes in full.
 - **Faster grinding would lower the dams further.** At 5 percent, 2,700 m passes both tests, with 949 m dams. So blockers 2 and 3 are linked.
 - Half the time step gives the same verdicts. Not tested: ordinary rock, the bad cases and the strictest grinding estimate.
-- **The model's water level is still 3,000 m.** Lowering it is Ray's decision (Section 13).
+- **The model's water level is still 3,000 m.** It stays there for now (Section 13).
 
 ## 11. References
 
@@ -1226,7 +1227,7 @@ Sources cited in Sections 8.7 and 8.8 give radiometric or exposure ages. Only th
 | May blocker 3 (easily broken rock) become a concern? | **Tested 2026-12-26, three times: no.** Ray asked for a downgrade only if the results allow it. **Narrowed instead (Ray, 2026-12-26)** to one question, boulder grinding, with two routes to a concern (8.28) |
 | May blocker 1 (slow release) become a concern? | **Checked 2026-12-26 against the runs already made: no.** It still decides the result: with the loose walls the terrain gives, the cut fails in every run at measured or mud-slowed grinding rates, and nothing found holds the outlet. **Either would make it a concern:** (a) evidence of something that held the outlet to about 800 m or less with 20 percent mud, or 400 m with 10 percent; (b) loose walls finishing at a measured grinding rate, with small dams holding clear water (8.28) |
 | May "how long the dams hold" leave blocker 2? | **Decided 2026-12-26: yes (Ray).** It is now a concern (8.9). Blocker 2 is dam height only |
-| Should the model's water level drop from 3,000 m to 2,850 m? | **Not decided.** It would shorten the tallest dam to about 1,100 m but needs 20 percent mud (8.29). Until then, 3,000 m |
+| Should the model's water level drop from 3,000 m to 2,850 m? | **Decided 2026-12-26: not now.** Stay at 3,000 m with 10-20 percent mud. 2,850 m would shorten the tallest dam to about 1,100 m, but needs 20 percent mud, or 15 percent if grinding of about 3 percent per km is confirmed (8.29) |
 | Should the limestone falls become a blocker? | **Decided 2026-12-25: no.** They stay a concern (8.9) |
 | Include Grand Lake as a second, upstream lake? | Yes, optional toggle, off by default |
 | Length of the intense-flow phase? | **About 2-3 years, updated 2026-12-26** after Ray asked whether 3-4 was too long and a check agreed (8.27). Decided 2026-12-25: about 3-4 years. Before that, 2026-12-23: years to decades (success measured at 100 years) |

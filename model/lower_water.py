@@ -1,8 +1,8 @@
 """How low could the water start and still finish?  (rules, fixed first, and results: notes/Lower water test - rules and results.md)
-python -m model.lower_water [steady | outlet | half | dams] [processes]     each about 1 min or less; results in data/dem/lower_water_PART.json
+python -m model.lower_water [steady | outlet | half | mud15 | dams] [processes]     each about 1 min or less; results in data/dem/lower_water_PART.json
   steady  model/overview_timeline.py's run from a lower level: even release GRANTED, six lakes
   outlet  model/muddy.py's outlet, held (granted) or loose, 30 m small dams holding clear water
-  half    the deciding 20 percent mud runs again at half the time step        dams  height and material of the rim dams, as in model/plug_strength.py"""
+  half    the deciding 20 percent mud runs again at half the time step    mud15   15 percent mud, the two deciding set-ups, also from 3,000 m        dams  height and material of the rim dams, as in model/plug_strength.py"""
 import json, sys, numpy as np, model.plugged as p, model.muddy as M, model.overview_timeline as o
 from model.log_plugs import held, basin
 HELP = dict(p.HELP); LV, MUDS, AL = (2510, 2700, 2850), (.1, .2), (.05, .024); SMALL = dict(vol=5490., t0=2., dur=2., cleardams=True)
@@ -23,7 +23,8 @@ if __name__ == "__main__":
     part = sys.argv[1]; n = int(sys.argv[2]) if len(sys.argv) > 2 else 6
     if part == "dams": out = dams()
     else:
-        J = jobs(part) if part != "half" else [j for k in ("steady", "outlet") for j in jobs(k, .5) if j[3] == .2 and j[5] in (3., "held 400 m")]
+        f = lambda l, al, k, x, fine: (f"{l} m | mud 15% | grinding {al:.1%} | {'release over 3 yr' if k == 'steady' else x}{' | half step' if fine < 1 else ''}", k, l, .15, al, x, fine); X = (("steady", 3.), ("outlet", "held 400 m"))
+        J = [f(l, al, k, x, .5) for l in (2850, 3000) for al in (.024,) for k, x in X] + [f(l, al, k, x, 1.) for l in (2700, 2850, 3000) for al in (.05, .03, .024) for k, x in X] if part == "mud15" else jobs(part) if part != "half" else [j for k in ("steady", "outlet") for j in jobs(k, .5) if j[3] == .2 and j[5] in (3., "held 400 m")]
         with ProcessPoolExecutor(n, initializer=M.start) as e: out = dict(e.map(one, J))
     json.dump(out, open(f"data/dem/lower_water_{part}.json", "w"), indent=1)
     for k, v in out.items(): print(k, "|", *(f"{a}={x}" for a, x in v.items()) )
