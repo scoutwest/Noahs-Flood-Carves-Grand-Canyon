@@ -243,3 +243,22 @@ The model needs beds that slope **down to the south** by about 1.9 m/km, from th
 - **Limits.** The Chuska, Green River and Bishop beds are older than the Bidahochi in the usual order, so later local movements could hide a tilt. Slopes at the Chuskas were read from text, not from the maps.
 
 Sources: Cather et al. 2003, https://nmgs.nmt.edu/publications/guidebooks/downloads/54/54_p0397_p0412.pdf ; Lucas & Cather 2003, https://nmgs.nmt.edu/publications/guidebooks/downloads/54/54_p0389_p0395.pdf ; USGS Circular 308, https://pubs.usgs.gov/circ/1954/0308/report.pdf ; Cashion 1967, https://pubs.usgs.gov/pp/0548/report.pdf ; Hansen 1986, https://pubs.usgs.gov/pp/1356/report.pdf (key passages read in each).
+
+## Is there a fault or bend that let the basin rise beside the Kaibab? None found (2026-12-26)
+
+**What is needed:** an edge between the Kaibab outlet and the basin, with the **east** side moving up by about 700 m (about 200 m with half rebound), after the Bidahochi beds were laid.
+
+| Fault or bend | What is reported | Fits? |
+|---|---|---|
+| **East Kaibab Monocline and Butte Fault** (right place) | **West** side up: about 300 m on the Butte Fault (Arizona Geological Survey), up to 1,070 m on the fold (USGS Bulletin 1081-D). Usual age is before the Bidahochi. No later movement found | **No.** Wrong way |
+| **Eminence fault,** Marble Platform | Under 90 m of offset. Young movement "likely" but not shown (USGS 992) | **No.** Far too small |
+| **Bright Angel fault** | About 60 m near the canyon (USGS 991) | **No.** Too small |
+| **Central Kaibab faults** | Drop to the west. No movement of young deposits shown (USGS 993) | **No** |
+| **West Kaibab faults** | Drop to the west, up to 350 m on the Big Springs fault and 165 m on the Muav (USGS 994) | **No.** The Kaibab is on the raised side, so the outlet would rise with the basin |
+| **Between Hopi Buttes and the Chuskas** | Nothing found. Not a full search | **Gap** |
+
+**The tilt looks even more local.** The USGS map of the Winslow area (SIM 3247, 35.0-35.5 N), just south of Hack's clearest tilt (35.5-35.75 N), says the Bidahochi beds there are "basically flat lying and have not been tectonically altered" except around small volcanoes. The two areas touch but do not overlap, so this does not disprove Hack. It does limit how far his tilt reaches south. This was in a report already downloaded when Hack's tilt was first recorded, and was missed.
+
+**Verdict: the rising basin is no longer the lead for blocker 1.** It works in the model only if the rise is granted, and no edge was found that moved the right way. Rapid uplift stays in the model as Ray decided, but it does not solve blocker 1. **What would bring it back:** east-side-up movement beside the Kaibab, or lake beds bowed up in the basin's middle.
+
+Sources: USGS fault reports 991-994, https://earthquake.usgs.gov/static/lfs/nshm/qfaults/Reports/992.pdf and /993.pdf, /994.pdf (key passages read), /991.pdf (search summary); Arizona Geological Survey, https://www.azgs.arizona.edu/photo/butte-fault-grand-canyon-arizona (search summary); USGS SIM 3247, https://pubs.usgs.gov/sim/3247/sim3247_pamphlet.pdf (passage read).
