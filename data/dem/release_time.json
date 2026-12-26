@@ -1,0 +1,410 @@
+{
+ "helpful rock, 5% per km | mud 10% | release over 1.5 yr": {
+  "ends": "finished",
+  "crest_yr": 1.24,
+  "reservoir_yr": 1.24,
+  "finished_yr": 1.41,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 5% per km | mud 10% | release over 2.0 yr": {
+  "ends": "finished",
+  "crest_yr": 1.53,
+  "reservoir_yr": 1.53,
+  "finished_yr": 1.75,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 5% per km | mud 10% | release over 2.5 yr": {
+  "ends": "finished",
+  "crest_yr": 1.81,
+  "reservoir_yr": 1.81,
+  "finished_yr": 2.08,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 5% per km | mud 10% | release over 3.0 yr": {
+  "ends": "finished",
+  "crest_yr": 2.04,
+  "reservoir_yr": 2.04,
+  "finished_yr": 2.37,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 5% per km | mud 10% | release over 3.5 yr": {
+  "ends": "finished",
+  "crest_yr": 2.23,
+  "reservoir_yr": 2.23,
+  "finished_yr": 2.61,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 5% per km | mud 10% | release over 4.0 yr": {
+  "ends": "finished",
+  "crest_yr": 2.4,
+  "reservoir_yr": 2.4,
+  "finished_yr": 2.83,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 5% per km | mud 20% | release over 1.5 yr": {
+  "ends": "finished",
+  "crest_yr": 1.04,
+  "reservoir_yr": 1.04,
+  "finished_yr": 1.21,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 5% per km | mud 20% | release over 2.0 yr": {
+  "ends": "finished",
+  "crest_yr": 1.28,
+  "reservoir_yr": 1.28,
+  "finished_yr": 1.5,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 5% per km | mud 20% | release over 2.5 yr": {
+  "ends": "finished",
+  "crest_yr": 1.51,
+  "reservoir_yr": 1.51,
+  "finished_yr": 1.78,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 5% per km | mud 20% | release over 3.0 yr": {
+  "ends": "finished",
+  "crest_yr": 1.7,
+  "reservoir_yr": 1.7,
+  "finished_yr": 2.01,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 5% per km | mud 20% | release over 3.5 yr": {
+  "ends": "finished",
+  "crest_yr": 1.84,
+  "reservoir_yr": 1.84,
+  "finished_yr": 2.2,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 5% per km | mud 20% | release over 4.0 yr": {
+  "ends": "finished",
+  "crest_yr": 1.98,
+  "reservoir_yr": 1.98,
+  "finished_yr": 2.38,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 4% per km | mud 10% | release over 1.5 yr": {
+  "ends": "finished",
+  "crest_yr": 1.32,
+  "reservoir_yr": 1.32,
+  "finished_yr": 1.47,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 4% per km | mud 10% | release over 2.0 yr": {
+  "ends": "finished",
+  "crest_yr": 1.64,
+  "reservoir_yr": 1.64,
+  "finished_yr": 1.84,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 4% per km | mud 10% | release over 2.5 yr": {
+  "ends": "finished",
+  "crest_yr": 1.94,
+  "reservoir_yr": 1.94,
+  "finished_yr": 2.19,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 4% per km | mud 10% | release over 3.0 yr": {
+  "ends": "finished",
+  "crest_yr": 2.2,
+  "reservoir_yr": 2.2,
+  "finished_yr": 2.5,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 4% per km | mud 10% | release over 3.5 yr": {
+  "ends": "finished",
+  "crest_yr": 2.4,
+  "reservoir_yr": 2.4,
+  "finished_yr": 2.76,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 4% per km | mud 10% | release over 4.0 yr": {
+  "ends": "finished",
+  "crest_yr": 2.59,
+  "reservoir_yr": 2.59,
+  "finished_yr": 3.01,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 4% per km | mud 20% | release over 1.5 yr": {
+  "ends": "finished",
+  "crest_yr": 1.1,
+  "reservoir_yr": 1.1,
+  "finished_yr": 1.26,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 4% per km | mud 20% | release over 2.0 yr": {
+  "ends": "finished",
+  "crest_yr": 1.36,
+  "reservoir_yr": 1.36,
+  "finished_yr": 1.58,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 4% per km | mud 20% | release over 2.5 yr": {
+  "ends": "finished",
+  "crest_yr": 1.61,
+  "reservoir_yr": 1.6,
+  "finished_yr": 1.87,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 4% per km | mud 20% | release over 3.0 yr": {
+  "ends": "finished",
+  "crest_yr": 1.81,
+  "reservoir_yr": 1.81,
+  "finished_yr": 2.12,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 4% per km | mud 20% | release over 3.5 yr": {
+  "ends": "finished",
+  "crest_yr": 1.98,
+  "reservoir_yr": 1.98,
+  "finished_yr": 2.33,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 4% per km | mud 20% | release over 4.0 yr": {
+  "ends": "finished",
+  "crest_yr": 2.13,
+  "reservoir_yr": 2.13,
+  "finished_yr": 2.53,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 3% per km (slowed by 10% mud) | mud 10% | release over 1.5 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "reservoir_yr": null,
+  "finished_yr": null,
+  "miles": 207.4,
+  "burst_times_settled": true
+ },
+ "helpful rock, 3% per km (slowed by 10% mud) | mud 10% | release over 2.0 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "reservoir_yr": null,
+  "finished_yr": null,
+  "miles": 222.9,
+  "burst_times_settled": true
+ },
+ "helpful rock, 3% per km (slowed by 10% mud) | mud 10% | release over 2.5 yr": {
+  "ends": "finished",
+  "crest_yr": 2.15,
+  "reservoir_yr": 2.15,
+  "finished_yr": 2.37,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 3% per km (slowed by 10% mud) | mud 10% | release over 3.0 yr": {
+  "ends": "finished",
+  "crest_yr": 2.44,
+  "reservoir_yr": 2.44,
+  "finished_yr": 2.71,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 3% per km (slowed by 10% mud) | mud 10% | release over 3.5 yr": {
+  "ends": "finished",
+  "crest_yr": 2.69,
+  "reservoir_yr": 2.69,
+  "finished_yr": 3.01,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 3% per km (slowed by 10% mud) | mud 10% | release over 4.0 yr": {
+  "ends": "finished",
+  "crest_yr": 2.92,
+  "reservoir_yr": 2.92,
+  "finished_yr": 3.3,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 3% per km (slowed by 10% mud) | mud 20% | release over 1.5 yr": {
+  "ends": "finished",
+  "crest_yr": 1.19,
+  "reservoir_yr": 1.19,
+  "finished_yr": 1.34,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 3% per km (slowed by 10% mud) | mud 20% | release over 2.0 yr": {
+  "ends": "finished",
+  "crest_yr": 1.49,
+  "reservoir_yr": 1.48,
+  "finished_yr": 1.69,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 3% per km (slowed by 10% mud) | mud 20% | release over 2.5 yr": {
+  "ends": "finished",
+  "crest_yr": 1.76,
+  "reservoir_yr": 1.76,
+  "finished_yr": 2.01,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 3% per km (slowed by 10% mud) | mud 20% | release over 3.0 yr": {
+  "ends": "finished",
+  "crest_yr": 2.0,
+  "reservoir_yr": 2.0,
+  "finished_yr": 2.29,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 3% per km (slowed by 10% mud) | mud 20% | release over 3.5 yr": {
+  "ends": "finished",
+  "crest_yr": 2.19,
+  "reservoir_yr": 2.19,
+  "finished_yr": 2.53,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 3% per km (slowed by 10% mud) | mud 20% | release over 4.0 yr": {
+  "ends": "finished",
+  "crest_yr": 2.37,
+  "reservoir_yr": 2.37,
+  "finished_yr": 2.75,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 2.4% per km (gravel rate) | mud 10% | release over 1.5 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "reservoir_yr": null,
+  "finished_yr": null,
+  "miles": 191.7,
+  "burst_times_settled": true
+ },
+ "helpful rock, 2.4% per km (gravel rate) | mud 10% | release over 2.0 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "reservoir_yr": null,
+  "finished_yr": null,
+  "miles": 202.9,
+  "burst_times_settled": true
+ },
+ "helpful rock, 2.4% per km (gravel rate) | mud 10% | release over 2.5 yr": {
+  "ends": "wall stalled",
+  "crest_yr": null,
+  "reservoir_yr": null,
+  "finished_yr": null,
+  "miles": 212.3,
+  "burst_times_settled": true
+ },
+ "helpful rock, 2.4% per km (gravel rate) | mud 10% | release over 3.0 yr": {
+  "ends": "finished",
+  "crest_yr": 2.69,
+  "reservoir_yr": 2.69,
+  "finished_yr": 2.92,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 2.4% per km (gravel rate) | mud 10% | release over 3.5 yr": {
+  "ends": "finished",
+  "crest_yr": 2.98,
+  "reservoir_yr": 2.97,
+  "finished_yr": 3.27,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 2.4% per km (gravel rate) | mud 10% | release over 4.0 yr": {
+  "ends": "finished",
+  "crest_yr": 3.25,
+  "reservoir_yr": 3.25,
+  "finished_yr": 3.58,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 2.4% per km (gravel rate) | mud 20% | release over 1.5 yr": {
+  "ends": "finished",
+  "crest_yr": 1.29,
+  "reservoir_yr": 1.29,
+  "finished_yr": 1.43,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 2.4% per km (gravel rate) | mud 20% | release over 2.0 yr": {
+  "ends": "finished",
+  "crest_yr": 1.61,
+  "reservoir_yr": 1.61,
+  "finished_yr": 1.79,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 2.4% per km (gravel rate) | mud 20% | release over 2.5 yr": {
+  "ends": "finished",
+  "crest_yr": 1.91,
+  "reservoir_yr": 1.91,
+  "finished_yr": 2.14,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 2.4% per km (gravel rate) | mud 20% | release over 3.0 yr": {
+  "ends": "finished",
+  "crest_yr": 2.18,
+  "reservoir_yr": 2.18,
+  "finished_yr": 2.45,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 2.4% per km (gravel rate) | mud 20% | release over 3.5 yr": {
+  "ends": "finished",
+  "crest_yr": 2.4,
+  "reservoir_yr": 2.4,
+  "finished_yr": 2.72,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 2.4% per km (gravel rate) | mud 20% | release over 4.0 yr": {
+  "ends": "finished",
+  "crest_yr": 2.61,
+  "reservoir_yr": 2.61,
+  "finished_yr": 2.98,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 5% per km | mud 10% | release over 2.0 yr | half step": {
+  "ends": "finished",
+  "crest_yr": 1.53,
+  "reservoir_yr": 1.53,
+  "finished_yr": 1.75,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 5% per km | mud 10% | release over 2.5 yr | half step": {
+  "ends": "finished",
+  "crest_yr": 1.81,
+  "reservoir_yr": 1.81,
+  "finished_yr": 2.08,
+  "miles": 290.1,
+  "burst_times_settled": true
+ },
+ "helpful rock, 5% per km | mud 10% | release over 3.0 yr | half step": {
+  "ends": "finished",
+  "crest_yr": 2.04,
+  "reservoir_yr": 2.04,
+  "finished_yr": 2.37,
+  "miles": 290.1,
+  "burst_times_settled": true
+ }
+}

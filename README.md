@@ -3,7 +3,7 @@
 *A scenario tested against measured data. The title is the hypothesis, not a proven result.*
 
 A data-grounded test of one young-earth model: Noah's Flood supplied the water, dams of logs, brush, sand and mud
-held it on the high plateau, the water ran muddy, and a waterfall working upstream cut the Grand Canyon in about 3-4 years.
+held it on the high plateau, the water ran muddy, and a waterfall working upstream cut the Grand Canyon in about 2-3 years.
 **Main open question:** what let the water out slowly enough? A narrow outlet failed.
 Mud in the flow eases the question but does not settle it. The young-earth timeline is a stated premise, not a finding.
 Terrain, water, rock and sediment are checked against measured data, and failures are reported as failures.

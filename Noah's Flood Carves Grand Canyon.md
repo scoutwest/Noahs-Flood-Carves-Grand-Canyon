@@ -16,9 +16,9 @@
 
 **Start here.** Section 8 has the detail.
 
-**The model. There is one.** Noah's Flood supplied all the water. Dams of logs, brush, sand and mud plugged the low gaps and held that water on the high plateau. **The water was muddy, 10-20 percent fine mud by volume** (added 2026-12-26, Ray). It drained west over the Kaibab. A waterfall starting at the Grand Wash Cliffs worked upstream and cut Grand Canyon and Marble Canyon in about 3-4 years. Rain is a bonus, not a requirement. **Rapid uplift after the Flood is also part of the model** (added 2026-12-26, Ray), because plates and geological zones were still moving. How much, where and how fast are not known, and it does not solve blocker 1 (8.11).
+**The model. There is one.** Noah's Flood supplied all the water. Dams of logs, brush, sand and mud plugged the low gaps and held that water on the high plateau. **The water was muddy, 10-20 percent fine mud by volume** (added 2026-12-26, Ray). It drained west over the Kaibab. A waterfall starting at the Grand Wash Cliffs worked upstream and cut Grand Canyon and Marble Canyon in about 2-3 years (was 3-4; checked 2026-12-26, 8.27). Rain is a bonus, not a requirement. **Rapid uplift after the Flood is also part of the model** (added 2026-12-26, Ray), because plates and geological zones were still moving. How much, where and how fast are not known, and it does not solve blocker 1 (8.11).
 
-**The main open question: what let the water out slowly enough for the cutting to finish?**
+**The main open question: what made the water take about 2-3 years to leave, so the cutting could finish?**
 One answer has been tested in full, a narrow outlet at the Kaibab with water at 3,000 m. **It failed.** The outlet's sides would be loose plug, so it washes open and the cut stops at 141 of 290 miles (8.23). No gap on the rim has rock walls high enough and drains through Grand Canyon (8.24). A higher rock sill at the Kaibab, cut down by the water itself, **also failed** (8.25). So did many outlets opening one after another (8.26). A basin floor that rises or tilts and pushes the water out works in the model, but only if the rise is granted. No evidence was found for it beside the Kaibab, so it is **set aside** (8.11). **There is no strong lead now.** **Mud eases the question but does not settle it** (8.28).
 
 **What works in the model**
@@ -36,8 +36,8 @@ One answer has been tested in full, a narrow outlet at the Kaibab with water at 
 
 | Blocker | Question | Now |
 |---|---|---|
-| **1. Slow release** (main) | What let the water out slowly enough? | **Eased, still open.** Small dams that let go from Year 2 finish the cut with an outlet up to 400 m wide, but only if something holds that width (8.22). With the plug walls the terrain gives, it still fails (8.23, 8.24). A high rock sill does not help (8.25), nor do many outlets (8.26), nor a second reservoir at Lees Ferry, nor rock gorges inside the reservoir (8.11). **Tried, no longer the lead: a basin floor that rises about 700 m and pushes the water out. It finishes even with loose walls, but the rise is granted. One survey found the Bidahochi lake clays tilted up to the north by at least 1.9 m/km after they were laid (Hack 1942), but a USGS map of the area just south calls them flat. Carried across the basin, that is an average rise of 430-610 m. In the model that tilt is enough, with mud, if it reached about 400 km and took 6-30 years. But beds farther north do not show it: the Chuska beds are flat, and those in the southern Uinta Basin slope the other way. No fault or bend was found that raised the basin beside the Kaibab; the one in the right place moved the other way (8.11).** **Mud eases it further:** with 10-20 percent mud and the small dams, the held outlet may be 800-1,600 m wide. Loose walls finish too, but only under generous terms. **These mud results are not firm:** they hold grinding at 5 percent per km. When mud slows grinding, the loose-wall finish is lost, and outlets held up to 800 m finish only if small blocks grind at about the rate measured on gravel, or faster (8.28) |
-| **2. The dams** | How high can they grow, and would they hold 3-4 years? | **Open.** Water at 3,000 m needs dams up to about 1,250 m, twice the tallest natural dam known (8.15). **Do not rely on the shorter dams in 8.11** (about 550 m if only the floor rose, about 990 m if the basin tilted). They depend on the rising or tilting basin, which is set aside |
+| **1. Slow release** (main) | What made the water take about 2-3 years to leave? | **Eased, still open.** **How long:** an even release over 2-3 years is enough with 10 percent mud, if boulders grind at 4-5 percent per km. At 2.4-3 percent it takes 2.5-3 years, or 2 with 20 percent mud (8.27). **How wide:** the outlet no longer has to be narrow. In clear water it had to stay near 50 m; small dams that let go from Year 2 raised that to 400 m (8.22), and mud to 800 m, or 1,600 m if mud does not slow grinding (8.28). **What is still missing:** something to stop it washing open to several km. With loose walls and mud the cut stops at 101-172 of 290 miles once grinding is set to measured or mud-slowed rates. The one loose-wall finish (3.6 years) needed 5 percent grinding in thick mud, and muddy small dams; it is **withdrawn as support** (8.28). **Not firm:** if small blocks grind as slowly as our strictest estimate, even held outlets fail (8.28). **Tried without success:** rock-walled gaps (8.24), a high rock sill (8.25), many outlets (8.26), a second reservoir, inner gorges, and a rising or tilting basin, which works only if the rise is granted (8.11) |
+| **2. The dams** | How high can they grow, and would they hold until the crest is cut, about 1.5-3 years? | **Open.** Water at 3,000 m needs dams up to about 1,250 m, twice the tallest natural dam known (8.15). **Do not rely on the shorter dams in 8.11** (about 550 m if only the floor rose, about 990 m if the basin tilted). They depend on the rising or tilting basin, which is set aside |
 | **3. Boulder grinding** (was "easily broken rock"; narrowed 2026-12-26, Ray) | Do large limestone boulders grind at about 4 percent per km or more? | **Weakened.** With mud and small dams, faster grinding is the only helpful rock input needed. With 20 percent mud, 4 percent per km finishes with the outlet held at up to 400 m, and 7 percent at up to 800 m. With 10 percent mud, 4 percent works at 200 m but not 400. Four percent also fails without the limestone falls; 7 percent does not. **Not measured on boulders:** we estimate 3-5 percent for limestone among limestone, from pebble tests. Becomes a concern if about 7 percent is measured, or if blocker 1 is solved with a narrow outlet and 4 percent then holds up (8.28). Softer limestone would also help, but the evidence leans against it (notebook, 11AT) |
 | **4. Cutting pace** | Would the falls keep up their speed for years? | **Weakened, not solved.** At half our pace it fails (8.8, 8.23) |
 | **5. Hard bottom rock** | Would the flood clear the basement ledge in time? | **Open.** If all 74 miles cut slowly, a ledge is left (8.8, 8.23) |
@@ -84,7 +84,7 @@ This is a **data-grounded scenario model**. It takes only the premises in Sectio
 | P4 | Lake source is one of two scenarios. **A:** direct runoff of the Flood. **B:** accumulated glacial meltwater from the post-Flood Ice Age. | Selectable, see Section 6.1. |
 | P5 | A natural dam or barrier at the **Kaibab Uplift** impounded the lake. | Dam geometry is an input. |
 | P6 | The dam was overtopped or failed (overtopping or piping), and the breach set the canyon-carving event in motion. | Defines **T0**. |
-| P7 | The bulk of the canyon was cut in **about 3-4 years** of high-energy flow. (Changed 2026-12-25; was "years to decades", and before that "a few intense weeks".) | Phase structure in Section 4. Tested in Section 8. |
+| P7 | The bulk of the canyon was cut in **about 2-3 years** of high-energy flow. (Changed 2026-12-26 from 3-4 years, after a check, 8.27. Before 2026-12-25 it was "years to decades", and before that "a few intense weeks".) | Phase structure in Section 4. Tested in Section 8. |
 | P8 | Analog: the 1982 Toutle River canyon at Mount St. Helens, cut in about one day by a mudflow breach. Scaled up conceptually. | Also see other analogs in Section 6.5. |
 | P9 | **Untested assumption (user):** uplift and tilting were faster soon after the Flood and slowed afterward, and the sediment layers were still soft when uplifted. Cited support: bent rock in the Tonto Group (Snelling 2023, 2024: Carbon Canyon, Monument, Whitmore Helipad and Matkatamiba folds). | Tagged `[A]`, untested. Represented as an uplift-history function and a rock-strength-versus-time function, both swept as `[F]` (set-aside file, Section 14). **No longer needed by the model.** |
 
@@ -130,7 +130,7 @@ Creation (Biblical chronology)  ->  Flood (~4,600 yr BP)  ->  [lake forms]  ->  
 
 ## 4. Simulation Phases
 
-*Times are from the yardstick runs (8.3), not from the 3-4 year target. For a day-by-day and year-by-year timeline on that target, see 8.27.*
+*Times are from the yardstick runs (8.3), not from the 2-3 year target. For a day-by-day and year-by-year timeline on that target, see 8.27.*
 
 | Phase | What happens | Time | Status |
 |---|---|---|---|
@@ -981,6 +981,18 @@ Code: `python -m model.overview_timeline` (about 1.5 min). Rerun 2026-12-26 with
 - **Checks.** Half the time step gives the same finish and burst days within a day. With no lakes it finishes in 2.93 years, about five weeks later. In clear water it takes 3.39 years, and with 20 percent mud 2.38. **In ordinary rock it stops at 162 of 290 miles.**
 - **Water used:** about 181,000 km3 by the finish, or 2.0 million m3/s on average.
 
+**Must the water take four years to leave? No, 2-3 is enough (2026-12-26, Ray's question).** The run above spreads its release over four years but finishes in 2.83, with water left over. The same run with shorter releases ([rules and results](<notes/Release time check - rules and results.md>), `model/release_time.py`). Years to finish, or miles cut of 290, 10 percent mud:
+
+| Release spread over | 5% grinding per km | 4% | 3% (slowed by mud) | 2.4% (gravel rate) |
+|---|---:|---:|---:|---:|
+| 1.5 years | 1.4 yr | 1.5 yr | 207 mi | 192 mi |
+| 2 years | 1.8 yr | 1.8 yr | 223 mi | 203 mi |
+| 2.5 years | 2.1 yr | 2.2 yr | 2.4 yr | 212 mi |
+| 3 years | 2.4 yr | 2.5 yr | 2.7 yr | 2.9 yr |
+| 4 years (above) | 2.8 yr | 3.0 yr | 3.3 yr | 3.6 yr |
+
+With 20 percent mud every case finishes, even over 1.5 years. **This shortens the hold; it does not explain it.** The even release is still granted. Left alone, half the water goes through loose walls in about two weeks.
+
 ---
 
 ### 8.28 Mud in the flow: it cuts more, but does not slow the release
@@ -1163,7 +1175,7 @@ Rules, fixed first, and full results: [Mud test](<notes/Mud test - rules and res
 | Assumed, not measured | Where it matters |
 |---|---|
 | Amount and drain time of the Flood water `[F]` | Everything |
-| Plugged reservoir: Flood water standing high on the plateau; plugs of sand and gravel, sealed with brush and mud, up to about 1,250 m tall at 3,000 m, holding 3-4 years, OUT-OF-RANGE `[F]` | 8.15 |
+| Plugged reservoir: Flood water standing high on the plateau; plugs of sand and gravel, sealed with brush and mud, up to about 1,250 m tall at 3,000 m, holding about 1.5-3 years, OUT-OF-RANGE `[F]` | 8.15 |
 | Mud: 10-20 percent of the flow by volume, fine, evenly mixed for months to years, OUT-OF-RANGE in duration `[F]` | 8.27, 8.28 |
 | An outlet that stays about 50-100 m wide `[F]`: **tested, fails** | 8.23, 8.24 |
 | Three rock inputs at their helpful ends together `[F]` | 8.15, 8.23 |
@@ -1194,7 +1206,7 @@ Sources cited in Sections 8.7 and 8.8 give radiometric or exposure ages. Only th
 | May blocker 3 (easily broken rock) become a concern? | **Tested 2026-12-26, three times: no.** Ray asked for a downgrade only if the results allow it. **Narrowed instead (Ray, 2026-12-26)** to one question, boulder grinding, with two routes to a concern (8.28) |
 | Should the limestone falls become a blocker? | **Decided 2026-12-25: no.** They stay a concern (8.9) |
 | Include Grand Lake as a second, upstream lake? | Yes, optional toggle, off by default |
-| Length of the intense-flow phase? | **Decided 2026-12-25: about 3-4 years.** Before that, 2026-12-23: years to decades (success measured at 100 years) |
+| Length of the intense-flow phase? | **About 2-3 years, updated 2026-12-26** after Ray asked whether 3-4 was too long and a check agreed (8.27). Decided 2026-12-25: about 3-4 years. Before that, 2026-12-23: years to decades (success measured at 100 years) |
 | If a Gate 0 check fails, should the model still run and illustrate the scenario, with the failure shown prominently on every output? | Yes, run it, with the FAIL and OUT-OF-RANGE labels on all outputs |
 | Which sources should count as the "measured data" baseline (USGS, AZGS, NPS, peer-reviewed papers)? | USGS, AZGS, NPS and peer-reviewed literature; other sources are treated as hypotheses |
 
