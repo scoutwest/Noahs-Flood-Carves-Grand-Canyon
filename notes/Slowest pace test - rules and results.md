@@ -32,3 +32,38 @@ Slowest share of our cutting law that finishes (the next step down, 0.05 slower,
 - **More mud and faster grinding both help,** but neither gets the need near 0.24.
 - **Half the time step** (steady release, 20 percent mud) gives the same limits.
 - **Not tested:** releases over 4 years, ordinary rock, other water levels.
+
+## How long did it take to cut upper Grand Coulee? (searched 2026-12-26)
+
+**Blocker 4 does not change. The best published count is enough for us, but it is disputed.** No newer study than 2024 was found.
+
+**What we need.** Lehnigk et al. (2024) assume 100 hours of cutting per flood. The last column covers a cut of 40 km (the field guide's figure) or 59 km (implied by Lehnigk's own rates), and a flow of 2.6 or 3.1 million m3/s.
+
+| Floods that cut it | Falls, m/day | Share of our law |
+|---|---:|---:|
+| 6 (their sediment estimate) | 1,600-2,360 | 3.8-4.9 |
+| **15-19 (their upper limit)** | **505-944** | **1.2-2.0** |
+| 30 | 320-472 | 0.76-0.98 |
+| 45 | 213-315 | 0.51-0.65 |
+| All 108 on record | 89-131 | 0.21-0.27 |
+
+**So the cut must have taken no more than about 20-30 floods.** That covers both the share (0.75) and the top speed (430-510 m/day) today's model needs.
+
+| Evidence | Points to | Weight |
+|---|---|---|
+| 89 flood beds upstream were laid down **after** the coulee was cut, out of 104-108 floods on record | At most 15-19 floods | **Best for us.** It rests on the order of the beds, not on dates. It holds only if all the cutting floods are in that record |
+| Sediment estimate, 6 floods (Lehnigk et al. 2024) | Very fast cutting | **Not independent of our model.** It assumes the flood's power to carry rock sets the pace, as we do. The authors say that if breaking the rock was slower, the count is too low |
+| Falls could topple the basalt columns: 820 Pa on the brink against about 205 Pa needed (Lehnigk and Larsen, in Waitt et al. 2021) | Falls can back up at this flow | Supports the mechanism, not the speed |
+| Waitt et al. 2021 field guide | "More than a hundred great floods during two or more glaciations, perhaps hundreds"; cutting "protracted" | **Not used as it stands (Ray, 2026-12-26).** Several ice ages need the long timescale, which P1 excludes. What remains is that the record of floods may be incomplete |
+| Exposure dates, 17-14 thousand years | A single late episode | Not used: excluded by premise P1 |
+
+**One ice age, not several (Ray, 2026-12-26).** This model does not use an ice age, and Ray's CKDT allows only one. That is a premise, not a finding, but it matters here:
+- **It helps us.** The guide's extra floods come from earlier ice ages. With only one, every flood belongs to one series. If the record of 104-108 is complete, the 89 beds laid down after the cut leave at most 15-19, inside our limit.
+- **What premises do not settle:** Lehnigk et al. say the record is incomplete and there were "likely more" floods. The 100 hours per flood is assumed. Both can be checked in the field, whatever one's timescale.
+- **A question for CKDT, not for this model:** the lake beds between those floods hold about 1,800-2,600 fine layers. If each is a year, one ice age lasted at least that long. If not, they need another cause.
+
+**Ray's two sources**
+- **Lehnigk & Larsen 2022** (doi 10.1029/2021JF006135): the site refused, so **not read in full**. From its abstract and the team's later papers: about 2.6 million m3/s drove the falls back by toppling columns. No flood count or retreat speed was found in what we saw. Its lower flow raises our share slightly (last column above).
+- **Bretz 1923** (read by searching its text): cataracts backed up and cut the coulees, and the erosion happened in a "very brief time". He gives no days or flood count. It supports the mechanism. The one-flood idea was later replaced by many floods.
+
+**What would settle it:** evidence, independent of rock-carrying formulas, of how many floods passed before the falls broke through to the Columbia valley. Flood gravels below the coulee, in the Hartline and Quincy basins, are the place to look.
