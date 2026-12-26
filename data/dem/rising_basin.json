@@ -963,5 +963,282 @@
    "out_km3": 303603,
    "ledge_mi": 0.0
   }
+ },
+ "rebound": {
+  "rebound 345 m, lag 0.3 yr | helpful | mud 10%": {
+   "ends": "wall stalled",
+   "miles": 279,
+   "yr": null,
+   "crest_yr": 1.65,
+   "width": 5000,
+   "peak_Mm3s": 12.8,
+   "half_gone_yr": 0.83,
+   "out_km3": 205698,
+   "ledge_mi": 0.0
+  },
+  "rebound 345 m, lag 1 yr | helpful | mud 10%": {
+   "ends": "wall stalled",
+   "miles": 284,
+   "yr": null,
+   "crest_yr": 2.0,
+   "width": 5000,
+   "peak_Mm3s": 16.9,
+   "half_gone_yr": 1.16,
+   "out_km3": 202402,
+   "ledge_mi": 0.0
+  },
+  "rebound 345 m, lag 3 yr | helpful | mud 10%": {
+   "ends": "wall stalled",
+   "miles": 290,
+   "yr": null,
+   "crest_yr": 2.5,
+   "width": 5000,
+   "peak_Mm3s": 41.4,
+   "half_gone_yr": 1.6,
+   "out_km3": 198972,
+   "ledge_mi": 0.0
+  },
+  "rebound 345 m, lag 10 yr | helpful | mud 10%": {
+   "ends": "finished",
+   "miles": 290,
+   "yr": 3.9,
+   "crest_yr": 3.3,
+   "width": 5000,
+   "peak_Mm3s": 59.4,
+   "half_gone_yr": 2.36,
+   "out_km3": 191155,
+   "ledge_mi": 0.0
+  },
+  "rebound 172 m, lag 0.3 yr | helpful | mud 10%": {
+   "ends": "wall stalled",
+   "miles": 205,
+   "yr": null,
+   "crest_yr": null,
+   "width": 5000,
+   "peak_Mm3s": 11.7,
+   "half_gone_yr": 0.51,
+   "out_km3": 131051,
+   "ledge_mi": 0.0
+  },
+  "rebound 172 m, lag 1 yr | helpful | mud 10%": {
+   "ends": "wall stalled",
+   "miles": 229,
+   "yr": null,
+   "crest_yr": 3.61,
+   "width": 5000,
+   "peak_Mm3s": 11.3,
+   "half_gone_yr": 0.59,
+   "out_km3": 130963,
+   "ledge_mi": 0.0
+  },
+  "rebound 172 m, lag 3 yr | helpful | mud 10%": {
+   "ends": "wall stalled",
+   "miles": 281,
+   "yr": null,
+   "crest_yr": 4.18,
+   "width": 5000,
+   "peak_Mm3s": 13.1,
+   "half_gone_yr": 1.81,
+   "out_km3": 152164,
+   "ledge_mi": 0.0
+  },
+  "rebound 172 m, lag 10 yr | helpful | mud 10%": {
+   "ends": "wall stalled",
+   "miles": 84,
+   "yr": null,
+   "crest_yr": null,
+   "width": 5000,
+   "peak_Mm3s": 11.1,
+   "half_gone_yr": 0.33,
+   "out_km3": 68974,
+   "ledge_mi": 0.0
+  },
+  "rebound 400 m, lag 0.3 yr | helpful | mud 20%": {
+   "ends": "wall stalled",
+   "miles": 283,
+   "yr": null,
+   "crest_yr": 0.94,
+   "width": 5000,
+   "peak_Mm3s": 17.2,
+   "half_gone_yr": 0.66,
+   "out_km3": 218958,
+   "ledge_mi": 0.0
+  },
+  "rebound 400 m, lag 1 yr | helpful | mud 20%": {
+   "ends": "finished",
+   "miles": 290,
+   "yr": 1.4,
+   "crest_yr": 1.2,
+   "width": 5000,
+   "peak_Mm3s": 46.7,
+   "half_gone_yr": 0.85,
+   "out_km3": 214956,
+   "ledge_mi": 0.0
+  },
+  "rebound 400 m, lag 3 yr | helpful | mud 20%": {
+   "ends": "finished",
+   "miles": 290,
+   "yr": 1.7,
+   "crest_yr": 1.42,
+   "width": 5000,
+   "peak_Mm3s": 67.2,
+   "half_gone_yr": 0.99,
+   "out_km3": 204264,
+   "ledge_mi": 0.0
+  },
+  "rebound 400 m, lag 10 yr | helpful | mud 20%": {
+   "ends": "finished",
+   "miles": 290,
+   "yr": 1.9,
+   "crest_yr": 1.6,
+   "width": 5000,
+   "peak_Mm3s": 76.8,
+   "half_gone_yr": 1.08,
+   "out_km3": 195977,
+   "ledge_mi": 0.0
+  },
+  "rebound 200 m, lag 0.3 yr | helpful | mud 20%": {
+   "ends": "wall stalled",
+   "miles": 279,
+   "yr": null,
+   "crest_yr": 1.57,
+   "width": 5000,
+   "peak_Mm3s": 14.0,
+   "half_gone_yr": 0.65,
+   "out_km3": 163308,
+   "ledge_mi": 0.0
+  },
+  "rebound 200 m, lag 1 yr | helpful | mud 20%": {
+   "ends": "wall stalled",
+   "miles": 282,
+   "yr": null,
+   "crest_yr": 1.74,
+   "width": 5000,
+   "peak_Mm3s": 13.6,
+   "half_gone_yr": 0.85,
+   "out_km3": 161669,
+   "ledge_mi": 0.0
+  },
+  "rebound 200 m, lag 3 yr | helpful | mud 20%": {
+   "ends": "wall stalled",
+   "miles": 285,
+   "yr": null,
+   "crest_yr": 1.97,
+   "width": 5000,
+   "peak_Mm3s": 22.0,
+   "half_gone_yr": 1.04,
+   "out_km3": 160044,
+   "ledge_mi": 0.0
+  },
+  "rebound 200 m, lag 10 yr | helpful | mud 20%": {
+   "ends": "wall stalled",
+   "miles": 288,
+   "yr": null,
+   "crest_yr": 2.18,
+   "width": 5000,
+   "peak_Mm3s": 33.5,
+   "half_gone_yr": 1.21,
+   "out_km3": 158908,
+   "ledge_mi": 0.0
+  },
+  "rebound 400 m, lag 0.3 yr | 0.3 m blocks, 2.4% | mud 20%": {
+   "ends": "wall stalled",
+   "miles": 280,
+   "yr": null,
+   "crest_yr": 1.41,
+   "width": 5000,
+   "peak_Mm3s": 13.9,
+   "half_gone_yr": 0.72,
+   "out_km3": 222108,
+   "ledge_mi": 0.0
+  },
+  "rebound 400 m, lag 1 yr | 0.3 m blocks, 2.4% | mud 20%": {
+   "ends": "wall stalled",
+   "miles": 287,
+   "yr": null,
+   "crest_yr": 1.88,
+   "width": 5000,
+   "peak_Mm3s": 31.7,
+   "half_gone_yr": 0.99,
+   "out_km3": 218656,
+   "ledge_mi": 0.0
+  },
+  "rebound 400 m, lag 3 yr | 0.3 m blocks, 2.4% | mud 20%": {
+   "ends": "finished",
+   "miles": 290,
+   "yr": 2.9,
+   "crest_yr": 2.46,
+   "width": 5000,
+   "peak_Mm3s": 61.6,
+   "half_gone_yr": 1.27,
+   "out_km3": 210749,
+   "ledge_mi": 0.0
+  },
+  "rebound 200 m, lag 3 yr, + uplift 200 m over 10 yr | helpful | mud 20%": {
+   "ends": "finished",
+   "miles": 290,
+   "yr": 1.7,
+   "crest_yr": 1.41,
+   "width": 5000,
+   "peak_Mm3s": 82.4,
+   "half_gone_yr": 0.95,
+   "out_km3": 204175,
+   "ledge_mi": 0.0
+  },
+  "rebound 200 m, lag 3 yr, + uplift 200 m over 10 yr | 0.3 m blocks, 2.4% | mud 20%": {
+   "ends": "finished",
+   "miles": 290,
+   "yr": 3.0,
+   "crest_yr": 2.5,
+   "width": 5000,
+   "peak_Mm3s": 62.4,
+   "half_gone_yr": 1.21,
+   "out_km3": 210274,
+   "ledge_mi": 0.0
+  },
+  "rebound 200 m, lag 3 yr, + uplift 350 m over 10 yr | helpful | mud 20%": {
+   "ends": "finished",
+   "miles": 290,
+   "yr": 1.4,
+   "crest_yr": 1.2,
+   "width": 5000,
+   "peak_Mm3s": 90.4,
+   "half_gone_yr": 0.87,
+   "out_km3": 222312,
+   "ledge_mi": 0.0
+  },
+  "rebound 200 m, lag 3 yr, + uplift 350 m over 10 yr | 0.3 m blocks, 2.4% | mud 20%": {
+   "ends": "finished",
+   "miles": 290,
+   "yr": 2.4,
+   "crest_yr": 1.99,
+   "width": 5000,
+   "peak_Mm3s": 94.3,
+   "half_gone_yr": 1.08,
+   "out_km3": 230531,
+   "ledge_mi": 0.0
+  },
+  "rebound 200 m, lag 3 yr, + uplift 500 m over 10 yr | helpful | mud 20%": {
+   "ends": "finished",
+   "miles": 290,
+   "yr": 1.3,
+   "crest_yr": 1.08,
+   "width": 5000,
+   "peak_Mm3s": 103.7,
+   "half_gone_yr": 0.8,
+   "out_km3": 234416,
+   "ledge_mi": 0.0
+  },
+  "rebound 200 m, lag 3 yr, + uplift 500 m over 10 yr | 0.3 m blocks, 2.4% | mud 20%": {
+   "ends": "finished",
+   "miles": 290,
+   "yr": 2.0,
+   "crest_yr": 1.7,
+   "width": 5000,
+   "peak_Mm3s": 108.9,
+   "half_gone_yr": 0.98,
+   "out_km3": 244840,
+   "ledge_mi": 0.0
+  }
  }
 }

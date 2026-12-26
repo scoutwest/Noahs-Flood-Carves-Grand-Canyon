@@ -81,3 +81,46 @@ This is the first idea that finishes with loose walls washed open to 5 km and no
 - Half the time step gives the same verdicts (10 percent mud, 2 and 3 years; 1.8 percent with 20 percent mud, 3 years).
 - Flow peaks at about 60-110 million m3/s when the main fall breaks through the crest, several times Missoula.
 - The basin rises as one block. Real uplift would tilt and bend.
+
+## Could the reservoir's own weight supply the rise? (2026-12-26)
+
+**Ray's decision, 2026-12-26:** rapid uplift after the Flood belongs in the model. Plates and geological zones were still moving after the Flood.
+
+**The idea.** Land sinks under a heavy lake and springs back when the water leaves. The pool averages 966 m deep, so full balance is about 300 m of sinking in clear water, 345 m with 10 percent mud and 400 m with 20 percent.
+
+**Rule, fixed before running.** Loose walls, no other uplift. The basin rises in step with the water lost, after a lag. **Enough by itself:** helpful rock finishes within 4 years at the full sinking for its mud, at lags across a factor of 3. **Part of the answer:** it finishes only at one lag, or only with extra uplift added. Half the sinking is also run, because the Kaibab would sink partway too.
+
+**Result: enough by itself only at 20 percent mud and full sinking. More likely part of the answer.** Run: `python -m model.rising_basin rebound`.
+
+| Rebound only, helpful rock | Lag 0.3 yr | 1 yr | 3 yr | 10 yr |
+|---|---:|---:|---:|---:|
+| 20% mud, full 400 m | 283 mi | 1.4 yr | 1.7 yr | 1.9 yr |
+| 20% mud, half (200 m) | 279 mi | 282 mi | 285 mi | 288 mi |
+| 10% mud, full 345 m | 279 mi | 284 mi | 290, just short | 3.9 yr |
+| 10% mud, half (172 m) | 205 mi | 229 mi | 281 mi | 84 mi |
+
+| Half rebound (200 m, 3-year lag) + other uplift over 10 years, 20% mud | Helpful rock | 0.3 m blocks, 2.4% |
+|---|---:|---:|
+| + 200 m (20 m a year) | 1.7 yr | 3.0 yr |
+| + 350 m | 1.4 yr | 2.4 yr |
+| + 500 m | 1.3 yr | 2.0 yr |
+
+- **Half is the fairer case.** The Kaibab is at the pool's edge and would sink partway too. Half is a guess, not worked out.
+- **So about 200 m of other uplift is still needed,** instead of 700 m.
+- **It has a real example.** Lake Bonneville's shorelines are bowed up by about 75 m since the water left.
+- **Speed is the gap.** Bonneville studies give a mantle stickiness of about 1e19 to 1.2e20 Pa s. For a pool this wide that is a lag of roughly 95 to 1,100 years. A 10-year lag needs about 1e18, some 10 times softer than the softest of those; 3 years needs about 30 times softer. **OUT-OF-RANGE**, but by far less than the 700 times of plain uplift. A mantle still hot and weak from fast plate movement might supply it; that is not shown.
+- **An open problem.** The basin must sink before it can rebound. With a 10-year lag, the pool would have to stand about that long before the cutting starts.
+- Only about 35-60 m comes back at once, without any flow in the mantle.
+
+## Evidence checked for the uplift (2026-12-26)
+
+| Evidence | What it shows | Use here |
+|---|---|---|
+| **Paleomagnetic discordance** (Ray) | The Colorado Plateau is turned clockwise against the rest of North America: about 5 degrees (Bryan & Gordon), or 13.5 +/- 3.5 (Kent & Witte 1993) | **Supports plate-driven movement of the plateau as a block. Does not show the rise.** It records turning and north-south shift, not height. The Kaibab is on the same block, so it would have turned with the basin |
+| **East Kaibab Monocline** | The Kaibab side stands up to about 3,500 feet (1,070 m) higher (USGS Bulletin 1081-D) | **Mixed.** The two sides did move separately. But the basin side went **down**, or the Kaibab up. The idea needs the opposite, at least in part, afterwards |
+| **Creationist plate model** (Petersen & Baumgardner 2023) | Says the plateau rose to several km right after the inland sea formed | **Supports fast uplift in general,** not a basin rising against the Kaibab. **Search summary only** |
+| **Lake Bonneville rebound** | A lake basin did rise when its water left | **The best real example** of the mechanism |
+
+**What would count as real evidence:** old lake beds or shorelines inside the basin that are bowed up in the middle or tilted away from the Kaibab. The Bidahochi and Uinta Basin lake beds are the first places to look.
+
+Sources: Kent & Witte 1993, https://www.ldeo.columbia.edu/~polsen/cpcp/kent_witte_93.pdf (abstract read); Bryan & Gordon, https://www.osti.gov/biblio/5980840 (search summary); USGS Bulletin 1081-D, https://pubs.usgs.gov/bul/1081d/report.pdf (key passages read); Bills & May 1987, https://ui.adsabs.harvard.edu/abs/1987JGR....9211493B/abstract , and 2017 EGU abstract, https://meetingorganizer.copernicus.org/EGU2017/EGU2017-13459-1.pdf (search summaries); Petersen & Baumgardner 2023, https://digitalcommons.cedarville.edu/icc_proceedings/vol9/iss1/33 (search summary).
