@@ -204,7 +204,7 @@ With 10 percent mud, 7 percent finishes at 400 m (3.1 years) and 800 m (3.8 year
 
 **What stands against it**
 - The size rule is untested above 8 cm. In mixed sizes, the larger stones wore more slowly than the small ones.
-- Bray et al. found wear slowed as limestone became round.
+- Bray et al. found wear slowed as limestone became round. (Domokos et al. 2014 did not: see the last section.)
 - Malde saw no steady shrinking of boulders downstream, only rounding.
 - Mud softens impacts. The low end of our estimate falls by about 40 percent at 20 percent mud.
 - Chert in the Kaibab and Redwall resists wear.
@@ -274,3 +274,25 @@ Run: `python -m model.muddy grind4`.
 - **For faster grinding:** harder impacts raised wear about 10 times or more, even in rocks tougher than limestone. Freshly broken, angular limestone also wears faster. The flood would supply both.
 - **Limits:** all pebbles or cobbles. The high limestone figures are the top of a range from several labs, not a typical value. No limestone was shown for the violent barrel.
 - **Next:** Kodama 1994 (two papers, *Journal of Sedimentary Research*), for stone sizes and how wear changed with impact speed.
+
+## How many hard knocks per km? (Domokos 2014, Ray's link, 2026-12-26)
+
+**Blocker 3 does not change. Mud has a cost here: it softens the knocks, so boulders grind more slowly.**
+
+**The paper.** Four limestone blocks, about 7 x 6 x 5 cm, each dropped once per turn in a 1 m steel drum. From its raw data, 0.27-0.34 percent was lost per turn. The share lost per turn did not fall as the blocks became round. No loss per km was measured.
+
+**The estimate** (`python -m model.knocks`; not part of the model run). Published hop formulas give the number and speed of a boulder's hits.
+
+**Check first, and the simple version failed.** Scaling the drum result by impact energy predicts about 12 percent per km for 6 cm pebbles. The flume measured 0.3-0.5. So loss per hit must rise much faster than impact energy, or the steel drum is far harsher than a riverbed.
+
+**Second version, fitted through both the drum and the flume.** It matches both because it was made to, so it is not an independent test. For a 0.65 m limestone boulder:
+
+| Mud | Hits per km | Speed of hit | Loss per km | Range |
+|---|---:|---:|---:|---:|
+| None | 30-300 | 2.4-3.8 m/s | About 5% | 4.5-14% |
+| 10% | 30-300 | 2.1-3.3 m/s | **About 3%** | 2.6-9% |
+| 20% | 30-300 | 1.8-2.9 m/s | **About 2%** | 1.5-5% |
+
+- **Why mud matters:** boulders weigh less in mud and land more softly. The blocker 3 tests held the grinding rate fixed as mud was added, so they do not include this cost.
+- **Against the need:** about 4 percent is the minimum and 7 the safe number. Both are above the middle estimate with mud. 4 is inside the range for 10 and 20 percent mud; 7 is inside it only for 10 percent.
+- **Limits:** the drop height (0.7-1 m) is assumed. The hop formulas come from small grains, and the fall-speed one is from memory. The range covers drop height, flow strength and limestone among limestone or harder stones. Left out: breakage along cracks, which would add loss, and any cushioning by thick mud, which would cut it.

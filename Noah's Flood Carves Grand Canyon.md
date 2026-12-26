@@ -348,7 +348,7 @@ So even the best corner needs about 12 times the largest lake in the literature 
 | Boulder-forming share | 0.25 / 0.36 / 0.6 | 210,000 / 280,000 / 420,000 |
 | Rock threshold, kW/m2 | 270 / 930 / 1,720 | 270,000 / 280,000 / 320,000 |
 
-**Is 2 percent per km realistic?** Attal & Lave (2009) measured 0.5 percent for limestone among limestone, 1.15 among harder pebbles, quote 2 as typical, and extrapolate up to 10 in very strong flow. Broken limestone gravel tumbled gently lost 1.8-2.4 percent (Bray et al. 2024). Older limestone tests run from about 0.1 to 10 percent (Attal & Lave 2009, Figure 11). In a violent barrel, with impacts up to 2 m/s, volcanic rock lost about 2-50 percent, against under 1 in gentler tests (Kodama 1994, same figure). **We use about 1-5 percent** as a fair range. All these stones were pebbles or gravel, not 0.65 m boulders, and chert in the Kaibab and Redwall resists wear. Stretched to our flood, the flume law gives about 1-15 percent for our boulders among limestone (middle 3-5) and 4-30 among harder stones. Those are estimates, not measurements (8.28).
+**Is 2 percent per km realistic?** Attal & Lave (2009) measured 0.5 percent for limestone among limestone, 1.15 among harder pebbles, quote 2 as typical, and extrapolate up to 10 in very strong flow. Broken limestone gravel tumbled gently lost 1.8-2.4 percent (Bray et al. 2024). Older limestone tests run from about 0.1 to 10 percent (Attal & Lave 2009, Figure 11). In a violent barrel, with impacts up to 2 m/s, volcanic rock lost about 2-50 percent, against under 1 in gentler tests (Kodama 1994, same figure). **We use about 1-5 percent** as a fair range. All these stones were pebbles or gravel, not 0.65 m boulders, and chert in the Kaibab and Redwall resists wear. Stretched to our flood, the flume law gives about 1-15 percent for our boulders among limestone (middle 3-5) and 4-30 among harder stones. Those are estimates, not measurements (8.28). A second estimate, from counting hard knocks, gives about 5 percent in clear water, 3 with 10 percent mud and 2 with 20 percent, because boulders land more softly in mud (`model/knocks.py`; notes, mud test). **So mud helps carry boulders but slows their grinding, and the 8.28 tests do not include that cost.**
 
 ![The 300,000 km3 run, and success against amount of water](outputs/phase2_years/one_drop.png)
 
@@ -511,7 +511,7 @@ Two smaller points:
 4. **Look for falls in the limestone:** dry waterfalls, plunge pools or stepped channels on Grapevine Mesa.
 5. **Look for a boulder bed** between the Grand Wash Cliffs and Hoover Dam, and get stone counts from the Bullhead Alluvium.
 6. **Block sizes in the lava-dam remnants.**
-7. **Grinding rates** for large and cherty limestone: **searched 2026-12-26, no measurement found above pebble size.** Needed: blocks of 0.3 m or more, tumbled or followed down a flood and weighed. 7 percent per km would settle most of blocker 3 (8.28). Read Kodama 1994 next: hard impacts raised wear about 10 times or more. Also the **strength of the rock at falls.**
+7. **Grinding rates** for large and cherty limestone: **searched 2026-12-26, no measurement found above pebble size.** Needed: blocks of 0.3 m or more, tumbled or followed down a flood and weighed. 7 percent per km would settle most of blocker 3 (8.28). Kodama 1994 would help (hard impacts raised wear about 10 times or more), but it is behind a paywall. Also the **strength of the rock at falls.**
 8. **Look for a flood scar or sand fan** just outside the low gaps, Telegraph Flat and Show Low first. For any scattered hill of loose gravel near a gap, ask whether its stones come from inside the basin (8.18).
 
 ### 8.11 Tried and closed
@@ -1120,6 +1120,7 @@ Rules, fixed first, and full results: [Mud test](<notes/Mud test - rules and res
 - Stammberger, Jacobs & Krautblatter 2024, "Hyperconcentrated flows shape bedrock channels". **Read.** https://doi.org/10.1038/s43247-024-01353-3
 - Cook, Hovius & Suppe 2010, Da'an River gorge. **Abstract read.** https://meetingorganizer.copernicus.org/EGU2010/EGU2010-6546-1.pdf Rock strength from a 2024 paper on the same rivers: https://esurf.copernicus.org/articles/12/1329/2024/
 - Zeng & Zhou 1989, Yellow River sediment. **First pages read.** https://iahs.info/uploads/dms/iahs_184_0123.pdf
+- Domokos, Jerolmack, Sipos & Torok 2014, limestone blocks dropped in a drum. **Limestone results and raw data read.** https://doi.org/10.1371/journal.pone.0088657
 - Lavarini, Attal, da Costa Filho & Kirstein 2018, pebble wear and mineral ages. **Searched, not read in full.** https://doi.org/10.1029/2018JF004610
 - Attal & Lave 2006, Marsyandi River gravel. **Abstract only; results seen in Attal & Lave 2009, Figure 11.** https://doi.org/10.1130/2006.2398(09)
 - Bray, Litwin-Miller, Cardona, Pettyjohn & Sklar 2024, wear of limestone and tuff gravel. **Relevant passages read.** https://doi.org/10.1002/esp.6007
