@@ -37,7 +37,7 @@ Slowest share of our cutting law that finishes (the next step down, 0.05 slower,
 
 **Blocker 4 does not change. The best published count is enough for us, but it is disputed.** No newer study than 2024 was found.
 
-**What we need.** Lehnigk et al. (2024) assume 100 hours of cutting per flood. The last column covers a cut of 40 km (the field guide's figure) or 59 km (implied by Lehnigk's own rates), and a flow of 2.6 or 3.1 million m3/s.
+**What we need.** Lehnigk et al. (2024) assume 100 hours of cutting per flood. The ranges cover a cut of 40 km (the field guide and the 2022 paper) or 59 km (implied by the 2024 paper's rates), and a flow of 2.6 or 3.1 million m3/s.
 
 | Floods that cut it | Falls, m/day | Share of our law |
 |---|---:|---:|
@@ -53,7 +53,7 @@ Slowest share of our cutting law that finishes (the next step down, 0.05 slower,
 |---|---|---|
 | 89 flood beds upstream were laid down **after** the coulee was cut, out of 104-108 floods on record | At most 15-19 floods | **Best for us.** It rests on the order of the beds, not on dates. It holds only if all the cutting floods are in that record |
 | Sediment estimate, 6 floods (Lehnigk et al. 2024) | Very fast cutting | **Not independent of our model.** It assumes the flood's power to carry rock sets the pace, as we do. The authors say that if breaking the rock was slower, the count is too low |
-| Falls could topple the basalt columns: 820 Pa on the brink against about 205 Pa needed (Lehnigk and Larsen, in Waitt et al. 2021) | Falls can back up at this flow | Supports the mechanism, not the speed |
+| Falls could topple the basalt columns: about 876 Pa on the brink, against about 440-867 Pa needed for a typical column (Lehnigk & Larsen 2022) | Falls can back up at this flow | Supports the mechanism, not the speed, and **only just** (below) |
 | Waitt et al. 2021 field guide | "More than a hundred great floods during two or more glaciations, perhaps hundreds"; cutting "protracted" | **Not used as it stands (Ray, 2026-12-26).** Several ice ages need the long timescale, which P1 excludes. What remains is that the record of floods may be incomplete |
 | Exposure dates, 17-14 thousand years | A single late episode | Not used: excluded by premise P1 |
 
@@ -63,7 +63,12 @@ Slowest share of our cutting law that finishes (the next step down, 0.05 slower,
 - **A question for CKDT, not for this model:** the lake beds between those floods hold about 1,800-2,600 fine layers. If each is a year, one ice age lasted at least that long. If not, they need another cause.
 
 **Ray's two sources**
-- **Lehnigk & Larsen 2022** (doi 10.1029/2021JF006135): the site refused, so **not read in full**. From its abstract and the team's later papers: about 2.6 million m3/s drove the falls back by toppling columns. No flood count or retreat speed was found in what we saw. Its lower flow raises our share slightly (last column above).
+- **Lehnigk & Larsen 2022** (doi 10.1029/2021JF006135). Ray supplied the PDF; **method, toppling and discussion sections read.**
+  - **It gives no flood count, no retreat speed and no flood length.** So it cannot settle blocker 4.
+  - **The coulee is 40 km long,** so the 40 km figures above are the ones to use: 15-19 floods means 505-640 m/day, or 1.2-1.7 of our law. That still passes, but 19 floods is close to our top-speed limit (430-510 m/day).
+  - **The falls only just topple.** The flood gives a median 876 Pa. A typical column needs 867 Pa at the base of Steamboat Rock and 440 at the top, or about 1,600 if the columns grip each other as much as the strongest estimate. The field guide's figure of 205 Pa, used here before, left out that grip.
+  - **It rests on weak grip.** With the usual lab values for joined rock, 10-100 kPa, the columns would not topple at all. The authors answer that the canyons were in fact cut that way.
+  - **Closer to our case than we knew:** columns 0.68-0.91 m wide, near our 0.65 m blocks. But the fall was 192 m high, and our leading fall is 54 m.
 - **Bretz 1923** (read by searching its text): cataracts backed up and cut the coulees, and the erosion happened in a "very brief time". He gives no days or flood count. It supports the mechanism. The one-flood idea was later replaced by many floods.
 
 **What would settle it:** evidence, independent of rock-carrying formulas, of how many floods passed before the falls broke through to the Columbia valley. Flood gravels below the coulee, in the Hartline and Quincy basins, are the place to look.

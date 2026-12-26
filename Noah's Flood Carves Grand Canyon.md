@@ -447,6 +447,7 @@ Shortened 2026-12-25. The full version, with every table, is in the notebook (11
 | **Upper Grand Coulee** (Lehnigk et al. 2024) | about 60-80 days in all | **about 460** | **about 750-940** | **1.4-1.7** |
 | **Yardstick flood, year 0 / 3 / 7** | years | **760 / 480 / 320** | | **needs 0.49** |
 
+- **Correction (2026-12-26, Lehnigk & Larsen 2022):** the Grand Coulee row used a cut 59 km long. The coulee is 40 km. That gives a flow of about 260-310 m2/s, a pace of 505-640 m/day and a share of **1.2-1.7**: still enough, with less to spare.
 - **For us:** the slow sites are the ones with little water. At flows like ours, the one large case kept up.
 - **Against us:** Grand Coulee's timing is inferred and disputed. If it took all 108 floods on record, its share drops to 0.24. In flume tests ten times the flow did not move falls faster (Baynes et al. 2018). If falls never beat Canyon Lake's peak, 85 m/day, the canyon is not finished.
 
@@ -1190,7 +1191,7 @@ Rules, fixed first, and full results: [Lower water test](<notes/Lower water test
 - Attal & Lave 2006, Marsyandi River gravel. **Abstract only; results seen in Attal & Lave 2009, Figure 11.** https://doi.org/10.1130/2006.2398(09)
 - Kuenen 1956, https://doi.org/10.1086/626370 ; Lewin & Brewer 2002, https://doi.org/10.1002/esp.306 ; Kodama 1994, https://doi.org/10.2110/jsr.64.76 ; Mikos 1993, VAW Mitteilungen 123, ETH Zurich. Pebble wear. **Kuenen: abstract read. The others: not read, search summaries only.**
 - Parker, Chapter 3 of ASCE Manual 54, abrasion section. **Read.** https://hydrolab.illinois.edu/people/parkerg/_private/Man54/Man54Chap3WholeText.pdf
-- Lehnigk & Larsen 2022, discharge in Grand Coulee, *JGR Earth Surface*. **Abstract and later summaries only.** https://doi.org/10.1029/2021JF006135
+- Lehnigk & Larsen 2022, discharge in Grand Coulee, *JGR Earth Surface*. **Key sections read (Ray's PDF).** https://doi.org/10.1029/2021JF006135
 - Bretz 1923, Channeled Scablands, *Journal of Geology* 31:617. **Searched, key passages read.** https://wpg.forestry.oregonstate.edu/sites/default/files/seminars/1923_Bretz.pdf
 - Bray, Litwin-Miller, Cardona, Pettyjohn & Sklar 2024, wear of limestone and tuff gravel. **Relevant passages read.** https://doi.org/10.1002/esp.6007
 - Malde 1968, Bonneville Flood, USGS Professional Paper 596. **Boulder passages read.** https://pubs.usgs.gov/pp/0596/report.pdf
