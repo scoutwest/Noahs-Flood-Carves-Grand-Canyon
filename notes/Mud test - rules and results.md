@@ -252,3 +252,25 @@ A bad case that helpful rock also fails is not counted against blocker 3. It bel
 **What it means for route 2.** Four percent is the least that works in good conditions. About 7 percent is the safe number. Route 2 stays closed at 4 percent even if blocker 1 is solved, unless the outlet is held near 200 m and the limestone falls are real.
 
 Run: `python -m model.muddy grind4`.
+
+## More grinding evidence: Lavarini 2018 and Attal & Lave 2006 (2026-12-26)
+
+**Limestone pebbles have been measured from about 0.1 to 10 percent per km. Boulders still have not. Blocker 3 does not change.**
+
+- **Lavarini et al. 2018** (Ray's link) is a computer study of mineral ages in river sand. It measured no grinding. It uses 4.3 percent per km for the Tethyan Series, a mix of limestone, sandstone and shale, so that is not a limestone rate.
+- **Attal & Lave 2006** (Marsyandi River, Nepal) is the source of its rates. **Not read:** no open copy was found, and the sites holding it refused. Its test results by rock type are redrawn in Attal & Lave 2009, Figure 11, which we have.
+
+**From that figure, read by eye (log scale, so rough):**
+
+| Test | Rock | Loss per km |
+|---|---|---:|
+| 2006 flume, pebbles among harder stones | Limestone | About 0.3-3% |
+| Older flume tests | Limestone | About 0.1-1%; up to about 6% for angular pieces |
+| Older tumbling barrels | Limestone | About 0.15-10% |
+| Older tests, except Kodama's | Volcanic rock | About 0.06-0.6% |
+| Kodama 1994, violent barrel, impacts up to 2 m/s | Volcanic rock | **About 2-50%** |
+| Kodama 1994, same barrel | Quartzite group, which includes chert | **Up to about 20%** |
+
+- **For faster grinding:** harder impacts raised wear about 10 times or more, even in rocks tougher than limestone. Freshly broken, angular limestone also wears faster. The flood would supply both.
+- **Limits:** all pebbles or cobbles. The high limestone figures are the top of a range from several labs, not a typical value. No limestone was shown for the violent barrel.
+- **Next:** Kodama 1994 (two papers, *Journal of Sedimentary Research*), for stone sizes and how wear changed with impact speed.
