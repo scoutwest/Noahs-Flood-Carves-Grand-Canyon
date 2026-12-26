@@ -1,0 +1,67 @@
+{
+ "changes off, 2 yr (many_outlets: 2.53)": {
+  "ends": "finished",
+  "miles": 290,
+  "yr": 2.53,
+  "stop_yr": 2.53,
+  "peak": 70.4,
+  "level": 1145,
+  "lost": 0,
+  "deepest_floor_cut": 0,
+  "ok": true,
+  "left": 0.0,
+  "sec": 16.4
+ },
+ "changes off, 3 yr (3.07)": {
+  "ends": "finished",
+  "miles": 290,
+  "yr": 3.07,
+  "stop_yr": 3.07,
+  "peak": 102.5,
+  "level": 1145,
+  "lost": 0,
+  "deepest_floor_cut": 0,
+  "ok": true,
+  "left": 0.0,
+  "sec": 15.2
+ },
+ "all on, 3 yr": {
+  "ends": "wall stalled",
+  "miles": 118,
+  "yr": null,
+  "stop_yr": 4.01,
+  "peak": 271.2,
+  "level": 1700,
+  "lost": 0,
+  "deepest_floor_cut": 1090,
+  "ok": true,
+  "left": 0.0,
+  "sec": 6.5
+ },
+ "all on, 3 yr, half step": {
+  "ends": "wall stalled",
+  "miles": 118,
+  "yr": null,
+  "stop_yr": 4.01,
+  "peak": 271.2,
+  "level": 1700,
+  "lost": 0,
+  "deepest_floor_cut": 1090,
+  "ok": true,
+  "left": 0.0,
+  "sec": 9.3
+ },
+ "50 rim plugs, k 3": {
+  "ends": "wall stalled",
+  "miles": 117,
+  "yr": null,
+  "stop_yr": 11.81,
+  "peak": 260.7,
+  "level": 1700,
+  "lost": 10360,
+  "deepest_floor_cut": 1090,
+  "ok": true,
+  "left": 0.0,
+  "sec": 6.7
+ }
+}

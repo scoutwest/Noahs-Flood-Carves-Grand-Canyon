@@ -1,0 +1,208 @@
+{
+ "rim": {
+  "close10 | open to mile 999": {
+   "rim_2293_3000_km": 2025,
+   "reaches_canyon_km": 0,
+   "share": 0.0,
+   "kaibab_flank_km": 116,
+   "kaibab_flank_reaches_km": 0,
+   "flank_enters_at_mile": null,
+   "flank_floor_m": [
+    2293,
+    2803
+   ],
+   "telegraph_flat_enters_at_mile": null
+  },
+  "close10 | open to mile 150": {
+   "rim_2293_3000_km": 2025,
+   "reaches_canyon_km": 0,
+   "share": 0.0,
+   "kaibab_flank_km": 116,
+   "kaibab_flank_reaches_km": 0,
+   "flank_enters_at_mile": null,
+   "flank_floor_m": [
+    2293,
+    2803
+   ],
+   "telegraph_flat_enters_at_mile": null
+  },
+  "close10 | open to mile 110": {
+   "rim_2293_3000_km": 2025,
+   "reaches_canyon_km": 0,
+   "share": 0.0,
+   "kaibab_flank_km": 116,
+   "kaibab_flank_reaches_km": 0,
+   "flank_enters_at_mile": null,
+   "flank_floor_m": [
+    2293,
+    2803
+   ],
+   "telegraph_flat_enters_at_mile": null
+  },
+  "close10 | open to mile 82": {
+   "rim_2293_3000_km": 2025,
+   "reaches_canyon_km": 21,
+   "share": 0.01,
+   "kaibab_flank_km": 116,
+   "kaibab_flank_reaches_km": 21,
+   "flank_enters_at_mile": [
+    84,
+    84,
+    84
+   ],
+   "flank_floor_m": [
+    2293,
+    2803
+   ],
+   "telegraph_flat_enters_at_mile": null
+  },
+  "close10 | open to mile 40": {
+   "rim_2293_3000_km": 2025,
+   "reaches_canyon_km": 25,
+   "share": 0.012,
+   "kaibab_flank_km": 116,
+   "kaibab_flank_reaches_km": 25,
+   "flank_enters_at_mile": [
+    41,
+    44,
+    50
+   ],
+   "flank_floor_m": [
+    2293,
+    2803
+   ],
+   "telegraph_flat_enters_at_mile": null
+  },
+  "close10 | open to mile 0": {
+   "rim_2293_3000_km": 2025,
+   "reaches_canyon_km": 84,
+   "share": 0.041,
+   "kaibab_flank_km": 116,
+   "kaibab_flank_reaches_km": 72,
+   "flank_enters_at_mile": [
+    17,
+    33,
+    50
+   ],
+   "flank_floor_m": [
+    2293,
+    2803
+   ],
+   "telegraph_flat_enters_at_mile": null
+  },
+  "linear | open to mile 999": {
+   "rim_2293_3000_km": 2001,
+   "reaches_canyon_km": 0,
+   "share": 0.0,
+   "kaibab_flank_km": 99,
+   "kaibab_flank_reaches_km": 0,
+   "flank_enters_at_mile": null,
+   "flank_floor_m": [
+    2293,
+    2800
+   ],
+   "telegraph_flat_enters_at_mile": null
+  },
+  "linear | open to mile 150": {
+   "rim_2293_3000_km": 2001,
+   "reaches_canyon_km": 0,
+   "share": 0.0,
+   "kaibab_flank_km": 99,
+   "kaibab_flank_reaches_km": 0,
+   "flank_enters_at_mile": null,
+   "flank_floor_m": [
+    2293,
+    2800
+   ],
+   "telegraph_flat_enters_at_mile": null
+  },
+  "linear | open to mile 110": {
+   "rim_2293_3000_km": 2001,
+   "reaches_canyon_km": 0,
+   "share": 0.0,
+   "kaibab_flank_km": 99,
+   "kaibab_flank_reaches_km": 0,
+   "flank_enters_at_mile": null,
+   "flank_floor_m": [
+    2293,
+    2800
+   ],
+   "telegraph_flat_enters_at_mile": null
+  },
+  "linear | open to mile 82": {
+   "rim_2293_3000_km": 2001,
+   "reaches_canyon_km": 61,
+   "share": 0.031,
+   "kaibab_flank_km": 99,
+   "kaibab_flank_reaches_km": 57,
+   "flank_enters_at_mile": [
+    99,
+    99,
+    99
+   ],
+   "flank_floor_m": [
+    2293,
+    2800
+   ],
+   "telegraph_flat_enters_at_mile": null
+  },
+  "linear | open to mile 40": {
+   "rim_2293_3000_km": 2001,
+   "reaches_canyon_km": 61,
+   "share": 0.031,
+   "kaibab_flank_km": 99,
+   "kaibab_flank_reaches_km": 57,
+   "flank_enters_at_mile": [
+    41,
+    99,
+    99
+   ],
+   "flank_floor_m": [
+    2293,
+    2800
+   ],
+   "telegraph_flat_enters_at_mile": null
+  },
+  "linear | open to mile 0": {
+   "rim_2293_3000_km": 2001,
+   "reaches_canyon_km": 79,
+   "share": 0.04,
+   "kaibab_flank_km": 99,
+   "kaibab_flank_reaches_km": 64,
+   "flank_enters_at_mile": [
+    0,
+    27,
+    99
+   ],
+   "flank_floor_m": [
+    2293,
+    2800
+   ],
+   "telegraph_flat_enters_at_mile": null
+  }
+ },
+ "kanab": {
+  "close10": {
+   "rock_km3": 143.2,
+   "width_km_10_50_90": [
+    6.2,
+    12.5,
+    15.7
+   ],
+   "north_end_lat": 36.67,
+   "length_km": 31.0,
+   "deepest_m": 1038
+  },
+  "linear": {
+   "rock_km3": 127.2,
+   "width_km_10_50_90": [
+    4.4,
+    11.8,
+    15.2
+   ],
+   "north_end_lat": 36.67,
+   "length_km": 31.0,
+   "deepest_m": 994
+  }
+ }
+}
