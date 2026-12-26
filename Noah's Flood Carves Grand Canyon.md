@@ -37,7 +37,7 @@ One answer has been tested in full, a narrow outlet at the Kaibab with water at 
 |---|---|---|
 | **1. Slow release** (main) | What let the water out slowly enough? | **Eased, still open.** Small dams that let go from Year 2 finish the cut with an outlet up to 400 m wide, but only if something holds that width (8.22). With the plug walls the terrain gives, it still fails (8.23, 8.24). A high rock sill does not help (8.25), nor do many outlets (8.26) |
 | **2. The dams** | How high can they grow, and would they hold 3-4 years? | **Open.** Water at 3,000 m needs dams up to about 1,250 m, twice the tallest natural dam known (8.15) |
-| **3. Kind rock** | Does it work without all three helpful rock inputs? | **Weakened.** Fast grinding alone is enough, but only with the outlet held at 50 m (8.23) |
+| **3. Easily broken rock** | Does it work without all three helpful rock inputs? | **Weakened.** Fast grinding alone is enough, but only with the outlet held at 50 m (8.23) |
 | **4. Cutting pace** | Would the falls keep up their speed for years? | **Weakened, not solved.** At half our pace it fails (8.8, 8.23) |
 | **5. Hard bottom rock** | Would the flood clear the basement ledge in time? | **Open.** If all 74 miles cut slowly, a ledge is left (8.8, 8.23) |
 

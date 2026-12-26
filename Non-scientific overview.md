@@ -150,21 +150,10 @@ All of these are estimates or model results, not measurements.
 ## What could prove it wrong
 
 - **Slow release:** nothing found so far lets the water out slowly enough.
-- **Plug height:** some were 1,250 meters (4,100 feet) tall; the tallest natural dam is about 600 (2,000).
-- **Plug life:** 2,700 kilometers (1,700 miles) of plugs had to hold 3 to 4 years without one break.
-- **Kinder rock:** with average rock, the carving stops about halfway.
+- **The plugs:** some were twice as tall as any natural dam known, and all had to hold for about three years.
+- **Easily broken rock:** the rock must break up and grind down quickly; with average rock, the carving stops about halfway.
 - **Cutting speed:** small floods in Spain and Kansas cut about ten times slower than our model.
 - **Hard bottom rock:** if it cut slowly, a 119-kilometer (74-mile) ledge would be left behind.
-
-## Smaller concerns
-
-These are still open questions, but the idea could survive them.
-
-- **Plug remains:** the bursting plugs should have left flood scars; none is mapped at the lowest gap.
-- **Stone floor:** a limestone lake bed at the western cliffs had to be cut through as well.
-- **Boulder trail:** many cubic kilometers (cubic miles) of boulders should lie near the canyon; none are reported.
-- **Mud:** the mud near the Gulf of California had to arrive in a very short time.
-- **Lava dams:** the river could clear 13 of them only if the lava broke into 15-centimeter (6-inch) pieces.
 
 ## In one sentence
 
