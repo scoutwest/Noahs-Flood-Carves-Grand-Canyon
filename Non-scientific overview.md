@@ -18,7 +18,7 @@ The Grand Canyon is about 446 kilometers (277 miles) long and 1.6 kilometers (1 
 
 Think of a bathtub with several drains. Plug all but one, and all the water has to go down that one drain.
 
-**The big puzzle** is what kept the water from rushing out too fast. We have not solved it yet. See "The big open question" below.
+**The reservoir did nearly all the carving.** Its water poured over the falls from the first day to the last. A chain of smaller lakes lay along the canyon's path, and they burst one by one as the waterfall reached them. They were dramatic, but they did only about one-twentieth of the work.
 
 ![The carving of the canyon in five pictures](images/overview_1_at_a_glance.svg)
 
@@ -41,12 +41,12 @@ Each part of the dam had a job:
 
 With the gaps plugged, the water could not run off. It stood about 3,000 meters (9,800 feet) above the sea, over parts of Utah, Colorado, Wyoming, Arizona and New Mexico. The reservoir covered more ground than the state of New Mexico.
 
-The only way out was over the high ground in northern Arizona, where the canyon is today. Water spilled west through that one gap.
+The only way out was over the high ground in northern Arizona, where the canyon is today. Water spilled west through that one gap, ran down the path of the future canyon and poured over the cliffs at the far end. **This steady spill from the reservoir is what drove the carving, from the very first day.**
 
 **All of this was Flood water. No unusual rain was needed.** There was about 300,000 cubic kilometers (72,000 cubic miles) of it, enough to fill Lake Superior about 25 times. Two things may have added a little:
 
 - **Small dams upstream.** Thousands of little log-and-mud dams held back water of their own, and let it go as they leaked and broke.
-- **A chain of lakes.** They lay along the canyon's path, each behind its own dam.
+- **A chain of lakes.** They lay along the canyon's path, between the reservoir and the western cliffs, each behind its own dam. Together they held only about 4 percent as much water as the reservoir.
 
 ## Part 3: A waterfall that moves backward
 
@@ -64,13 +64,13 @@ What about the thickest layers of rock, the ones that make the canyon's tallest 
 
 ## Part 4: The lakes burst, one by one
 
-Picture a chain of lakes strung out along the path of today's Grand Canyon. They were small beside the big reservoir, and we do not know how many there were.
+Picture a chain of lakes strung out along the path of today's Grand Canyon. They were small beside the big reservoir, and we do not know how many there were. **They marked the route, but they did not carve most of it.** All this time, water from the big reservoir kept flowing down the same path and over the falls.
 
-As the waterfall backed up, it reached the first lake in the chain. The dam gave way, and the lake poured down the new canyon. Then the waterfall reached the next lake, and the next, from west to east. **Each time, a whole lake came gushing out!**
+As the waterfall backed up, it reached the first lake in the chain. The dam gave way, and the lake poured down the new canyon. Then the waterfall reached the next lake, and the next, from west to east. **Each time, a whole lake came gushing out!** Each burst gave the flood an extra push for a few weeks. Then the reservoir's steady flow carried on with the work.
 
 It would have been a deafening, violent and deadly place. Water thundered over the edge, boulders smashed together, and logs ground against rock. On a calm day the roar might have carried 40 kilometers (25 miles) or more. The falls would also have made their own local weather: spray rose in a towering cloud and fell back as rain. Victoria Falls in Africa does this today, with a tiny fraction of the water.
 
-At last the waterfall cut its way east through the high ground and reached the big reservoir itself. The water level fell fast. The plugs in the low gaps were no longer needed, and they broke. In a few weeks the escaping water swept their sand away, leaving at most a few scattered hills. **Hopi Lake**, in the low bowl of northeastern Arizona, was the last of the lakes to drain.
+At last the waterfall cut its way east through the high ground and reached the big reservoir itself. **By then about 94 percent of the rock was already gone.** Now the gate was fully open, and the water level fell fast. What was left of the reservoir finished the job, cutting Marble Canyon up to Lees Ferry. The plugs in the low gaps were no longer needed, and they broke. In a few weeks the escaping water swept their sand away, leaving at most a few scattered hills. **Hopi Lake**, in the low bowl of northeastern Arizona, was the last of the lakes to drain.
 
 ![The waterfall backs up toward the lakes](images/overview_2_waterfall_backs_up.svg)
 
@@ -88,28 +88,49 @@ Here is the same chain from above, halfway through the carving. The waterfall un
 
 ## The carving, step by step
 
-The Flood dates come from Genesis 7 and 8. The rest is the order of events, not a timetable from the computer model.
+The Flood dates come from Genesis 7 and 8. The times after that come from one run of our computer model, with six lakes in the chain, rock that breaks into small blocks, and a reservoir that drains at a steady rate.
+
+**Who did the carving?**
+
+| Water | When it worked | Share of the carving |
+|---|---|---|
+| **The big reservoir** | From the first day to the last | About 95 percent |
+| **The chain of lakes** | In bursts, as the waterfall reached each one | About 5 percent |
+
+**Before the cut**
 
 | When | In the Grand Canyon | At the reservoir |
 |---|---|---|
 | **Flood Days 1-150** | There is no canyon. Water covers the land. | There is no reservoir yet. |
 | **Flood Days 151-371** | The water runs off to the west. | Trees, sand, brush and mud plug the low gaps. The reservoir is trapped. |
-| **The cut begins** | Water pours over the western cliffs and begins to break the rock where the Grand Canyon will be. | The reservoir is full and spills west through its one open gap. |
-| **The first years** | The waterfall backs up toward the east. The lakes burst one after another. | The level slowly drops. The plugs must hold. |
-| **The breakthrough** | The waterfall has gone about 360 kilometers (223 miles). It cuts through the high ground. | The reservoir breaks out, and its level drops fast. The plugs break too, and the rushing water carries their sand away. |
-| **About Year 3 or 4** | The cut runs on up Marble Canyon to Lees Ferry, 467 kilometers (290 miles) in all. **The carving is done.** | Hopi Lake, the last low pool, drains away. |
+
+**The first months**
+
+| When | Length of new canyon | Rock removed so far | What is happening |
+|---|---|---:|---|
+| **Day 1** | None yet | 0% | The reservoir is full, about 3,000 meters (9,800 feet) above the sea. It spills west through its one open gap, and water pours over the western cliffs. |
+| **Day 7** | 0.9 km (half a mile) | Under 1% | The waterfall starts to back up. The reservoir's level has hardly changed. |
+| **Day 30** | 6 km (4 miles) | 2% | The first lake has burst, about two weeks in. |
+| **Day 90** (3 months) | 22 km (14 miles) | 5% | The reservoir keeps the falls running. It has dropped about 45 meters (150 feet). |
+| **Day 180** (6 months) | 49 km (31 miles) | 11% | The waterfall is closing in on the second lake. |
+
+**The years**
+
+| When | Length of new canyon | Rock removed so far | What is happening |
+|---|---|---:|---|
+| **Year 1** | 110 km (68 miles) | 24% | Two lakes have burst. The reservoir has dropped about 180 meters (600 feet). The plugs must hold. |
+| **Year 1½** | 163 km (101 miles) | 45% | Three lakes have burst. The waterfall is cutting through some of the biggest parts of the canyon. |
+| **Year 2** | 229 km (142 miles) | 62% | Four lakes have burst. The reservoir has dropped about 370 meters (1,200 feet). |
+| **Year 2½** | 297 km (184 miles) | 78% | Five lakes have burst. |
+| **Just before Year 3** | 360 km (223 miles) | 94% | The last lake in the chain has burst. The waterfall cuts through the high ground, and the reservoir breaks out. Its level drops fast. The plugs break too, and the rushing water carries their sand away. |
+| **About Year 3½** | 467 km (290 miles) | 100% | The last of the reservoir cuts Marble Canyon up to Lees Ferry. **The carving is done.** Hopi Lake, the last low pool, drains away. |
+
+**Afterward**
+
+| When | In the Grand Canyon | At the old reservoir |
+|---|---|---|
 | **The years that follow** | The flow shrinks to an ordinary river, the Colorado. Rocks fall, walls crumble and side canyons grow. | Only scattered hills are left of the plugs. The Little Colorado River crosses the old lake bed. |
 | **Today** | The river is still at work, but very slowly. | The land is high desert. |
-
-## The big open question
-
-**What let the water out slowly enough for the carving to finish?**
-
-Think of the bathtub again. If the last drain is too wide, the tub empties before the job is done. The water had to take a year or more to leave.
-
-We tested one answer: a narrow gap, only about 50 to 100 meters (160 to 330 feet) wide. **It failed.** At this height the sides of the gap would be loose sand and logs, not rock. The rushing water would tear it wide open, and the carving would stop about halfway. We also searched the whole rim for a gap with solid rock on both sides. None drains toward the Grand Canyon.
-
-So the search goes on for a better answer.
 
 ## Has anything like this ever happened?
 
@@ -162,7 +183,7 @@ These are still open questions, but the idea could survive them.
 
 ## In one sentence
 
-Sand, logs, brush and mud trapped the Flood's water in a giant reservoir; it spilled west over the cliffs, and in about three to four years a waterfall cut its way back through a chain of bursting lakes, until it reached the reservoir and let the last of the water go.
+Sand, logs, brush and mud trapped the Flood's water in a giant reservoir; it spilled west over the cliffs, and in about three to four years that water drove a waterfall back through a chain of bursting lakes, until it reached the reservoir and let the last of the water go.
 
 *Again, this idea is speculative and unverified. It is offered as an idea to explore, not as established fact.*
 

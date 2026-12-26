@@ -127,7 +127,7 @@ Creation (Biblical chronology)  ->  Flood (~4,600 yr BP)  ->  [lake forms]  ->  
 
 ## 4. Simulation Phases
 
-*Times are from the yardstick runs (8.3), not from the 3-4 year target.*
+*Times are from the yardstick runs (8.3), not from the 3-4 year target. For a day-by-day and year-by-year timeline on that target, see 8.27.*
 
 | Phase | What happens | Time | Status |
 |---|---|---|---|
@@ -223,7 +223,7 @@ The model reports these regardless of outcome:
 
 ## 8. The model today
 
-Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 6 min), `model/grind.py` (grinding, rubble and Ricobayo's pace), `model/fast_drain.py` (drain time, bad cases combined), `model/catchment.py` (bigger catchments, brake; terrain from `model/fetch_dem_continent.py`), `model/storm_river.py` (steady rain-fed river; run its parts side by side, about 10 min in all), `model/log_plugs.py` and `model/plugged.py` (plugged reservoir; its parts run side by side, 1-3.5 min each), `model/plug_break.py` (plugs breaking and washing out), `model/gap_maps.py` (published maps at all 34 gaps, about 6 min), `model/plug_then_rain.py` (rain after the plugs; 4 parts), `model/plug_checks.py` (stress tests), `model/roar.py` (noise and spray), `model/brimful.py` (brim-full basin; 8 parts, each about 1 min or less), `model/flood_only.py` (no rain, small dams, moderate rain, repeating jams; 12 parts, mostly 2 min or less), `model/late_dams.py` (small dams that let go late), `model/outlet.py` (an outlet that widens), `model/rock_outlet*.py` (search for a rock-walled outlet), `model/least_water.py`, `model/lava_dams.py`, `model/lava_wet.py`. Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
+Code, each about 1-2 min: `model/one_drop.py` (to the lake), `model/marble.py` (Marble Canyon), `model/limestone.py` (everything together, with the limestone), `model/breakage.py` (boulder breakage, least water, success rate), `model/steady.py` (long floods), `model/basement.py` (cracks in the basement), `model/ledge.py` (basement ledge, about 6 min), `model/grind.py` (grinding, rubble and Ricobayo's pace), `model/fast_drain.py` (drain time, bad cases combined), `model/catchment.py` (bigger catchments, brake; terrain from `model/fetch_dem_continent.py`), `model/storm_river.py` (steady rain-fed river; run its parts side by side, about 10 min in all), `model/log_plugs.py` and `model/plugged.py` (plugged reservoir; its parts run side by side, 1-3.5 min each), `model/plug_break.py` (plugs breaking and washing out), `model/gap_maps.py` (published maps at all 34 gaps, about 6 min), `model/plug_then_rain.py` (rain after the plugs; 4 parts), `model/plug_checks.py` (stress tests), `model/roar.py` (noise and spray), `model/brimful.py` (brim-full basin; 8 parts, each about 1 min or less), `model/flood_only.py` (no rain, small dams, moderate rain, repeating jams; 12 parts, mostly 2 min or less), `model/late_dams.py` (small dams that let go late), `model/outlet.py` (an outlet that widens), `model/rock_outlet*.py` (search for a rock-walled outlet), `model/least_water.py`, `model/lava_dams.py`, `model/lava_wet.py`, `model/overview_timeline.py` (the overview's year-by-year tables, 8.27). Results: files of the same names in `data/dem/`, and `limestone_ensemble.json`.
 
 ### 8.1 The idea
 
@@ -931,6 +931,45 @@ Rules, fixed first, and full results: [Many outlets test](<notes/Many outlets te
 - **The rest of the rim** must also hold at least twice as long as the Kaibab's plugs. No reason was found.
 - **How many is best?** With floors that do not wear, about 20-50, though 5 to 300 do nearly as well. With floors that wear, the number makes no difference.
 - **Other blockers:** none eased.
+
+### 8.27 The timeline told in the overview
+
+Code: `python -m model.overview_timeline` (about 80 s). Results: `data/dem/overview_timeline.json`. This is the source of the tables under "The carving, step by step" in [the overview](<Non-scientific overview.md>).
+
+**Status: an illustration of the one model, not a new version and not a pass.** The steady release is **granted**. Nothing found so far provides it, so blocker 1 is unchanged (8.22-8.26).
+
+> **If the model's water level, lakes, rain or rock inputs change, rerun this and update the overview's tables.** Do not delete the tables. The earlier timeline was lost on 2026-12-25 because its run (2,700 m, 10 m of rain a year, twenty lakes) no longer matched the model and no new run was made.
+
+| Setting | Value |
+|---|---|
+| Water stands at | 3,000 m; no rain, no small dams upstream |
+| Water above the 2,293 m crest | 214,484 km3, let out evenly over 3.6 years (90 percent of 4) |
+| Water below the crest | 95,406 km3, let out evenly from the time the crest is cut to the end of Year 4 |
+| Lakes along the route | Six, evenly spaced over 223.5 miles, 12,700 km3 in all, the most that fits (8.15). Each bursts when the waterfall reaches its dam, and empties with an 11-day time constant |
+| Rock | Helpful: 0.3 m blocks, grinding 5 percent per km, 25 percent of the rock making boulders. Cut from the rim, limestone below the cliffs included |
+| Flow past Lees Ferry | 80 percent, once the cut passes the reservoir |
+
+| Time since the cut began | Canyon, km | Miles | Rock removed, percent | Reservoir level, m | Lakes burst |
+|---|---:|---:|---:|---:|---:|
+| Day 7 | 0.9 | 0.5 | 0.6 | 2,997 | 0 |
+| Day 30 | 5.7 | 3.6 | 2.1 | 2,985 | 1 |
+| Day 90 | 22.0 | 13.6 | 5.0 | 2,956 | 1 |
+| Day 180 | 49.4 | 30.7 | 10.6 | 2,911 | 1 |
+| Year 1 | 109.8 | 68.2 | 23.7 | 2,818 | 2 |
+| Year 1.5 | 162.5 | 101.0 | 45.1 | 2,724 | 3 |
+| Year 2 | 229.3 | 142.5 | 61.7 | 2,628 | 4 |
+| Year 2.5 | 296.6 | 184.3 | 77.8 | 2,529 | 5 |
+| **2.97 years: reaches the reservoir** | 359.7 | 223.5 | 94.3 | about 2,430, then falls fast | 6 |
+| Year 3 | 366.2 | 227.5 | 95.7 | falling fast | 6 |
+| **3.39 years: Lees Ferry, finished** | 467 | 290 | 100 | - | 6 |
+
+- **Rock removed** is the share of all the rock, both canyons, that the waterfall has passed. The run removes 3,372 km3.
+- **Reservoir level** follows from the water left above the crest. It is not solved with an outlet.
+- **Lakes burst on days** 14, 220, 405, 608, 771, 927. Their number and spacing are assumed.
+- **Share of the carving:** the lakes hold 4 percent of the water in all, or 6 percent of the water above the crest. Bursts cut no more than steady flow (8.15), so their share is about 5 percent. This is an estimate from the water, not a model output.
+- **Checks.** Half the time step gives the same finish and burst days within a day. With no lakes it finishes in 3.49 years, about five weeks later.
+
+---
 
 ## 11. References
 
