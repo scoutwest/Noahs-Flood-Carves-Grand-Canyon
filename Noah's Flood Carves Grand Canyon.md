@@ -19,7 +19,7 @@
 **The model. There is one.** Noah's Flood supplied all the water. Dams of logs, brush, sand and mud plugged the low gaps and held that water on the high plateau. It drained west over the Kaibab. A waterfall starting at the Grand Wash Cliffs worked upstream and cut Grand Canyon and Marble Canyon in about 3-4 years. Rain is a bonus, not a requirement.
 
 **The main open question: what let the water out slowly enough for the cutting to finish?**
-One answer has been tested in full, a narrow outlet at the Kaibab with water at 3,000 m. **It failed.** The outlet's sides would be loose plug, so it washes open and the cut stops at 141 of 290 miles (8.23). No gap on the rim has rock walls high enough and drains through Grand Canyon (8.24).
+One answer has been tested in full, a narrow outlet at the Kaibab with water at 3,000 m. **It failed.** The outlet's sides would be loose plug, so it washes open and the cut stops at 141 of 290 miles (8.23). No gap on the rim has rock walls high enough and drains through Grand Canyon (8.24). A higher rock sill at the Kaibab, cut down by the water itself, **also failed** (8.25).
 
 **What works in the model**
 - Enough water, let out over a year or more, cuts both canyons: 800,000 km3 over 2 years reaches Lees Ferry in 2.2 years (8.3). That water is granted; the plateau holds about 300,000 km3 at 3,000 m.
@@ -35,7 +35,7 @@ One answer has been tested in full, a narrow outlet at the Kaibab with water at 
 
 | Blocker | Question | Now |
 |---|---|---|
-| **1. Slow release** (main) | What let the water out slowly enough? | **Eased, still open.** Small dams that let go from Year 2 finish the cut with an outlet up to 400 m wide, but only if something holds that width (8.22). With the plug walls the terrain gives, it still fails (8.23, 8.24) |
+| **1. Slow release** (main) | What let the water out slowly enough? | **Eased, still open.** Small dams that let go from Year 2 finish the cut with an outlet up to 400 m wide, but only if something holds that width (8.22). With the plug walls the terrain gives, it still fails (8.23, 8.24). A high rock sill does not help (8.25) |
 | **2. The dams** | How high can they grow, and would they hold 3-4 years? | **Open.** Water at 3,000 m needs dams up to about 1,250 m, twice the tallest natural dam known (8.15) |
 | **3. Kind rock** | Does it work without all three helpful rock inputs? | **Weakened.** Fast grinding alone is enough, but only with the outlet held at 50 m (8.23) |
 | **4. Cutting pace** | Would the falls keep up their speed for years? | **Weakened, not solved.** At half our pace it fails (8.8, 8.23) |
@@ -501,7 +501,7 @@ Two smaller points:
 
 ### 8.10 Next steps
 
-1. **Look for another answer to blocker 1: what let the water out slowly enough?** One idea not yet tested: a rock sill that lets the water go only as fast as the rock is cut. It needs a Kaibab crest much higher than today's, and an earlier form of it failed (8.11). It is a possible answer to the question, not a new version. Fix the pass/fail rules before running.
+1. **Look for another answer to blocker 1: what let the water out slowly enough?** The rock sill has now been tested and failed (8.25). It meters the water only if the sill rock is cut about ten times slower than the canyon's. Fix the pass/fail rules before running any new idea.
 2. **Get the crack dips at river miles 236-240.** Reclamation's 1943 dam-site reports by J.N. Murdock (National Archives) are the best lead. Also: the USGS Lower Granite Gorge map database (doi 10.5066/P145YKQB) and the University of New Mexico theses by Bailey (2024) and Boryszewski. These three need a person to click through a web check.
 3. **Look for falls in the limestone:** dry waterfalls, plunge pools or stepped channels on Grapevine Mesa.
 4. **Look for a boulder bed** between the Grand Wash Cliffs and Hoover Dam, and get stone counts from the Bullhead Alluvium.
@@ -513,13 +513,14 @@ Two smaller points:
 
 Do not reopen these without new evidence. Details are in the notebook sections shown.
 
-**Nine attempts at the main question.** All are in the notebook word for word (11AQ, "Things we tried").
+**Ten attempts at the main question.** The first nine are in the notebook word for word (11AQ, "Things we tried"); the rock sill is in 8.25.
 
 | Attempt | Result | What would bring it back |
 |---|---|---|
 | Draining flood, 600,000 km3 over 5 years (8.3) | Cuts both canyons in 7.0 years, but nothing found could hold or supply that water (8.12). Kept as a yardstick only | Something that holds it back for years |
 | Draining flood, 800,000 km3 over 2 years (8.3) | Lees Ferry in 2.2 years, and sturdier. Same trouble | The same |
 | **3,000 m, Flood water only, narrow outlet** (8.22-8.24) | **Failed.** The outlet washes open, and no rock-walled gap will serve | Rock walls standing to 3,000 m on both sides of an outlet 50-100 m wide |
+| High rock sill at the Kaibab, cut by its own outflow (8.25) | **Failed.** The sill is cut in months and the water leaves too soon | Evidence of a crest at 2,850 m or more, in rock about ten times slower to cut than the canyon's, on land sloping evenly to the cliffs |
 | 2,700 m with 10 m of rain a year, 4 years (told in the overview until 2026-12-25) | Its four years needed an even outflow. With the outflow worked out from the water level it takes 4.5-15 years | Something that keeps the outflow even, and a source for the rain |
 | 2,510 m with 5 m of rain a year, 10 years | Works with all three helpful rock inputs. Middle rock needs 77 m a year; 1 of 120 random draws finished | The same |
 | Plugs first, then decades of rain (8.19) | Clears the basement ledge in 31-44 years. Too slow | Failure of every short, high-power version, and a climate that gives the rain |
@@ -892,6 +893,22 @@ Rules, fixed first, and full results: [Rock outlet search](<notes/Rock outlet se
 - **Worth knowing for the next test:** in those granted runs most of the water stood below the outlet's floor, so it could leave only as fast as the rock was cut. Even outlets 0.4-1.8 km wide then finished.
 
 ---
+
+### 8.25 Can a high rock sill let the water out slowly? No
+
+Rules, fixed first, and full results: [Rock sill test](<notes/Rock sill test - rules and results.md>). Code: `model/rock_sill.py`.
+
+**The idea.** If the Kaibab crest once stood higher, most of the water lay below the outlet's rock floor and could leave only as fast as the floor was cut. The higher crest is **granted**, not shown.
+
+| Test, helpful rock, crests 2,500-3,500 m | Result | Verdict |
+|---|---|---|
+| Real outlet width, sill cut at 1/2 to 2 times our law | Stops at 93-279 of 290 miles | **Fail** |
+| Outlet held at 100 m, far narrower than real ones | 1.0 year at one crest (3,250 m) on one land shape; otherwise 227-290 miles | **Fail** |
+| Sill cut ten times slower, even slope to the cliffs | 2.3-3.6 years from 2,850 m up | Works, but needs unusual rock |
+| Evidence for the higher crest | Red Butte supports about 300 m more, to about 2,600 m, in softer rock | **Open, leaning against** |
+
+- **Why it fails.** The more the sill is cut, the more water flows, and the faster it is cut. It gives way in months.
+- **Other blockers:** none eased. Rim dams of about 1,200-1,300 m are still needed.
 
 ## 11. References
 

@@ -1,0 +1,83 @@
+{
+ "50 m rock walls": {
+  "ends": "finished",
+  "miles": 290,
+  "all_cut_yr": 1.8,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 1.78,
+  "water_level": 3000,
+  "stored_km3": 321481,
+  "above_floor_km3": 214593,
+  "used_km3": 309537,
+  "water_ok": true,
+  "peak_Mm3s": 15.12,
+  "width_at_peak": 50,
+  "width_over_sqrtQ": 0.01,
+  "sill_at_half_1_2_yr": [
+   1951,
+   1771,
+   1734
+  ],
+  "lake_at_half_1_2_yr": [
+   2487,
+   2147,
+   2059
+  ],
+  "left_when_fall_reaches_lake_km3": 54490
+ },
+ "100 m rock walls": {
+  "ends": "wall stalled",
+  "miles": 289,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 1.76,
+  "water_level": 3000,
+  "stored_km3": 321481,
+  "above_floor_km3": 214593,
+  "used_km3": 311653,
+  "water_ok": true,
+  "peak_Mm3s": 17.18,
+  "width_at_peak": 100,
+  "width_over_sqrtQ": 0.02,
+  "sill_at_half_1_2_yr": [
+   1920,
+   1758,
+   1733
+  ],
+  "lake_at_half_1_2_yr": [
+   2437,
+   2095,
+   2030
+  ],
+  "left_when_fall_reaches_lake_km3": 49286
+ },
+ "plug 100 m": {
+  "ends": "wall stalled",
+  "miles": 141,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 0.95,
+  "water_level": 3000,
+  "stored_km3": 321481,
+  "above_floor_km3": 214593,
+  "used_km3": 289765,
+  "water_ok": true,
+  "peak_Mm3s": 160.69,
+  "width_at_peak": 5000,
+  "width_over_sqrtQ": 0.39,
+  "sill_at_half_1_2_yr": [
+   1931,
+   1908,
+   1908
+  ],
+  "lake_at_half_1_2_yr": [
+   1957,
+   1913,
+   1913
+  ],
+  "left_when_fall_reaches_lake_km3": 31717
+ }
+}

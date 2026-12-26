@@ -1,0 +1,1622 @@
+{
+ "half pace | wall | 2500": {
+  "ends": "wall stalled",
+  "miles": 63,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 1.38,
+  "water_level": 2550,
+  "stored_km3": 178820,
+  "above_floor_km3": 14702,
+  "used_km3": 123091,
+  "water_ok": true,
+  "peak_Mm3s": 17.52,
+  "width_at_peak": 1674,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2057,
+   2057,
+   2057
+  ],
+  "lake_at_half_1_2_yr": [
+   2118,
+   2074,
+   2066
+  ],
+  "left_when_fall_reaches_lake_km3": 55729
+ },
+ "half pace | wall | 2700": {
+  "ends": "wall stalled",
+  "miles": 72,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 1.05,
+  "water_level": 2750,
+  "stored_km3": 240245,
+  "above_floor_km3": 15703,
+  "used_km3": 185138,
+  "water_ok": true,
+  "peak_Mm3s": 42.42,
+  "width_at_peak": 2605,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2056,
+   2056,
+   2056
+  ],
+  "lake_at_half_1_2_yr": [
+   2086,
+   2063,
+   2062
+  ],
+  "left_when_fall_reaches_lake_km3": 55107
+ },
+ "half pace | wall | 2850": {
+  "ends": "wall stalled",
+  "miles": 73,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 0.84,
+  "water_level": 2900,
+  "stored_km3": 288490,
+  "above_floor_km3": 16262,
+  "used_km3": 233460,
+  "water_ok": true,
+  "peak_Mm3s": 88.97,
+  "width_at_peak": 3773,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2057,
+   2057,
+   2057
+  ],
+  "lake_at_half_1_2_yr": [
+   2072,
+   2062,
+   2062
+  ],
+  "left_when_fall_reaches_lake_km3": 55030
+ },
+ "half pace | wall | 3000": {
+  "ends": "wall stalled",
+  "miles": 72,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 0.72,
+  "water_level": 3050,
+  "stored_km3": 338197,
+  "above_floor_km3": 16716,
+  "used_km3": 283516,
+  "water_ok": true,
+  "peak_Mm3s": 156.53,
+  "width_at_peak": 5000,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2056,
+   2056,
+   2056
+  ],
+  "lake_at_half_1_2_yr": [
+   2065,
+   2060,
+   2060
+  ],
+  "left_when_fall_reaches_lake_km3": 54681
+ },
+ "half pace | wall | 3250": {
+  "ends": "wall stalled",
+  "miles": 80,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 0.71,
+  "water_level": 3300,
+  "stored_km3": 423488,
+  "above_floor_km3": 17269,
+  "used_km3": 369098,
+  "water_ok": true,
+  "peak_Mm3s": 237.13,
+  "width_at_peak": 5000,
+  "width_over_sqrtQ": 0.32,
+  "sill_at_half_1_2_yr": [
+   2054,
+   2054,
+   2054
+  ],
+  "lake_at_half_1_2_yr": [
+   2063,
+   2058,
+   2058
+  ],
+  "left_when_fall_reaches_lake_km3": 54391
+ },
+ "half pace | wall | 3500": {
+  "ends": "wall stalled",
+  "miles": 87,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 0.72,
+  "water_level": 3550,
+  "stored_km3": 511179,
+  "above_floor_km3": 17686,
+  "used_km3": 456957,
+  "water_ok": true,
+  "peak_Mm3s": 341.57,
+  "width_at_peak": 5000,
+  "width_over_sqrtQ": 0.27,
+  "sill_at_half_1_2_yr": [
+   2053,
+   2053,
+   2053
+  ],
+  "lake_at_half_1_2_yr": [
+   2063,
+   2058,
+   2058
+  ],
+  "left_when_fall_reaches_lake_km3": 54222
+ },
+ "half pace | ramp | 2500": {
+  "ends": "wall stalled",
+  "miles": 75,
+  "all_cut_yr": null,
+  "idle_yr": 0.01,
+  "ledge_miles_left": 0.0,
+  "yr_end": 2.05,
+  "water_level": 2550,
+  "stored_km3": 178820,
+  "above_floor_km3": 14702,
+  "used_km3": 120913,
+  "water_ok": true,
+  "peak_Mm3s": 8.16,
+  "width_at_peak": 1143,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2131,
+   2066,
+   2065
+  ],
+  "lake_at_half_1_2_yr": [
+   2315,
+   2129,
+   2078
+  ],
+  "left_when_fall_reaches_lake_km3": 57907
+ },
+ "half pace | ramp | 2700": {
+  "ends": "wall stalled",
+  "miles": 98,
+  "all_cut_yr": null,
+  "idle_yr": 0.01,
+  "ledge_miles_left": 0.0,
+  "yr_end": 1.95,
+  "water_level": 2750,
+  "stored_km3": 240245,
+  "above_floor_km3": 15703,
+  "used_km3": 189696,
+  "water_ok": true,
+  "peak_Mm3s": 16.95,
+  "width_at_peak": 1647,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2126,
+   2040,
+   2028
+  ],
+  "lake_at_half_1_2_yr": [
+   2329,
+   2095,
+   2037
+  ],
+  "left_when_fall_reaches_lake_km3": 50550
+ },
+ "half pace | ramp | 2850": {
+  "ends": "wall stalled",
+  "miles": 130,
+  "all_cut_yr": null,
+  "idle_yr": 0.01,
+  "ledge_miles_left": 0.0,
+  "yr_end": 2.61,
+  "water_level": 2900,
+  "stored_km3": 288490,
+  "above_floor_km3": 16262,
+  "used_km3": 252564,
+  "water_ok": true,
+  "peak_Mm3s": 23.63,
+  "width_at_peak": 1944,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2121,
+   2013,
+   1947
+  ],
+  "lake_at_half_1_2_yr": [
+   2330,
+   2058,
+   1964
+  ],
+  "left_when_fall_reaches_lake_km3": 35927
+ },
+ "half pace | ramp | 3000": {
+  "ends": "wall stalled",
+  "miles": 139,
+  "all_cut_yr": null,
+  "idle_yr": 0.01,
+  "ledge_miles_left": 0.0,
+  "yr_end": 1.96,
+  "water_level": 3050,
+  "stored_km3": 338197,
+  "above_floor_km3": 16716,
+  "used_km3": 307302,
+  "water_ok": true,
+  "peak_Mm3s": 30.08,
+  "width_at_peak": 2194,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2111,
+   1957,
+   1899
+  ],
+  "lake_at_half_1_2_yr": [
+   2325,
+   2010,
+   1906
+  ],
+  "left_when_fall_reaches_lake_km3": 30895
+ },
+ "half pace | ramp | 3250": {
+  "ends": "wall stalled",
+  "miles": 153,
+  "all_cut_yr": null,
+  "idle_yr": 0.01,
+  "ledge_miles_left": 0.0,
+  "yr_end": 1.61,
+  "water_level": 3300,
+  "stored_km3": 423488,
+  "above_floor_km3": 17269,
+  "used_km3": 396945,
+  "water_ok": true,
+  "peak_Mm3s": 40.54,
+  "width_at_peak": 2547,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2094,
+   1892,
+   1864
+  ],
+  "lake_at_half_1_2_yr": [
+   2309,
+   1926,
+   1871
+  ],
+  "left_when_fall_reaches_lake_km3": 26543
+ },
+ "half pace | ramp | 3500": {
+  "ends": "wall stalled",
+  "miles": 170,
+  "all_cut_yr": null,
+  "idle_yr": 0.01,
+  "ledge_miles_left": 0.0,
+  "yr_end": 1.5,
+  "water_level": 3550,
+  "stored_km3": 511179,
+  "above_floor_km3": 17686,
+  "used_km3": 484683,
+  "water_ok": true,
+  "peak_Mm3s": 52.04,
+  "width_at_peak": 2886,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2075,
+   1879,
+   1864
+  ],
+  "lake_at_half_1_2_yr": [
+   2283,
+   1907,
+   1870
+  ],
+  "left_when_fall_reaches_lake_km3": 26496
+ },
+ "85 m/day | wall | 2500": {
+  "ends": "wall stalled",
+  "miles": 44,
+  "all_cut_yr": null,
+  "idle_yr": 0.01,
+  "ledge_miles_left": 0.0,
+  "yr_end": 3.3,
+  "water_level": 2550,
+  "stored_km3": 178820,
+  "above_floor_km3": 14702,
+  "used_km3": 119345,
+  "water_ok": true,
+  "peak_Mm3s": 5.07,
+  "width_at_peak": 901,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2293,
+   2230,
+   2082
+  ],
+  "lake_at_half_1_2_yr": [
+   2392,
+   2320,
+   2135
+  ],
+  "left_when_fall_reaches_lake_km3": 59476
+ },
+ "85 m/day | wall | 2700": {
+  "ends": "wall stalled",
+  "miles": 41,
+  "all_cut_yr": null,
+  "idle_yr": 0.01,
+  "ledge_miles_left": 0.0,
+  "yr_end": 2.95,
+  "water_level": 2750,
+  "stored_km3": 240245,
+  "above_floor_km3": 15703,
+  "used_km3": 180605,
+  "water_ok": true,
+  "peak_Mm3s": 11.89,
+  "width_at_peak": 1379,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2293,
+   2230,
+   2083
+  ],
+  "lake_at_half_1_2_yr": [
+   2417,
+   2308,
+   2117
+  ],
+  "left_when_fall_reaches_lake_km3": 59640
+ },
+ "85 m/day | wall | 2850": {
+  "ends": "wall stalled",
+  "miles": 40,
+  "all_cut_yr": null,
+  "idle_yr": 0.01,
+  "ledge_miles_left": 0.0,
+  "yr_end": 2.86,
+  "water_level": 2900,
+  "stored_km3": 288490,
+  "above_floor_km3": 16262,
+  "used_km3": 228762,
+  "water_ok": true,
+  "peak_Mm3s": 15.03,
+  "width_at_peak": 1551,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2295,
+   2230,
+   2083
+  ],
+  "lake_at_half_1_2_yr": [
+   2462,
+   2308,
+   2112
+  ],
+  "left_when_fall_reaches_lake_km3": 59729
+ },
+ "85 m/day | wall | 3000": {
+  "ends": "wall stalled",
+  "miles": 40,
+  "all_cut_yr": null,
+  "idle_yr": 0.01,
+  "ledge_miles_left": 0.0,
+  "yr_end": 2.82,
+  "water_level": 3050,
+  "stored_km3": 338197,
+  "above_floor_km3": 16716,
+  "used_km3": 278438,
+  "water_ok": true,
+  "peak_Mm3s": 16.64,
+  "width_at_peak": 1632,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2316,
+   2230,
+   2083
+  ],
+  "lake_at_half_1_2_yr": [
+   2544,
+   2313,
+   2111
+  ],
+  "left_when_fall_reaches_lake_km3": 59759
+ },
+ "85 m/day | wall | 3250": {
+  "ends": "wall stalled",
+  "miles": 40,
+  "all_cut_yr": null,
+  "idle_yr": 0.01,
+  "ledge_miles_left": 0.0,
+  "yr_end": 2.8,
+  "water_level": 3300,
+  "stored_km3": 423488,
+  "above_floor_km3": 17269,
+  "used_km3": 363764,
+  "water_ok": true,
+  "peak_Mm3s": 17.88,
+  "width_at_peak": 1691,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2476,
+   2229,
+   2083
+  ],
+  "lake_at_half_1_2_yr": [
+   2767,
+   2333,
+   2109
+  ],
+  "left_when_fall_reaches_lake_km3": 59724
+ },
+ "85 m/day | wall | 3500": {
+  "ends": "wall stalled",
+  "miles": 40,
+  "all_cut_yr": null,
+  "idle_yr": 0.01,
+  "ledge_miles_left": 0.0,
+  "yr_end": 2.78,
+  "water_level": 3550,
+  "stored_km3": 511179,
+  "above_floor_km3": 17686,
+  "used_km3": 451529,
+  "water_ok": true,
+  "peak_Mm3s": 18.52,
+  "width_at_peak": 1721,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2722,
+   2232,
+   2082
+  ],
+  "lake_at_half_1_2_yr": [
+   3020,
+   2381,
+   2108
+  ],
+  "left_when_fall_reaches_lake_km3": 59649
+ },
+ "85 m/day | ramp | 2500": {
+  "ends": "wall stalled",
+  "miles": 78,
+  "all_cut_yr": null,
+  "idle_yr": 0.05,
+  "ledge_miles_left": 0.0,
+  "yr_end": 6.55,
+  "water_level": 2550,
+  "stored_km3": 178820,
+  "above_floor_km3": 14702,
+  "used_km3": 115810,
+  "water_ok": true,
+  "peak_Mm3s": 0.9,
+  "width_at_peak": 379,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2450,
+   2399,
+   2299
+  ],
+  "lake_at_half_1_2_yr": [
+   2537,
+   2504,
+   2410
+  ],
+  "left_when_fall_reaches_lake_km3": 63010
+ },
+ "85 m/day | ramp | 2700": {
+  "ends": "wall stalled",
+  "miles": 124,
+  "all_cut_yr": null,
+  "idle_yr": 0.04,
+  "ledge_miles_left": 0.0,
+  "yr_end": 10.38,
+  "water_level": 2750,
+  "stored_km3": 240245,
+  "above_floor_km3": 15703,
+  "used_km3": 190846,
+  "water_ok": true,
+  "peak_Mm3s": 1.14,
+  "width_at_peak": 428,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2641,
+   2582,
+   2464
+  ],
+  "lake_at_half_1_2_yr": [
+   2735,
+   2696,
+   2585
+  ],
+  "left_when_fall_reaches_lake_km3": 49400
+ },
+ "85 m/day | ramp | 2850": {
+  "ends": "wall stalled",
+  "miles": 145,
+  "all_cut_yr": null,
+  "idle_yr": 0.04,
+  "ledge_miles_left": 0.0,
+  "yr_end": 11.18,
+  "water_level": 2900,
+  "stored_km3": 288490,
+  "above_floor_km3": 16262,
+  "used_km3": 251174,
+  "water_ok": true,
+  "peak_Mm3s": 1.32,
+  "width_at_peak": 460,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2784,
+   2719,
+   2588
+  ],
+  "lake_at_half_1_2_yr": [
+   2884,
+   2839,
+   2715
+  ],
+  "left_when_fall_reaches_lake_km3": 37316
+ },
+ "85 m/day | ramp | 3000": {
+  "ends": "wall stalled",
+  "miles": 150,
+  "all_cut_yr": null,
+  "idle_yr": 0.04,
+  "ledge_miles_left": 0.0,
+  "yr_end": 10.67,
+  "water_level": 3050,
+  "stored_km3": 338197,
+  "above_floor_km3": 16716,
+  "used_km3": 304371,
+  "water_ok": true,
+  "peak_Mm3s": 1.51,
+  "width_at_peak": 491,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2928,
+   2856,
+   2712
+  ],
+  "lake_at_half_1_2_yr": [
+   3032,
+   2982,
+   2844
+  ],
+  "left_when_fall_reaches_lake_km3": 33826
+ },
+ "85 m/day | ramp | 3250": {
+  "ends": "wall stalled",
+  "miles": 163,
+  "all_cut_yr": null,
+  "idle_yr": 0.03,
+  "ledge_miles_left": 0.0,
+  "yr_end": 10.9,
+  "water_level": 3300,
+  "stored_km3": 423488,
+  "above_floor_km3": 17269,
+  "used_km3": 394890,
+  "water_ok": true,
+  "peak_Mm3s": 1.8,
+  "width_at_peak": 537,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   3167,
+   3084,
+   2919
+  ],
+  "lake_at_half_1_2_yr": [
+   3279,
+   3219,
+   3059
+  ],
+  "left_when_fall_reaches_lake_km3": 28599
+ },
+ "85 m/day | ramp | 3500": {
+  "ends": "wall stalled",
+  "miles": 170,
+  "all_cut_yr": null,
+  "idle_yr": 0.03,
+  "ledge_miles_left": 0.0,
+  "yr_end": 10.94,
+  "water_level": 3550,
+  "stored_km3": 511179,
+  "above_floor_km3": 17686,
+  "used_km3": 483833,
+  "water_ok": true,
+  "peak_Mm3s": 2.1,
+  "width_at_peak": 580,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   3406,
+   3312,
+   3126
+  ],
+  "lake_at_half_1_2_yr": [
+   3526,
+   3456,
+   3274
+  ],
+  "left_when_fall_reaches_lake_km3": 27346
+ },
+ "74 slow miles at 0.05 | wall | 2500": {
+  "ends": "wall stalled",
+  "miles": 88,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 68.6,
+  "yr_end": 1.18,
+  "water_level": 2550,
+  "stored_km3": 178820,
+  "above_floor_km3": 14702,
+  "used_km3": 124286,
+  "water_ok": true,
+  "peak_Mm3s": 26.8,
+  "width_at_peak": 2071,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2053,
+   2051,
+   2051
+  ],
+  "lake_at_half_1_2_yr": [
+   2092,
+   2062,
+   2059
+  ],
+  "left_when_fall_reaches_lake_km3": 54534
+ },
+ "74 slow miles at 0.05 | wall | 2700": {
+  "ends": "wall stalled",
+  "miles": 119,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 66.1,
+  "yr_end": 1.44,
+  "water_level": 2750,
+  "stored_km3": 240245,
+  "above_floor_km3": 15703,
+  "used_km3": 196268,
+  "water_ok": true,
+  "peak_Mm3s": 69.79,
+  "width_at_peak": 3342,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2024,
+   1999,
+   1992
+  ],
+  "lake_at_half_1_2_yr": [
+   2050,
+   2011,
+   1998
+  ],
+  "left_when_fall_reaches_lake_km3": 43978
+ },
+ "74 slow miles at 0.05 | wall | 2850": {
+  "ends": "wall stalled",
+  "miles": 137,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 65.6,
+  "yr_end": 1.35,
+  "water_level": 2900,
+  "stored_km3": 288490,
+  "above_floor_km3": 16262,
+  "used_km3": 255239,
+  "water_ok": true,
+  "peak_Mm3s": 118.1,
+  "width_at_peak": 4347,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   1977,
+   1927,
+   1920
+  ],
+  "lake_at_half_1_2_yr": [
+   2006,
+   1938,
+   1924
+  ],
+  "left_when_fall_reaches_lake_km3": 33251
+ },
+ "74 slow miles at 0.05 | wall | 3000": {
+  "ends": "wall stalled",
+  "miles": 133,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 67.1,
+  "yr_end": 0.85,
+  "water_level": 3050,
+  "stored_km3": 338197,
+  "above_floor_km3": 16716,
+  "used_km3": 307680,
+  "water_ok": true,
+  "peak_Mm3s": 179.29,
+  "width_at_peak": 5000,
+  "width_over_sqrtQ": 0.37,
+  "sill_at_half_1_2_yr": [
+   1908,
+   1899,
+   1899
+  ],
+  "lake_at_half_1_2_yr": [
+   1925,
+   1903,
+   1903
+  ],
+  "left_when_fall_reaches_lake_km3": 30517
+ },
+ "74 slow miles at 0.05 | wall | 3250": {
+  "ends": "wall stalled",
+  "miles": 141,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 67.1,
+  "yr_end": 0.62,
+  "water_level": 3300,
+  "stored_km3": 423488,
+  "above_floor_km3": 17269,
+  "used_km3": 399012,
+  "water_ok": true,
+  "peak_Mm3s": 278.72,
+  "width_at_peak": 5000,
+  "width_over_sqrtQ": 0.3,
+  "sill_at_half_1_2_yr": [
+   1849,
+   1848,
+   1848
+  ],
+  "lake_at_half_1_2_yr": [
+   1857,
+   1853,
+   1853
+  ],
+  "left_when_fall_reaches_lake_km3": 24477
+ },
+ "74 slow miles at 0.05 | wall | 3500": {
+  "ends": "wall stalled",
+  "miles": 151,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 66.6,
+  "yr_end": 0.69,
+  "water_level": 3550,
+  "stored_km3": 511179,
+  "above_floor_km3": 17686,
+  "used_km3": 493880,
+  "water_ok": true,
+  "peak_Mm3s": 396.98,
+  "width_at_peak": 5000,
+  "width_over_sqrtQ": 0.25,
+  "sill_at_half_1_2_yr": [
+   1782,
+   1777,
+   1777
+  ],
+  "lake_at_half_1_2_yr": [
+   1791,
+   1782,
+   1782
+  ],
+  "left_when_fall_reaches_lake_km3": 17299
+ },
+ "74 slow miles at 0.05 | ramp | 2500": {
+  "ends": "wall stalled",
+  "miles": 133,
+  "all_cut_yr": null,
+  "idle_yr": 0.01,
+  "ledge_miles_left": 65.1,
+  "yr_end": 1.85,
+  "water_level": 2550,
+  "stored_km3": 178820,
+  "above_floor_km3": 14702,
+  "used_km3": 150271,
+  "water_ok": true,
+  "peak_Mm3s": 11.75,
+  "width_at_peak": 1371,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2035,
+   1907,
+   1877
+  ],
+  "lake_at_half_1_2_yr": [
+   2166,
+   1970,
+   1887
+  ],
+  "left_when_fall_reaches_lake_km3": 28549
+ },
+ "74 slow miles at 0.05 | ramp | 2700": {
+  "ends": "wall stalled",
+  "miles": 148,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 64.6,
+  "yr_end": 1.22,
+  "water_level": 2750,
+  "stored_km3": 240245,
+  "above_floor_km3": 15703,
+  "used_km3": 217433,
+  "water_ok": true,
+  "peak_Mm3s": 28.96,
+  "width_at_peak": 2153,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   1875,
+   1831,
+   1830
+  ],
+  "lake_at_half_1_2_yr": [
+   2007,
+   1846,
+   1837
+  ],
+  "left_when_fall_reaches_lake_km3": 22813
+ },
+ "74 slow miles at 0.05 | ramp | 2850": {
+  "ends": "wall stalled",
+  "miles": 168,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 64.1,
+  "yr_end": 1.18,
+  "water_level": 2900,
+  "stored_km3": 288490,
+  "above_floor_km3": 16262,
+  "used_km3": 269470,
+  "water_ok": true,
+  "peak_Mm3s": 45.35,
+  "width_at_peak": 2694,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   1841,
+   1795,
+   1793
+  ],
+  "lake_at_half_1_2_yr": [
+   1910,
+   1807,
+   1800
+  ],
+  "left_when_fall_reaches_lake_km3": 19020
+ },
+ "74 slow miles at 0.05 | ramp | 3000": {
+  "ends": "wall stalled",
+  "miles": 178,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 63.6,
+  "yr_end": 1.04,
+  "water_level": 3050,
+  "stored_km3": 338197,
+  "above_floor_km3": 16716,
+  "used_km3": 319775,
+  "water_ok": true,
+  "peak_Mm3s": 63.41,
+  "width_at_peak": 3185,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   1825,
+   1788,
+   1788
+  ],
+  "lake_at_half_1_2_yr": [
+   1870,
+   1795,
+   1794
+  ],
+  "left_when_fall_reaches_lake_km3": 18422
+ },
+ "74 slow miles at 0.05 | ramp | 3250": {
+  "ends": "wall stalled",
+  "miles": 190,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 63.1,
+  "yr_end": 0.89,
+  "water_level": 3300,
+  "stored_km3": 423488,
+  "above_floor_km3": 17269,
+  "used_km3": 408310,
+  "water_ok": true,
+  "peak_Mm3s": 97.01,
+  "width_at_peak": 3940,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   1771,
+   1752,
+   1752
+  ],
+  "lake_at_half_1_2_yr": [
+   1800,
+   1757,
+   1757
+  ],
+  "left_when_fall_reaches_lake_km3": 15178
+ },
+ "74 slow miles at 0.05 | ramp | 3500": {
+  "ends": "wall stalled",
+  "miles": 192,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 63.1,
+  "yr_end": 0.66,
+  "water_level": 3550,
+  "stored_km3": 511179,
+  "above_floor_km3": 17686,
+  "used_km3": 500260,
+  "water_ok": true,
+  "peak_Mm3s": 145.57,
+  "width_at_peak": 4826,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   1700,
+   1696,
+   1696
+  ],
+  "lake_at_half_1_2_yr": [
+   1714,
+   1700,
+   1700
+  ],
+  "left_when_fall_reaches_lake_km3": 10918
+ },
+ "no limestone falls | wall | 2500": {
+  "ends": "wall stalled",
+  "miles": 91,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 1.18,
+  "water_level": 2550,
+  "stored_km3": 178820,
+  "above_floor_km3": 14702,
+  "used_km3": 124286,
+  "water_ok": true,
+  "peak_Mm3s": 26.8,
+  "width_at_peak": 2071,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2053,
+   2051,
+   2051
+  ],
+  "lake_at_half_1_2_yr": [
+   2092,
+   2062,
+   2059
+  ],
+  "left_when_fall_reaches_lake_km3": 54534
+ },
+ "no limestone falls | wall | 2700": {
+  "ends": "wall stalled",
+  "miles": 119,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 1.44,
+  "water_level": 2750,
+  "stored_km3": 240245,
+  "above_floor_km3": 15703,
+  "used_km3": 196268,
+  "water_ok": true,
+  "peak_Mm3s": 69.79,
+  "width_at_peak": 3342,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2024,
+   1999,
+   1992
+  ],
+  "lake_at_half_1_2_yr": [
+   2050,
+   2011,
+   1998
+  ],
+  "left_when_fall_reaches_lake_km3": 43978
+ },
+ "no limestone falls | wall | 2850": {
+  "ends": "wall stalled",
+  "miles": 130,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 1.35,
+  "water_level": 2900,
+  "stored_km3": 288490,
+  "above_floor_km3": 16262,
+  "used_km3": 255239,
+  "water_ok": true,
+  "peak_Mm3s": 118.1,
+  "width_at_peak": 4347,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   1977,
+   1927,
+   1920
+  ],
+  "lake_at_half_1_2_yr": [
+   2006,
+   1938,
+   1924
+  ],
+  "left_when_fall_reaches_lake_km3": 33251
+ },
+ "no limestone falls | wall | 3000": {
+  "ends": "wall stalled",
+  "miles": 126,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 0.85,
+  "water_level": 3050,
+  "stored_km3": 338197,
+  "above_floor_km3": 16716,
+  "used_km3": 307679,
+  "water_ok": true,
+  "peak_Mm3s": 179.29,
+  "width_at_peak": 5000,
+  "width_over_sqrtQ": 0.37,
+  "sill_at_half_1_2_yr": [
+   1908,
+   1899,
+   1899
+  ],
+  "lake_at_half_1_2_yr": [
+   1925,
+   1903,
+   1903
+  ],
+  "left_when_fall_reaches_lake_km3": 30518
+ },
+ "no limestone falls | wall | 3250": {
+  "ends": "wall stalled",
+  "miles": 130,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 0.62,
+  "water_level": 3300,
+  "stored_km3": 423488,
+  "above_floor_km3": 17269,
+  "used_km3": 399012,
+  "water_ok": true,
+  "peak_Mm3s": 278.72,
+  "width_at_peak": 5000,
+  "width_over_sqrtQ": 0.3,
+  "sill_at_half_1_2_yr": [
+   1849,
+   1848,
+   1848
+  ],
+  "lake_at_half_1_2_yr": [
+   1857,
+   1853,
+   1853
+  ],
+  "left_when_fall_reaches_lake_km3": 24477
+ },
+ "no limestone falls | wall | 3500": {
+  "ends": "wall stalled",
+  "miles": 134,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 0.69,
+  "water_level": 3550,
+  "stored_km3": 511179,
+  "above_floor_km3": 17686,
+  "used_km3": 493880,
+  "water_ok": true,
+  "peak_Mm3s": 396.99,
+  "width_at_peak": 5000,
+  "width_over_sqrtQ": 0.25,
+  "sill_at_half_1_2_yr": [
+   1782,
+   1777,
+   1777
+  ],
+  "lake_at_half_1_2_yr": [
+   1791,
+   1782,
+   1782
+  ],
+  "left_when_fall_reaches_lake_km3": 17298
+ },
+ "no limestone falls | ramp | 2500": {
+  "ends": "wall stalled",
+  "miles": 131,
+  "all_cut_yr": null,
+  "idle_yr": 0.01,
+  "ledge_miles_left": 0.0,
+  "yr_end": 1.84,
+  "water_level": 2550,
+  "stored_km3": 178820,
+  "above_floor_km3": 14702,
+  "used_km3": 150262,
+  "water_ok": true,
+  "peak_Mm3s": 11.75,
+  "width_at_peak": 1371,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2035,
+   1907,
+   1877
+  ],
+  "lake_at_half_1_2_yr": [
+   2165,
+   1970,
+   1888
+  ],
+  "left_when_fall_reaches_lake_km3": 28558
+ },
+ "no limestone falls | ramp | 2700": {
+  "ends": "wall stalled",
+  "miles": 149,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 1.22,
+  "water_level": 2750,
+  "stored_km3": 240245,
+  "above_floor_km3": 15703,
+  "used_km3": 217439,
+  "water_ok": true,
+  "peak_Mm3s": 28.96,
+  "width_at_peak": 2153,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   1874,
+   1831,
+   1830
+  ],
+  "lake_at_half_1_2_yr": [
+   2004,
+   1846,
+   1837
+  ],
+  "left_when_fall_reaches_lake_km3": 22806
+ },
+ "no limestone falls | ramp | 2850": {
+  "ends": "wall stalled",
+  "miles": 167,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 1.18,
+  "water_level": 2900,
+  "stored_km3": 288490,
+  "above_floor_km3": 16262,
+  "used_km3": 269471,
+  "water_ok": true,
+  "peak_Mm3s": 45.36,
+  "width_at_peak": 2694,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   1841,
+   1795,
+   1793
+  ],
+  "lake_at_half_1_2_yr": [
+   1909,
+   1807,
+   1800
+  ],
+  "left_when_fall_reaches_lake_km3": 19019
+ },
+ "no limestone falls | ramp | 3000": {
+  "ends": "wall stalled",
+  "miles": 175,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 1.04,
+  "water_level": 3050,
+  "stored_km3": 338197,
+  "above_floor_km3": 16716,
+  "used_km3": 319781,
+  "water_ok": true,
+  "peak_Mm3s": 63.41,
+  "width_at_peak": 3185,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   1825,
+   1788,
+   1788
+  ],
+  "lake_at_half_1_2_yr": [
+   1869,
+   1795,
+   1794
+  ],
+  "left_when_fall_reaches_lake_km3": 18416
+ },
+ "no limestone falls | ramp | 3250": {
+  "ends": "wall stalled",
+  "miles": 182,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 0.89,
+  "water_level": 3300,
+  "stored_km3": 423488,
+  "above_floor_km3": 17269,
+  "used_km3": 408296,
+  "water_ok": true,
+  "peak_Mm3s": 97.03,
+  "width_at_peak": 3940,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   1771,
+   1752,
+   1752
+  ],
+  "lake_at_half_1_2_yr": [
+   1799,
+   1757,
+   1757
+  ],
+  "left_when_fall_reaches_lake_km3": 15192
+ },
+ "no limestone falls | ramp | 3500": {
+  "ends": "wall stalled",
+  "miles": 179,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 0.66,
+  "water_level": 3550,
+  "stored_km3": 511179,
+  "above_floor_km3": 17686,
+  "used_km3": 500241,
+  "water_ok": true,
+  "peak_Mm3s": 145.58,
+  "width_at_peak": 4826,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   1701,
+   1696,
+   1696
+  ],
+  "lake_at_half_1_2_yr": [
+   1714,
+   1700,
+   1700
+  ],
+  "left_when_fall_reaches_lake_km3": 10938
+ },
+ "grinding only | wall | 2500": {
+  "ends": "wall stalled",
+  "miles": 82,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 1.18,
+  "water_level": 2550,
+  "stored_km3": 178820,
+  "above_floor_km3": 14702,
+  "used_km3": 122946,
+  "water_ok": true,
+  "peak_Mm3s": 25.22,
+  "width_at_peak": 2009,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2058,
+   2058,
+   2058
+  ],
+  "lake_at_half_1_2_yr": [
+   2099,
+   2070,
+   2066
+  ],
+  "left_when_fall_reaches_lake_km3": 55874
+ },
+ "grinding only | wall | 2700": {
+  "ends": "wall stalled",
+  "miles": 95,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 0.88,
+  "water_level": 2750,
+  "stored_km3": 240245,
+  "above_floor_km3": 15703,
+  "used_km3": 185554,
+  "water_ok": true,
+  "peak_Mm3s": 67.05,
+  "width_at_peak": 3275,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2054,
+   2054,
+   2054
+  ],
+  "lake_at_half_1_2_yr": [
+   2073,
+   2060,
+   2060
+  ],
+  "left_when_fall_reaches_lake_km3": 54692
+ },
+ "grinding only | wall | 2850": {
+  "ends": "wall stalled",
+  "miles": 99,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 0.76,
+  "water_level": 2900,
+  "stored_km3": 288490,
+  "above_floor_km3": 16262,
+  "used_km3": 235953,
+  "water_ok": true,
+  "peak_Mm3s": 114.37,
+  "width_at_peak": 4278,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2043,
+   2043,
+   2043
+  ],
+  "lake_at_half_1_2_yr": [
+   2055,
+   2048,
+   2048
+  ],
+  "left_when_fall_reaches_lake_km3": 52537
+ },
+ "grinding only | wall | 3000": {
+  "ends": "wall stalled",
+  "miles": 111,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 0.73,
+  "water_level": 3050,
+  "stored_km3": 338197,
+  "above_floor_km3": 16716,
+  "used_km3": 293171,
+  "water_ok": true,
+  "peak_Mm3s": 176.34,
+  "width_at_peak": 5000,
+  "width_over_sqrtQ": 0.38,
+  "sill_at_half_1_2_yr": [
+   2000,
+   2000,
+   2000
+  ],
+  "lake_at_half_1_2_yr": [
+   2012,
+   2004,
+   2004
+  ],
+  "left_when_fall_reaches_lake_km3": 45026
+ },
+ "grinding only | wall | 3250": {
+  "ends": "wall stalled",
+  "miles": 131,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 0.6,
+  "water_level": 3300,
+  "stored_km3": 423488,
+  "above_floor_km3": 17269,
+  "used_km3": 392843,
+  "water_ok": true,
+  "peak_Mm3s": 275.17,
+  "width_at_peak": 5000,
+  "width_over_sqrtQ": 0.3,
+  "sill_at_half_1_2_yr": [
+   1900,
+   1900,
+   1900
+  ],
+  "lake_at_half_1_2_yr": [
+   1907,
+   1904,
+   1904
+  ],
+  "left_when_fall_reaches_lake_km3": 30645
+ },
+ "grinding only | wall | 3500": {
+  "ends": "wall stalled",
+  "miles": 139,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 0.53,
+  "water_level": 3550,
+  "stored_km3": 511179,
+  "above_floor_km3": 17686,
+  "used_km3": 486478,
+  "water_ok": true,
+  "peak_Mm3s": 392.32,
+  "width_at_peak": 5000,
+  "width_over_sqrtQ": 0.25,
+  "sill_at_half_1_2_yr": [
+   1850,
+   1850,
+   1850
+  ],
+  "lake_at_half_1_2_yr": [
+   1855,
+   1855,
+   1855
+  ],
+  "left_when_fall_reaches_lake_km3": 24701
+ },
+ "grinding only | ramp | 2500": {
+  "ends": "wall stalled",
+  "miles": 97,
+  "all_cut_yr": null,
+  "idle_yr": 0.01,
+  "ledge_miles_left": 0.0,
+  "yr_end": 1.81,
+  "water_level": 2550,
+  "stored_km3": 178820,
+  "above_floor_km3": 14702,
+  "used_km3": 127206,
+  "water_ok": true,
+  "peak_Mm3s": 10.27,
+  "width_at_peak": 1282,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   2065,
+   2032,
+   2032
+  ],
+  "lake_at_half_1_2_yr": [
+   2201,
+   2077,
+   2043
+  ],
+  "left_when_fall_reaches_lake_km3": 51614
+ },
+ "grinding only | ramp | 2700": {
+  "ends": "wall stalled",
+  "miles": 141,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 1.25,
+  "water_level": 2750,
+  "stored_km3": 240245,
+  "above_floor_km3": 15703,
+  "used_km3": 210723,
+  "water_ok": true,
+  "peak_Mm3s": 25.79,
+  "width_at_peak": 2031,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   1940,
+   1887,
+   1887
+  ],
+  "lake_at_half_1_2_yr": [
+   2083,
+   1904,
+   1895
+  ],
+  "left_when_fall_reaches_lake_km3": 29522
+ },
+ "grinding only | ramp | 2850": {
+  "ends": "wall stalled",
+  "miles": 155,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 1.02,
+  "water_level": 2900,
+  "stored_km3": 288490,
+  "above_floor_km3": 16262,
+  "used_km3": 262425,
+  "water_ok": true,
+  "peak_Mm3s": 40.78,
+  "width_at_peak": 2554,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   1874,
+   1860,
+   1860
+  ],
+  "lake_at_half_1_2_yr": [
+   1971,
+   1867,
+   1867
+  ],
+  "left_when_fall_reaches_lake_km3": 26065
+ },
+ "grinding only | ramp | 3000": {
+  "ends": "wall stalled",
+  "miles": 167,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 0.9,
+  "water_level": 3050,
+  "stored_km3": 338197,
+  "above_floor_km3": 16716,
+  "used_km3": 313298,
+  "water_ok": true,
+  "peak_Mm3s": 57.85,
+  "width_at_peak": 3042,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   1854,
+   1850,
+   1850
+  ],
+  "lake_at_half_1_2_yr": [
+   1908,
+   1856,
+   1856
+  ],
+  "left_when_fall_reaches_lake_km3": 24899
+ },
+ "grinding only | ramp | 3250": {
+  "ends": "wall stalled",
+  "miles": 182,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 0.79,
+  "water_level": 3300,
+  "stored_km3": 423488,
+  "above_floor_km3": 17269,
+  "used_km3": 399667,
+  "water_ok": true,
+  "peak_Mm3s": 88.77,
+  "width_at_peak": 3769,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   1843,
+   1841,
+   1841
+  ],
+  "lake_at_half_1_2_yr": [
+   1873,
+   1847,
+   1847
+  ],
+  "left_when_fall_reaches_lake_km3": 23822
+ },
+ "grinding only | ramp | 3500": {
+  "ends": "wall stalled",
+  "miles": 189,
+  "all_cut_yr": null,
+  "idle_yr": 0.0,
+  "ledge_miles_left": 0.0,
+  "yr_end": 0.66,
+  "water_level": 3550,
+  "stored_km3": 511179,
+  "above_floor_km3": 17686,
+  "used_km3": 493912,
+  "water_ok": true,
+  "peak_Mm3s": 131.24,
+  "width_at_peak": 4582,
+  "width_over_sqrtQ": 0.4,
+  "sill_at_half_1_2_yr": [
+   1777,
+   1777,
+   1777
+  ],
+  "lake_at_half_1_2_yr": [
+   1792,
+   1781,
+   1781
+  ],
+  "left_when_fall_reaches_lake_km3": 17267
+ }
+}
