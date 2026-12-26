@@ -210,3 +210,45 @@ With 10 percent mud, 7 percent finishes at 400 m (3.1 years) and 800 m (3.8 year
 - Chert in the Kaibab and Redwall resists wear.
 
 **What would settle it:** limestone blocks of 0.3 m or more, tumbled or followed down a flood and weighed.
+
+## Blocker 3 narrowed to one question (Ray, 2026-12-26)
+
+**The question is now: do large limestone boulders grind at about 4 percent per km or more?** Blocks (0.65 m) and boulder share (36 percent) stay ordinary.
+
+**Rule for becoming a concern: either route is enough.**
+
+| Route | Needs |
+|---|---|
+| **1. Measurement** | About 7 percent per km, measured on limestone blocks of 0.3 m or larger. Then outlets up to 800 m wide work |
+| **2. Through blocker 1** (new, approved by Ray) | Something is found that holds the outlet to 400 m or less, **and** there is good evidence for about 4 percent per km, **and** 4 percent passes the test below |
+
+**Test of 4 percent, fixed before running.** Outlets held at 200 and 400 m, small dams holding clear water.
+
+| Outcome | Needs |
+|---|---|
+| **Passes** | Finishes at both widths with 10 percent mud, and, with 20 percent mud, in every bad case that fully helpful rock finishes |
+| **Passes in part** | Finishes in some of those |
+| **Fails** | Finishes in none |
+
+A bad case that helpful rock also fails is not counted against blocker 3. It belongs to blocker 4 (pace) or 5 (bottom rock).
+
+**Result: 4 percent passes in part. Blocker 3 stays a weakened blocker.** Seven percent passes everything the rule asks.
+
+| Test, small dams holding clear water | 4% per km | 7% per km | Fully helpful rock |
+|---|---:|---:|---:|
+| 10% mud, held 200 m | **3.3 yr** | 1.0 yr | 0.9 yr |
+| 10% mud, held 400 m | 289 mi | 3.1 yr | 2.3 yr |
+| 20% mud, no limestone falls, held 200 m | 290, just short | 0.7 yr | 0.7 yr |
+| 20% mud, no limestone falls, held 400 m | 280 mi | 2.1 yr | 0.6 yr |
+| 20% mud, half pace, 200 / 400 m | 229 / 210 mi | 278 / 241 mi | 278 / 252 mi |
+| 20% mud, at most 85 m a day, 200 / 400 m | 69 / 59 mi | 77 / 65 mi | 80 / 67 mi |
+| 20% mud, 74 slow miles, 200 / 400 m | ledge left, 54 mi | ledge left, 54 mi | ledge left, 53 mi |
+
+- **The last three rows are not blocker 3's fault.** Fully helpful rock fails them too. They belong to blockers 4 and 5.
+- **With 10 percent mud,** 5 percent finishes at 200 m (1.2 years) and stops just short at 400 m. Three percent fails at both.
+- **The overview's timeline** (even release granted, 10 percent mud) finishes with grinding as the only helpful input: 3.5 years at 4 percent, 3.2 at 5, 2.9 at 7. With ordinary 2 percent it stops at 162 miles.
+- Three borderline cases rerun at half the time step give the same verdicts.
+
+**What it means for route 2.** Four percent is the least that works in good conditions. About 7 percent is the safe number. Route 2 stays closed at 4 percent even if blocker 1 is solved, unless the outlet is held near 200 m and the limestone falls are real.
+
+Run: `python -m model.muddy grind4`.

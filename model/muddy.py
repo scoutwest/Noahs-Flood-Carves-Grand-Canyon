@@ -1,5 +1,5 @@
 """Would a muddy flow ease blocker 1?  (rules, fixed first, and results: notes/Mud test - rules and results.md)
-python -m model.muddy [main | half | bad1 | bad2 | extra | wide1 | wide2 | rock | grind] [processes]   main about 2 min with 6; the others about 1 min each with 2, side by side
+python -m model.muddy [main | half | bad1 | bad2 | extra | wide1 | wide2 | rock | grind | grind4] [processes]   main about 2 min with 6; the others about 1 min each with 2, side by side
   Each part writes data/dem/muddy_PART.json; the published data/dem/muddy.json is those parts merged.
 
 model/late_dams.py (outlet model, small dams optional) with a share c of the flow taken up by fine mud. rho = 1000 + 1650 c.
@@ -81,6 +81,11 @@ def again(kind):
         bare = {a: b for a, b in H.items() if a not in HP}; g_ = lambda b, al_, m=.2, **v: dict(bare, **OUTLETS[b], alpha=al_, mud=m, cleardams=True, **D, **v)
         J = {f"{b} | grinding {al_:.0%} per km | mud 20% + 30 m dams, their water clear": g_(b, al_) for b in ("held 200 m", "held 400 m", "held 800 m", "loose") for al_ in (.03, .04, .05, .07, .09)}
         return J | {f"{b} | grinding {al_:.0%} per km | mud 10% + 30 m dams, their water clear": g_(b, al_, .1) for b in ("held 400 m", "held 800 m") for al_ in (.05, .07)} | {"held 800 m | grinding 7% per km | half step": g_("held 800 m", .07, fine=.5), "held 400 m | grinding 4% per km | half step": g_("held 400 m", .04, fine=.5)}
+    if kind == "grind4":
+        RK = {f"grinding {x:.0%} per km": dict({a: b for a, b in H.items() if a not in HP}, alpha=x) for x in (.03, .04, .05, .07)} | {"helpful": H}; f = lambda b, r, m, **v: dict(RK[r], **OUTLETS[b], mud=m, cleardams=True, **D, **v); B = ("held 200 m", "held 400 m")
+        BAD = {"half pace": dict(M=.5), "85 m/day": dict(Rcap=85.), "74 slow miles at 0.05": dict(slow=al, pace=.05), "no limestone falls": dict(falls="none")}
+        J = {f"{b} | {r} | mud 10%": f(b, r, .1) for b in B for r in RK if not (b == "held 400 m" and r in ("grinding 5% per km", "grinding 7% per km"))}
+        return J | {f"{b} | {r} | mud 20% | {n}": f(b, r, .2, **v) for b in B for n, v in BAD.items() for r in ("grinding 4% per km", "grinding 7% per km", "helpful")}
     if kind == "wide1": return {f"held {b} m | mud {m:.0%} + 30 m dams, their water clear": dict(hd(b), mud=m, cleardams=True, **D) for b in (800, 1600) for m in (.1, .2)}
     if kind == "wide2": return {"loose | mud 20%, late + 30 m dams, their water clear (switch fixed)": dict(lo, mud=.2, late=True, cleardams=True, **D), "loose | mud 20%, late + 30 m dams (switch fixed)": dict(lo, mud=.2, late=True, **D), "held 1600 m | mud 10% + 30 m dams | half step": dict(hd(1600), mud=.1, fine=.5, **D), "held 800 m | mud 20% + 30 m dams, their water clear | half step": dict(hd(800), mud=.2, cleardams=True, fine=.5, **D)}
     if kind == "extra":

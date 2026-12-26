@@ -156,7 +156,7 @@ All of these are estimates or model results, not measurements.
 - **Slow release:** mud eases this, but something must still keep the gap from washing open too wide.
 - **Mud:** it had to stay mixed in for years; known floods this muddy last hours to days.
 - **The plugs:** some were twice as tall as any natural dam known, and all had to hold for about two and a half years.
-- **Easily broken rock:** the rock must break up and grind down quickly; with average rock, the carving stops a little past halfway.
+- **Boulder grinding:** big limestone boulders must wear down by about 4 percent every kilometer, and no one has measured that.
 - **Cutting speed:** small floods in Spain and Kansas cut about ten times slower than our model.
 - **Hard bottom rock:** if it cut slowly, a 119-kilometer (74-mile) ledge would be left behind.
 
