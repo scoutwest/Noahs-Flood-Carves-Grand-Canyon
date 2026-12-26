@@ -1,0 +1,262 @@
+{
+ "steady 3 yr | mud 10% | grinding 5.0% | M": {
+  "fails_at": 0.65,
+  "finishes_at": 0.7,
+  "runs": [
+   {
+    "share_or_cap": 0.6,
+    "finished_yr": null,
+    "miles": 201.0
+   },
+   {
+    "share_or_cap": 0.8,
+    "finished_yr": 2.75,
+    "miles": 290.1
+   },
+   {
+    "share_or_cap": 0.7,
+    "finished_yr": 2.99,
+    "miles": 290.1
+   },
+   {
+    "share_or_cap": 0.65,
+    "finished_yr": null,
+    "miles": 213.8
+   }
+  ]
+ },
+ "steady 3 yr | mud 10% | grinding 2.4% | M": {
+  "fails_at": 0.95,
+  "finishes_at": 1.0,
+  "runs": [
+   {
+    "share_or_cap": 0.6,
+    "finished_yr": null,
+    "miles": 159.8
+   },
+   {
+    "share_or_cap": 0.8,
+    "finished_yr": null,
+    "miles": 196.1
+   },
+   {
+    "share_or_cap": 0.9,
+    "finished_yr": null,
+    "miles": 210.1
+   },
+   {
+    "share_or_cap": 0.95,
+    "finished_yr": null,
+    "miles": 217.4
+   }
+  ]
+ },
+ "steady 3 yr | mud 20% | grinding 5.0% | M": {
+  "fails_at": 0.55,
+  "finishes_at": 0.6,
+  "runs": [
+   {
+    "share_or_cap": 0.6,
+    "finished_yr": 2.91,
+    "miles": 290.1
+   },
+   {
+    "share_or_cap": 0.4,
+    "finished_yr": null,
+    "miles": 170.3
+   },
+   {
+    "share_or_cap": 0.5,
+    "finished_yr": null,
+    "miles": 206.0
+   },
+   {
+    "share_or_cap": 0.55,
+    "finished_yr": null,
+    "miles": 223.1
+   }
+  ]
+ },
+ "steady 3 yr | mud 20% | grinding 2.4% | M": {
+  "fails_at": 0.7,
+  "finishes_at": 0.75,
+  "runs": [
+   {
+    "share_or_cap": 0.6,
+    "finished_yr": null,
+    "miles": 200.0
+   },
+   {
+    "share_or_cap": 0.8,
+    "finished_yr": 2.78,
+    "miles": 290.1
+   },
+   {
+    "share_or_cap": 0.7,
+    "finished_yr": null,
+    "miles": 222.5
+   },
+   {
+    "share_or_cap": 0.75,
+    "finished_yr": 2.89,
+    "miles": 290.1
+   }
+  ]
+ },
+ "held 400 m | mud 10% | grinding 5.0% | M": {
+  "fails_at": 0.7,
+  "finishes_at": 0.75,
+  "runs": [
+   {
+    "share_or_cap": 0.6,
+    "finished_yr": null,
+    "miles": 248
+   },
+   {
+    "share_or_cap": 0.8,
+    "finished_yr": 2.7,
+    "miles": 290
+   },
+   {
+    "share_or_cap": 0.7,
+    "finished_yr": null,
+    "miles": 289
+   },
+   {
+    "share_or_cap": 0.75,
+    "finished_yr": 3.5,
+    "miles": 290
+   }
+  ]
+ },
+ "held 400 m | mud 10% | grinding 2.4% | M": {
+  "fails_at": 0.9,
+  "finishes_at": 0.95,
+  "runs": [
+   {
+    "share_or_cap": 0.6,
+    "finished_yr": null,
+    "miles": 197
+   },
+   {
+    "share_or_cap": 0.8,
+    "finished_yr": null,
+    "miles": 234
+   },
+   {
+    "share_or_cap": 0.9,
+    "finished_yr": null,
+    "miles": 285
+   },
+   {
+    "share_or_cap": 0.95,
+    "finished_yr": 3.5,
+    "miles": 290
+   }
+  ]
+ },
+ "held 400 m | mud 20% | grinding 5.0% | M": {
+  "fails_at": 0.6,
+  "finishes_at": 0.65,
+  "runs": [
+   {
+    "share_or_cap": 0.6,
+    "finished_yr": null,
+    "miles": 286
+   },
+   {
+    "share_or_cap": 0.8,
+    "finished_yr": 2.6,
+    "miles": 290
+   },
+   {
+    "share_or_cap": 0.7,
+    "finished_yr": 2.9,
+    "miles": 290
+   },
+   {
+    "share_or_cap": 0.65,
+    "finished_yr": 3.8,
+    "miles": 290
+   }
+  ]
+ },
+ "held 400 m | mud 20% | grinding 2.4% | M": {
+  "fails_at": 0.7,
+  "finishes_at": 0.75,
+  "runs": [
+   {
+    "share_or_cap": 0.6,
+    "finished_yr": null,
+    "miles": 237
+   },
+   {
+    "share_or_cap": 0.8,
+    "finished_yr": 2.8,
+    "miles": 290
+   },
+   {
+    "share_or_cap": 0.7,
+    "finished_yr": null,
+    "miles": 288
+   },
+   {
+    "share_or_cap": 0.75,
+    "finished_yr": 3.0,
+    "miles": 290
+   }
+  ]
+ },
+ "steady 3 yr | mud 10% | grinding 5.0% | Rcap": {
+  "fails_at": 427.24,
+  "finishes_at": 511.198,
+  "runs": [
+   {
+    "share_or_cap": 357.071,
+    "finished_yr": null,
+    "miles": 172.0
+   },
+   {
+    "share_or_cap": 731.852,
+    "finished_yr": 2.52,
+    "miles": 290.1
+   },
+   {
+    "share_or_cap": 511.198,
+    "finished_yr": 3.24,
+    "miles": 290.1
+   },
+   {
+    "share_or_cap": 427.24,
+    "finished_yr": null,
+    "miles": 199.0
+   }
+  ]
+ },
+ "steady 3 yr | mud 20% | grinding 5.0% | Rcap": {
+  "fails_at": 427.24,
+  "finishes_at": 511.198,
+  "runs": [
+   {
+    "share_or_cap": 357.071,
+    "finished_yr": null,
+    "miles": 183.2
+   },
+   {
+    "share_or_cap": 731.852,
+    "finished_yr": 2.31,
+    "miles": 290.1
+   },
+   {
+    "share_or_cap": 511.198,
+    "finished_yr": 3.07,
+    "miles": 290.1
+   },
+   {
+    "share_or_cap": 427.24,
+    "finished_yr": null,
+    "miles": 212.4
+   }
+  ]
+ }
+}

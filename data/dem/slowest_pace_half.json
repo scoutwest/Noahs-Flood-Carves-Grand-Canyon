@@ -1,0 +1,22 @@
+{
+ "steady 3 yr | mud 20% | grinding 5.0% | M at 0.55 | half step": {
+  "share_or_cap": 0.55,
+  "finished_yr": null,
+  "miles": 223.1
+ },
+ "steady 3 yr | mud 20% | grinding 5.0% | M at 0.6 | half step": {
+  "share_or_cap": 0.6,
+  "finished_yr": 2.91,
+  "miles": 290.1
+ },
+ "steady 3 yr | mud 20% | grinding 2.4% | M at 0.7 | half step": {
+  "share_or_cap": 0.7,
+  "finished_yr": null,
+  "miles": 222.3
+ },
+ "steady 3 yr | mud 20% | grinding 2.4% | M at 0.75 | half step": {
+  "share_or_cap": 0.75,
+  "finished_yr": 2.89,
+  "miles": 290.1
+ }
+}
