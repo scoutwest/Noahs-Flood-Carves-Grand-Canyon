@@ -359,3 +359,36 @@ With the small dams muddy too, loose walls reach 164 and 169 miles in A (10 and 
 - **Limits.** At the main fall, grinding follows the mud of the moment. Along the route and downstream it stays at the muddy rate throughout, which is slightly strict.
 
 **What would settle it:** how fast limestone blocks of 0.3 m and 0.65 m really wear, and whether wear rises with size.
+
+## Do small blocks finish at the measured gravel rate? (approved by Ray, 2026-12-26)
+
+**Rules, fixed before running.** Helpful rock (0.3 m blocks, a quarter making boulders), 30 m small dams holding clear water, water at 3,000 m. Grinding is fixed at 1.8 and 2.4 percent per km, the range Bray et al. (2024) measured on gently tumbled broken limestone gravel. It is not slowed for mud. Rates of 3 and 4 percent are run only to find what is needed.
+
+| Outcome | Needs |
+|---|---|
+| **Survives on measured numbers** | At both 1.8 and 2.4 percent, with 10 or 20 percent mud: the outlet held at 400 m finishes, and so does the timeline (10 percent mud, within 4 years) |
+| **Survives in part** | Some of those finish |
+| **Does not survive** | None of those finish |
+
+The rate was measured on gravel, not on 0.3 m blocks, so even a pass would not settle blocker 3.
+
+**Result: survives in part.** One required case fails: the timeline at 1.8 percent with 10 percent mud. Run: `python -m model.muddy gravel`.
+
+| 0.3 m blocks | Mud | Held 200 m | Held 400 m | Held 800 m | Loose | Timeline |
+|---|---:|---:|---:|---:|---:|---:|
+| 1.8% per km | none | 193 mi | 181 mi | 160 mi | 86 mi | not run |
+| | 10% | 4.0 yr | 235 mi | 210 mi | 121 mi | **210 mi** |
+| | 20% | 1.1 yr | 2.4 yr | 3.7 yr | 146 mi | 3.4 yr |
+| 2.4% per km | none | 227 mi | 213 mi | 188 mi | 104 mi | not run |
+| | 10% | 2.3 yr | 2.6 yr | 237 mi | 141 mi | 3.6 yr |
+| | 20% | 0.9 yr | 0.8 yr | 2.8 yr | 172 mi | 3.0 yr |
+| 3% per km | 10% | 2.1 yr | 2.5 yr | 3.8 yr | not run | 3.3 yr |
+| | 20% | 0.8 yr | 0.7 yr | 2.7 yr | not run | 2.8 yr |
+| 4% per km | 10% | 1.1 yr | 2.5 yr | 2.7 yr | not run | 3.0 yr |
+| | 20% | 0.7 yr | 0.6 yr | 2.5 yr | not run | 2.5 yr |
+
+- **Small blocks need less grinding than big ones.** With 20 percent mud, 1.8 percent per km is enough at every held outlet up to 800 m. With 10 percent mud, about 2.4 is enough at 400 m and 3 at 800 m. Ordinary rock needs about 4 to 7.
+- **Mud is essential here.** At the measured rates, clear water fails at every outlet, even with the small dams.
+- **Loose walls fail in every case tried.** That is blocker 1.
+- **What is still assumed:** 0.3 m blocks (the tight edge of the canyon's usual 0.3-1 m), only a quarter of the rock making boulders, the gravel rate holding for 0.3 m blocks, and mud not slowing it. If mud slows it as our estimate says, the cut fails (previous section).
+- **Checks.** 2.4 percent at 400 m, rerun at half the time step with 10 and 20 percent mud, gives the same finish times.
