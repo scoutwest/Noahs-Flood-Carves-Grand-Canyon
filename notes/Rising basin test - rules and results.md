@@ -224,3 +224,22 @@ Results: `data/dem/tilted_basin.json`. The check passed (1.1 years). Years to fi
 **Limits.** The land south of the hinge starts higher and sinks: granted. The basin tilts stiffly, with a sharp bend at the level edge. A 10-30 year tilt is still 16-48 m a year on average, **OUT-OF-RANGE** by about 500-1,400 times. Half the time step gave the same verdicts (three cases). The speed, timing and reach of the real tilt are still not shown.
 
 **Next:** find out how far north the tilt goes. Beds from Black Mesa north through the Chuska Mountains, San Juan River country and Canyonlands to the southern Uinta Basin would decide it.
+
+## Does the tilt carry on north? The evidence found says no (2026-12-26)
+
+The model needs beds that slope **down to the south** by about 1.9 m/km, from the outlet's latitude to about 400 km north.
+
+| Beds, south to north | What is reported | Fits? |
+|---|---|---|
+| **Bidahochi, Hopi Buttes** (about 80 km south of the outlet's latitude) | Down to the south, 1.9-3.8 m/km (Hack 1942) | **Yes** |
+| **Black Mesa** | Base of the Bidahochi slopes southwest about 19 m/km on its southeast edge. Hack does not say how much of that is later tilt | **Unclear** |
+| **Chuska Sandstone, Chuska Mountains** (about the outlet's latitude) | "Flat-lying and undeformed" apart from landslides. Its base stands at 2,380-2,470 m, uneven because it fills old valleys, with a slight dip to the **northeast** (Cather et al. 2003; Lucas & Cather 2003). An older USGS report says the dip is southwest (Circular 308) | **No.** Mostly flat, and sources disagree on the small dip |
+| **San Juan River country, Canyonlands** | No young beds with measured slopes found | **Gap** |
+| **Green River lake beds, southern Uinta Basin** (about 350-400 km north) | Dip gently **north** (Cashion 1967) | **No.** Opposite way |
+| **Bishop Conglomerate, eastern Uinta Mountains** (about 500 km north) | Tilted **north** about 28 m/km after it was laid (Hansen 1986) | **No.** Opposite way, though this is a local sag |
+
+- **A stiff tilt to 400 km north is not supported.** The Hopi Buttes tilt looks local.
+- **What is not ruled out:** the northern land rising as one level block, with the bend between Hopi Buttes and the Chuskas. Flat beds stay flat if they rise evenly. That is the even rise again, which needs about 700 m, or about 200 m on top of half rebound. Nothing found shows it.
+- **Limits.** The Chuska, Green River and Bishop beds are older than the Bidahochi in the usual order, so later local movements could hide a tilt. Slopes at the Chuskas were read from text, not from the maps.
+
+Sources: Cather et al. 2003, https://nmgs.nmt.edu/publications/guidebooks/downloads/54/54_p0397_p0412.pdf ; Lucas & Cather 2003, https://nmgs.nmt.edu/publications/guidebooks/downloads/54/54_p0389_p0395.pdf ; USGS Circular 308, https://pubs.usgs.gov/circ/1954/0308/report.pdf ; Cashion 1967, https://pubs.usgs.gov/pp/0548/report.pdf ; Hansen 1986, https://pubs.usgs.gov/pp/1356/report.pdf (key passages read in each).
