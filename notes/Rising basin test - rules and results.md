@@ -165,3 +165,62 @@ Sources: Kent & Witte 1993, https://www.ldeo.columbia.edu/~polsen/cpcp/kent_witt
 **Next:** (1) other lake or river beds between Hopi Buttes and the Uinta Basin, to see whether the tilt carries on. (2) Run the model with a tilt instead of an even rise, dams included.
 
 Sources: Hack 1942, *GSA Bulletin* 53:335-372, https://www.geo.vu.nl/~smit/georeis_USA_2025/files/BUL53_2-0335.pdf (deformation section read); Mercier 2010, USGS DDS-69-BB ch. 6, https://pubs.usgs.gov/dds/dds-069/dds-069-bb/REPORTS/69_BB_CH_6.pdf (key passages and map legend read).
+
+## Tilt instead of an even rise (rules fixed 2026-12-26, before running)
+
+The basin tilts like a stiff board hinged at the Kaibab outlet (36.2 N, 111.95 W). It ends at today's heights. Before the tilt the far side stood lower, and land south of the hinge stood higher. Loose walls, pool 20 m above the crest, outlet already 5 km wide, as before. Code: `python -m model.tilted_basin`.
+
+- **Tilts:** 1.9 m/km (Hack's least) and 3.8 m/km, up toward the north, north-northeast (22 degrees) and northeast. Only the north is measured.
+- **Shorter reach:** the 1.9 m/km tilt carried only 200 or 400 km from the hinge and level beyond, because the Uinta Basin does not fit a simple tilt.
+- **Check:** the new code with an even 707 m rise must repeat the earlier 1.1 years (2-year rise, 10 percent mud).
+
+| Verdict | Needs |
+|---|---|
+| **The measured tilt is enough** | 1.9 m/km up to the north, helpful rock, finishes within 4 years for tilts lasting anywhere across a factor of 2 in time, at 10 percent mud |
+| **Enough with help** | The same, but only with 20 percent mud or with half rebound added |
+| **Fail** | Neither |
+| **Blocker 2 made harder** | The tallest dam needed is over 1,249 m, today's figure |
+
+### Result: the measured tilt is enough if it reached across the basin, but the dams get taller
+
+Results: `data/dem/tilted_basin.json`. The check passed (1.1 years). Years to finish, or miles cut of 290. Tilt of 1.9 m/km up to the north.
+
+| Tilt lasts | Helpful, clear | Helpful, 10% mud | Helpful, 20% mud | 0.3 m blocks at 2.4%, 20% mud |
+|---|---:|---:|---:|---:|
+| 2 years | 222 mi | 279 mi | 287 mi | 281 mi |
+| 4 years | 281 mi | 288 mi | 1.4 yr | 289 mi |
+| 6 years | - | 2.4 yr | - | - |
+| 10 years | 289 mi | 2.7 yr | 1.8 yr | 3.2 yr |
+| 15 years | - | 3.1 yr | - | - |
+| 20 years | - | 3.4 yr | - | 4.4 yr |
+| 30 years | 7.7 yr | 3.9 yr | 2.1 yr | - |
+
+**Verdict by the rules: the measured tilt is enough,** at 10 percent mud, for tilts lasting 6 to 30 years. The 6, 15 and 20 year runs were added after the first results, to fill the gap between 4 and 30.
+
+- **Slower is better.** Tilts of 2-4 years push the water out too fast at 10 percent mud.
+- **It needs the tilt, not just the low start.** With 10 percent mud and no tilt during the cutting it stops at 83 miles. With 20 percent it finishes without the tilt, in 2.4 years.
+- **Up toward the northeast works a little better** (10 percent mud, 4 years: 1.5 yr; 10 years: 2.0 yr). That direction is not measured.
+- **With half rebound added** it finishes in every case run, 1.1-3.9 years, including 2.4 percent grinding at 10 percent mud.
+- **Weak rock grinding still sinks it.** At 1.8 percent with 20 percent mud it takes 4.4 years or more, over the limit. Grinding slowed by mud (0.8 percent) stops at 175 miles. 2.4 percent at 10 percent mud stops at 288 miles, or takes 8 years.
+
+**How far must the tilt reach?** 200 km is not enough (283-288 miles, 20 percent mud). 400 km is: 1.6-1.9 years at 20 percent mud, 3.0-3.8 at 10 percent (tilts of 10-20 years). Reach is counted north from the outlet's latitude, so 400 km ends near 39.8 N, about the southern Uinta Basin. **Hopi Buttes, where the tilt was measured, lies about 80 km south of that latitude.** So the whole stretch the model relies on is unmeasured.
+
+**The dams** (rim tilts with the basin, pool at 2,313 m)
+
+| Tilt | Tallest dam | Rim needing dams |
+|---|---:|---:|
+| Today's shape, water at 3,000 m | 1,249 m | 2,077 km |
+| 1.9 m/km north, whole basin | **1,394 m** | 1,464 km |
+| 1.9 m/km north, reaching 400 km | **991 m** | 1,235 km |
+| 1.9 m/km northeast | 1,515 m | 1,950 km |
+| 3.8 m/km north | 2,843 m | 1,985 km |
+| 1.9 m/km north + half rebound, rim sinking too | 1,594 m | 1,884 km |
+| 400 km reach + half rebound, rim sinking too | 1,191 m | 1,674 km |
+
+- **Blocker 2 is made harder if the tilt crossed the whole basin.** The tallest gaps are at the far north, in Wyoming.
+- **A tilt reaching about 400 km is the best case found:** it finishes, and its tallest dam is about 990 m, shorter than today's 1,249 m. That is still well over the tallest natural dam known, about 600 m. The 400 km figure was picked as a test case, not measured.
+- **The 3.8 m/km tilt is ruled out in practice** by dams of 2,800 m.
+
+**Limits.** The land south of the hinge starts higher and sinks: granted. The basin tilts stiffly, with a sharp bend at the level edge. A 10-30 year tilt is still 16-48 m a year on average, **OUT-OF-RANGE** by about 500-1,400 times. Half the time step gave the same verdicts (three cases). The speed, timing and reach of the real tilt are still not shown.
+
+**Next:** find out how far north the tilt goes. Beds from Black Mesa north through the Chuska Mountains, San Juan River country and Canyonlands to the southern Uinta Basin would decide it.
