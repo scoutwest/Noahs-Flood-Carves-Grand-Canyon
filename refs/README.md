@@ -22,6 +22,7 @@
 | review_dec2026/ | Anton et al. 2015 (Ricobayo gorge); Lamb & Fonstad 2010; Lamb et al. 2008, 2014; Dorsey 2010; Dorsey & Lazear 2011 poster; Pells et al. (Copeton Dam spillway); UC Davis chapter on Grand Canyon lava dams. Links in the main document, Section 11 |
 | basement/ | USGS joint data release (2025) and digital maps I-2688, I-2766, SIM 2900; Water-Supply Paper 556; Professional Papers 98-I and 1909; Bulletin 549; NASA report 19690023421 (Hodgson's joint diagram); Middle Granite Gorge map (2026). Links in the main document, Section 11 |
 | kaibab/ | He et al. 2026; Karlstrom et al. 2014; Heizler et al. 2021 (par.pdf); Hill et al. 2005 abstract; UCLA news release. Links in the main document, Section 11 |
+| 58750-experimental-abrasion-3-... .pdf | Kuenen 1959, Experimental abrasion 3, American Journal of Science 257:172-190. Searchable copy: abrasion/kuenen1959.pdf (and .txt) |
 | JGR Earth Surface - 2022 - Lehnigk ... .pdf | Lehnigk & Larsen 2022, discharge in Grand Coulee; https://doi.org/10.1029/2021JF006135 |
 | floods/ | Lehnigk et al. 2024 (two papers); Waitt et al. 2021 field guide; Balbas et al. 2017; Lapotre et al. 2016 |
 | lakebeds/ | Hack 1942 (Hopi Buttes, tilted Bidahochi beds); Mercier 2010 (Mahogany bed heights); Cather 2003 and Lucas & Cather 2003 (Chuska Sandstone); Cashion 1967 (Uinta Basin); Hansen 1986 (Uinta Mountains); USGS SIM 3247 (Winslow map). Links in the main document, Section 11 |

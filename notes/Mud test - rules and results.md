@@ -446,3 +446,36 @@ The rate was measured on gravel, not on 0.3 m blocks, so even a pass would not s
 - **Net effect: the size rule is better supported, and there is a new condition.** The 3-5 percent estimate needs boulders rolling on rock or other boulders, not on sand. That seems likely in steep rapids, less so on the gentler stretches. Not modelled.
 - **Blocker 3 stays weakened.** No limestone rate is given, and no stone was near boulder size.
 - **Still worth getting:** the paper's tables, for limestone loss by stone size. A library loan (*Journal of Geology* 64:336-368) would do.
+
+## Kuenen 1959, "Fluviatile action on sand" (Ray's PDF, 2026-12-26)
+
+**Useful, but mixed. Blocker 3 stays weakened.** The paper is part 3 of the series and mostly about sand. It also reprints some limestone results from the 1956 paper. The scan was read with text recognition; Figures 3, 4 and 6 and Tables 1 and 2 were read by eye.
+
+**Limestone cubes, average loss over the first 16 km, percent per km** (graph readings, so rough)
+
+| Floor | Cube | Slow (0.55-0.7 m/s) | Fast (about 1.5 m/s) |
+|---|---|---:|---:|
+| Pebbly | 10 mm | 0.3 | 0.7 |
+| Pebbly | 20 mm | 0.5 | 0.9 |
+| Fine concrete, like sand | 10-20 mm | 0.3 | 0.3 |
+
+- **First Kuenen numbers for limestone.** They are close to Attal & Lave's 0.3-0.5 percent for limestone among limestone.
+- **The claimed 3-6 percent per km is not seen at these sizes.** Even the worst first quarter-kilometre, on concrete, was 1.24. The 1956 tests went up to 6 cm, and those larger results are not here.
+- **For us:** bigger still loses more, and a stony floor beats a fine one.
+- **The size effect shrinks with speed.** On the pebbly floor, doubling the cube raised the loss about 1.7 times at 0.7-1 m/s but only about 1.2 times at 1.5 m/s. This matters less than it first looked: see the next section.
+- **Against us: speed mattered less than its square here.** For the 20 mm cubes, 2.7 times the speed gave about 1.8 times the loss. The 1956 abstract says the square.
+- **On the fine floor, size stops mattering** by about 10-20 mm (Figure 6).
+- **Drums overstate wear, Kuenen says:** about 10 times for sand. If that holds for gravel, drum rates such as Bray's 1.8-2.4 percent may be high. Not shown for gravel here.
+- **Limits:** two sizes on the pebbly floor, a few points each, 30 to 60 times smaller than our boulders. Stretching this to 0.65 m gives almost any answer, so it was not done.
+
+**Still wanted:** the 1956 paper itself, for the 3-6 cm cubes on a pebbly floor.
+
+## Size or speed? Attal & Lave 2009 reread (2026-12-26)
+
+**Speed is what grinds. Size matters mainly because bigger stones need, and get, faster flow.**
+
+- **At the same speed, size hardly matters.** Limestone pebbles of 10-80 mm at 2 m/s wore to fines at similar rates. That agrees with Kuenen's fast runs.
+- **At the same relative flow strength, bigger stones move faster,** and wear rises with the square of speed. That is where Attal & Lave's rule "in step with size" comes from, and our 3-5 percent for boulders.
+- **So the estimate does not need a size effect of its own.** It needs boulders moving at about 2.4-3.8 m/s (our figure for clear water), and wear still rising with the square of speed there. Attal & Lave's data fit the square. Kuenen's 20 mm cubes rose more slowly, but only up to 1.5 m/s.
+- **For us: breaking.** Stones over 40 mm shed fragments much faster, and more so at high speed or with cracks. The canyon's blocks are cracked.
+- **Against us: mixed sizes.** Among smaller gravel, larger stones wore more slowly.
