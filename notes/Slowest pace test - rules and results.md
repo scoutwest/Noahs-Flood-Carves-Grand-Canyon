@@ -108,9 +108,50 @@ These are the paper's distances divided by all 21 days. They agree with our earl
 | Equation, Redwall and Muav (K 1,700-9,000) | 0-8 | 1-10 | 2-13 | 3-15 |
 
 **Checks of the equation**
-- **It fails at Canyon Lake:** zero, against the fast cutting our law was set on (65-85 m/day by our law). The rock strength used there, 14-86 MPa, is an unverified lead.
+- **It fails at Canyon Lake:** zero, though 7 m of limestone went in three days (65-85 m/day of retreat by our law, worked out, not measured). The rock strength used there, 14-86 MPa, is an unverified lead.
 - **It fails at Ricobayo in strong rock:** zero for K of 1,000 or more, against 1.4 m/day measured.
 - **At Tuttle Creek it overpredicts,** as its authors intended: 4-22 m/day for steps 6+7, against 1.8 measured.
 - **Range:** it is drawn to (qH)^(1/3) = 40 and K = 200. Ours are 73-110 and 1,700-9,000.
 
 **Result by the rule: no change, leaning against us.** Nothing here supports 0.75 of our law. But the equation keeps rising with flow, so it shows no ceiling, and it misses the one fast cut we know was measured. It cannot settle the question either way.
+
+### Second Tuttle Creek paper: the pace collapsed with time (2026-12-26)
+
+**Perlea, Mathews & Walberg 2010, read in full.** The PDF is named "1997", but it is their later paper. The 1997 one (ICOLD, Florence) has not been seen.
+
+| Step | Height, m | First pace, m/day | Between | Last pace, m/day |
+|---|---:|---:|---:|---:|
+| 2 | 1.9 | 9.45 | | 0.12 |
+| 3 | 1.2 | 7.92 | 0.85 | 0.16 |
+| 4 | 4.6 | 12.2 | 9.94, 1.22 | 0.37 |
+| 5 | 2.3 | 4.72 | | 0.06 |
+| 6+7 | 8.0 | | 3.05 | 1.58 |
+
+**Step 3, the one with flows given (their Fig. 6)**
+
+| Interval | Flow, m2/s | Measured, m/day | Our law | Share of our law |
+|---|---:|---:|---:|---:|
+| I | 3.37 | 7.92 | 21 | 0.39 |
+| II | 7.16 | 0.85 | 34 | 0.03 |
+| III | 5.30 | 0.16 | 28 | 0.01 |
+
+- **More flow did not mean more speed.** Flow doubled from I to II and the pace fell tenfold.
+- **Their explanation:** weathered rock went first, and fresh rock resisted. They set each rock value to go with each measured pace, so this is a reading, not an independent test. The speeds were judged from daily photographs, "somewhat inaccurate".
+- **For us:** Ricobayo showed the same shape, a fast start and then a stall. If the canyon's rock was mostly fresh, this is the case that matters.
+- **The highest step slowed least** (8 m, by half). Ours is 54 m. That is one step, so only a hint.
+- **The equation is not general.** The authors tried it elsewhere and it failed: too fast for other rock spillways, too slow for Saylorville, Iowa. "The currently available data does not allow preparation of a suitably reliable general model."
+
+**Result by the rule: still no change, leaning further against us.** All these flows are 3-7 m2/s, against our hundreds, so they show no ceiling at our flows. Nor do they support 0.75 of our law.
+
+**Next:** U.S. Society on Dams 2006, "Erosion of Unlined Spillways", for Saylorville.
+
+### Lamb & Fonstad 2010 reread: our law's own starting point is soft (2026-12-26)
+
+Ray's PDF is the same file as `refs/review_dec2026/lamb_fonstad_2010.pdf`. It does not test blocker 4, because our law was set on it.
+
+- **Measured:** 7.2 m of bed lowering on average in the narrow part of the upper reach, in about 3 days. Steps up to 9 m high. **No waterfall retreat speed is given.**
+- **Our step:** retreat = lowering divided by slope. We assumed 3 percent (`S_ref` in `model/breach.py`, tagged `[F]`). The paper gives 2-8 percent for the upper reach.
+- **Effect:** 128 m/day at 2 percent, 83 at 3, 49 at 5, 30 at 8. The law could be 1.5 times too slow or nearly 3 times too fast.
+- **What does not change:** the speeds the canyon needs, 430-510 m/day at the top. Only our reason for expecting them does.
+
+**Result by the rule: no change.**

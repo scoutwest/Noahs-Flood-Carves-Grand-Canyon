@@ -23,6 +23,8 @@ if __name__ == "__main__":
     o["tuttle_measured_m_day"] = {k: [round(v*FT/21, 2) for v in t] for k, t in T.items()}; q = [TC.mean()/w for w in (839*FT, 200*FT)]
     o["tuttle_flow_per_m_wide_and_narrow_end"] = [round(float(v), 1) for v in q]; o["tuttle_law_m_day"] = [round(law(v), 1) for v in q]
     o["tuttle_equation_step_6+7_K31_and_57"] = [[round(rate(v, 26.2*FT, K), 1) for v in q] for K in (31, 57)]
+    # Perlea et al. 2010, Fig. 6: step 3, three intervals: flow per metre of width, measured m/day, their K
+    o["step_3_over_time"] = [dict(q=v, measured=r, law=round(law(v), 1), share_of_law=round(r/law(v), 3), equation=round(rate(v, 1.2, K), 2)) for v, r, K in ((3.37, 7.92, 7), (7.16, .85, 13), (5.30, .16, 41))]
     CL = [ki(u, .7) for u in (14, 86)]; o["canyon_lake"] = dict(K=[round(k) for k in CL], equation_m_day={f"q {v}, step {h} m": [round(rate(v, h, k), 1) for k in CL] for v, h in ((19, 7), (28, 9))}, law=[round(law(v)) for v in (19, 28)])
     o["ricobayo_100m_fall"] = {f"K {K}": [round(rate(v, 100, K), 1) for v in (1.7, 4.4)] for K in (100, 1000, 5000)}
     o["grand_coulee_192m_fall"] = {f"K {K}": [round(rate(v, 192, K)) for v in (260, 310)] for K in (30, 100, 1000)}

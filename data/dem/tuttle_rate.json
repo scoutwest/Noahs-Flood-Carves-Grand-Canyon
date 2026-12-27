@@ -47,6 +47,29 @@
    13.1
   ]
  ],
+ "step_3_over_time": [
+  {
+   "q": 3.37,
+   "measured": 7.92,
+   "law": 20.6,
+   "share_of_law": 0.385,
+   "equation": 10.47
+  },
+  {
+   "q": 7.16,
+   "measured": 0.85,
+   "law": 34.0,
+   "share_of_law": 0.025,
+   "equation": 9.19
+  },
+  {
+   "q": 5.3,
+   "measured": 0.16,
+   "law": 27.8,
+   "share_of_law": 0.006,
+   "equation": 0.0
+  }
+ ],
  "canyon_lake": {
   "K": [
    838,

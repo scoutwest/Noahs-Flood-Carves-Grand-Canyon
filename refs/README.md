@@ -26,6 +26,8 @@
 | Bridge Canyon dam site geology Murdock 1943 joints.pdf | **Misnamed:** one page about a Utah dam site, not Murdock |
 | kaibab/ | He et al. 2026; Karlstrom et al. 2014; Heizler et al. 2021 (par.pdf); Hill et al. 2005 abstract; UCLA news release. Links in the main document, Section 11 |
 | 58750-experimental-abrasion-3-... .pdf | Kuenen 1959, Experimental abrasion 3, American Journal of Science 257:172-190. Searchable copy: abrasion/kuenen1959.pdf (and .txt) |
+| Rapid formation of a modern bedrock canyon.pdf | Lamb & Fonstad 2010. **Duplicate** of review_dec2026/lamb_fonstad_2010.pdf |
+| Perlea, Mathews & Walberg 1997, ... .pdf | **Misnamed:** it is their 2010 paper, Modeling Erosion of an Unlined Spillway Chute Cut in Rock; https://doi.org/10.1061/41147(392)51 |
 | Erosion and Repair of Unlined Spillway Chute Excavated in Rock.pdf | Mathews et al. 1998, Tuttle Creek spillway; https://scholarsmine.mst.edu/icchge/4icchge/4icchge-session06/6 |
 | JGR Earth Surface - 2022 - Lehnigk ... .pdf | Lehnigk & Larsen 2022, discharge in Grand Coulee; https://doi.org/10.1029/2021JF006135 |
 | floods/ | Lehnigk et al. 2024 (two papers); Waitt et al. 2021 field guide; Balbas et al. 2017; Lapotre et al. 2016 |
