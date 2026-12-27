@@ -72,3 +72,45 @@ Slowest share of our cutting law that finishes (the next step down, 0.05 slower,
 - **Bretz 1923** (read by searching its text): cataracts backed up and cut the coulees, and the erosion happened in a "very brief time". He gives no days or flood count. It supports the mechanism. The one-flood idea was later replaced by many floods.
 
 **What would settle it:** evidence, independent of rock-carrying formulas, of how many floods passed before the falls broke through to the Columbia valley. Flood gravels below the coulee, in the Hartline and Quincy basins, are the place to look.
+
+## Blocker 4 reframed, and the Tuttle Creek paper (2026-12-26)
+
+**Ray's decision:** Grand Coulee no longer decides blocker 4, because its flood count may never be known. It stays as disputed support. The sections above are kept as the record.
+
+**New question:** in cracked rock, does a waterfall keep speeding up as the flow grows, up to flows like ours?
+
+| Blocker 4 | Needs (fixed before the paper was read) |
+|---|---|
+| **Becomes a concern** | Published measurements, without Grand Coulee, support at least 0.75 of our law and about 510 m a day at our flows |
+| **Gets worse** | They show the pace levelling off below about 430 m a day |
+| **No change** | Otherwise |
+
+**Mathews et al. 1998, read in full.** Tuttle Creek spillway, Kansas, 1993: 21 days, peak 60,000 cfs, limestone over shale. Code: `model/tuttle_rate.py`. Results: `data/dem/tuttle_rate.json`.
+
+| Step | Height, m | Average retreat, m/day | Greatest, m/day |
+|---|---:|---:|---:|
+| 1 | 1.8 | 1.9 | 1.9 |
+| 2 | 1.9 | 1.2 | 1.9 |
+| 3 | 1.2 | 1.9 | 3.6 |
+| 4 | 4.6 | 1.2 | 3.0 |
+| 5 | 2.3 | 0.5 | 0.9 |
+| 6+7 | 8.0 | 1.8 | 2.5 |
+| 8 | 5.5 | 2.5 | 4.0 |
+
+These are the paper's distances divided by all 21 days. They agree with our earlier 2.7 m/day, worked out from the rock volume. Our law gives 24-62.
+
+**Their equation:** R = exp(3.77 - 0.57 ln K) x [(qH)^(1/3) - 1.19 K^(1/2.25)], in feet and days. K is the rock's resistance to erosion: about 30-60 for steps 6+7, about 1,700-9,000 for our Redwall and Muav by the same kind of index.
+
+| At our flows, 54 m fall | 200 m2/s | 300 | 500 | 700 |
+|---|---:|---:|---:|---:|
+| Our law, m/day | 314 | 412 | 579 | 724 |
+| Equation, rock like Tuttle Creek's (K 30) | 128 | 148 | 177 | 199 |
+| Equation, Redwall and Muav (K 1,700-9,000) | 0-8 | 1-10 | 2-13 | 3-15 |
+
+**Checks of the equation**
+- **It fails at Canyon Lake:** zero, against the fast cutting our law was set on (65-85 m/day by our law). The rock strength used there, 14-86 MPa, is an unverified lead.
+- **It fails at Ricobayo in strong rock:** zero for K of 1,000 or more, against 1.4 m/day measured.
+- **At Tuttle Creek it overpredicts,** as its authors intended: 4-22 m/day for steps 6+7, against 1.8 measured.
+- **Range:** it is drawn to (qH)^(1/3) = 40 and K = 200. Ours are 73-110 and 1,700-9,000.
+
+**Result by the rule: no change, leaning against us.** Nothing here supports 0.75 of our law. But the equation keeps rising with flow, so it shows no ceiling, and it misses the one fast cut we know was measured. It cannot settle the question either way.
