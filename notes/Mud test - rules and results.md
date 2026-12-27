@@ -293,7 +293,7 @@ Run: `python -m model.muddy grind4`.
 | 10% | 30-300 | 2.1-3.3 m/s | **About 3%** | 2.6-9% |
 | 20% | 30-300 | 1.8-2.9 m/s | **About 2%** | 1.5-5% |
 
-- **Why mud matters:** boulders weigh less in mud and land more softly. The blocker 3 tests held the grinding rate fixed as mud was added, so they do not include this cost.
+- **Why mud matters:** boulders weigh less in mud and land more softly. (By travel speed the cost is far smaller: last section, 2026-12-27.) The blocker 3 tests held the grinding rate fixed as mud was added, so they do not include this cost.
 - **Against the need:** about 4 percent is the minimum and 7 the safe number. Both are above the middle estimate with mud. 4 is inside the range for 10 and 20 percent mud; 7 is inside it only for 10 percent.
 - **Limits:** the drop height (0.7-1 m) is assumed. The hop formulas come from small grains, and the fall-speed one is from memory. The range covers drop height, flow strength and limestone among limestone or harder stones. Left out: breakage along cracks, which would add loss, and any cushioning by thick mud, which would cut it.
 
@@ -476,13 +476,13 @@ The rate was measured on gravel, not on 0.3 m blocks, so even a pass would not s
 
 - **At the same speed, size hardly matters.** Limestone pebbles of 10-80 mm at 2 m/s wore to fines at similar rates. That agrees with Kuenen's fast runs.
 - **At the same relative flow strength, bigger stones move faster,** and wear rises with the square of speed. That is where Attal & Lave's rule "in step with size" comes from, and our 3-5 percent for boulders.
-- **So the estimate does not need a size effect of its own.** It needs boulders moving at about 2.4-3.8 m/s (our figure for clear water), and wear still rising with the square of speed there. Attal & Lave's data fit the square. Kuenen's 20 mm cubes rose more slowly, but only up to 1.5 m/s.
+- **So the estimate does not need a size effect of its own.** It needs boulders *travelling* at about 5 m/s for 4 percent per km, or 7 m/s for 7 percent, and wear still rising with the square of speed there. (Corrected 2026-12-27: this said 2.4-3.8 m/s, which is our *landing* speed. See the last section.) Attal & Lave's data fit the square. Kuenen's 20 mm cubes rose more slowly, but only up to 1.5 m/s.
 - **For us: breaking.** Stones over 40 mm shed fragments much faster, and more so at high speed or with cracks. The canyon's blocks are cracked.
 - **Against us: mixed sizes.** Among smaller gravel, larger stones wore more slowly.
 
 ## Search for faster tests (2026-12-26)
 
-**Question:** does limestone wear keep rising with the square of speed at 2.4-3.8 m/s? **Not settled. No test found measured limestone wear per km at those speeds. Blocker 3 stays weakened.**
+**Question:** does limestone wear keep rising with the square of speed at 2.4-3.8 m/s? (That is our landing speed. Travel speeds are higher: last section.) **Not settled. No test found measured limestone wear per km at those speeds. Blocker 3 stays weakened.**
 
 | Study | What was done | What it shows | Limit |
 |---|---|---|---|
@@ -497,3 +497,27 @@ The rate was measured on gravel, not on 0.3 m blocks, so even a pass would not s
 - **Could not be read:** the 4 m drum tests with boulders (Arabnia & Sklar 2016, *International Journal of Erosion Control Engineering* 9(3):122-129). By abstract, the closest to our sizes; the rock type was not confirmed.
 
 **What would settle it:** the same limestone hit at 1, 2, 3 and 4 m/s under water, weighed before and after. A lab could do this with a pendulum like Miller & Jerolmack's.
+
+## Does mud really slow grinding? Travel speed against landing speed (2026-12-27)
+
+**Not settled. The model and blocker 3 do not change.** By travel speed, mud barely changes grinding in most cases. By landing speed, it cuts grinding by about two-thirds.
+
+**Why it was checked.** The hard-knocks estimate uses the speed at which a boulder *lands*. Attal & Lave (2009) tied wear to the square of the speed at which a stone *travels*. It also compared clear and muddy water at the same flow strength, not in the same flood.
+
+**Rule, fixed before running.** Same flood, 20 percent mud against clear water, wear by travel speed. **Too harsh:** every case keeps at least 0.8 of its clear-water rate. **Supported:** every case is at 0.6 or less. **Otherwise not settled.**
+
+**Cases.** 36 for each mud share: flow of 100, 600 and 3,000 m2/s per metre of width; drop of 300 and 1,000 m; boulders of 0.3 and 0.65 m; and the same slope, the same boulder load, or the slope the model itself settles on. Run: `python -m model.travel`.
+
+| Wear per km in mud, times clear water | 10% mud | 20% mud |
+|---|---:|---:|
+| Travel speed, same slope or the model's own | 0.77-1.10, middle 1.02 | 0.67-1.18, middle 1.03 |
+| Travel speed, same boulder load | 0.77-0.91, middle 0.90 | 0.60-0.83, middle 0.81 |
+| Landing speed, same flood | 0.56-0.58 | 0.32-0.34 |
+| Used in 8.28 (5, 3 and 2 percent per km) | 0.6 | 0.4 |
+
+- **Verdict: not settled.** With 20 percent mud, three of the 36 cases fall below 0.8. All three are 0.65 m boulders at the lowest flow and the smaller drop.
+- **Why travel speed hardly changes.** Boulders are lighter in mud, but the same flood pushes them about 1.7 times harder for their weight. The two nearly cancel.
+- **Mud does not speed grinding up** in any important way. Its real gain is that the same water carries about twice as many boulders.
+- **Which rule fits?** Attal & Lave's stones mostly hit other moving stones, on a rubber floor. Landing speed matters more for boulders dropping onto a hard bed. Both happen in rapids.
+- **Speed needed.** By their limestone fit (wear = 0.15 x speed squared), 4 percent per km needs about 5 m/s and 7 percent about 7 m/s. The model's boulders travel at 6 m/s or more at the top of the rapids. Farther down, where the slope is gentler, was not checked.
+- **Limits.** Do not use the rule's own rates at flood speeds: it gives up to 100 percent per km in the biggest flows, far beyond the 2 m/s tests. The boulder speed formula comes from small grains. Its constant is from memory, though it hardly affects the ratios.
