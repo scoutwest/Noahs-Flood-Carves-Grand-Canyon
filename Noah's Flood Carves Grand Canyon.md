@@ -28,7 +28,7 @@ One answer has been tested in full, a narrow outlet at the Kaibab with water at 
 - There is material enough for the dams. Sand and gravel sealed with brush and mud could stand with water at 2,510 m. Mud alone fails (8.15).
 
 **Rules from Ray**
-- High power over a short time: 3-4 years, or 1-2 if possible. Nothing that takes decades.
+- High power over a short time: about 2-3 years (was 3-4; changed 2026-12-26, 8.27), or 1-2 if possible. Nothing that takes decades.
 - The Flood supplies the water. Rain must not be what makes it work.
 - **No new version gets a name or a place in this document unless Ray approves it first.** A failed answer is recorded as a failed answer. It does not start another version.
 
@@ -87,7 +87,7 @@ This is a **data-grounded scenario model**. It takes only the premises in Sectio
 | P6 | The dam was overtopped or failed (overtopping or piping), and the breach set the canyon-carving event in motion. | Defines **T0**. |
 | P7 | The bulk of the canyon was cut in **about 2-3 years** of high-energy flow. (Changed 2026-12-26 from 3-4 years, after a check, 8.27. Before 2026-12-25 it was "years to decades", and before that "a few intense weeks".) | Phase structure in Section 4. Tested in Section 8. |
 | P8 | Analog: the 1982 Toutle River canyon at Mount St. Helens, cut in about one day by a mudflow breach. Scaled up conceptually. | Also see other analogs in Section 6.5. |
-| P9 | **Untested assumption (user):** uplift and tilting were faster soon after the Flood and slowed afterward, and the sediment layers were still soft when uplifted. Cited support: bent rock in the Tonto Group (Snelling 2023, 2024: Carbon Canyon, Monument, Whitmore Helipad and Matkatamiba folds). | Tagged `[A]`, untested. Represented as an uplift-history function and a rock-strength-versus-time function, both swept as `[F]` (set-aside file, Section 14). **No longer needed by the model.** |
+| P9 | **Untested assumption (user):** uplift and tilting were faster soon after the Flood and slowed afterward, and the sediment layers were still soft when uplifted. Cited support: bent rock in the Tonto Group (Snelling 2023, 2024: Carbon Canyon, Monument, Whitmore Helipad and Matkatamiba folds). | Tagged `[A]`, untested. Represented as an uplift-history function and a rock-strength-versus-time function, both swept as `[F]` (set-aside file, Section 14). **Rapid uplift is part of the model since 2026-12-26 (Ray), but no current result depends on it** (8.11). |
 
 Proponents referenced: Dr. Steve Austin (Grand Canyon: Monument to Catastrophe, ICR, 1994). Citations must be verified before use, see Section 11.
 

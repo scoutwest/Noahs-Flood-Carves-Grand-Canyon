@@ -39,7 +39,7 @@ Each part of the dam had a job:
 
 ## Part 2: A giant reservoir and a chain of lakes
 
-With the gaps plugged, the water could not run off. It stood about 3,000 meters (9,800 feet) above the sea, over parts of Utah, Colorado, Wyoming, Arizona and New Mexico. The reservoir covered more ground than the state of New Mexico.
+With the gaps plugged, the water could not run off. It stood about 3,000 meters (9,800 feet) above the sea, over parts of Utah, Colorado, Wyoming, Arizona and New Mexico. The reservoir covered more ground than the state of New Mexico. The land was also still rising quickly after the Flood, though we do not know how much or where.
 
 The only way out was over the high ground in northern Arizona, where the canyon is today. Water spilled west through that one gap, ran down the path of the future canyon and poured over the cliffs at the far end. **This steady spill from the reservoir is what drove the carving, from the very first day.**
 
@@ -155,7 +155,7 @@ All of these are estimates or model results, not measurements.
 
 - **Slow release:** mud eases this, but something must still keep the gap from washing open too wide.
 - **Mud:** it had to stay mixed in for years; known floods this muddy last hours to days.
-- **The plugs:** some were twice as tall as any natural dam known, and all had to hold for about two and a half years.
+- **The plugs:** the tallest was about twice as tall as any natural dam known.
 - **Boulder grinding:** boulders must lose about 2 percent of their weight every kilometer if small, or 4 if large, and no one has measured that.
 - **Cutting speed:** small floods in Spain and Kansas cut about ten times slower than our model.
 - **Hard bottom rock:** if it cut slowly, a 119-kilometer (74-mile) ledge would be left behind.
