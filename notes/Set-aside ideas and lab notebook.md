@@ -3668,6 +3668,27 @@ These are thin or well-flushed deposits; no rate was found for a bed 180 m thick
 
 **Conclusion.** Soft limestone would ease blocker 3, but the evidence found leans against it. **Blocker 3 stays at "Weakened".** What would change this: thin sections from the Kaibab or Redwall bends showing the cement formed after the folding.
 
+### Half-hardened rock: a possibility, not a result (2026-12-29)
+
+**The idea.** Between soft sediment and today's hard rock there is a middle state: hard enough to stand as cliffs, weak enough for its boulders to grind down faster. That could ease blocker 3, if the water leaves slowly.
+
+**Could it stand?** By a simple strength estimate, a vertical cliff 180 m high needs a crushing strength of about 2 MPa, far below hard limestone. Loose wet sand would stand only at about 17-21 degrees, so fully soft layers do not work.
+
+**Would it grind fast enough?** A what-if, run on a temporary copy of the model that is not kept in this project. Water at 3,000 m, 20 percent mud, ordinary block sizes, usual cutting pace. Grinding is raised for all the rock, basement included. The full job is 290 miles.
+
+| Grinding per km | Strength needed, against today's | Even 3-year release (granted) | Loose plug walls, with small dams |
+|---|---|---|---|
+| 2.4 percent (measured on pebbles) | 100 percent | 219 mi | 141 mi |
+| 5 percent | about 70 percent | 2.3 yr | 197 mi |
+| 10 percent | about 50 percent | 2.0 yr | 284 mi |
+| 20 percent | about 35 percent | 1.8 yr | 3.7 yr |
+
+- **The strength column is an assumption:** that wear rises with the inverse square of strength. It has not been checked against a source here.
+- **The one loose-wall finish is not support for blocker 1.** It fails at half our pace (132 mi), with 10 percent mud (244 mi), without the small dams (246 mi) and with a slow basement (251 mi).
+- **No evidence was found that the limestone was half-hardened** when the canyon was cut. The evidence above still leans toward hard rock.
+
+**Blocker 3 stays at "Weakened".** What would raise this above a possibility: evidence that the Kaibab or Redwall was only partly cemented at the time of the cutting, and a measured grinding rate for weak limestone.
+
 ---
 
 ## 14. Gate Log
