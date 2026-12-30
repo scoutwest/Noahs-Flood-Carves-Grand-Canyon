@@ -74,3 +74,28 @@ They clear sooner, which leaves more time for the basement. Half-hardened rock i
 1. Slots or fault zones cut through the basement and open downstream, about every 11-13 miles.
 2. Giant pits: deep closed rock basins under the river in the Granite Gorges, or large curved alcoves. Riverbed depth surveys are the place to look.
 3. Potholes high on the basement walls, well above any flood of today's river. This would show the flood drilled there, but not how fast.
+
+## Riverbed surveys: are there giant pits? (2026-12-30)
+| Reach | Deepest pool | Source |
+|---|---:|---|
+| Upper Granite Gorge, miles 78-118 | 26.1 m | USGS SIR 2026-5010, table 2 (2021 sonar) |
+| Middle Granite Gorge, miles 126-140 | **28.4 m**, the deepest in the park | Same |
+| Lower Granite Gorge, miles 214-240 | 24.2 m | Same |
+| All reaches | 12-28 m | Same |
+
+- **No open pit near 160 m deep.** Pools of similar depth occur in limestone and sandstone reaches, so the basement does not stand out. The pools are tied to side-canyon debris fans (Kaplinski).
+- **Rock under the gravel:** at miles 236-240 it lies 14-27 m down. The deepest reading anywhere is 45 m, at mile 47, not in the basement (Hanks & Webb 2006, table 2). None is listed for the Upper Granite Gorge.
+- **Reading: against giant pits, weakly.** Pits that ended above today's riverbed would have been cut away with the ledge, and buried ones could be missed where nobody has drilled. The raw profile (doi 10.5066/P135FNFM) was not analysed.
+
+## Could eddies grind the limestone boulders? (Ray, 2026-12-30, blocker 3)
+Our grinding rate comes from stones that knock together as they travel. Wear on boulders while they **rest** was missing, so it was estimated (`model/eddy_wear.py`, a hand estimate).
+
+| What wears the resting boulder | Added loss per km |
+|---|---|
+| Sand and passing stones, laboratory wear constant | 0.02-0.4 percent in 11 of 12 cases; 0.95 in the slowest-moving |
+| Same, constant measured on granite in a tunnel | under 0.1 percent |
+| Dissolving, at an assumed 1 mm a year | about 0.002 percent |
+
+- **Why so little:** in our flood a boulder rests from minutes to about 10 hours per km (one case, 28 days). Potholes form where the rock stays put.
+- **Drilling the basement and grinding boulders are the same process,** so one supports the other in kind. Neither has a measured speed that is fast enough.
+- **Blocker 3 stays "weakened".** It would help if a boulder's own knocks were measured at 4 percent per km or more.

@@ -67,3 +67,17 @@ Same rule. Years to finish, or miles cut of 290, for a steady release over 3 yea
 | 3,000 m | 1,249 m | 2.2 / 0.7 yr | 2.5 / 2.4 yr | 2.7 / 2.4 yr | **Works** |
 
 At 2,850 m, 15 percent mud needs boulders to lose about 3 percent per km; 20 percent mud needs 2.4 or less. The 2.4 percent cases at 2,850 and 3,000 m, rerun at half the time step, give the same verdicts.
+
+## Faster grinding, lower water (Ray's question, 2026-12-30)
+If boulders grind faster (blocker 3), how short could the dams be? 20 percent mud, helpful rock, and the 2,350 m level added because its tallest dam is 599 m, about the tallest natural dam known. **Rule, fixed first:** a level works at a grinding rate if an even 3-year release and an outlet held at 400 m both finish. Runs: `python -m model.lower_water grind` and `grindhalf`. Years to finish, or miles cut of 290, even release / held outlet:
+
+| Water starts at | Tallest dam | Sand and gravel over the basin | 4% per km | 7% | 10% |
+|---|---:|---:|---:|---:|---:|
+| 2,350 m | 599 m | 0.1 m | 48 / 240 mi | 76 mi / 3.0 yr | 95 mi / 2.6 yr |
+| 2,510 m | 759 m | 0.5 m | 148 mi / 3.0 yr | 202 mi / 2.4 yr | **2.9 / 2.3 yr** |
+| **2,700 m** | **949 m** | 1.4 m | **2.8 / 2.4 yr** | **2.4 / 2.3 yr** | **2.3 / 2.3 yr** |
+
+- **2,700 m works at 4 percent,** inside our 3-5 percent estimate. The tallest dam is then 949 m instead of 1,099. It still takes 1.4 m of sand and gravel, over our 1 m limit.
+- **Blocker 2 stays "eased".** The rule for "weakened" needs 2,510 m to work at 5 and 2.4 percent.
+- Half the time step gives the same verdict in all six deciding runs.
+- **A slow basement is not counted here.** With all 74 miles at 0.08 of our law and 5 percent grinding, 2,850 m fails both ways, so blocker 5 pulls against lower water. The correction to `ledge.py` does not lower the water needed in this table, because none of these runs had a slow basement.
