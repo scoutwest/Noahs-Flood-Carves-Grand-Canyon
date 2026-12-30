@@ -521,3 +521,21 @@ The rate was measured on gravel, not on 0.3 m blocks, so even a pass would not s
 - **Which rule fits?** Attal & Lave's stones mostly hit other moving stones, on a rubber floor. Landing speed matters more for boulders dropping onto a hard bed. Both happen in rapids.
 - **Speed needed.** By their limestone fit (wear = 0.15 x speed squared), 4 percent per km needs about 5 m/s and 7 percent about 7 m/s. The model's boulders travel at 6 m/s or more at the top of the rapids. Farther down, where the slope is gentler, was not checked.
 - **Limits.** Do not use the rule's own rates at flood speeds: it gives up to 100 percent per km in the biggest flows, far beyond the 2 m/s tests. The boulder speed formula comes from small grains. Its constant is from memory, though it hardly affects the ratios.
+
+## Arabnia & Sklar 2016: the 4 m drum, read in full (2026-12-30)
+Free at https://doi.org/10.13101/ijece.9.122. **The best support yet for blocker 3, but not on limestone and not on boulders.**
+
+Fresh, angular granodiorite (tensile strength 7.6 MPa) with clear water, tumbled 1 km in three drums as a dense flow at least six stones deep.
+
+| Drum | Middle stone | Speed | Power per m2 of bed | Average loss | Loss in the last 250 m (read off figure 4) |
+|---|---:|---:|---:|---:|---:|
+| 0.2 m | 6 mm | 0.23 m/s | not read | 0.029 per km | about 0.012 |
+| 0.56 m | 17 mm | 0.37 m/s | 0.14 kW | 0.049 | about 0.042 |
+| **4 m** | **110 mm** | **1 m/s** | **2.6 kW** | **0.11** | **about 0.084** |
+
+- **For us:** 11 cm stones of hard rock lost about 11 percent in 1 km, and were still losing at about 8 percent per km at the end. We need 4. Loss rose with power, not speed alone.
+- **Our flood compared (our estimate, not the paper's).** Taking the power our flood spends moving boulders (Bagnold's rule, friction 0.6), mostly 0.2-1.7 kW/m2 on the river's gentle slope and 5-27 on steep stretches, the drums' late rates give about 3-7 percent and 11-19 percent per km. Fresh stones would lose more.
+- **Against us: the loss was still fading.** If it keeps fading as it did (power 0.34 of distance), the average stays at 4 percent or more for only about the first 27 km, and is about 2.6 percent over 100 km. That stretches a 1 km test a long way.
+- **Against us: the setting.** Thick, crowded debris flow in a vaned drum. Our boulders move that way only near the falls. Kuenen warns that drums overstate wear.
+- **Rock:** Attal & Lave found limestone weaker than granite, so limestone may lose more. Not tested here.
+- **Blocker 3 stays "weakened".** Its rule asks for about 7 percent per km measured, and this is not limestone, not over 11 cm, and only 1 km long.
