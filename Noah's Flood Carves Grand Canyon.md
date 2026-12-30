@@ -40,7 +40,7 @@ One answer has been tested in full, a narrow outlet at the Kaibab with water at 
 | **2. Dam height** (was "the dams"; narrowed 2026-12-26, Ray) | Could dams be built high enough? | **Eased, still open.** Water at 2,850 m is enough with 20 percent mud, so the tallest dam drops from about 1,250 m to about **1,100 m** (8.29). That is still nearly twice the tallest natural dam known, about 600 m, and takes 2.5 m of sand and gravel over the whole basin, where our limit is 1 m. At 2,700 m (949 m dams) it works only in part, and at 2,510 m (759 m) barely. **Do not rely on the shorter dams in 8.11** (550 and 990 m); they need the rising or tilting basin, which is set aside. How long the dams hold is now a concern, not a blocker (8.9) |
 | **3. Boulder grinding** (was "easily broken rock"; narrowed 2026-12-26, Ray) | Do large limestone boulders grind at about 4 percent per km or more? | **Weakened.** With mud and small dams, faster grinding is the only helpful rock input needed. With 20 percent mud, 4 percent per km finishes with the outlet held at up to 400 m, and 7 percent at up to 800 m. With 10 percent mud, 4 percent works at 200 m but not 400. Four percent also fails without the limestone falls; 7 percent does not. **Not measured on boulders:** we estimate 3-5 percent for limestone among limestone, from pebble tests. The rule behind it is that wear rises with the square of speed, and bigger stones move faster. Pebble tests support that on a floor of stones, not sand (Attal & Lave 2009, Kuenen 1956), though Kuenen's 1959 limestone cubes (0.3-0.9 percent) rose more slowly than the square. By that rule 4 percent needs boulders **travelling** at about 5 m/s, and 7 percent about 7 m/s; the pebble tests ran at about 2 (corrected 2026-12-27: the 2.4-3.8 m/s given before is our *landing* speed). No limestone test at such speeds was found. Becomes a concern if about 7 percent is measured, or if blocker 1 is solved with a narrow outlet and 4 percent then holds up (8.28). Softer limestone would also help, but the evidence leans against it (notebook, 11AT). **A possibility, not a result: half-hardened rock** (added 2026-12-29, Ray). Rock weaker than today's could still stand as cliffs while its boulders grind faster. It helps only if the water leaves slowly, so it does not solve blocker 1 (notebook, 11AT) |
 | **4. Cutting pace** (reframed 2026-12-26, Ray; reworded 2026-12-27) | Can waterfalls in cracked rock average about 450 m a day for 3 years? | **Weakened, not settled.** Canyon Lake's narrow reach supports our law or better for three days, by calculation. At its spillway edge the fastest spot backed up at about half our law; most of the edge barely moved. Sites watched for weeks slowed to about a tenth of our law or less, at far smaller flows. No modern flood matches ours, so this is judged on growth with flow and on lasting pace. **Becomes a concern if both hold:** (a) surveys at Canyon Lake show at least 90 m a day in the narrow reach, and pace rising with at least the 0.5 power of flow; (b) one site with 20 m2/s or more for 10 days or longer keeps at least half our law in fresh rock. **Gets worse if** such a site falls below a tenth of our law, or pace does not rise with flow (8.8) |
-| **5. Hard bottom rock** | Would the flood clear the basement ledge in time? | **Eased, still open** (2026-12-30). If all 74 miles cut slowly, a ledge is left (8.8, 8.23). An error in our code made this look harder than it is. With an even release the ledge must cut at about 0.08-0.12 of our law, not 0.14-0.17; our best estimate is 0.04-0.08. Whirlpool potholes (Ray) would close the gap only if they gave each gorge about 3 starting points open downstream, and none is known ([pothole test](<notes/Pothole test - rules and results.md>)). Three papers checked 2026-12-26: no crack dips found (8.8) |
+| **5. Hard bottom rock** | Would the flood clear the basement ledge in time? | **Eased, still open** (2026-12-30). If all 74 miles cut slowly, a ledge is left (8.8, 8.23). An error in our code made this look harder than it is. With an even release the ledge must cut at about 0.09-0.12 of our law, not 0.14-0.17; our best estimate is 0.04-0.08. With the outlet held at 400 m it needs 0.34-0.56. Whirlpool potholes (Ray) would close the gap only if they gave each gorge about 3 starting points open downstream, and none is known ([pothole test](<notes/Pothole test - rules and results.md>)). Three papers checked 2026-12-26: no crack dips found (8.8) |
 
 ### Answered: do not raise these again without new evidence
 
@@ -310,20 +310,20 @@ So if the flume result holds for jointed rock, the 1-year flood is lost. If fall
 |---|---|---|---|---|
 | Starting flow, million m3/s | 3.8 | 12.7 | 5.1 | 15.8 |
 | Lees Ferry reached | 7.0 yr | 2.2 yr | 4.6 yr | 1.7 yr |
-| One bad case at a time | H, S pass; **N, B fail** | **All 4 pass** | All 4 pass | All 4 pass |
-| Pairs that pass, of 6 | HS | HS, SN | HS, HN, SN, SB | HS, HN, SN, SB, NB |
-| Threes that pass, of 4 | none | none | HSN | HSN, SNB |
+| One bad case at a time | H, S, B pass; **N fails** | **All 4 pass** | All 4 pass | All 4 pass |
+| Pairs that pass, of 6 | HS, SB | HS, SN, SB | HS, HN, HB, SN, SB | HS, HN, SN, SB, NB |
+| Threes that pass, of 4 | none | none | HSN, HSB | HSN, SNB |
 | All four together | Fails | Fails | Fails | Fails |
-| **Combinations passed, of 15** | **3** | **6** | **9** | **11** |
-| All 74 basement miles at 0.05 / 0.11 | Fails / fails | Fails / fails | Fails / **passes** | Fails / **passes** |
+| **Combinations passed, of 15** | **5** | **7** | **11** | **11** |
+| All 74 basement miles at 0.05 / 0.11 | Fails / fails | Fails / **passes** | **Passes** / **passes** | Fails / **passes** |
 | Limit of 85 m/day | Fails | Fails | Fails | Fails |
 | 120 random draws of the other inputs, both canyons cut | 9 | 18 | 20 | not run |
 | Crest cut through | 5.4 yr | 1.7 yr | 3.7 yr | 1.3 yr |
 
-(The 760 limit is the 5-year example's own starting speed, so it passes that test for free. 600,000 km3 over 2 years passes only S. 800,000 over 1 year passes 3, all **beyond** Missoula.)
+(The 760 limit is the 5-year example's own starting speed, so it passes that test for free. 600,000 km3 over 2 years passes only S and B. 800,000 over 1 year passes 4, all **beyond** Missoula. Table corrected 2026-12-30: an error in `model/ledge.py` made the slow-basement cases too harsh, 8.8.)
 
 - **The extra water makes it sturdier, not the speed.** At the same 800,000 km3, 5 years beats 2.
-- **Recommended: 800,000 km3 over 2 years.** *Gain:* it survives every one of the four alone, needs high water for 1.7 years instead of 5.4, and needs under half the brake. *Price:* a third more water with no source, a starting flow three times higher, and more trust in our law at flows no one has measured. It still fails if all 74 basement miles are slow.
+- **Recommended: 800,000 km3 over 2 years.** *Gain:* it survives every one of the four alone, needs high water for 1.7 years instead of 5.4, and needs under half the brake. *Price:* a third more water with no source, a starting flow three times higher, and more trust in our law at flows no one has measured. It still fails if all 74 basement miles cut at 0.05 of our law, but passes at 0.11.
 - If only the cutting mattered, 800,000 over 5 years would be the choice. The water is the bigger problem, so the shorter hold wins.
 
 **Could it need much less?** Not inside the measured ranges (`model/least_water.py`, 10 percent steps, all rock from the rim):
@@ -335,7 +335,7 @@ So if the flume result holds for jointed rock, the 1-year flood is lost. If fall
 | Grinding 5 percent per km | 210,000 |
 | Both, and only a quarter of the rock making boulders | 150,000 |
 | Same, whole wall at 0.11 wherever basement is at river level (too harsh, 8.8) | 350,000 |
-| First three pushed, 74 miles of basement ledge at 0.11 / 0.04 (`model/ledge.py`; 200,000 there with no ledge) | 290,000 / 1,100,000 |
+| First three pushed, 74 miles of basement ledge at 0.11 / 0.04 (`model/ledge.py`; 200,000 there with no ledge) | 220,000 / 430,000 |
 
 So even the best corner needs about 12 times the largest lake in the literature (12,500 km3).
 
@@ -499,15 +499,17 @@ The basement is only the bottom eighth of the wall: 182 m of 1,351 in the upper 
 
 | Slow basement miles | Slowest ledge pace that still finishes, 600,000 / 1,000,000 km3 | Least water at 0.08 / 0.04 of our law, km3 |
 |---|---|---|
-| 12.5 (layering leans upstream) | 0.012 / 0.004 | not run |
-| 60.5 (no crack dips measured) | 0.051 / 0.020 | 570,000 / 690,000 |
-| All 74 | 0.14 / 0.053 | 840,000 / 1,200,000 |
+| 12.5 (layering leans upstream) | 0.007 / 0.003 | not run |
+| 60.5 (no crack dips measured) | 0.028 / 0.015 | 570,000 / 570,000 |
+| All 74 | 0.13 / 0.034 | 690,000 / 920,000 |
+
+*Table corrected 2026-12-30.* The code had charged the upper gorge's ledge for boulders shed by the lower gorge, about 240 km downstream, which froze it for years. Single-stretch results did not change ([details](<notes/Pothole test - rules and results.md>)). Slow-basement cases in 8.12-8.28 and in the notebook were not rerun; where both gorges are slow they may be too harsh.
 
 - **Best match for a stalled ledge: 0.04-0.08 of our law,** from all the rock removed at Ricobayo after its waterfall stalled.
 - **A complete stall (0.004):** the longest single stretch that can be cleared is 0.9-2.3 miles with 600,000 km3 and 3.9-4.8 with 1,000,000.
 - **Cracks.** A fall stalls where cracks dip upstream. The measured cracks show no sign of that, but cover only 13.5 of the 74 miles. The missing number is the dip of the cracks mapped at river miles 236-240.
 - **Lower gorge layering (2026-12-26, Bailey 2024): mixed.** Of 116 readings at river miles 217-250, 24 percent lean upstream and 39 percent downstream. At the Separation sites, miles 238-240.5, half lean upstream. The thesis measures no cracks ([details](<notes/Basement papers - results.md>)).
-- **Rerun for today's model (2026-12-26, `model/ledge_today.py`):** with an even 3-year release the ledge needs at least 0.14-0.17 of our law over all 74 miles, 0.09-0.12 if the lower gorge is cleared, and 0.03-0.04 if only the 24.5 unmeasured upper miles are slow. With the outlet held at 400 m it needs more: 0.37-0.56, 0.34-0.75 and 0.09-0.12.
+- **Rerun for today's model (corrected 2026-12-30, `model/ledge_today.py`):** with an even 3-year release the ledge needs at least 0.09-0.12 of our law over all 74 miles, 0.09-0.12 if the lower gorge is cleared, and 0.03-0.04 if only the 24.5 unmeasured upper miles are slow. With the outlet held at 400 m it needs more: 0.34-0.56, 0.34-0.75 and 0.07-0.09.
 - **Oroville spillway, 2017: a caution.** In similar rock, mostly the weathered parts eroded. Its flow was about 52 m2/s, far below ours, and no retreat speed is given.
 - **Can the wall run ahead of the ledge?** Plausible, not proven. Power at each fall passes the threshold of both.
 - **Can rubble grind the ledge away?** No: 0.03-8 m of wear, where 141-182 m is needed.
@@ -615,7 +617,7 @@ Do not reopen these without new evidence. Details are in the notebook sections s
 
 | Need | Amount | From |
 |---|---|---|
-| **Volume** | At least 470,000 km3; 570,000-1,200,000 if 60-74 miles of basement are slow | 8.3, 8.8 |
+| **Volume** | At least 470,000 km3; 570,000-920,000 if 60-74 miles of basement are slow | 8.3, 8.8 |
 | **How long** | Spread over **about 1-15 years**. One year takes about 540,000 km3 and starts at Missoula's flow; faster is beyond any known flood | 8.3 |
 | **Flow** | Starts at 3-17 million m3/s, set by the drain time. Below about 80,000 m3/s the falls stop breaking rock | 8.3 |
 | **Height** | Starts 50-160 m over the 2,293 m crest. The outlet stays above the next way out (1,759 m) until most of the water has passed: about **1.5-2.3 years for a 1-year drain**, 4.5-10 for a 5-year drain. Table below | below |

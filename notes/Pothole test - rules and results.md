@@ -9,13 +9,22 @@
 - Soft layers must be able to stand as cliffs, so grinding of 20 percent per km (about 35 percent of today's strength) is the limit.
 
 ## The error found
-In `ledge.py` a step on the ledge was charged for boulders shed by steps **downstream** of it, scaled up as if they had come from upstream. The upper gorge's step therefore stood still while the lower gorge's was working, about 240 km below it. Corrected in a temporary copy. Control: with only one gorge slow, old and corrected code agree to 0.01 year.
+In `ledge.py` a step on the ledge was charged for boulders shed by steps **downstream** of it, scaled up as if they had come from upstream. The upper gorge's step therefore stood still while the lower gorge's was working, about 240 km below it. Tested in a temporary copy, then corrected in the project the same day. Control: with only one gorge slow, old and corrected code agree to 0.01 year.
 
 | Mud / grinding per km | Ledge pace needed before | Corrected |
 |---|---|---|
 | 20% / 5% | 0.14-0.15 | 0.08-0.10 |
 | 20% / 2.4% | 0.14-0.17 | 0.10-0.12 |
 | 10% / 5% | 0.16-0.18 | 0.10-0.12 |
+
+**Final reruns with the corrected project code** (`model/ledge_today.py`, slowest pace that finishes):
+
+| | Even release, 3 years | Outlet held at 400 m |
+|---|---|---|
+| All 74 miles slow | 0.09-0.12 | 0.34-0.56 |
+| Only the 24.5 unmeasured upper miles slow | 0.03-0.04 | 0.07-0.09 |
+
+The yardstick tables (main document 8.3 and 8.8) were rerun too. Every changed figure moved in the model's favour. Slow-basement cases in the mud, rising basin and older tests were **not** rerun.
 
 ## Potholes
 | Idea | Result |
@@ -26,6 +35,19 @@ In `ledge.py` a step on the ledge was charged for boulders shed by steps **downs
 | **3 open starting points per gorge, ledge at 0.04** | **Finishes in 3.4-3.95 years** in all three mud and grinding cases. 3.42 years at both full and half step (20% mud, 5% grinding) |
 
 **Why this is not a downgrade.** A closed pothole fills with water, so no waterfall forms in it. A starting point must be open at its downstream end, and no evidence of such openings was found.
+
+## Hundreds of holes, weakening the whole ledge (Ray, 2026-12-30)
+A hand estimate, not a model run. It assumes pace rises in step with the rock removed, and that every hole goes the ledge's full depth. The ledge averages 160 m deep and about 450 m wide over 74 miles. Holes can cut the rock's strength by more than this count suggests, by opening free faces; nothing measured was found on that.
+
+| Hole width | Rock removed by 300 holes | Holes needed to remove 20 percent |
+|---|---|---|
+| 10 m | 0.04% | 135,000 |
+| 30 m | 0.4% | 15,000 |
+| 100 m | 4% | 1,350 |
+| 160 m | 11% | about 530 |
+
+- **Blocker 5** needs up to 3 times our estimated pace, so up to 67 percent of the rock removed. Hundreds of holes can matter only as giant scour pits, such as Kariba's.
+- **Blocker 4** needs 6-10 times the pace seen at sites watched for weeks (83-90 percent removed), in the whole wall, not just the basement. Our law also already includes any potholes drilled at Canyon Lake. Not helped.
 
 ## Softer layers above the basement (Ray)
 They clear sooner, which leaves more time for the basement. Half-hardened rock is granted, not shown.
@@ -50,4 +72,5 @@ They clear sooner, which leaves more time for the basement. Half-hardened rock i
 
 ## What would downgrade blocker 5
 1. Slots or fault zones cut through the basement and open downstream, about every 11-13 miles.
-2. Potholes high on the basement walls, well above any flood of today's river. This would show the flood drilled there, but not how fast.
+2. Giant pits: deep closed rock basins under the river in the Granite Gorges, or large curved alcoves. Riverbed depth surveys are the place to look.
+3. Potholes high on the basement walls, well above any flood of today's river. This would show the flood drilled there, but not how fast.

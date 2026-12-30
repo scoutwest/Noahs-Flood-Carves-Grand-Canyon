@@ -1,6 +1,6 @@
 """Least ledge pace that still finishes in today's model, by which basement miles are slow. Settings as model/slowest_pace.py. Results: notes/Basement papers - results.md.
-python -m model.ledge_today     about 10 min, 7 processes"""
-import model.plugged as p, model.muddy as M, model.overview_timeline as o
+python -m model.ledge_today     about 10 min, 7 processes; to split it: python -m model.ledge_today 'steady 3' 4 '74 (all)' (release, processes, basement sets)"""
+import sys, model.plugged as p, model.muddy as M, model.overview_timeline as o
 from model.basement import KNOWN, rest
 HELP=dict(p.HELP)
 un=rest(KNOWN);SETS={"74 (all)":[(18.,52.),(162.,202.)],"34 (upper only)":[(18.,52.)],"40 (lower only)":[(162.,202.)],"24.5 (upper, no crack dips)":[u for u in un if u[0]<100]}
@@ -16,6 +16,6 @@ def f(a):
     return a,f"fails {lo:.3f}, finishes {hi:.3f}"
 if __name__=="__main__":
     from concurrent.futures import ProcessPoolExecutor
-    J=[(k,n,m,al) for k in("steady 3","held 400") for n in SETS for m,al in((.2,.05),(.2,.024),(.1,.05))]
-    with ProcessPoolExecutor(7,initializer=M.start) as e:
+    A=sys.argv[1:]; J=[(k,n,m,al) for k in("steady 3","held 400") for n in SETS for m,al in((.2,.05),(.2,.024),(.1,.05)) if not A or (k==A[0] and n in A[2:])]
+    with ProcessPoolExecutor(int(A[1]) if A else 7,initializer=M.start) as e:
         for a,r in e.map(f,J): print(*a,"|",r,flush=True)

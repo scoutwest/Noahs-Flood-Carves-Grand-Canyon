@@ -41,9 +41,11 @@ Slowest ledge pace, as a share of our law, that still finishes in today's model 
 
 | Basement that cuts slowly | Even release, 3 years | Outlet held at 400 m |
 |---|---:|---:|
-| All 74 miles | 0.14-0.17 | 0.37-0.56 |
+| All 74 miles | 0.09-0.12 (was 0.14-0.17) | 0.34-0.56 (was 0.37-0.56) |
 | Upper gorge only, 34 miles (lower gorge cleared) | 0.09-0.12 | 0.34-0.75 |
 | Lower gorge only, 40 miles | 0.09-0.11 | 0.29-0.42 |
-| 24.5 upper miles with no crack dips | **0.03-0.04** | 0.09-0.12 |
+| 24.5 upper miles with no crack dips | **0.03-0.04** | 0.07-0.09 (was 0.09-0.12) |
+
+*Corrected 2026-12-30 for an error in `model/ledge.py` ([pothole test](<Pothole test - rules and results.md>)). The single-gorge rows are not affected.*
 
 Best match for a stalled ledge is 0.04-0.08 (8.8). So today's model needs more than the old table said, because it has about half the water. **Good dips in the lower gorge alone are not enough.** Together with the 9.5 upper miles already measured, they pass for the even release, which is granted, but not for the held outlet. Not rerun at half the time step; one held-outlet case (0.75) is out of order with its neighbours, so treat that column as rough.

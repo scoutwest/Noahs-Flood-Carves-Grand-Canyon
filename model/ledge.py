@@ -7,6 +7,8 @@ model/basement.py slowed the WHOLE wall wherever basement is at river level. The
   its fall each ledge ends downstream in a step. That step moves upstream at 'pace' x the law, starting when the main fall has passed; once through its ledge it goes on at the full law through the
            held-up flat rock behind it, as far as the next ledge (or Lees Ferry). Every step shares the flow's sand and boulder capacity with everything else being cut.
            The ledge does NOT wear down along its top: at Ricobayo, floods larger than these did no significant work in the spillway until there was a waterfall (Anton et al. 2015, p. 9).
+  burden   a step carries the boulders shed UPSTREAM of it only. Until 2026-12-30 it was also charged for steps downstream, which froze the upper gorge's ledge while the lower one was cut
+           (notes/Pothole test - rules and results.md).
   rubble   just below the main fall the boulders need a steeper slope than the river's, so they pile up. Where that pile (one_drop.ramp's own law, model/grind.py) stands higher than the ledge,
            the ledge's step is buried and waits (bury=False: ignore this, as in the first version).
            It changes no result: at those times the main fall's boulders already use up the river's whole carrying capacity, so front() has stopped the step anyway.
@@ -88,11 +90,12 @@ def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., grind=None
             if s["live"] and s["X"] > stop:
                 i = min(int(max(s["X"]-1., 0)/DX), n-2); inside = own[i] or own[i+1]; vv = (Rp*pace if onb else 0.) if inside else (Rp if on else 0.)
                 if max(held[i]-bed[i], held[i+1]-bed[i+1]) < 1: v, A = vv, 0.
-                else: v, A = front(s["X"], (held[i], held[i+1]), (bed[i], bed[i+1]), 0., vv, Fc*np.exp(p["alpha"]*(Lc-s["X"])/1000)); sand = max(sand-v*A, 0); Fc += v*A*p["coarse"]*np.exp(-p["alpha"]*(Lc-s["X"])/1000)
+                else: v, A = front(s["X"], (held[i], held[i+1]), (bed[i], bed[i+1]), 0., vv, (rock_r*p["coarse"]+Fr)*np.exp(-p["alpha"]*max(s["X"]-X, 0)/1000)+sum(u.get("b", 0.)*np.exp(-p["alpha"]*(s["X"]-u["X"])/1000) for u in steps if u["X"] < s["X"])); sand = max(sand-v*A, 0); Fc += v*A*p["coarse"]*np.exp(-p["alpha"]*(Lc-s["X"])/1000)
                 if inside and bury and qb0 > 0:                     # rubble from the main fall stands higher than the ledge here: no step, no fall
                     dep = gr.rubble_depth((s["X"]-X)/1000, qb0, q, R["Sb"], p["alpha"], p["D"]); buried[1] += dt; tall = max(held[i]-bed[i], held[i+1]-bed[i+1])
                     if dep >= tall: v = 0.; buried[0] += dt
                 src.append((s["X"], v*A))
+            s["b"] = v*A*p["coarse"] if v > 0 else 0.          # boulders this step sheds; those of steps upstream are taken from the time step before
             mv.append((s, v, stop))
         if r > 0: dt_ = min(dt, max(X, 1.)/r)
         else: dt_ = dt
