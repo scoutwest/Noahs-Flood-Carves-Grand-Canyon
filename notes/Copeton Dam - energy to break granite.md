@@ -38,6 +38,8 @@ Share of the river's energy needed to drill at 2 m a day, with the flow gathered
 - The time was 18 days, not months.
 
 ## What decides it now
+*Looked at the same day: [faults, cracks and two dams](<Broken rock on the ledge - faults, cracks and two dams.md>).*
+
 How much of the 74-mile ledge is broken by faults and close cracks, as Copeton's slot was.
 
 ## Sources
