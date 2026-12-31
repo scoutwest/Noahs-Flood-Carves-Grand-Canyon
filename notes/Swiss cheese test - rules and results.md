@@ -18,6 +18,8 @@ Blocker 5. A test of the one model, not a new version.
 | **No change** | Otherwise |
 
 ## Result
+*Added the same day: the energy to drill so many holes at once was not counted here. At 2 m a day it is available only if the basement breaks about as easily as Canyon Lake's limestone. See the [scour formula test](<Scour formula test - rules and results.md>).*
+
 **Ray is right: 100 m is deep enough.** Depth is no longer the obstacle. **By the rule blocker 5 does not change label, but it misses "eased further" by a hair.** What is left open is how many holes there were, and whether fast drilling lasted.
 
 **Holes weaken rock far more than we assumed.** Lab blocks of rock-like plaster with holes through them (UNLV for Yucca Mountain, report TR-07-001, tables 7-1 and 7-2):

@@ -1,0 +1,222 @@
+{
+ "check Ricobayo veronese": {
+  "low": -2,
+  "middle": 14,
+  "high": 31,
+  "seen": [
+   50,
+   100
+  ],
+  "passes": false
+ },
+ "check Ricobayo mason": {
+  "low": 11,
+  "middle": 32,
+  "high": 51,
+  "seen": [
+   50,
+   100
+  ],
+  "passes": false
+ },
+ "check Kariba veronese": {
+  "low": 43,
+  "middle": 57,
+  "high": 71,
+  "seen": [
+   70,
+   85
+  ],
+  "passes": true
+ },
+ "check Kariba mason": {
+  "low": 62,
+  "middle": 76,
+  "high": 88,
+  "seen": [
+   70,
+   85
+  ],
+  "passes": true
+ },
+ "flow 471 | drop own speed, head 7 m": {
+  "pit_veronese": 41,
+  "pit_mason": 93,
+  "power_top_kW_m2": 1054,
+  "power_at_100_m": 1054,
+  "power_at_200_m": 1054,
+  "m_per_day": [
+   5.9,
+   1.8
+  ]
+ },
+ "flow 471 | drop 15 m": {
+  "pit_veronese": 57,
+  "pit_mason": 89,
+  "power_top_kW_m2": 3357,
+  "power_at_100_m": 3357,
+  "power_at_200_m": 2000,
+  "m_per_day": [
+   12.8,
+   3.8
+  ]
+ },
+ "flow 471 | drop 54 m": {
+  "pit_veronese": 89,
+  "pit_mason": 88,
+  "power_top_kW_m2": 22933,
+  "power_at_100_m": 11714,
+  "power_at_200_m": 5228,
+  "m_per_day": [
+   46.1,
+   13.8
+  ]
+ },
+ "flow 530 | drop own speed, head 8 m": {
+  "pit_veronese": 46,
+  "pit_mason": 101,
+  "power_top_kW_m2": 1220,
+  "power_at_100_m": 1220,
+  "power_at_200_m": 1220,
+  "m_per_day": [
+   7.3,
+   2.2
+  ]
+ },
+ "flow 530 | drop 15 m": {
+  "pit_veronese": 60,
+  "pit_mason": 96,
+  "power_top_kW_m2": 3357,
+  "power_at_100_m": 3357,
+  "power_at_200_m": 2345,
+  "m_per_day": [
+   14.4,
+   4.3
+  ]
+ },
+ "flow 530 | drop 54 m": {
+  "pit_veronese": 95,
+  "pit_mason": 93,
+  "power_top_kW_m2": 22933,
+  "power_at_100_m": 13560,
+  "power_at_200_m": 6130,
+  "m_per_day": [
+   51.8,
+   15.5
+  ]
+ },
+ "flow 802 | drop own speed, head 11 m": {
+  "pit_veronese": 64,
+  "pit_mason": 130,
+  "power_top_kW_m2": 1996,
+  "power_at_100_m": 1996,
+  "power_at_200_m": 1996,
+  "m_per_day": [
+   15.4,
+   4.6
+  ]
+ },
+ "flow 802 | drop 15 m": {
+  "pit_veronese": 74,
+  "pit_mason": 126,
+  "power_top_kW_m2": 3357,
+  "power_at_100_m": 3357,
+  "power_at_200_m": 3357,
+  "m_per_day": [
+   21.8,
+   6.5
+  ]
+ },
+ "flow 802 | drop 54 m": {
+  "pit_veronese": 117,
+  "pit_mason": 113,
+  "power_top_kW_m2": 22933,
+  "power_at_100_m": 22309,
+  "power_at_200_m": 10596,
+  "m_per_day": [
+   78.4,
+   23.5
+  ]
+ },
+ "flow 977 | drop own speed, head 12 m": {
+  "pit_veronese": 75,
+  "pit_mason": 146,
+  "power_top_kW_m2": 2540,
+  "power_at_100_m": 2540,
+  "power_at_200_m": 2540,
+  "m_per_day": [
+   22.0,
+   6.6
+  ]
+ },
+ "flow 977 | drop 15 m": {
+  "pit_veronese": 81,
+  "pit_mason": 143,
+  "power_top_kW_m2": 3357,
+  "power_at_100_m": 3357,
+  "power_at_200_m": 3357,
+  "m_per_day": [
+   26.5,
+   7.9
+  ]
+ },
+ "flow 977 | drop 54 m": {
+  "pit_veronese": 129,
+  "pit_mason": 124,
+  "power_top_kW_m2": 22933,
+  "power_at_100_m": 22933,
+  "power_at_200_m": 13689,
+  "m_per_day": [
+   95.5,
+   28.6
+  ]
+ },
+ "J per m3 at Ricobayo": {
+  "January 1939": 5200000000.0,
+  "1935-37": 17000000000.0
+ },
+ "Ricobayo m/day by this rule, 1939": 2.7,
+ "drop needed for a 100 m pit, flow 530, veronese": 64.0,
+ "drop needed for a 100 m pit, flow 530, mason": 1.5,
+ "main fall passing at 800 m a day, trench m": [
+  5.8,
+  1.7
+ ],
+ "J per m3 at Canyon Lake": 350000000.0,
+ "energy needed for 2 m a day | holes 6% | January 1939": [
+  "92%",
+  "80%"
+ ],
+ "energy needed for 2 m a day | holes 6% | 1935-37": [
+  "307%",
+  "269%"
+ ],
+ "energy needed for 2 m a day | holes 6% | Canyon Lake": [
+  "6%",
+  "5%"
+ ],
+ "energy needed for 2 m a day | holes 13% | January 1939": [
+  "199%",
+  "174%"
+ ],
+ "energy needed for 2 m a day | holes 13% | 1935-37": [
+  "665%",
+  "582%"
+ ],
+ "energy needed for 2 m a day | holes 13% | Canyon Lake": [
+  "14%",
+  "12%"
+ ],
+ "energy needed for 2 m a day | holes 20% | January 1939": [
+  "306%",
+  "268%"
+ ],
+ "energy needed for 2 m a day | holes 20% | 1935-37": [
+  "1022%",
+  "896%"
+ ],
+ "energy needed for 2 m a day | holes 20% | Canyon Lake": [
+  "21%",
+  "18%"
+ ]
+}

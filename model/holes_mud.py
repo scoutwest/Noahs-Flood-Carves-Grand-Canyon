@@ -1,5 +1,5 @@
 """Do drill holes and muddy wear, working together, clear the basement ledge?  Rules, fixed first, and results: notes/Holes and mud together - rules and results.md
-python -m model.holes_mud [main|half|need|sens|speed|speedhalf|strength] [procs]     Results: data/dem/holes_mud_*.json
+python -m model.holes_mud [main|half|need|sens|speed|speedhalf|strength|faster] [procs]     Results: data/dem/holes_mud_*.json
   main  least base pace of the ledge that finishes: neither force, holes only, mud wear only, both
   sens  the same as main, with the assumptions about the holes changed
   speed drilling speeds measured below dams, with and without a depth limit (notes/Drilling speed search - Kariba and Ricobayo.md)
@@ -39,7 +39,8 @@ if __name__ == "__main__":
     elif part == "sens": J = {f"mud {mud:.0%} | both, w 0.08 | drilling {d} m/day, share {sh}, weakening power {n}": ("steady", mud, .08, d, sh, n) for mud in (.1, .2) for d, sh, n in ((.3, .2, 3), (1., .2, 1), (1., .1, 3), (1., .3, 3))}
     elif part == "speed": J = {f"mud {mud:.0%} | drilling {d} m/day | depth limit {cap or 'none'}": ("steady", mud, 0., d, .2, 3, cap or 1e9) for mud in (.1, .2) for d in (.16, .24, 1., 2.) for cap in (0, 100)}
     elif part == "strength": J = {f"mud {mud:.0%} | measured weakening | holes {sh:.0%} | {d} m/day | no limit": ("steady", mud, 0., d, sh, "measured") for mud in (.1, .2) for sh in (.06, .13, .2) for d in (.24, 2.)}
+    elif part == "faster": J = {f"mud {mud:.0%} | measured weakening | holes {sh:.0%} | 5 m/day | no limit": ("steady", mud, 0., 5., sh, "measured") for mud in (.1, .2) for sh in (.06, .13, .2)}
     elif part == "speedhalf": J = {f"{k} | base {v} | half step": ("steady", int(k[4:6])/100, v, 0., float(k.split()[4]), .5, .2, 3, 100.) for k, v in json.load(open("data/dem/holes_mud_speed.json")).items() if v and k.endswith("100") and " 0.16 " not in k}
     else: J = {f"mud {mud:.0%} | base {b} | mud wear {w} m/day | {'holes 1 m/day' if d else 'no holes'}": ("steady", mud, b, w, d) for mud in (.1, .2) for b in (.04,) for w in (.12, .2, .3) for d in (0., 1.)}
-    with ProcessPoolExecutor(int(sys.argv[2]) if len(sys.argv) > 2 else 7, initializer=M.start) as e: r = dict(e.map(least if part in ("main", "sens", "speed", "strength") else one, J.items()))
+    with ProcessPoolExecutor(int(sys.argv[2]) if len(sys.argv) > 2 else 7, initializer=M.start) as e: r = dict(e.map(least if part in ("main", "sens", "speed", "strength", "faster") else one, J.items()))
     json.dump(r, open(f"data/dem/holes_mud_{part}.json", "w"), indent=1); [print(k, "|", v) for k, v in r.items()]
