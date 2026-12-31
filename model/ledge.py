@@ -15,6 +15,8 @@ model/basement.py slowed the WHOLE wall wherever basement is at river level. The
   grind    test: passing rubble and sand wear the ledge's top as well (model/grind.py)
   down     test only: the ledge's whole top wears down as well, at Ricobayo's deepening after the stall, about 45 m (100 m in all, less 35 m before the stall and about 20 m in January 1939) in
            630 flood days = 0.07 m/day as measured, or 0.004 of the law. There it happened under a waterfall, so spreading it along 34-40 miles of ledge is NOT supported by that case.
+           With 'down', a step crosses rock already worn to the river's level at the full law (2026-12-30; before, it still crept through it).
+  pace     a number, or a function of (step's place, main fall's place, time, ledge height) (model/holes_mud.py)
   grade    1 = the held-up bed rises upstream at the river's average grade (needed to carry the sand); 0 = a flat pool, the kindest case.
   stop     a step moves only while 9.81 q is over its rock's threshold: 930 kW/m2 as everywhere else in the model, or another value for the ledge (Pcb).
 Paces for the ledge, from Ricobayo after its waterfall stalled, as shares of the law:
@@ -88,7 +90,7 @@ def run(slow=(), pace=1., mode="full", Pcb=None, down=None, grade=1., grind=None
             v = 0.
             stop = max(s["end"], X+DX if X > 0 else 0.)
             if s["live"] and s["X"] > stop:
-                i = min(int(max(s["X"]-1., 0)/DX), n-2); inside = own[i] or own[i+1]; vv = (Rp*pace if onb else 0.) if inside else (Rp if on else 0.)
+                i = min(int(max(s["X"]-1., 0)/DX), n-2); inside = bool(own[i] or own[i+1]) if not down else bool(own[i] and lev[i] > bed[i]+1 or own[i+1] and lev[i+1] > bed[i+1]+1); vv = (Rp*(pace(s["X"], X, t, float(held[i]-bed[i])) if callable(pace) else pace) if onb else 0.) if inside else (Rp if on else 0.)
                 if max(held[i]-bed[i], held[i+1]-bed[i+1]) < 1: v, A = vv, 0.
                 else: v, A = front(s["X"], (held[i], held[i+1]), (bed[i], bed[i+1]), 0., vv, (rock_r*p["coarse"]+Fr)*np.exp(-p["alpha"]*max(s["X"]-X, 0)/1000)+sum(u.get("b", 0.)*np.exp(-p["alpha"]*(s["X"]-u["X"])/1000) for u in steps if u["X"] < s["X"])); sand = max(sand-v*A, 0); Fc += v*A*p["coarse"]*np.exp(-p["alpha"]*(Lc-s["X"])/1000)
                 if inside and bury and qb0 > 0:                     # rubble from the main fall stands higher than the ledge here: no step, no fall

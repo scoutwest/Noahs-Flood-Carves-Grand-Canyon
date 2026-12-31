@@ -1,0 +1,16 @@
+{
+ "mud 10% | neither": 0.12,
+ "mud 10% | long | holes only": 0.11,
+ "mud 10% | long | mud wear only": 0.12,
+ "mud 10% | long | both": 0.11,
+ "mud 10% | one hour | holes only": 0.07,
+ "mud 10% | one hour | mud wear only": 0.12,
+ "mud 10% | one hour | both": 0.06,
+ "mud 20% | neither": 0.09,
+ "mud 20% | long | holes only": 0.09,
+ "mud 20% | long | mud wear only": 0.09,
+ "mud 20% | long | both": 0.09,
+ "mud 20% | one hour | holes only": 0.05,
+ "mud 20% | one hour | mud wear only": 0.09,
+ "mud 20% | one hour | both": 0.05
+}

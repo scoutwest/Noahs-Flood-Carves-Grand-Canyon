@@ -1,0 +1,14 @@
+{
+ "mud 10% | base 0.04 | mud wear 0.12 m/day | no holes": null,
+ "mud 10% | base 0.04 | mud wear 0.12 m/day | holes 1 m/day": null,
+ "mud 10% | base 0.04 | mud wear 0.2 m/day | no holes": null,
+ "mud 10% | base 0.04 | mud wear 0.2 m/day | holes 1 m/day": null,
+ "mud 10% | base 0.04 | mud wear 0.3 m/day | no holes": null,
+ "mud 10% | base 0.04 | mud wear 0.3 m/day | holes 1 m/day": null,
+ "mud 20% | base 0.04 | mud wear 0.12 m/day | no holes": null,
+ "mud 20% | base 0.04 | mud wear 0.12 m/day | holes 1 m/day": null,
+ "mud 20% | base 0.04 | mud wear 0.2 m/day | no holes": null,
+ "mud 20% | base 0.04 | mud wear 0.2 m/day | holes 1 m/day": null,
+ "mud 20% | base 0.04 | mud wear 0.3 m/day | no holes": null,
+ "mud 20% | base 0.04 | mud wear 0.3 m/day | holes 1 m/day": null
+}

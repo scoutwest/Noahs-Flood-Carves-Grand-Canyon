@@ -1,0 +1,10 @@
+{
+ "mud 10% | both, w 0.08 | drilling 0.3 m/day, share 0.2, weakening power 3": 0.09,
+ "mud 10% | both, w 0.08 | drilling 1.0 m/day, share 0.2, weakening power 1": 0.1,
+ "mud 10% | both, w 0.08 | drilling 1.0 m/day, share 0.1, weakening power 3": 0.09,
+ "mud 10% | both, w 0.08 | drilling 1.0 m/day, share 0.3, weakening power 3": 0.05,
+ "mud 20% | both, w 0.08 | drilling 0.3 m/day, share 0.2, weakening power 3": 0.07,
+ "mud 20% | both, w 0.08 | drilling 1.0 m/day, share 0.2, weakening power 1": 0.08,
+ "mud 20% | both, w 0.08 | drilling 1.0 m/day, share 0.1, weakening power 3": 0.07,
+ "mud 20% | both, w 0.08 | drilling 1.0 m/day, share 0.3, weakening power 3": 0.04
+}
