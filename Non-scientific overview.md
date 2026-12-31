@@ -160,7 +160,6 @@ All of these are estimates or model results, not measurements.
 - **Slow release:** mud eases this, but something must still keep the gap from washing open too wide.
 - **Mud:** it had to stay mixed in for years; known floods this muddy last hours to days.
 - **The plugs:** the tallest was about twice as tall as any natural dam known.
-- **Boulder grinding:** boulders must lose about 2 percent of their weight every kilometer if small, or 4 if large, and no one has measured that.
 - **Cutting speed:** small floods in Spain and Kansas cut about ten times slower than our model.
 - **Hard bottom rock:** unless enough holes weakened it, a 119-kilometer (74-mile) ledge would be left behind.
 
