@@ -218,5 +218,98 @@
  "energy needed for 2 m a day | holes 20% | Canyon Lake": [
   "21%",
   "18%"
+ ],
+ "slot 450 m, flow 471: share of river, energy per m2 against wide river, at 0/30/100 m": [
+  [
+   0.11,
+   1.0
+  ],
+  [
+   0.23,
+   2.14
+  ],
+  [
+   0.56,
+   5.25
+  ]
+ ],
+ "slot 450 m, flow 530: share of river, energy per m2 against wide river, at 0/30/100 m": [
+  [
+   0.09,
+   1.0
+  ],
+  [
+   0.19,
+   2.07
+  ],
+  [
+   0.47,
+   4.98
+  ]
+ ],
+ "slot 450 m, flow 802: share of river, energy per m2 against wide river, at 0/30/100 m": [
+  [
+   0.09,
+   1.0
+  ],
+  [
+   0.16,
+   1.79
+  ],
+  [
+   0.35,
+   3.89
+  ]
+ ],
+ "slot 450 m, flow 977: share of river, energy per m2 against wide river, at 0/30/100 m": [
+  [
+   0.09,
+   1.0
+  ],
+  [
+   0.15,
+   1.69
+  ],
+  [
+   0.31,
+   3.47
+  ]
+ ],
+ "slot 450 m, flow 530: mean gathering over 0-100 m": 2.9,
+ "GATHERED energy needed for 2 m a day | holes 6% | January 1939": [
+  "32%",
+  "28%"
+ ],
+ "GATHERED energy needed for 2 m a day | holes 6% | 1935-37": [
+  "106%",
+  "93%"
+ ],
+ "GATHERED energy needed for 2 m a day | holes 6% | Canyon Lake": [
+  "2%",
+  "2%"
+ ],
+ "GATHERED energy needed for 2 m a day | holes 13% | January 1939": [
+  "69%",
+  "60%"
+ ],
+ "GATHERED energy needed for 2 m a day | holes 13% | 1935-37": [
+  "229%",
+  "201%"
+ ],
+ "GATHERED energy needed for 2 m a day | holes 13% | Canyon Lake": [
+  "5%",
+  "4%"
+ ],
+ "GATHERED energy needed for 2 m a day | holes 20% | January 1939": [
+  "105%",
+  "92%"
+ ],
+ "GATHERED energy needed for 2 m a day | holes 20% | 1935-37": [
+  "353%",
+  "309%"
+ ],
+ "GATHERED energy needed for 2 m a day | holes 20% | Canyon Lake": [
+  "7%",
+  "6%"
  ]
 }

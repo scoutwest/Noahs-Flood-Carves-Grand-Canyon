@@ -11,6 +11,11 @@ def veronese(q, H, h): return 1.90*H**.225*q**.54-h
 def mason(q, H, h): return (6.42-3.1*H**.10)*q**(.6-H/300)*H**(.15+H/200)*h**.15/(G**.3*.25**.1)-h
 RIC = {"January 1939": 1500*G*1000*90*86400/22000, "1935-37": 530*G*1000*90*86400/2325}          # J per m3 of granite
 def rate(q, H, E, L=90., rho=1000.): return rho*G*q*H*86400/E/L          # m a day in a pit L long, all of the drop spent in it
+def gather(q, h, d, b=450., Wmax=5000.):
+    """Energy per m2 of bed in a slot b wide cut d deep into the ledge, against that of the whole wide river (W = 3 Q^0.5, at most Wmax). The river's total flow and slope are kept; flow shares go as area x (hydraulic radius)^(2/3), so drag on the slot's walls counts."""
+    Q = min(9*q*q, Wmax*q); W = Q/q; k = q/h**(5/3); slot = lambda y: k*b*(y+d)*(b*(y+d)/(b+2*d))**(2/3); lo, hi = 0., h
+    for _ in range(60): y = (lo+hi)/2; lo, hi = (y, hi) if slot(y)+k*(W-b)*y**(5/3) < Q else (lo, y)
+    s = slot(lo); return s/Q, s/b/q
 if __name__ == "__main__":
     o = {}
     # checks: flow per metre, drop, water depth over the rock (READ OR ASSUMED, see the notes), range of each
@@ -31,4 +36,9 @@ if __name__ == "__main__":
     o["J per m3 at Canyon Lake"] = float(f"{CL:.2g}")
     for p in (.06, .13, .2):
         for n, E in (*RIC.items(), ("Canyon Lake", CL)): o[f"energy needed for 2 m a day | holes {p:.0%} | {n}"] = [f"{2*p*E/(r_*G*530*.0013*86400):.0%}" for r_ in (1165., 1330.)]
+    # corrected 2026-12-31: the lines above spread the river's energy over its full width, about 4.8 km, but the ledge is 450 m wide. As a slot deepens it gathers the flow. Mean over a bench 0-100 m deep.
+    for q, h in ((471, 40.4), (530, 43.3), (802, 55.6), (977, 62.5)): o[f"slot 450 m, flow {q}: share of river, energy per m2 against wide river, at 0/30/100 m"] = [[round(float(v), 2) for v in gather(q, h, d)] for d in (0, 30, 100)]
+    g_ = float(np.mean([gather(530, 43.3, d)[1] for d in np.linspace(0, 100, 101)])); o["slot 450 m, flow 530: mean gathering over 0-100 m"] = round(g_, 2)
+    for p in (.06, .13, .2):
+        for n, E in (*RIC.items(), ("Canyon Lake", CL)): o[f"GATHERED energy needed for 2 m a day | holes {p:.0%} | {n}"] = [f"{2*p*E/(r_*G*530*.0013*86400)/g_:.0%}" for r_ in (1165., 1330.)]
     json.dump(o, open("data/dem/scour_depth.json", "w"), indent=1); [print(k, "|", v) for k, v in o.items()]

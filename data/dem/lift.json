@@ -1,0 +1,262 @@
+{
+ "as before": {
+  "pace | steady | 0.1 | 0.05": {
+   "finishes": 0.7,
+   "half_step_yr": 2.99
+  },
+  "pace | steady | 0.1 | 0.024": {
+   "finishes": 1.0,
+   "half_step_yr": 2.92
+  },
+  "pace | steady | 0.2 | 0.05": {
+   "finishes": 0.56,
+   "half_step_yr": 3.02
+  },
+  "pace | steady | 0.2 | 0.024": {
+   "finishes": 0.72,
+   "half_step_yr": 2.94
+  },
+  "pace | held 400 | 0.1 | 0.05": {
+   "finishes": 0.72,
+   "half_step_yr": 3.9
+  },
+  "pace | held 400 | 0.1 | 0.024": {
+   "finishes": 0.94,
+   "half_step_yr": 3.7
+  },
+  "pace | held 400 | 0.2 | 0.05": {
+   "finishes": 0.64,
+   "half_step_yr": 3.9
+  },
+  "pace | held 400 | 0.2 | 0.024": {
+   "finishes": 0.72,
+   "half_step_yr": 4.0
+  },
+  "ledge | 0.1 | 0.0": {
+   "finishes": 0.115,
+   "half_step_yr": 3.97
+  },
+  "ledge | 0.1 | 0.24": {
+   "finishes": 0.0675,
+   "half_step_yr": 4.0
+  },
+  "ledge | 0.1 | 2.0": {
+   "finishes": 0.0375,
+   "half_step_yr": 3.96
+  },
+  "ledge | 0.2 | 0.0": {
+   "finishes": 0.09,
+   "half_step_yr": 3.94
+  },
+  "ledge | 0.2 | 0.24": {
+   "finishes": 0.05,
+   "half_step_yr": 3.99
+  },
+  "ledge | 0.2 | 2.0": {
+   "finishes": 0.03,
+   "half_step_yr": 3.88
+  },
+  "bench | 0.1 | 0.24": {
+   "no_limit": 0.055,
+   "benches_100": 0.0775
+  },
+  "bench | 0.1 | 2.0": {
+   "no_limit": 0.0325,
+   "benches_100": 0.04
+  },
+  "bench | 0.2 | 0.24": {
+   "no_limit": 0.04,
+   "benches_100": 0.0575
+  },
+  "bench | 0.2 | 2.0": {
+   "no_limit": 0.025,
+   "benches_100": 0.03
+  },
+  "grind | steady | 0.1": {
+   "finishes": 0.0375,
+   "half_step_yr": 2.89
+  },
+  "grind | steady | 0.2": {
+   "finishes": 0.025,
+   "half_step_yr": 2.8
+  },
+  "grind | held 400 | 0.1": {
+   "finishes": 0.0525,
+   "half_step_yr": null
+  },
+  "grind | held 400 | 0.2": {
+   "finishes": 0.035,
+   "half_step_yr": 0.8
+  },
+  "loose | 0.1 | 0.05 | 0": {
+   "ends": "wall stalled",
+   "miles": 168,
+   "years": null
+  },
+  "loose | 0.1 | 0.05 | 1": {
+   "ends": "wall stalled",
+   "miles": 199,
+   "years": null
+  },
+  "loose | 0.1 | 0.024 | 0": {
+   "ends": "wall stalled",
+   "miles": 129,
+   "years": null
+  },
+  "loose | 0.1 | 0.024 | 1": {
+   "ends": "wall stalled",
+   "miles": 141,
+   "years": null
+  },
+  "loose | 0.2 | 0.05 | 0": {
+   "ends": "wall stalled",
+   "miles": 220,
+   "years": null
+  },
+  "loose | 0.2 | 0.05 | 1": {
+   "ends": "wall stalled",
+   "miles": 250,
+   "years": null
+  },
+  "loose | 0.2 | 0.024 | 0": {
+   "ends": "wall stalled",
+   "miles": 160,
+   "years": null
+  },
+  "loose | 0.2 | 0.024 | 1": {
+   "ends": "wall stalled",
+   "miles": 172,
+   "years": null
+  }
+ },
+ "with lift": {
+  "pace | steady | 0.1 | 0.05": {
+   "finishes": 0.62,
+   "half_step_yr": 3.01
+  },
+  "pace | steady | 0.1 | 0.024": {
+   "finishes": 0.9,
+   "half_step_yr": 2.92
+  },
+  "pace | steady | 0.2 | 0.05": {
+   "finishes": 0.46,
+   "half_step_yr": 2.98
+  },
+  "pace | steady | 0.2 | 0.024": {
+   "finishes": 0.58,
+   "half_step_yr": 2.94
+  },
+  "pace | held 400 | 0.1 | 0.05": {
+   "finishes": 0.66,
+   "half_step_yr": 3.9
+  },
+  "pace | held 400 | 0.1 | 0.024": {
+   "finishes": 0.84,
+   "half_step_yr": 4.0
+  },
+  "pace | held 400 | 0.2 | 0.05": {
+   "finishes": 0.54,
+   "half_step_yr": 3.1
+  },
+  "pace | held 400 | 0.2 | 0.024": {
+   "finishes": 0.6,
+   "half_step_yr": 3.1
+  },
+  "ledge | 0.1 | 0.0": {
+   "finishes": 0.0975,
+   "half_step_yr": 3.99
+  },
+  "ledge | 0.1 | 0.24": {
+   "finishes": 0.0575,
+   "half_step_yr": 3.97
+  },
+  "ledge | 0.1 | 2.0": {
+   "finishes": 0.0325,
+   "half_step_yr": 3.93
+  },
+  "ledge | 0.2 | 0.0": {
+   "finishes": 0.065,
+   "half_step_yr": 3.95
+  },
+  "ledge | 0.2 | 0.24": {
+   "finishes": 0.035,
+   "half_step_yr": 3.97
+  },
+  "ledge | 0.2 | 2.0": {
+   "finishes": 0.0225,
+   "half_step_yr": 3.78
+  },
+  "bench | 0.1 | 0.24": {
+   "no_limit": 0.045,
+   "benches_100": 0.065
+  },
+  "bench | 0.1 | 2.0": {
+   "no_limit": 0.0275,
+   "benches_100": 0.035
+  },
+  "bench | 0.2 | 0.24": {
+   "no_limit": 0.0275,
+   "benches_100": 0.04
+  },
+  "bench | 0.2 | 2.0": {
+   "no_limit": 0.02,
+   "benches_100": 0.0225
+  },
+  "grind | steady | 0.1": {
+   "finishes": 0.0325,
+   "half_step_yr": 2.9
+  },
+  "grind | steady | 0.2": {
+   "finishes": 0.02,
+   "half_step_yr": 2.83
+  },
+  "grind | held 400 | 0.1": {
+   "finishes": 0.045,
+   "half_step_yr": 3.7
+  },
+  "grind | held 400 | 0.2": {
+   "finishes": 0.02,
+   "half_step_yr": 1.0
+  },
+  "loose | 0.1 | 0.05 | 0": {
+   "ends": "wall stalled",
+   "miles": 192,
+   "years": null
+  },
+  "loose | 0.1 | 0.05 | 1": {
+   "ends": "wall stalled",
+   "miles": 219,
+   "years": null
+  },
+  "loose | 0.1 | 0.024 | 0": {
+   "ends": "wall stalled",
+   "miles": 138,
+   "years": null
+  },
+  "loose | 0.1 | 0.024 | 1": {
+   "ends": "wall stalled",
+   "miles": 146,
+   "years": null
+  },
+  "loose | 0.2 | 0.05 | 0": {
+   "ends": "wall stalled",
+   "miles": 228,
+   "years": null
+  },
+  "loose | 0.2 | 0.05 | 1": {
+   "ends": "wall stalled",
+   "miles": 281,
+   "years": null
+  },
+  "loose | 0.2 | 0.024 | 0": {
+   "ends": "wall stalled",
+   "miles": 182,
+   "years": null
+  },
+  "loose | 0.2 | 0.024 | 1": {
+   "ends": "wall stalled",
+   "miles": 194,
+   "years": null
+  }
+ }
+}

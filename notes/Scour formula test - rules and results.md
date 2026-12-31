@@ -49,6 +49,8 @@ They come out too **shallow** at Ricobayo, so they err against us there. Flows, 
 
 **Shallower pits still work.** With 30 m benches instead of 100, the pace needed rises by only 0.005-0.015 (timing sum).
 
+*Corrected 2026-12-31: the table below spreads the river's energy over its full width, about 4.8 km. The ledge is 450 m wide, and a slot gathers the flow (Ray). Divide the figures by about 3: 6-7 percent for easy rock and 92-353 percent for rock like Ricobayo's, at 20 percent holes. See [eddies and mud](<Eddies and mud together - rules and results.md>).*
+
 **4. The catch: energy for all the holes at once.** Behind the main fall the river gains energy only from its slope, 1.3 m per km. Share of *all* that energy needed to drill at 2 m a day:
 
 | Holes, share of the ledge | Rock as hard to remove as Ricobayo's granite | Rock as easy as Canyon Lake's limestone |

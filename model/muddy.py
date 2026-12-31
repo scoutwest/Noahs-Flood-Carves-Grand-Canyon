@@ -6,7 +6,7 @@ model/late_dams.py (outlet model, small dams optional) with a share c of the flo
   outflow    unchanged: critical flow does not depend on density, and at this depth the flow is far too turbulent for stickiness to matter (brake() below)
   boulders   lighter in mud: R = 2650/rho - 1 in the boulder law, at the main fall, on the route and below the cliffs
   sand       same R in Engelund-Hansen: more sand carried from the canyon AND from loose outlet walls (walls=False: walls wear as in clear water, granted)
-  plucking   shear and power x rho/1000
+  plucking   shear and power x rho/1000; with LIFT on, the pace also rises as blocks get lighter (assumed in proportion)
   mud itself carried freely, evenly mixed, no damping of turbulence (all favourable)
   cleardams  the small dams' water carries no mud, and the breaking threshold is the clear-water one
   late       mud only once the pool has fallen to the outlet's starting floor, 2,293 m. The breaking threshold uses the muddy value throughout (favourable)."""
@@ -35,7 +35,9 @@ class Cap:
     """Clear and muddy tables side by side; the one in use follows NOW."""
     def __init__(s, *a): s.t = {m: make(sub(m), (WEAR.get(m, a[0]), *a[1:])) for m in {0., MUD}}
     def __call__(s, q, H): return s.t[NOW["c"]](q, H)
-def setmud(m): NOW["c"] = m; h.K = K0*rel(m)
+LIFT = False          # True: blocks also weigh less in mud, so they come loose faster (model/lift.py). Off by default, so results from before 2026-12-31 can be repeated
+def lift(m): return 1.65/(rel(m)*sub(m)) if LIFT else 1.          # 1.11 at 10 percent mud, 1.25 at 20
+def setmud(m): NOW["c"] = m; h.K = K0*rel(m)*lift(m)
 class Muddy(ld.Late):
     def __init__(s, *a, late=False, wallmud=True, cleardams=False, **k): super().__init__(*a, **k); s.late, s.wallmud, s.cleardams = late, wallmud, cleardams; s.solid = 0.; s.on_t = None; setmud(0. if late else MUD)
     def flow(s, z, X):
