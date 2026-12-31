@@ -1,0 +1,32 @@
+{
+ "ordinary, 4%": {
+  "boulders_m2_s": 3.205,
+  "low": {
+   "minutes": 3.4,
+   "m": 0.017
+  },
+  "middle": {
+   "minutes": 10.1,
+   "m": 0.089
+  },
+  "high": {
+   "minutes": 25.4,
+   "m": 0.284
+  }
+ },
+ "helpful": {
+  "boulders_m2_s": 2.6,
+  "low": {
+   "minutes": 4.2,
+   "m": 0.021
+  },
+  "middle": {
+   "minutes": 12.5,
+   "m": 0.109
+  },
+  "high": {
+   "minutes": 31.3,
+   "m": 0.338
+  }
+ }
+}

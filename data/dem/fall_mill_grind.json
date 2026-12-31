@@ -1,0 +1,66 @@
+{
+ "steady | mud 10% | mill none 0.0": {
+  "finishes": 0.04,
+  "fails": 0.035
+ },
+ "steady | mud 10% | mill low 0.017": {
+  "finishes": 0.04,
+  "fails": 0.035
+ },
+ "steady | mud 10% | mill middle 0.089": {
+  "finishes": 0.035,
+  "fails": 0.03
+ },
+ "steady | mud 10% | mill high 0.284": {
+  "finishes": 0.03,
+  "fails": 0.025
+ },
+ "steady | mud 20% | mill none 0.0": {
+  "finishes": 0.025,
+  "fails": 0.02
+ },
+ "steady | mud 20% | mill low 0.017": {
+  "finishes": 0.025,
+  "fails": 0.02
+ },
+ "steady | mud 20% | mill middle 0.089": {
+  "finishes": 0.025,
+  "fails": 0.02
+ },
+ "steady | mud 20% | mill high 0.284": {
+  "finishes": 0.02,
+  "fails": 0.015
+ },
+ "held 400 | mud 10% | mill none 0.0": {
+  "finishes": 0.06,
+  "fails": 0.05
+ },
+ "held 400 | mud 10% | mill low 0.017": {
+  "finishes": 0.06,
+  "fails": 0.05
+ },
+ "held 400 | mud 10% | mill middle 0.089": {
+  "finishes": 0.05,
+  "fails": 0.045
+ },
+ "held 400 | mud 10% | mill high 0.284": {
+  "finishes": 0.045,
+  "fails": 0.04
+ },
+ "held 400 | mud 20% | mill none 0.0": {
+  "finishes": 0.035,
+  "fails": 0.03
+ },
+ "held 400 | mud 20% | mill low 0.017": {
+  "finishes": 0.035,
+  "fails": 0.03
+ },
+ "held 400 | mud 20% | mill middle 0.089": {
+  "finishes": 0.03,
+  "fails": 0.025
+ },
+ "held 400 | mud 20% | mill high 0.284": {
+  "finishes": 0.025,
+  "fails": 0.02
+ }
+}

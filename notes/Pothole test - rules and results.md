@@ -37,6 +37,8 @@ The yardstick tables (main document 8.3 and 8.8) were rerun too. Every changed f
 **Why this is not a downgrade.** A closed pothole fills with water, so no waterfall forms in it. A starting point must be open at its downstream end, and no evidence of such openings was found.
 
 ## Hundreds of holes, weakening the whole ledge (Ray, 2026-12-30)
+*This counts holes across the full width of the ledge. A kinder count, holes in single file, is in the [fall-pool notes](<Fall pool mill test - rules and results.md>).*
+
 A hand estimate, not a model run. It assumes pace rises in step with the rock removed, and that every hole goes the ledge's full depth. The ledge averages 160 m deep and about 450 m wide over 74 miles. Holes can cut the rock's strength by more than this count suggests, by opening free faces; nothing measured was found on that.
 
 | Hole width | Rock removed by 300 holes | Holes needed to remove 20 percent |
@@ -47,7 +49,7 @@ A hand estimate, not a model run. It assumes pace rises in step with the rock re
 | 160 m | 11% | about 530 |
 
 - **Blocker 5** needs up to 3 times our estimated pace, so up to 67 percent of the rock removed. Hundreds of holes can matter only as giant scour pits, such as Kariba's.
-- **Blocker 4** needs 6-10 times the pace seen at sites watched for weeks (83-90 percent removed), in the whole wall, not just the basement. Our law also already includes any potholes drilled at Canyon Lake. Not helped.
+- **Blocker 4** needs 6-10 times the pace seen at sites watched for weeks (83-90 percent removed), in the whole wall, not just the basement. *Corrected 2026-12-30:* this said our law already includes Canyon Lake's potholes. It does not; the reach that set the law has none ([fall-pool notes](<Fall pool mill test - rules and results.md>)). Not helped.
 
 ## Softer layers above the basement (Ray)
 They clear sooner, which leaves more time for the basement. Half-hardened rock is granted, not shown.
@@ -88,7 +90,7 @@ They clear sooner, which leaves more time for the basement. Half-hardened rock i
 - **Reading: against giant pits, weakly.** Pits that ended above today's riverbed would have been cut away with the ledge, and buried ones could be missed where nobody has drilled. The raw profile (doi 10.5066/P135FNFM) was not analysed.
 
 ## Could eddies grind the limestone boulders? (Ray, 2026-12-30, blocker 3)
-Our grinding rate comes from stones that knock together as they travel. Wear on boulders while they **rest** was missing, so it was estimated (`model/eddy_wear.py`, a hand estimate).
+Our grinding rate comes from stones that knock together as they travel. Wear on boulders while they **rest** was missing, so it was estimated (`model/eddy_wear.py`, a hand estimate). *Corrected 2026-12-30: the table below used the river's average flow, with no eddy in it. With an eddy the answer is about the same, but grinding in the pool under the falls had been left out: [fall-pool notes](<Fall pool mill test - rules and results.md>).*
 
 | What wears the resting boulder | Added loss per km |
 |---|---|
