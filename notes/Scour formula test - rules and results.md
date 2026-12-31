@@ -66,7 +66,7 @@ They come out too **shallow** at Ricobayo, so they err against us there. Flows, 
 **5. If it is easily broken:** at 5 m a day, 20 percent holes and 100 m benches, the pace needed is about 0.04 with 10 percent mud and 0.035 with 20 percent. Both meet the 0.04 mark. (Full model with no depth limit gives 0.04 and 0.03; the bench penalty is from the timing sum.) That speed would take about half the river's energy at Canyon Lake's cost.
 
 ## What would settle it
-**How much energy it takes to pluck cracked schist or granite.** One number now decides blocker 5: near Canyon Lake's 0.35 billion joules per cubic metre, it is weakened; near Ricobayo's 5-17 billion, holes cannot be widespread. Best leads: unlined spillways in schist, gneiss or granite with cracks under 1 m, where rock lost, flow and days are all recorded. **Oroville 2017 is in our files** and has all three.
+**How much energy it takes to pluck cracked schist or granite.** One number now decides blocker 5: near Canyon Lake's 0.35 billion joules per cubic metre, it is weakened; near Ricobayo's 5-17 billion, holes cannot be widespread. Best leads: unlined spillways in schist, gneiss or granite with cracks under 1 m, where rock lost, flow and days are all recorded. **Oroville 2017 is in our files.** It has the flows and dates day by day, in amphibolite. A quick search of the report found only a rough forecast of the material moved (2-3 million cubic yards, line quoted from the emergency), not a survey, so a measured volume is still needed. Much of what went was weathered rock (8.8), which would make it look easier than fresh basement.
 
 ## Sources
 - US Bureau of Reclamation, *Best Practices*, chapter D-1, equations D-1-10 and D-1-12 (in our references).
