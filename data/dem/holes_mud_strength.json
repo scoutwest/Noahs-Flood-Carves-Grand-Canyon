@@ -1,0 +1,14 @@
+{
+ "mud 10% | measured weakening | holes 6% | 0.24 m/day | no limit": 0.1,
+ "mud 10% | measured weakening | holes 6% | 2.0 m/day | no limit": 0.07,
+ "mud 10% | measured weakening | holes 13% | 0.24 m/day | no limit": 0.09,
+ "mud 10% | measured weakening | holes 13% | 2.0 m/day | no limit": 0.05,
+ "mud 10% | measured weakening | holes 20% | 0.24 m/day | no limit": 0.07,
+ "mud 10% | measured weakening | holes 20% | 2.0 m/day | no limit": 0.04,
+ "mud 20% | measured weakening | holes 6% | 0.24 m/day | no limit": 0.08,
+ "mud 20% | measured weakening | holes 6% | 2.0 m/day | no limit": 0.06,
+ "mud 20% | measured weakening | holes 13% | 0.24 m/day | no limit": 0.06,
+ "mud 20% | measured weakening | holes 13% | 2.0 m/day | no limit": 0.04,
+ "mud 20% | measured weakening | holes 20% | 0.24 m/day | no limit": 0.05,
+ "mud 20% | measured weakening | holes 20% | 2.0 m/day | no limit": 0.03
+}

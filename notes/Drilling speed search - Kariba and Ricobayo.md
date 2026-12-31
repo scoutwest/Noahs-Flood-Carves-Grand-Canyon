@@ -11,6 +11,8 @@ Same setting as that test: 74 slow miles, helpful rock, even 3-year release (gra
 ## Result
 **The drilling speed is now measured in hard rock. Blocker 5 still does not move, because the holes stop too shallow.**
 
+*Corrected the same day: "too shallow" was wrong. Ray pointed out that 100 m of holed rock is weak enough for other forces to strip, and drilling can then start again. See the [Swiss cheese test](<Swiss cheese test - rules and results.md>).*
+
 **Measured holes**
 
 | Place | Rock | Deepened | Time | Speed, m/day |
