@@ -99,6 +99,24 @@ When a canyon is cut, the weight comes off its floor while the walls still press
 - **Against us still:** Picote gives no speed, so it cannot cancel Kariba.
 - **Labels:** no change. At 0.24-0.4 m a day the pace needed is 0.065-0.08 with 10 percent mud and 0.04-0.048 with 20. "Weakened" needs 0.04 with both.
 
+## Independent review (2026-12-31, asked by Ray)
+A fresh AI agent judged Kariba and Picote from the sources, without seeing our notes or our conclusion. **It agrees: Kariba is the stronger evidence, and on balance it hurts holes over a fifth of the ledge. It does not hurt a few deep pits under waterfalls.** Its figures are its own readings; we rechecked only the energy sums.
+
+- **Kariba's speed:** 0.05-0.16 m a day for 1962-67, 0.4 at the very most (ours: 0.07-0.17). It then nearly stopped, at about 0.01-0.02 for 1967-81.
+- **"Almost 200 days" is ruled out as the whole record.** The water reported spilled needs at least 482 days with every gate open.
+- **Energy:** 210-320 billion joules per m3 at Kariba. Spread over the ledge for 3 years, our flood has 32-96 if all of it went into drilling, or about 93-280 if a slot gathers the river (our addition). So rock as tough as Kariba's rules out that many holes. Rock like Copeton's (1.5) does not.
+- **Held for Ray to research:** the review also raised a question about how much of the ledge falls alone could cover. It is not weighed here yet.
+- **Corrects us:** water 40 m deep would cushion the rock from the start. Our second look said only that our flood would not fade.
+- **For us: the speed at any one spot is reasonable.** 100 m in 3 years is only 0.09 m a day, inside Kariba's early range.
+- **For us: the flood has energy to spare if the rock breaks like Copeton's.** Holes through a fifth of the ledge would then take about 2-5 percent of its energy over 3 years. Cracks 1 m apart or less may make our rock easier to break; Kariba's spacing was not found.
+- **For us: a few deep pits under waterfalls are not hurt,** and with 20 percent mud and an even release (both assumed) the ledge clears with no holes at all.
+- **Picote:** speed and energy cannot be worked out. An environmental study blames "floods in the 1960s", so one flood is unproven.
+- **Weakest number:** the 375 km3 spilled, a search extract. Kariba's speed and energy both rest on it.
+
+**Labels:** no change.
+
+Sources it used, not reread by us: Bollaert et al. 2012 (Kariba profiles), https://infoscience.epfl.ch/entities/publication/fa06c5b4-5696-4804-a3ef-dcd3ca407bca ; Kariba dam study, https://documents1.worldbank.org/curated/en/408081604056963425/pdf/Environmental-and-Social-Impact-Assessment.pdf ; Picote study, https://siaia.apambiente.pt/AIADOC/AIA1548/eia_picote_voli_reformulado2018113015032.pdf
+
 ## What would move them now
 - **Blocker 4:** the 1984 and 1993 surveys at Saylorville, or Hurst's thesis (University of Colorado), which models Canyon Lake's plucking hour by hour. The university's site refuses automated downloads. **Ray could download it by hand:** https://scholar.colorado.edu/downloads/3t945r956
 - **Blocker 5:** Kariba's depth year by year with spill days, above all the first season. George & Annandale's paper may have it; the server did not answer today: https://henry.baw.de/server/api/core/bitstreams/a948a799-ad90-4456-ba37-41a5efc88ce7/content . Also the length of Picote's 1962 flood.
