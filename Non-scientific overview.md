@@ -66,6 +66,8 @@ To finish in under three years, the waterfall had to carve an average of **about
 
 What about the thickest layers of rock, the ones that make the canyon's tallest cliffs? They look solid, but they are full of cracks, mostly 0.3 to 1 meter (1 to 3 feet) apart. The rapids alone could not pull them apart. **The smaller falls could**, because falling water hits much harder. The flood in Texas in 2002 broke its rock the same way.
 
+**What about the hard rock at the very bottom?** Whirlpools and falling water may have drilled it full of deep holes, like Swiss cheese. In lab tests, rock-like blocks with one-fifth of their volume in holes kept only about one-fifth of their strength. We do not know yet whether the flood could have drilled enough of them.
+
 ## Part 4: The lakes burst, one by one
 
 Picture a chain of lakes strung out along the path of today's Grand Canyon. They were small beside the big reservoir, and we do not know how many there were. **They marked the route, but they did not carve most of it.** All this time, water from the big reservoir kept flowing down the same path and over the falls.
@@ -126,6 +128,8 @@ On a much smaller scale, yes.
 
 - **Texas, 2002:** a flood below Canyon Lake cut a gorge about 7 meters (23 feet) deep through solid rock in about three days.
 - **Iceland, long ago:** great floods pushed waterfalls more than 1.6 kilometers (1 mile) back through solid rock.
+- **Spain, 1934-1939:** water spilling past a new dam cut a canyon about 100 meters (330 feet) deep in solid granite, in six years.
+- **Washington State, long ago:** giant floods left potholes 10 to 100 meters (33 to 330 feet) wide in solid rock.
 - **Mount St. Helens, 1982:** a mudflow cut a canyon up to 43 meters (140 feet) deep in about a day, through loose ash and rubble.
 - **Idaho, long ago:** a giant lake called Bonneville overflowed, cut through its edge and sent out an enormous flood.
 - **Tajikistan, 1911:** a rockslide dammed a river with a wall about 600 meters (2,000 feet) tall. It still holds today.
@@ -156,9 +160,9 @@ All of these are estimates or model results, not measurements.
 - **Slow release:** mud eases this, but something must still keep the gap from washing open too wide.
 - **Mud:** it had to stay mixed in for years; known floods this muddy last hours to days.
 - **The plugs:** the tallest was about twice as tall as any natural dam known.
-- **Boulder grinding:** boulders must lose about 2 percent of their weight every kilometer if small, or 2.5 to 4 if large, and no one has measured that.
+- **Boulder grinding:** boulders must lose about 2 percent of their weight every kilometer if small, or 4 if large, and no one has measured that.
 - **Cutting speed:** small floods in Spain and Kansas cut about ten times slower than our model.
-- **Hard bottom rock:** if it cut slowly, a 119-kilometer (74-mile) ledge would be left behind.
+- **Hard bottom rock:** unless enough holes weakened it, a 119-kilometer (74-mile) ledge would be left behind.
 
 ## In one sentence
 
