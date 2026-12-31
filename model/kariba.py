@@ -13,6 +13,11 @@ def job(j):
     lo, hi = -1, len(V)
     while hi-lo > 1: i = (lo+hi)//2; lo, hi = (lo, i) if L.ok(j, V[i]) else (i, hi)
     return " | ".join(map(str, j)), V[hi] if hi < len(V) else None
+def slowing(q=160., H=DROP, water=20., pit=DEPTH, n=2000):
+    """Second look: a falling sheet keeps its strength for 6.2 times its thickness, then fades as (6.2 B/Z)^1.5 (the rule in model/scour_depth.py). If digging speed follows the strength at the pit's floor, how much faster was Kariba's start than its average?
+    q = one gate, about 1,500 m3/s (ASSUMED) over 9.1 m; water over the rock at the start 15-25 m (ASSUMED). Returns first speed / average speed, strength at the start and at the pit's floor, kW/m2."""
+    v = (2*G/1000*H)**.5; B = q/v; f = lambda Z: min(1., 6.2*B/Z)**1.5; z = [water+pit*(i+.5)/n for i in range(n)]
+    return round(sum(f(water)/f(Z) for Z in z)/n, 2), round(500*v**3*f(water)/1000), round(500*v**3*f(water+pit)/1000)
 if __name__ == "__main__":
     from concurrent.futures import ProcessPoolExecutor, as_completed
     J = [("ledge", m, d) for d in SPEEDS for m in (.1, .2)]+[("bench", m, d) for d in SPEEDS for m in (.1, .2)]

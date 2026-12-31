@@ -8,7 +8,7 @@ A helper for the one model, not a new version. Asked by Ray: does "bulging and c
 | Blocker | For us | Against us | Label |
 |---|---|---|---|
 | **4. Cutting pace** | Lab blocks break loose in step with the water's push, the same form as our law | Loose blocks can pile up and stop the cutting for a time. No new field speed was found | Weakened, not settled: unchanged |
-| **5. Hard bottom rock** | A single flood dug 20 m into "excellent granite" at Picote. Flat cracks are the easiest to pluck | Kariba: hard gneiss drilled slowly, at a very high energy cost | Eased, still open: unchanged |
+| **5. Hard bottom rock** | A pit 20 m deep was found in "excellent granite" at Picote after a 1962 flood. Flat cracks are the easiest to pluck | Kariba: hard gneiss drilled slowly, at a very high energy cost | Eased, still open: unchanged |
 
 ## 1. Bulging and cracking
 When a canyon is cut, the weight comes off its floor while the walls still press down on both sides. The floor can bulge up and crack.
@@ -54,7 +54,7 @@ When a canyon is cut, the weight comes off its floor while the walls still press
 ## 3. Blocker 5: new evidence
 
 **For us**
-- **Picote Dam, Portugal.** "After a flood in 1962, a pit 20 m deep had been formed in the granite", in rock called "excellent granite" (Mason, PAP-576). The length of the flood is not given. It is a second case like Ricobayo's.
+- **Picote Dam, Portugal.** "After a flood in 1962, a pit 20 m deep had been formed in the granite", in rock called "excellent granite" (Mason, PAP-576). The length of the flood is not given. **Corrected in the second look:** the dam opened in 1958, so earlier spills may have dug part of the pit. It shows granite can be dug, not how fast.
 - **Flat cracks pluck most easily,** then downstream-leaning, then upstream-leaning (Chilton et al. 2025). The basement has flat sheets at miles 104-107 (dipping 20-30 degrees, mostly across the river) and flat cracks at mile 246.
 - **Once the flow is far above what is needed, crack lean stops mattering much.** In that test all three leans then eroded at about the same rate. At a fall our flood is far above the threshold. One run each, so a hint. A 2026 test of wear by rolling gravel found the reverse for steep cracks: those leaning upstream plucked best (Fournereau et al. 2026).
 
@@ -88,6 +88,16 @@ When a canyon is cut, the weight comes off its floor while the walls still press
 - **At Kariba's slow end, holes add almost nothing.** At its fast end, only 20 percent mud keeps the need inside our estimate.
 - Includes the penalty for 100 m benches (0.008-0.02, timing sum). Kariba's pit was only 50 m deep by 1967, so 100 m is generous.
 - **Check:** the 0.24 case gives 0.06 and 0.035 before the penalty, against 0.0575 and 0.035 in the earlier test. Searched to the nearest 0.005; not rerun at half step.
+
+## Second look at Kariba and Picote (2026-12-31, asked by Ray)
+**The verdict stands: Kariba counts for more than Picote. But it hurts less than first reported.**
+
+- **Kariba's average hides a faster start.** Its falling sheet of water was only about 4 m thick, so it faded as the pool deepened. If digging follows the water's strength at the pit's floor, the start was 2.4-2.9 times faster than the average: **about 0.17-0.5 m a day**, on both sides of Ricobayo's 0.24 (`slowing` in `model/kariba.py`; gate flow and water depth assumed).
+- **Our flood would not fade that way.** It is about 40 m thick and keeps its strength to 100 m and beyond.
+- **Holes are a helper, not a requirement.** With 20 percent mud and an even release (both granted), the ledge clears at a pace of 0.065 with no holes at all, inside our estimate of 0.04-0.08. Kariba cannot take that away. With 10 percent mud it needs 0.098, which is outside.
+- **Against us still:** Kariba's water hit the rock far harder than our river's own speed would, about 7,000-37,000 kW per m2 against 1,200. Only a 54 m fall on our ledge comes close (13,600-22,900). So Kariba weakens whirlpools more than waterfalls.
+- **Against us still:** Picote gives no speed, so it cannot cancel Kariba.
+- **Labels:** no change. At 0.24-0.4 m a day the pace needed is 0.065-0.08 with 10 percent mud and 0.04-0.048 with 20. "Weakened" needs 0.04 with both.
 
 ## What would move them now
 - **Blocker 4:** the 1984 and 1993 surveys at Saylorville, or Hurst's thesis (University of Colorado), which models Canyon Lake's plucking hour by hour. The university's site refuses automated downloads. **Ray could download it by hand:** https://scholar.colorado.edu/downloads/3t945r956
