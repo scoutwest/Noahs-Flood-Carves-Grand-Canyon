@@ -1,0 +1,105 @@
+# Bulging and cracking, and new evidence for blockers 4 and 5 (2026-12-31)
+
+A helper for the one model, not a new version. Asked by Ray: does "bulging and cracking" help, and can new information weaken blockers 4 and 5?
+
+## Result
+**No label changes.** Blocker 4 gains support. Blocker 5 gets evidence both ways, and the strongest new number is against us.
+
+| Blocker | For us | Against us | Label |
+|---|---|---|---|
+| **4. Cutting pace** | Lab blocks break loose in step with the water's push, the same form as our law | Loose blocks can pile up and stop the cutting for a time. No new field speed was found | Weakened, not settled: unchanged |
+| **5. Hard bottom rock** | A single flood dug 20 m into "excellent granite" at Picote. Flat cracks are the easiest to pluck | Kariba: hard gneiss drilled slowly, at a very high energy cost | Eased, still open: unchanged |
+
+## 1. Bulging and cracking
+When a canyon is cut, the weight comes off its floor while the walls still press down on both sides. The floor can bulge up and crack.
+
+**It happened in Grand Canyon** (Huntoon & Elston 1980, the USGS chapter, read in full):
+- Bulges follow the river for 97 km, Fishtail to Parashant Canyons, in the Muav Limestone and Bright Angel Shale.
+- Beds tilt up to 60 degrees, with small faults and broken zones. Most bulges are under 5 m high; the largest are about 10 m.
+- Older bulges stand tens of metres above the river. The authors take this to mean bulging kept going as the canyon deepened.
+
+**What it does**
+
+| Blocker | Effect |
+|---|---|
+| 1. Slow release | None, or slightly worse: cracks would weaken the Kaibab crest |
+| 2. Dam height | None |
+| 4. Cutting pace | Some help. It loosens fresh Muav before the next fall arrives. Fresh rock is what slowed Tuttle Creek |
+| 5. Hard bottom rock | Possible, not shown. Unloading can open flat cracks, the kind that lets blocks slide out |
+
+**Limits**
+- **The mapped bulges are not in the basement.** They needed wet, clay-rich shale, and are missing in Marble Canyon and the eastern canyon.
+- **It opens cracks; it does not break up the rock.** Hand estimate: removing 1,150 m of rock releases about 9,000 joules per m3 in the basement. Copeton's granite took about 1.5 billion. The floor would spring up about 0.6-2 m over a 1 km wide canyon (assumed stiffness 50 to 15 GPa).
+- **Speed.** Springing back is nearly instant. Squeezing shale takes time, and the paper gives no rate.
+- It works only once the canyon is deep, so it helps the later falls, not the first.
+- The bulged limestone is still there, so bulging alone does not guarantee removal. An ordinary river could make these bulges too.
+
+**What would make it count for blocker 5:** flat cracks in the basement, parallel to the canyon floor and fewer with depth. Look at miles 104-107 and 246, and at Reclamation's drill logs.
+
+## 2. Blocker 4: new evidence
+
+**For us**
+- **Pace and flow.** In the one lab test of plucking speed, block removal rose in a straight line with the water's push and with its power (Dubinski & Wohl 2013, search extract; Lamb et al. 2015, read, agree it follows the rock-carrying formulas). **Our law is a straight line in the water's push,** so its form now has a lab test behind it. Push grows with about the 0.67 power of flow, which is above the 0.5 our rule asks for.
+- **If pace follows power instead of push,** it gains another 2-3 times between Canyon Lake's flow and ours (hand estimate, 23 against 200-700 m2/s). Not used.
+- **The lab test against us was in the wrong material.** Baynes et al. 2018 found no gain from ten times the flow, but in a uniform silica paste with no cracks, where the channel simply widened.
+- **Big floods tend to be limited by carrying, not by breaking** (Lamb et al. 2015). That is what our model assumes.
+
+**Against us**
+- **Piled-up blocks stop the cutting for a time.** In a 2025 lab test, armour from loose blocks halted erosion for 16-35 minutes at a time (Chilton et al. 2025). Our model counts carrying power, but not such stops. The authors think their test exaggerates this.
+- **Small and short.** These are tabletop tests. Dubinski & Wohl say larger scales are needed.
+- **Saylorville, Iowa, is not the site we need.** Flow over the spillway was only about 5 m2/s across its width in 1993 (hand estimate from total outflows), and no retreat speed was found.
+
+**By the rule in Section 0: no change.** (a) asks for surveys at Canyon Lake; a lab test is not that. (b) asks for a site with 20 m2/s or more for 10 days; none was found.
+
+## 3. Blocker 5: new evidence
+
+**For us**
+- **Picote Dam, Portugal.** "After a flood in 1962, a pit 20 m deep had been formed in the granite", in rock called "excellent granite" (Mason, PAP-576). The length of the flood is not given. It is a second case like Ricobayo's.
+- **Flat cracks pluck most easily,** then downstream-leaning, then upstream-leaning (Chilton et al. 2025). The basement has flat sheets at miles 104-107 (dipping 20-30 degrees, mostly across the river) and flat cracks at mile 246.
+- **Once the flow is far above what is needed, crack lean stops mattering much.** In that test all three leans then eroded at about the same rate. At a fall our flood is far above the threshold. One run each, so a hint. A 2026 test of wear by rolling gravel found the reverse for steep cracks: those leaning upstream plucked best (Fournereau et al. 2026).
+
+**Against us: Kariba Dam, on the Zambezi**
+
+| 1962 to 1967 | Value | From |
+|---|---:|---|
+| Rock | "Sound gneiss" | Mason, PAP-576, read |
+| Pit depth | 50 m | Same |
+| Rock removed | almost 400,000 m3 | Same. Later papers say 150,000 by 1981 (search extracts) |
+| Spills | "several months at a time" | Same |
+| Water spilled | about 27 km3 a year | Search extract, average of 1962-76 |
+| **Drilling speed** | **0.07-0.17 m a day** | If 60-150 spill days a year for 5 seasons (assumed) |
+| **Energy used** | **about 300 billion joules per m3** | 90 m drop (assumed). About 200 times Copeton's |
+
+- **Slower than the 0.24 m a day we took from Ricobayo's season,** in rock closer to our basement, which is partly gneiss.
+- **At Kariba's energy cost, holes through a fifth of the ledge are far out of reach.** They would need many times all of the river's energy.
+- **In our favour:** the jets fell into a pool that grew to 50 m deep, which soaks up most of the energy. The average includes the slow years. The first season's speed is not known. One search extract says the hole came from "almost 200 days" of spill, or 0.4 m a day for 80 m. **Its source could not be found, so it is not relied on.**
+
+**In the model:** slowest ledge pace that finishes, holes over a fifth of the ledge, lighter blocks counted (assumed), even 3-year release (granted). Our estimate is 0.04-0.08. `model/kariba.py`, `data/dem/kariba.json`.
+
+| Drilling speed, m/day | 10% mud | 20% mud |
+|---|---:|---:|
+| No holes (from the eddies and mud test) | 0.098 | 0.065 |
+| **0.07 (Kariba, slow end)** | **0.098** | **0.063** |
+| **0.17 (Kariba, fast end)** | **0.085** | **0.055** |
+| 0.24 (Ricobayo, a season) | 0.08 | 0.048 |
+| 0.4 (unconfirmed extract) | 0.065 | 0.04 |
+
+- **"Weakened" is missed.** It needs 0.04 with both muds at a speed measured over months. Kariba's speeds need 0.055-0.098.
+- **At Kariba's slow end, holes add almost nothing.** At its fast end, only 20 percent mud keeps the need inside our estimate.
+- Includes the penalty for 100 m benches (0.008-0.02, timing sum). Kariba's pit was only 50 m deep by 1967, so 100 m is generous.
+- **Check:** the 0.24 case gives 0.06 and 0.035 before the penalty, against 0.0575 and 0.035 in the earlier test. Searched to the nearest 0.005; not rerun at half step.
+
+## What would move them now
+- **Blocker 4:** the 1984 and 1993 surveys at Saylorville, or Hurst's thesis (University of Colorado), which models Canyon Lake's plucking hour by hour. The university's site refuses automated downloads. **Ray could download it by hand:** https://scholar.colorado.edu/downloads/3t945r956
+- **Blocker 5:** Kariba's depth year by year with spill days, above all the first season. George & Annandale's paper may have it; the server did not answer today: https://henry.baw.de/server/api/core/bitstreams/a948a799-ad90-4456-ba37-41a5efc88ce7/content . Also the length of Picote's 1962 flood.
+
+## Sources
+- Huntoon & Elston 1980, USGS Professional Paper 1126-A. **Read in full.** https://pubs.usgs.gov/pp/1126a-j/report.pdf
+- Mason, "Erosion of plunge pools downstream of dams due to the action of free-trajectory jets", Reclamation PAP-576. **Case histories read** (scanned text). https://www.usbr.gov/tsc/techreferences/hydraulics_lab/pubs/PAP/PAP-0576.pdf
+- Chilton, Zedan, Strom & Shobe 2025, *Geology* 53:780. **Read in full.** https://doi.org/10.1130/G53413.1
+- Lamb, Finnegan, Scheingross & Sklar 2015, *Geomorphology* 244:33. **Plucking and waterfall sections read.** https://lamb.caltech.edu/documents/19653/Lamb_etal_Geomorphology_2015.pdf
+- Dubinski & Wohl 2013, *Geomorphology* 180-181:66. **Search extract only.** https://www.sciencedirect.com/science/article/abs/pii/S0169555X12004448
+- Fournereau et al. 2026, *Earth Surface Dynamics* 14:191. **Abstract and conclusions read.** https://doi.org/10.5194/esurf-14-191-2026
+- Baynes et al. 2018 (in our references). **Methods and flow results reread.**
+- Geological Society of Iowa Guidebook 84, Saylorville. **Flood history read.** https://igs.iihr.uiowa.edu/igs/publications/uploads/GSI-084.pdf
+- Kariba water spilled: "Managing Lake Kariba sustainably". **Search extract only.** https://www.researchgate.net/publication/235292766
