@@ -72,6 +72,8 @@ Blocker 5. A test of the one model, not a new version.
 
 **Small fix to `model/ledge.py`:** where the ledge's top is worn down ("down"), its step now crosses rock already at river level at full speed. Results without that option are unchanged.
 
+*Update, same day: a drilling speed of about 2 m a day was found in granite, but measured holes stop at about 100 m. See the [drilling speed search](<Drilling speed search - Kariba and Ricobayo.md>).*
+
 ## What would downgrade blocker 5
 1. **A drilling speed of about 1 m a day, measured over days or longer, in hard rock.** Best leads: scour holes below dams, such as Kariba, with depth surveys between floods.
 2. **A field count of potholes in the Granite Gorges:** how many per mile, how wide, how deep, how high. About 30 percent of the river's length would be enough at 20 percent mud.

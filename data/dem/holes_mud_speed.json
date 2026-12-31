@@ -1,0 +1,18 @@
+{
+ "mud 10% | drilling 0.16 m/day | depth limit none": 0.11,
+ "mud 10% | drilling 0.16 m/day | depth limit 100": 0.11,
+ "mud 10% | drilling 0.24 m/day | depth limit none": 0.1,
+ "mud 10% | drilling 0.24 m/day | depth limit 100": 0.1,
+ "mud 10% | drilling 1.0 m/day | depth limit none": 0.07,
+ "mud 10% | drilling 1.0 m/day | depth limit 100": 0.09,
+ "mud 10% | drilling 2.0 m/day | depth limit none": 0.06,
+ "mud 10% | drilling 2.0 m/day | depth limit 100": 0.09,
+ "mud 20% | drilling 0.16 m/day | depth limit none": 0.08,
+ "mud 20% | drilling 0.16 m/day | depth limit 100": 0.08,
+ "mud 20% | drilling 0.24 m/day | depth limit none": 0.08,
+ "mud 20% | drilling 0.24 m/day | depth limit 100": 0.08,
+ "mud 20% | drilling 1.0 m/day | depth limit none": 0.05,
+ "mud 20% | drilling 1.0 m/day | depth limit 100": 0.07,
+ "mud 20% | drilling 2.0 m/day | depth limit none": 0.05,
+ "mud 20% | drilling 2.0 m/day | depth limit 100": 0.07
+}
