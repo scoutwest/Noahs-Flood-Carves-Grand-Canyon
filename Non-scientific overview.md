@@ -182,3 +182,13 @@ Sand, logs, brush and mud trapped the Flood's muddy water in a giant reservoir; 
 
 - [Differential Terrane Accretion Theory (DTAT)](https://github.com/scoutwest/differential-terrane-accretion-theory/blob/main/Differential%20Terrane%20Accretion%20Theory%20%28DTAT%29.md)  
   [github.com/scoutwest/differential-terrane-accretion-theory](https://github.com/scoutwest/differential-terrane-accretion-theory)
+
+## Scan for more
+
+Point your phone's camera at a code to open the page.
+
+| Topic | Read the paper | Visit the project page |
+|---|:---:|:---:|
+| **Noah's Flood Carves Grand Canyon** | <a href="https://github.com/scoutwest/Noahs-Flood-Carves-Grand-Canyon/blob/main/Noah%27s%20Flood%20Carves%20Grand%20Canyon.md"><img src="images/qr_canyon_paper.png" width="180" alt="QR code for the Noah's Flood Carves Grand Canyon paper"></a> | <a href="https://github.com/scoutwest/Noahs-Flood-Carves-Grand-Canyon"><img src="images/qr_canyon_project.png" width="180" alt="QR code for the Noah's Flood Carves Grand Canyon project page"></a> |
+| **Cascading Keel Decoupling Theory (CKDT)** | <a href="https://github.com/scoutwest/cascading-keel-decoupling-theory/blob/main/Cascading%20Keel%20Decoupling%20Theory%20%28CKDT%29.md"><img src="images/qr_ckdt_paper.png" width="180" alt="QR code for the Cascading Keel Decoupling Theory (CKDT) paper"></a> | <a href="https://github.com/scoutwest/cascading-keel-decoupling-theory"><img src="images/qr_ckdt_project.png" width="180" alt="QR code for the Cascading Keel Decoupling Theory (CKDT) project page"></a> |
+| **Differential Terrane Accretion Theory (DTAT)** | <a href="https://github.com/scoutwest/differential-terrane-accretion-theory/blob/main/Differential%20Terrane%20Accretion%20Theory%20%28DTAT%29.md"><img src="images/qr_dtat_paper.png" width="180" alt="QR code for the Differential Terrane Accretion Theory (DTAT) paper"></a> | <a href="https://github.com/scoutwest/differential-terrane-accretion-theory"><img src="images/qr_dtat_project.png" width="180" alt="QR code for the Differential Terrane Accretion Theory (DTAT) project page"></a> |
