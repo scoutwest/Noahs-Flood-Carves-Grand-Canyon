@@ -60,13 +60,13 @@ How fast can a waterfall move? It depends on the flood. In ordinary times a big 
 
 Then the flood has to carry those blocks away. **That is what sets the speed.** The blocks bang together as they roll, and grind down to sand and mud. The steep rapids do most of this work.
 
-**Mud gives the flood a helping hand.** Mud is heavier than water, so boulders weigh less in it and are easier to push. With one-tenth mud, the model's flood moves about 1.4 times as many boulders. With one-fifth, it moves about twice as many. The mud does not slow the water down. It makes the same water do more work. In our model, that finishes the canyon about seven months sooner than clear water would. The real gain may be smaller, because mud also softens the blows when boulders collide.
+**Mud gives the flood a helping hand.** Mud is heavier than water, so boulders weigh less in it and are easier to push. With one-tenth mud, the model's flood moves about 1.4 times as many boulders. With one-fifth, it moves about twice as many. Mud may also help whirlpools lift blocks loose, because rock weighs less in it. The mud does not slow the water down. It makes the same water do more work. In our model, that finishes the canyon about seven months sooner than clear water would. The real gain may be smaller, because mud also softens the blows when boulders collide.
 
 To finish in under three years, the waterfall had to carve an average of **about 450 meters (1,480 feet) of new canyon every day**.
 
 What about the thickest layers of rock, the ones that make the canyon's tallest cliffs? They look solid, but they are full of cracks, mostly 0.3 to 1 meter (1 to 3 feet) apart. The rapids alone could not pull them apart. **The smaller falls could**, because falling water hits much harder. The flood in Texas in 2002 broke its rock the same way.
 
-**What about the hard rock at the very bottom?** Whirlpools and falling water may have drilled it full of deep holes, like Swiss cheese. In lab tests, rock-like blocks with one-fifth of their volume in holes kept only about one-fifth of their strength. We do not know yet whether the flood could have drilled enough of them.
+**What about the hard rock at the very bottom?** Whirlpools and falling water may have drilled it full of deep holes, like Swiss cheese. In lab tests, rock-like blocks with one-fifth of their volume in holes kept only about one-fifth of their strength. The rock down there is already full of cracks, mostly 1 meter (3 feet) apart or less. And once a narrow slot starts to form, it gathers the river into it, so the water digs harder the deeper it goes. We do not know yet whether the flood could have drilled enough holes.
 
 ## Part 4: The lakes burst, one by one
 
@@ -129,6 +129,7 @@ On a much smaller scale, yes.
 - **Texas, 2002:** a flood below Canyon Lake cut a gorge about 7 meters (23 feet) deep through solid rock in about three days.
 - **Iceland, long ago:** great floods pushed waterfalls more than 1.6 kilometers (1 mile) back through solid rock.
 - **Spain, 1934-1939:** water spilling past a new dam cut a canyon about 100 meters (330 feet) deep in solid granite, in six years.
+- **Australia, 1976:** two small floods below Copeton Dam cut a slot up to 30 meters (98 feet) deep in granite, along a fault, in about 18 days.
 - **Washington State, long ago:** giant floods left potholes 10 to 100 meters (33 to 330 feet) wide in solid rock.
 - **Mount St. Helens, 1982:** a mudflow cut a canyon up to 43 meters (140 feet) deep in about a day, through loose ash and rubble.
 - **Idaho, long ago:** a giant lake called Bonneville overflowed, cut through its edge and sent out an enormous flood.
