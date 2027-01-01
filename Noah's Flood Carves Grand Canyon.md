@@ -59,6 +59,16 @@ One answer has been tested in full, a narrow outlet at the Kaibab with water at 
 | How did the dams start? | Trees held upright by rock in their roots, with logs lying across | 8.15 |
 | Can mainstream dates be used against the model? | No. They are excluded by premise P1 | Notebook, Section 14 |
 
+### Issues to resolve
+
+Raised by a code review on 2027-01-01. Nothing in the code has been changed for them, and no blocker label has moved.
+
+| Issue | What the review found | What it would affect | To settle it |
+|---|---|---|---|
+| **1. Extra water after the release ends** (`model/overview_timeline.py`, `Qf`) | In the "even 3-year release" runs, water from below the crest keeps flowing at full rate until year 4. That adds very roughly 70,000-95,000 km3 | **Blocker 5.** The even-release ledge runs finish at about 3.5-3.97 years, so they use it. If the water stops at year 3, the ledge pace needed rises from 0.09 to 0.18 with 20 percent mud, and from 0.115 to 0.28 with 10 (no holes, without the gain from lighter blocks). The overview's timeline does not change | Decide whether that water should stop at the end of the release, or whether the release really lasts longer |
+| **2. Drowned falls keep cutting** (`model/ledge.py`) | 8.4 says a fall must stand taller than the water's critical depth, or it drowns. The code never checks this. At the loose-wall peak that depth is about 480 m, against a 54 m fall | **Blocker 1.** With two code fixes made the same day, the best loose-wall case finishes in 3.2 years (20 percent mud, 5 percent grinding, small dams, lighter blocks assumed). If drowned falls stop cutting, it ends at 91 miles; if their speed is only capped, at 221. With 20 percent mud and 5 percent grinding, an outlet held at 400 m still finishes, in 2.4-3.3 years instead of 0.6 | Decide whether a drowned fall stops cutting, only stops speeding up, or neither. **Until then, do not count the loose-wall finish as solving blocker 1** |
+| **3. Water total in 8.27** (small) | "About 181,000 km3 by the finish" seems to leave out water from below the crest. By hand it is about 197,000-207,000 | That one line only | Add it up in the code |
+
 **Next.** Look for another answer to blocker 1 (8.10). Smaller concerns are in 8.9 and the gates in 7.3. The nine earlier attempts are in the [notebook](<notes/Set-aside ideas and lab notebook.md>), Section 11AQ, "Things we tried", with one line each in 8.11.
 
 ---

@@ -42,6 +42,7 @@ class Muddy(ld.Late):
     def __init__(s, *a, late=False, wallmud=True, cleardams=False, **k): super().__init__(*a, **k); s.late, s.wallmud, s.cleardams = late, wallmud, cleardams; s.solid = 0.; s.on_t = None; setmud(0. if late else MUD)
     def flow(s, z, X):
         if s.late and s.on_t is None and float(np.interp(s.v/s.part, s.V, s.g)) <= o.CREST: setmud(MUD); s.on_t = s.t
+        if s.cleardams: setmud(MUD if not s.late or s.on_t is not None else 0.)          # muddy again unless the dams' water is most of the river now (until 2027-01-01 it stayed clear for good)
         m = NOW["c"]
         if not s.wallmud: NOW["c"] = 0.          # only the outlet's walls call sand() inside flow()
         q = super().flow(z, X); NOW["c"] = m

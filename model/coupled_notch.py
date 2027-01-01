@@ -28,12 +28,13 @@ def load():
     global R, NM, DX
     R = {k: v for k, v in np.load(FILE).items()}; NM = int(R["nm"]); DX = float(R["x"][1])
 class Cap:
-    """one_drop.ramp at fixed grinding and boulder size, on a fine (flow, drop) grid, as fast scalar lookups."""
+    """one_drop.ramp at fixed grinding and boulder size, on a fine (flow, drop) grid, as fast scalar lookups.
+    Flow runs to about 58,000 m2/s. Until 2027-01-01 it stopped at 6,000, which held the main fall's carrying power down in the loose-wall runs (peak 33,000). Values below 6,000 are unchanged."""
     def __init__(s, al, D, Sb, split=0.):
         import model.one_drop as o
-        s.q, s.H = np.linspace(np.log(3), np.log(6000), 21), np.linspace(np.log(30), np.log(3000), 15); a, b = np.exp(np.meshgrid(s.q, s.H, indexing="ij")); s.f = np.log(o.ramp(a, al, b, D, Sb, split=split)[0])
+        s.q, s.H = np.log(3)+np.log(2000)/20*np.arange(27), np.linspace(np.log(30), np.log(3000), 15); a, b = np.exp(np.meshgrid(s.q, s.H, indexing="ij")); s.f = np.log(o.ramp(a, al, b, D, Sb, split=split)[0])
     def __call__(s, q, H):
-        u = min(max((np.log(q)-s.q[0])/(s.q[1]-s.q[0]), 0), 19.9999); v = min(max((np.log(H)-s.H[0])/(s.H[1]-s.H[0]), 0), 13.9999); i, j = int(u), int(v); u -= i; v -= j; f = s.f
+        u = min(max((np.log(q)-s.q[0])/(s.q[1]-s.q[0]), 0), 25.9999); v = min(max((np.log(H)-s.H[0])/(s.H[1]-s.H[0]), 0), 13.9999); i, j = int(u), int(v); u -= i; v -= j; f = s.f
         return float(np.exp((1-u)*((1-v)*f[i, j]+v*f[i, j+1])+u*((1-v)*f[i+1, j]+v*f[i+1, j+1])))
 
 BASE = dict(crest=3650., land="ramp", falls="all", head=20., M=1., a=3., Pc=930., alpha=.02, face=54., D=.65, d=3e-4, coarse=.36, sandy=.40, Qin=100., Wmax=5000., face_slope=.05, share=.8, imposed=None, typed=None, shape=1., route_rock=1., base=0., cfl=.5, tmax=60., gap=None, rain_share=1., feed=None)      # gap: fixed width of the opening, m (None: as wide as the river makes it); rain_share: share of Qin that passes Lees Ferry (model/brimful.py); feed: extra inflow, m3/s, as a function of time (model/flood_only.py)
