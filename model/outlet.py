@@ -74,6 +74,7 @@ class Outlet:
         hi = min(s.v, float(np.interp(s.v, vol+dt*np.interp(lv-s.sill, s.H, s.Q), vol))) if s.v > vol[0] else s.v
         s.out += s.v-hi; s.v = hi; s.log.append((s.t/YR, s.b, s.q, s.sill, float(np.interp(s.v/s.part, s.V, s.g)), s.U, s.pw, s.h)); s.t += dt; s.b = min(s.b+s.db*dt, max(5000., s.b)); return z-s.E*dt
     def split(s, share): s.v *= share; s.part = share
+    def side(s, share): return (s.q+s.lk)*(1/share-1)          # the Little Colorado side's own flow, which joins below the lake (model/ledge.py); small dams' water is already counted whole
 OK = "level b walls cutting own collapse vertical slot_m n wear reg lakes basin floor shape own_water".split()
 def run(fine=1., keep=False, tmax=20., **k):
     o = {a: k.pop(a) for a in OK if a in k}; O = Outlet(p=k, **o); tr = []

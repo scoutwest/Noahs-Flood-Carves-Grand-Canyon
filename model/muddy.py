@@ -25,7 +25,7 @@ def ramp(q, al, H, D, Sb, n=100, it=6, bis=24, split=0., R=1.65):
         return S
     lo, hi = np.full(q.shape, -14.), np.full(q.shape, 4.)
     for _ in range(bis):
-        m = (lo+hi)/2; S = slope(np.exp(m)); use = (np.clip(S-Sb, 0, None)*dx).sum(-1, keepdims=True); big = (use > H) | (S[..., :1] > .08); hi = np.where(big, m, hi); lo = np.where(big, lo, m)
+        m = (lo+hi)/2; S = slope(np.exp(m)); s_ = np.clip(S-Sb, 0, None); use = (s_.sum(-1, keepdims=True)-(s_[..., :1]+s_[..., -1:])/2)*dx; big = (use > H) | (S[..., :1] > .08); hi = np.where(big, m, hi); lo = np.where(big, lo, m)
     return np.exp(lo)[..., 0], slope(np.exp(lo))[..., 0]
 def make(R, a):
     od.ramp = lambda *x, **k: ramp(*x, **k, R=R)
